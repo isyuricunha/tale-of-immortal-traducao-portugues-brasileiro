@@ -824,3 +824,24 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Mystery Man Jo | Homem Misterioso Jo | tesouros do bilhete |
 | Wallpaper / Save Wallpaper | papel de parede / Salvar papel de parede | UI do celular |
 | Journey of You Yuanzhi · … | Jornada de You Yuanzhi · … | cadeia de tarefas (Pântano Sombrio, Lei Ze, Fundo do Poço, Viajante Congelado, Noite na Casa do Demônio II, Reflexões, Testamento) |
+
+### Lote 0064 (Jornada de You Yuanzhi completa, Pena do Corvo Dourado, Rio Wei, realocação de seita)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Firebird / firebird | Pássaro de Fogo / pássaro de fogo | nome de unidade e criatura |
+| Three-legged Crow / Golden Crow | Corvo de Três Patas / Corvo Dourado | — |
+| Feather of Golden Crow | Pena do Corvo Dourado | item e talento |
+| Sun Spear | Lança do Sol | Ming Tong; o “Sun Awl” das opções é o mesmo item, unificado |
+| Unfolding the Forgotten | [Desdobrando o Esquecido] | livro de Ming Tong |
+| The Journey of Yuan Zhi | [A Jornada de Yuan Zhi] | livro de Yuan Zhi |
+| Comet Shard | Lasca de Cometa | alinhado a Lascas |
+| Frost Essence / Essence Liquid | Essência de Gelo / Líquido de Essência | — |
+| A Wisp of Soul / Remnant Artifact Spirit | Fio de Alma / Espírito de Artefato Remanescente | — |
+| Magpie Zhehong / Magpie Matchmaking Party | Pega Zhehong / Festa de Namoro das Pegas | — |
+| Cowherd and Madam Weaver / Love Knot | Vaqueiro e Dama Tecelã / Nó do Amor | — |
+| Leviathan / Bingyi / Jingwei / Ruochuan | Leviatã / Bingyi / Jingwei / Ruochuan | Rio Wei; nomes mantidos |
+| Flying Canoe / Relocation Flag | Canoa Voadora / Bandeira de Realocação | realocação de seita |
+| Create Branch / Full Relocation | Criar Ramo / Realocação Completa | — |
+| Small Dragon Vein / Small Herb Garden / Small Ore Deposit / Small Ruins | Pequena Veia do Dragão / Pequeno Jardim de Ervas / Pequeno Depósito de Minério / Pequenas Ruínas | eventos fortuitos |
+| Backup Disciple | Disciplina reserva | escola |
