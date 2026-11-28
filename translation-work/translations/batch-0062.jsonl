@@ -1,0 +1,500 @@
+{"id": "LocalText/artifactShape_fireWhereGet", "revision": "ae28442434393d33103cc0de221c981c874937b88eb35318577508b9b75c1375", "ptbr": "Chamas Samadhi podem ser trocadas no Pavilhão do Tesouro da sua seita."}
+{"id": "LocalText/artifactShape_iswear", "revision": "0b9072c97090a694b1c11a9127c8866b87a41512da03b138c0b825c1c53616f1", "ptbr": "Artefatos idênticos não são permitidos!"}
+{"id": "LocalText/artifactShape_mainStoneWhereGet", "revision": "12ddcabd48ea446efaf710345bffdcbe7531b826441d2447122837dd311b795f", "ptbr": "Mate Senhores das Feras Míticas em áreas especiais para obter Materiais Centrais."}
+{"id": "LocalText/artifactShape_refineMatWhereGet", "revision": "908e1d848761dfc5e4e9ec4abc8ac8f6f3c326d07d95f84363adc76493956abe", "ptbr": "Mate a Máscara de Fogo Sombrio para obter Materiais de refinamento. Também podem ser minerados em várias áreas."}
+{"id": "LocalText/artifactShape_upgradeMatWhereGet", "revision": "20e16d38fd5fc2e6d3e0c228762db10b2dbc8d8d36890dd22cb00ee39a6ce505", "ptbr": "Obtenha Materiais de Melhoria no Pagode Devora-Almas em {0}."}
+{"id": "LocalText/artifactShape_upgradeStoneWhereGet", "revision": "8bac03468ff9e7241512a7fe502ccbadef61941e59e75ef4bd33376ace73f8b3", "ptbr": "Obtenha Materiais Celestiais no Vale do Caído."}
+{"id": "LocalText/artifactShapre_NormalStoneWhereGet", "revision": "d885ce0879a02e1538153b21f1ed51f3d40b80e850dde2469a0e9b64ca59eb9b", "ptbr": "Mate monstros normais ou desafie o Vale do Caído para obter Materiais Complementares. Também podem ser minerados em várias áreas."}
+{"id": "LocalText/artifactShapre_repairStoneWhereGet", "revision": "4d52bffa3a401376565be4d2561542d02a5df180e27af76dcb7deb1dbdd38a91", "ptbr": "Obtenha Materiais Terrenos no Vale do Caído."}
+{"id": "LocalText/artifactSpriteShow_upgraded", "revision": "813a6c63bd004e13c2faae9ebed0190ed45a52462b76d4fb877444443538e6bd", "ptbr": "Melhorado"}
+{"id": "LocalText/artifactSpriteTalent_dengjibuzu", "revision": "6dd29fd15a621c231d1db27637b06d1575be02cad99b04eb7bb2450c47fd857a", "ptbr": "O nível do Espírito de Artefato é baixo demais!"}
+{"id": "LocalText/artifactSpriteTalent_jihuotianfujiesuo", "revision": "33dad5d3b0ac54df74bd8fdeaf05b4cdd42db617d36c02cbdc12e16ced0983e0", "ptbr": "Ative o talento {0} para desbloquear esta técnica"}
+{"id": "LocalText/artifactSpriteTalent_qianzhitianfu", "revision": "be7c452b764ae45a732b9c9b65b2dbbfccc54fbbfc8c0b782e0ec4cb9ab324f6", "ptbr": "O talento de pré-requisito ainda está bloqueado!"}
+{"id": "LocalText/artifactSprite_Story", "revision": "41710c9ccf96e66a7449d1ec9481aadec3edbb476fa420154fd8394d354ff257", "ptbr": "Biografia"}
+{"id": "LocalText/artifactSprite_lifeNot", "revision": "4d8cca78fc59247bbdfd114bd1b4aa65f2ef3bc8cb92087e5aaa080f16f8bc81", "ptbr": "O nível do Espírito de Artefato é baixo demais!"}
+{"id": "LocalText/artifactSprite_qilingdengji1", "revision": "ffbd1f2b1e41ee6040111697ded49e7b6b9b8cf3df22670d448278b098db02cf", "ptbr": "Reino de Alma 1"}
+{"id": "LocalText/artifactSprite_qilingdengji2", "revision": "c01df443dfe5f2694dcaa2127004f34e4d167592a1ce6b10c684522ecff7e0be", "ptbr": "Reino de Alma 2"}
+{"id": "LocalText/artifactSprite_qilingdengji3", "revision": "76e03d348529dec659e18ab25e0f78f7d5f9a56703483224f687a8c4472a95d7", "ptbr": "Reino de Alma 3"}
+{"id": "LocalText/artifactSprite_qilingdengji4", "revision": "79806eec9a9af31e67eeb6801df4fe984e8de4226020e0d84d7664a8fee4de0d", "ptbr": "Reino de Alma 4"}
+{"id": "LocalText/artifactSprite_qilingdengji5", "revision": "62023aef714b914881aba51915ea9bcdf18a4117c9a6a8925d72c1250d82eb31", "ptbr": "Reino de Alma 5"}
+{"id": "LocalText/artifactSprite_qilingmanji", "revision": "cd331f917dddba6423704035a379d1c0df84942acc0fcdc30512081fd1f970ac", "ptbr": "Cheio"}
+{"id": "LocalText/artifactSprite_record", "revision": "5fd326c0138bba0358cfbd0895546d0a25a0c8d6a6f5b3d5e098a7ffc9f19b1c", "ptbr": "As memórias de vidas passadas de um Espírito de Artefato são desbloqueadas quando ele alcança um Reino de Alma mais alto."}
+{"id": "LocalText/artifactSprite_soupTip", "revision": "ece2e48b437c18b2011553808df078407f062dd0d56d96bd36d0065da527a4d8", "ptbr": "O Poder de Espírito de um Espírito de Artefato determina se ele pode ser combinado a um artefato."}
+{"id": "LocalText/artifactSprite_weaponTip", "revision": "b16da38a2086b20f4c5cb60bdbdbaa117266033189eeb4fd9ccd5de07c71a800", "ptbr": "As Orbes de Alma aumentam os atributos gerais dos Espíritos de Artefato."}
+{"id": "LocalText/artifactTalent_fabaohunlibuzu", "revision": "c38303ad7d3ca7f2243115933bd18c066c26a95ba16fdecc3a371635fce0d49f", "ptbr": "Capacidade de Poder de Espírito insuficiente!"}
+{"id": "LocalText/artifact_contractSpriteSure", "revision": "448903430a50f49fb2180e3afca763df0d7822714e164fbcd6702a37fccc062f", "ptbr": "Formar um pacto com {0}?"}
+{"id": "LocalText/artifact_relieveSpriteSure", "revision": "2eab79a9978c63430af299e9e9aa7f2445eb7cab7547f53b0cf64d3f2a2f25b7", "ptbr": "Cancelar o pacto com {0}?"}
+{"id": "LocalText/artifactsprite_iswear", "revision": "dfed303602a678afbed2bd00cfd1e5b69c5138b15a88c69d7943d365067ae79a", "ptbr": "Equipar esta Orbe de Alma?"}
+{"id": "LocalText/artifactsprite_wasWear", "revision": "61092a0f6627821f3e2e2cdcf58907a0fab6bd363398431892672ae3e2075324", "ptbr": "Não pode ser removido."}
+{"id": "LocalText/dalaoxinmo1", "revision": "258dd1c8938f09256029f952bafae025ff5469482dd0d3923f6ef967db5406c0", "ptbr": "Afetado pela energia sombria, o seu Demônio Interior foi solto!"}
+{"id": "LocalText/dramaFunction_xiliandengji", "revision": "2aa89358058e2e7b73ad53e48b94dfa51751d04504a5e1a80006f21cbf1cbebc", "ptbr": "O seu cultivo em {0} aumentou em {1}."}
+{"id": "LocalText/drama_dialogue870001", "revision": "d4695f3c2f16835da7f3514a59845329f78dfd47da320ee016d46eb21d818157", "ptbr": "Você é uma péssima pessoa! Eu só fiz uma pergunta, e você podia ter ido embora se não quisesse responder. Por que precisava complicar?"}
+{"id": "LocalText/drama_dialogue870002", "revision": "62a067bfe8cd98bedc7ad1afbb23787ceb93e2488d5f2ec4dec7f0b767f3344e", "ptbr": "Dizem que é fácil invocar um deus, mas difícil mandá-lo embora. Acho que você vai descobrir o que isso significa em breve!"}
+{"id": "LocalText/drama_dialogue870003", "revision": "5a331444c2b9d411757b96222225370ba55bf87a4b1d32179336baf7f2427324", "ptbr": "O líder da minha seita ouviu de um Transcendente que as névoas das Montanhas Sombrias finalmente se abriram, e que há demônios! Hora de agir!"}
+{"id": "LocalText/drama_dialogue870004", "revision": "b8bd8e44019c3d23cafbf3004aacc94125c6d0c5250387b25edc6205920b6c0c", "ptbr": "Você parece um demônio, igual o líder disse! Não deixarei você escapar tão facilmente!"}
+{"id": "LocalText/drama_dialogue870005", "revision": "62b458e4dc292d8882423ecdee04367202ac38d55f85a20612233cc185bf96ac", "ptbr": "Ahhhh! Socorro!"}
+{"id": "LocalText/drama_dialogue870021", "revision": "adc974fe8da6a79b1556371c2003d09eebfd2716bfdca49907faf3ccf981cb3c", "ptbr": "Querendo mexer com os outros porque se acha muito forte?"}
+{"id": "LocalText/drama_dialogue870022", "revision": "c6dbbdce2065787cb97ee24abbe2a87f232474bfa5fae52c2d19f2fb7a64bd1d", "ptbr": "Só lembre que um dia você vai pagar por isso!"}
+{"id": "LocalText/drama_dialogue870041", "revision": "7f0560f840ae825cbbfa18f2c907742acae876eec48686566524d1b75a79f44d", "ptbr": "...Obrigada pela ajuda. Eu devia ter pensado melhor antes de sair de Tushan e desafiar os outros."}
+{"id": "LocalText/drama_dialogue870042", "revision": "090f3b742f11b0324146b657846abe2512560900661a22857fee285e64ce3b89", "ptbr": "Eu ouvi o que eles disseram..."}
+{"id": "LocalText/drama_dialogue870043", "revision": "93c03c970c72481bb06bb3da52ff62a865bdb98cf17db832e59ea807dc30f98d", "ptbr": "Ah, acho que houve um mal-entendido. Faço parte do clã da raposa de Tushan, não sou demônio..."}
+{"id": "LocalText/drama_dialogue870044", "revision": "0b667a79b76d61a52a6f15c6b6218975d8a9a62b7cfe94f8640066e9c13e5522", "ptbr": "De repente lembrei que o Grande Ancião estava muito sério pouco antes de eu sair, e ficava olhando na direção das Montanhas Sombrias. Algo deve ter acontecido."}
+{"id": "LocalText/drama_dialogue870045", "revision": "e849f8367be5009f4fddc7dc53d5e7ca8dec9b12c5af918ce5a72da3c097bc1b", "ptbr": "Parei perto das Montanhas Sombrias a caminho de Hua Feng, e senti algo estranho, como se houvesse uma aura familiar ao meu redor."}
+{"id": "LocalText/drama_dialogue870046", "revision": "76573ea28f5908b6e74b36b357eae3387e056dc2dc066c1a2238815c5b1e87de", "ptbr": "Mas a aura sumiu antes que eu pudesse investigar melhor."}
+{"id": "LocalText/drama_dialogue870047", "revision": "e2befc55ea39b40fbee2e941d8788311f907905fa45ed9aab443492db7342bf6", "ptbr": "Se tiver interesse, fique à vontade para investigar. Preciso voltar a Tushan agora. Adeus!"}
+{"id": "LocalText/drama_dialogue870051", "revision": "56a20828098dc2a3f4a46826e28e64d697dd3ebff60c1ae2768e722ad8d52541", "ptbr": "Hum? Por favor, não se meta. Eu sozinho acabarei com este demônio."}
+{"id": "LocalText/drama_dialogue870052", "revision": "3e682716bc169478bbb1d1e01e8e975c73ea9bb7c5cdf22dc1bdcd0d771bf569", "ptbr": "O demônio se transforma numa luz enquanto o cultivador se distrai, e foge."}
+{"id": "LocalText/drama_dialogue870053", "revision": "ebb254ef08e71975af86fd81173b4fbe939a6d720e2a0f6736db7ce4e81cf2fb", "ptbr": "Seu demônio traiçoeiro! Não fuja!"}
+{"id": "LocalText/drama_dialogue870061", "revision": "b68101727dd0038acc4f9eeab9e19dd3d91cd70c070abf62037b46765b9c2c21", "ptbr": "O cultivador conjura um feitiço e persegue a luz."}
+{"id": "LocalText/drama_dialogue870071", "revision": "cf9392dd258513194f9dacb3a05e99efe9bca506ba0d26493eb5fad753758fe9", "ptbr": "Por favor, pare. Vejo que você é um cultivador poderoso. Por que está ajudando escória como esta?"}
+{"id": "LocalText/drama_dialogue870072", "revision": "d58e2413832d52ca0d584b501c356f97066c093f37c5416d291593df0e264c2a", "ptbr": "Você não tinha fugido? Por que ainda está aqui?"}
+{"id": "LocalText/drama_dialogue870073", "revision": "82cb638d480223aa3687cd04af866076ccafc1a15bbeeb1f8ce77bfe5701c600", "ptbr": "Não precisa se surpreender. Eu apenas fiz eles pensarem que eu fugi, mas com certeza não fugi..."}
+{"id": "LocalText/drama_dialogue870074", "revision": "765fbfd8a099b977deed143a77f1ffe20e6349a2d8de9dfd48ccdca49224f171", "ptbr": "Mas obrigado por redirecionar a atenção dele e criar uma oportunidade para eu conjurar o feitiço. Senão, estaríamos mortos."}
+{"id": "LocalText/drama_dialogue870075", "revision": "51d9cd64dc7e027541972a315e946a38dbea54c89376b38c93266c8358ac6d59", "ptbr": "Entendi. Ouvi o que eles disseram..."}
+{"id": "LocalText/drama_dialogue870076", "revision": "f0523884962a458e0359529cc8f61468a7e9ca3fd8c7e9420e478521b6f282cb", "ptbr": "Ah, acho que houve um mal-entendido. Faço parte do clã da raposa de Tushan, não sou demônio..."}
+{"id": "LocalText/drama_dialogue870077", "revision": "23f2e2d6b4cb5ad412b8b07ac0c707b85563372acb9934fadc0e4e3200d4eb1a", "ptbr": "De repente lembrei que o Grande Ancião estava muito sério pouco antes de eu sair, e ficava olhando na direção das Montanhas Sombrias. Algo deve ter acontecido."}
+{"id": "LocalText/drama_dialogue870078", "revision": "45cbb02708de7d477ecc787483ebe4c671452a84fb9e44460c874eb01b438659", "ptbr": "Parei perto das Montanhas Sombrias a caminho de Hua Feng, e senti algo estranho, como se houvesse uma aura familiar ao meu redor."}
+{"id": "LocalText/drama_dialogue870079", "revision": "3e3431f47f1ba4677d3b9b250284ae70ae01a90ddc28568341c91da82fd9d79c", "ptbr": "Mas a aura sumiu antes que eu pudesse investigar melhor."}
+{"id": "LocalText/drama_dialogue870080", "revision": "d77909dd847c632ca354082bc6688d2207b994aaaf5f4c2d9ffa640920339751", "ptbr": "Se tiver interesse, fique à vontade para investigar. Preciso voltar a Tushan agora. Adeus!"}
+{"id": "LocalText/drama_dialogue870091", "revision": "6675aa171762e0f4968440d872a26dd7952c2072a695b1e28bbb2b8d6a7da84d", "ptbr": "Você não dá atenção a eles e sai com pressa."}
+{"id": "LocalText/drama_dialogue871001", "revision": "72696e3e24a951f5c580d16f047a45e221451b732a07423853811e4a5805bf3c", "ptbr": "Grave isto! Quando o nosso ancião conseguir um Espírito de Artefato, você e a sua família estarão mortos!"}
+{"id": "LocalText/drama_dialogue871002", "revision": "6a4f618f7d159a8fccd0a97ce36fa30000161c28e7463f087b3292108a1b4b7b", "ptbr": "Ele? Seria um milagre se ele não morresse pelas Montanhas Sombrias. Por que não reza, melhor?"}
+{"id": "LocalText/drama_dialogue871003", "revision": "fc37d4fbf2fa22f46bb662fd2ab7ee7c36ce981103fdb5c256b75d5758c66824", "ptbr": "Como ousa falar assim com o ancião? Acha mesmo que tenho medo de você? Tome isto!"}
+{"id": "LocalText/drama_dialogue871004", "revision": "75ae55f036d7bdd2fa07970c32ea1dbfd13858e54c1b30c3fc9ffbdf9d14315f", "ptbr": "Vamos esquecê-lo por um momento. Se você de alguma forma conseguiu um Espírito de Artefato para te proteger, eu me preocuparia. Mas você parece com pressa de morrer, então deixe-me ajudar."}
+{"id": "LocalText/drama_dialogue871005", "revision": "045c3ffbab411932a93054eadc3fe140cdd0cd4735bace53abf9761ccba94863", "ptbr": "..."}
+{"id": "LocalText/drama_dialogue871006", "revision": "435a23175ca9ce4d70c3d437ed0b43785048e61f3402b3e4d18d3c5bd7108957", "ptbr": "Tsk, você tem ajuda? Acha mesmo que eu vou ficar e me arriscar? Jamais! (O cultivador conjura um feitiço e desaparece.)"}
+{"id": "LocalText/drama_dialogue871011", "revision": "5e81fff3620500fe1b8684579b07a6070439b712a5ac745c7c34ee34718d7130", "ptbr": "Hmmm. Eu poderia ter morrido hoje se não fosse pela sua ajuda."}
+{"id": "LocalText/drama_dialogue871012", "revision": "59bbdce3a64a551e8e120875149ced7a871654cc59926877aff1cd3dede03059", "ptbr": "Fico só triste porque os Espíritos de Artefato nunca me escolheram, por mais que eu me esforce. Essa pessoa não seria minha inimiga de outra forma!"}
+{"id": "LocalText/drama_dialogue871013", "revision": "37d4387dbf08d52e0d7622e21df135380e9c02906d4549ac0456c75508be4279", "ptbr": "Vou tentar de novo quando estiver pronto. Aqui está algo para expressar a minha gratidão. Se precisar de mais, pode comprá-los nas lojas da cidade. Adeus!"}
+{"id": "LocalText/drama_dialogue871014", "revision": "57de03f7175108c440c8d25b2725782090311f4df120f83d3809fb60cba34d85", "ptbr": "Ugh! (O cultivador cospe sangue e foge.)"}
+{"id": "LocalText/drama_dialogue871021", "revision": "2f2d69c2374d05827fe45bb8195b98871da57fa7a8e40c24db399374e133b525", "ptbr": "Hahaha! Você tem um olho aguçado. Devíamos ser amigos."}
+{"id": "LocalText/drama_dialogue871022", "revision": "d40b421e4407116d3007fe186093582c61017e514548760c8578e65ab15187b8", "ptbr": "Essa pessoa não me deu outra coisa além de problemas o dia todo, e ainda sonhava em conseguir Espíritos de Artefato. Que lunático."}
+{"id": "LocalText/drama_dialogue871023", "revision": "0635163b4782d6560c01af34c5355bbc92fec493ecb18a6f9e2071b732fc7398", "ptbr": "Se não fosse a rara oportunidade, cultivadores como nós devíamos continuar fazendo o que sempre fizemos. Foi um prazer conhecê-lo, e aqui vai um presentinho. Se precisar de mais, pode comprá-los na cidade. Adeus!"}
+{"id": "LocalText/drama_dialogue871031", "revision": "2fe1fe8e47cb4d9c47d3f90ab30792a69c52c819339d413914329d8cb9bf9424", "ptbr": "Você não dá atenção a eles e sai com pressa."}
+{"id": "LocalText/drama_dialogue872001", "revision": "0259ea13a497a01c156b85bee407807073181788ad548faaade6b796a432254a", "ptbr": "Eu estava assistindo dois Renascidos lutando de longe no outro dia. Eles jogavam artefatos e espíritos para todo lado, foi muito assustador. Quase fui atingido também!"}
+{"id": "LocalText/drama_dialogue872002", "revision": "ce41bcf07443a450149a1fa131e71b5b4734d1110cb56360b8e9302f2ee41f1b", "ptbr": "Hmmm. Acho que você nunca vai mudar."}
+{"id": "LocalText/drama_dialogue872003", "revision": "0263fef30a32b961ae128ce7cffd1ddd31d37cab822d1b88a86401e4cd8b1f9f", "ptbr": "Que tal irmos àquele vale... como era? Vale do Caído? Aquele perto das Montanhas Sombrias? E tentar a nossa sorte?"}
+{"id": "LocalText/drama_dialogue872004", "revision": "8625eaf0f9a2461e2249d48ceeabaa2cec31bcfdb16c43337ea244d0ff46b8d2", "ptbr": "Calma! Se você não quer viver, problema seu. Não me meta nisso."}
+{"id": "LocalText/drama_dialogue872005", "revision": "de972b4d0786a91e8b4023cdd82b987f14a546249a1592a9437edae5908e2557", "ptbr": "..."}
+{"id": "LocalText/drama_dialogue872011", "revision": "e46d53393ab00a13757cf86e2a92366c8383c7cb2fa38e8f9611e5bde7df951c", "ptbr": "Você também tem interesse em Espíritos de Artefato? Cultivadores buscam a verdade e naturalmente são teimosos quanto aos espíritos. Só não seja descuidado como ele."}
+{"id": "LocalText/drama_dialogue872012", "revision": "3a55a161d859bd23289c313dadfa9016153ddf8d6f890a92503923259c55ffb0", "ptbr": "Tsk! Só não me assombre quando estiver morto."}
+{"id": "LocalText/drama_dialogue872013", "revision": "e83126056a719f1a60cdac68c259a422f3b338e052486d2bc13f8737e67e8a5a", "ptbr": "..."}
+{"id": "LocalText/drama_dialogue872014", "revision": "fb1488e0ba6eb3019650e525f74e594ab17abda40fdfaf40f2b8918192130e8c", "ptbr": "Quê? Como são os Espíritos de Artefato? Bem, agora estamos falando a mesma língua."}
+{"id": "LocalText/drama_dialogue872015", "revision": "d7a33b4825c41930aad6ac93694bb1a85197a1925c87dbae1839654cc105c3d1", "ptbr": "Cof, cof... que tal isto? Eu me feri vendo a luta também. Se você me der um Elixir, conto como era o Espírito de Artefato."}
+{"id": "LocalText/drama_dialogue872021", "revision": "c3c3af2eccc5e515b2ec04be2c0381c1065662243fe398692784c739e9c6ed45", "ptbr": "Ha! Eu só estava testando a sua sinceridade, e não pretendia levar nada de você. Afinal, arrisquei a vida por este Espírito de Artefato. Não contaria para mais ninguém."}
+{"id": "LocalText/drama_dialogue872022", "revision": "b135682feaa6f0f7394dbd9a953b81beab16cda12d10ab0fcbe4b348863692e2", "ptbr": "Vi uma figura esguia em cima do artefato. Olhei melhor, e adivinha..."}
+{"id": "LocalText/drama_dialogue872023", "revision": "1853ba9bee561fc258e2f89938c4d958906e52ee6bb7aad2d8cd62bd20ad502a", "ptbr": "Um rato peludo! Dá para acreditar?"}
+{"id": "LocalText/drama_dialogue872024", "revision": "83d07fff9507f526497225c66ac3a41dbe83b7581422bd149e5f88d4089ed10b", "ptbr": "Bem... Um rato é melhor que nada, suponho."}
+{"id": "LocalText/drama_dialogue872031", "revision": "825b4510d8d1047ce8fd9e2d8d7353b5556e8d47452811d515bc335576809e14", "ptbr": "Se acredita na sua sorte, acho que pode descer ao vale e tentar."}
+{"id": "LocalText/drama_dialogue872032", "revision": "72e6f70727271b13b4a8a80a85e4f6056ff044fda21c9d679182e60946d180e8", "ptbr": "Senão, vai perder a única chance de ver um Espírito de Artefato."}
+{"id": "LocalText/drama_dialogue872033", "revision": "784cde02a81aadaa1d4fec896a517dadc709c5b960d7bd513b31c226aa9eb0c2", "ptbr": "Pena. Que pena..."}
+{"id": "LocalText/drama_dialogue872041", "revision": "401f381a5c4c0d42e20b73dc2aee9d26d4f9a1761cf7401a22fbbd4583932749", "ptbr": "Você não dá atenção a eles e sai com pressa."}
+{"id": "LocalText/drama_option8700051", "revision": "a2ff5d717e06f36881e863165cd4779c7b43a95966abf7b7024d01bb8df01be7", "ptbr": "Salvar a raposa demônio"}
+{"id": "LocalText/drama_option8700052", "revision": "ea23d1188114a218a4d2b8b0e01042a029717f91c8248cc68b7db31fc3f4770d", "ptbr": "Ajudar o cultivador"}
+{"id": "LocalText/drama_option8700053", "revision": "e37b249a04a07f242f1d1271dda74b5384ba476d5e1456ba25b18be99872488b", "ptbr": "Sair em silêncio."}
+{"id": "LocalText/drama_option8710051", "revision": "354bc80002fd4a7e04b8bb1c7b81071ee4594f2460338c9034ad9f1d5b51d8da", "ptbr": "Ajudar o desafiante."}
+{"id": "LocalText/drama_option8710052", "revision": "a9c6b241e21de218cc53683688df7bc5fdf56a8748ac4a09f80313d1d6c5b475", "ptbr": "Ajudar o defensor."}
+{"id": "LocalText/drama_option8710053", "revision": "bcf528314e5b6c14954ca7d8b68ef83407aaf596983ef63c8025ffdc6484d09a", "ptbr": "Sair em silêncio."}
+{"id": "LocalText/drama_option8720051", "revision": "2436947b341cc7a898a74fa57ae4c15f411fb7cc0f5609c188ebc6cb273ca48e", "ptbr": "Pedir mais informações"}
+{"id": "LocalText/drama_option8720052", "revision": "c6ad12efffde28b1a22e1bea13ef6953bec7941988bbf556a9bbef89898a3eac", "ptbr": "Sair em silêncio."}
+{"id": "LocalText/drama_option8720151", "revision": "265cffc33569576c229dcd1c4c8e3caf6ee8ec44fb0faeb1a3e9f52854a8b593", "ptbr": "Dar Elixir"}
+{"id": "LocalText/drama_option8720152", "revision": "305595fec3ed7c1692c61047fae50c50217cb777e325fe20500435e9bfe79854", "ptbr": "Deixa quieto."}
+{"id": "LocalText/drama_option9000031", "revision": "e0640356af9aec2d79a82e1a682695ebc53debed0137ca6381924f76426c2574", "ptbr": "Cultivadores... não morrem tão facilmente."}
+{"id": "LocalText/drama_option9000032", "revision": "e8dec467dbf1b1bbc69bdf78f569d5257a8e5926d30711d5511ef1dcd2278e12", "ptbr": "Cof... quase morri aí."}
+{"id": "LocalText/drama_option9000041", "revision": "ce98fbfe6530b053a824fd5ec8bfb3092d78b999d0656dafa4ff31005ead7db2", "ptbr": "Nada mal, né?"}
+{"id": "LocalText/drama_option9000042", "revision": "a8073193053b214f4e7f92bfa615282afbbd25407cd54aa20e5b5a268b47e91f", "ptbr": "A jornada de um cultivador é longa. Isto não é nada."}
+{"id": "LocalText/drama_option9000081", "revision": "48868bb1a30707f331f1a52d601c349bd1c973f49f98a61f366e63f4d62d90bc", "ptbr": "Não se preocupe, estou aqui."}
+{"id": "LocalText/drama_option9000082", "revision": "7ec195b071d68e6fd3a6cc67c3c19382f96d7295d66114f1de65862980676fb9", "ptbr": "Na verdade, eu também não tenho certeza disto."}
+{"id": "LocalText/drama_option9001031", "revision": "245b157aa893a64148c77a8d73bb16ea03b26b4c6c2199d6609987744f709b45", "ptbr": "Obrigada."}
+{"id": "LocalText/drama_option9001032", "revision": "4b3ca679242694dd66b9ae45c947d45f28c8bf480a826d28e1b2b52eca9fe227", "ptbr": "Foi nada."}
+{"id": "LocalText/drama_option9001041", "revision": "c034694ae8622427bef375438b8822931d8c25223bce75afbf547a3fcb960358", "ptbr": "Ainda é uma diferença enorme, comparado a você."}
+{"id": "LocalText/drama_option9001042", "revision": "d61fc73f9a5e3fe6113ba7185022d42fff0378b30e77393176c640258ed1019c", "ptbr": "Será que um dia alcanço o céu?"}
+{"id": "LocalText/drama_option9001081", "revision": "f0d32c45e4dea647a51a68ed604f272f0b1b2e1ef44cbc391c0ae8d0e5895de7", "ptbr": "Você parece bem interessado nesta área."}
+{"id": "LocalText/drama_option9001082", "revision": "ec082a8ff265197b34ccfddb2d009ccd9d6b31e3a0b11acf0fb709f5c68ba927", "ptbr": "É perigoso adiante. Vou primeiro."}
+{"id": "LocalText/drama_option9002031", "revision": "0bd9d7cb7ff721cdeb14dbe7e696a3efd1eef81c3e0c620adea49f54630da277", "ptbr": "Isso te assustou?"}
+{"id": "LocalText/drama_option9002032", "revision": "f4f9510d9208a56a4b76fd95fbdf9dcc609404afeb8ac60c85baa08409bf35d3", "ptbr": "Achei que você estaria mais preocupado comigo."}
+{"id": "LocalText/drama_option9002041", "revision": "9770b12aa92582d4e441b6b2cdd3cb59bd89c005880fc8824f012a1099b9e7b1", "ptbr": "Estou ficando mais forte."}
+{"id": "LocalText/drama_option9002042", "revision": "98e6ade8ac99b6222ac113217e5c7e0a6fdd2185040a7252e2aa8aa4b1ad36b6", "ptbr": "Vamos, duela comigo."}
+{"id": "LocalText/drama_option9002081", "revision": "59c5fc9a2b34d0b8c94077c5974b900c93d221f06773407a21ad662190c43541", "ptbr": "Achei que iria te animar!"}
+{"id": "LocalText/drama_option9002082", "revision": "c24181143c3d850909c14fe2ea57c9fbccb7920782062ce32f38b332e764710b", "ptbr": "Você vai me proteger?"}
+{"id": "LocalText/drama_option9003031", "revision": "ac99b2e34689fe635b5339fa0407fe22f4698d116f9682028675b6fd29577d41", "ptbr": "Hehe."}
+{"id": "LocalText/drama_option9003032", "revision": "d8651b2a52016d138e4a4d1fbce8490046891713a0cbd94f66d4c81364638f7b", "ptbr": "Isso mesmo!"}
+{"id": "LocalText/drama_option9003081", "revision": "13a36172153a5d43da3b3a9c268e94749c2c5b0b1f47db915f3f8cef8307cf98", "ptbr": "Não tenha medo, estou aqui."}
+{"id": "LocalText/drama_option9003082", "revision": "9b875aea261971becd37faa29027fee9d532e22d2e14f7d9ea79a31c951a49a7", "ptbr": "Devemos dar meia-volta?"}
+{"id": "LocalText/drama_option9004031", "revision": "83b787c2bf8765ce34a5cd5d40238706481ed7997737ac0415158c02646ef11c", "ptbr": "Está com medo?"}
+{"id": "LocalText/drama_option9004032", "revision": "61a8160145fd89524cac9b7b698db26173697bd616106331fcbb45d083a77321", "ptbr": "De boa."}
+{"id": "LocalText/drama_option9004041", "revision": "e9b4aeb25873eecfee6c5e055a128618a40a6efd7c0121ae25a5b8ff12f1bb49", "ptbr": "Quero me esforçar junto com você."}
+{"id": "LocalText/drama_option9004042", "revision": "177206b00d4bf6756cd4827ef78320f9c2fc791bf4ee9f558e89434e74bfeb9e", "ptbr": "A sensação de cultivar e melhorar é agradável."}
+{"id": "LocalText/drama_option9004081", "revision": "d15ce27f98bda14f565804b4d8cb1a1e9c4c85dab96626df2b45d634850a7fc6", "ptbr": "Entramos? Depois de você."}
+{"id": "LocalText/drama_option9004082", "revision": "f454846a68014d5bc1740e9757189aaa5f7b86a1cdcd8a0d34939ed7facb974c", "ptbr": "Quer conversar com os seus semelhantes?"}
+{"id": "LocalText/drama_option9005031", "revision": "e5d571d1a463c5cb72bb16b53dfcee92e511caa7d637b02b0e678d9a41707a52", "ptbr": "Isto deve ser o efeito do meu tesouro secreto."}
+{"id": "LocalText/drama_option9005032", "revision": "b88ca5c64d81a65546f2e5461d8c06face3277a91e40178b32112720fe182427", "ptbr": "Vou deixar você tocar no meu Jade Bagua de novo."}
+{"id": "LocalText/drama_option9005041", "revision": "99fa8e04ae2129e33cf468b4ef4cf9e248f4a767861b8febf138370c227c2b0a", "ptbr": "Quero alcançar o próximo Reino em cinco anos."}
+{"id": "LocalText/drama_option9005042", "revision": "6f0e1b8bba5c5a4aee16bf587d081d5ea0ccc92c69936838138b2be692b421b0", "ptbr": "Já está mais lento do que as minhas expectativas."}
+{"id": "LocalText/fabao_yishoushun", "revision": "93b756aa7027bd1098e5e4f05e9a148db5de6ba7d9e27837581f5b915cff9473", "ptbr": "Este artefato está quebrado!"}
+{"id": "LocalText/ghostMontGame_close", "revision": "cabaa67104991d2156b20cb75ef0b64ee2d25d7d8408c93bcf8bc73bc31929bd", "ptbr": "Fechar"}
+{"id": "LocalText/ghostMontGame_crystalTips", "revision": "9ca8c6b8fc9c6dbfcfa655453e24f7bb572b25c9537343e3216262e5a3fb6651", "ptbr": "Quanto mais {itemLink5051016}s, melhor o cristal."}
+{"id": "LocalText/lianqi_hexincailiao1", "revision": "52fd5ccce3aa2961a232984f0b3f83c6632113e239f99dd71907c730b764afa2", "ptbr": "Materiais raros"}
+{"id": "LocalText/lianqi_hexincailiao2", "revision": "d4c84e6241f7844808c534034f27363f75b591a05d53e643647829a60015ddb4", "ptbr": "Adicione {0} (Material raro) para forjar um artefato mais poderoso!"}
+{"id": "LocalText/lianqi_hexincailiao3", "revision": "92e374b113829be6fef2b6d3f6f6b435830b51c4f0748e66e15dfa9a8257b039", "ptbr": "Adicione Materiais raros para forjar um artefato mais poderoso!"}
+{"id": "LocalText/lianqi_hexincailiao4", "revision": "caafb19d84bd9ba7c89996b22a00ade35fe1ee84a43bd7f8df60be75f77c2548", "ptbr": "Impurezas: "}
+{"id": "LocalText/lianqi_hexincailiao5", "revision": "8a725a9d1ffd0be9b512535873a962a1803c74f9e0d8ca0184e6af9f3fb3207c", "ptbr": "Pureza:"}
+{"id": "LocalText/lianqi_hexincailiao6", "revision": "332c4398732db682c30573ce5217bc624fc506944f9cdc72ff5bda78587e654d", "ptbr": "Adicione {0} suficiente"}
+{"id": "LocalText/liban_1", "revision": "9c9149648f5cd32cd110ea7bffc57b188fdcdf5344d29309cbea07d03e43d300", "ptbr": "Clã da Marca Bruta"}
+{"id": "LocalText/liban_2", "revision": "e87a1b8920c6ff314c0f306406d78bea0d9c19c11ffb59c373d0681768244d6a", "ptbr": "Ningshuang é a principal assassina do clã da Marca Bruta, mergulhando no treinamento cruel para proteger a irmã ingênua e fraca. Depois de aguentar a iniciação extenuante, usou os talentos dela em pleno vapor e entrou no Salão de Tinta Sangrenta, a organização de assassinos do clã. Lá, não sentiu nada além de ódio por Zongkui, o mestre do Salão que a usou por completo. Também começou a pensar no significado de tanta matança, numa jornada que vai mudá-la para sempre."}
+{"id": "LocalText/liban_3", "revision": "e7fb20ad58144b147ae0bb9a05845237a7c3d7bb37a7087b020338ae80b48f3f", "ptbr": "Por que a minha irmã olhou para mim daquele jeito?"}
+{"id": "LocalText/liban_4", "revision": "56f888c18f6c9d613b526408d32f1fa1dd19781194a53844730b1aa1bc175da0", "ptbr": "Um dia, eu vou matá-lo!"}
+{"id": "LocalText/liban_5", "revision": "b9ef51f63db4cf8f1daf7abe60d1f4aa5b022c03c0327b8bf5bcc65f26b7ad52", "ptbr": "O seu filho está morto. É essa a resposta que você procura?"}
+{"id": "LocalText/liban_6", "revision": "e7e6713ee7ac8a081fc85148d08544533c1e20a5d4ab18b8138a49900d0dd7d6", "ptbr": "Não me controle. Quem merece morrer... vai morrer."}
+{"id": "LocalText/liban_7", "revision": "182c23b128ecd54840f8ec0ec6d05cd4cae2dbbc51fc9fea319e3a2f4d9b51e8", "ptbr": "Por favor... é a última vez que quebro a minha própria promessa..."}
+{"id": "LocalText/mantun_1", "revision": "7e64e98d10e3c6797cbbde18f5d198d1240702b9e572c53360433b5199ae7a9a", "ptbr": "Clã do Javali Selvagem"}
+{"id": "LocalText/mantun_2", "revision": "a8f7d7f2d73d6645a6c07855c832a3051b0929027f8a417ad3d7bef98faf401b", "ptbr": "Jiuchen é do clã do Javali Selvagem, embora possa também ter sangue de forasteiros. Ele aprendeu a ser ferreiro com o pai desde cedo, mas as coisas mudaram rápido depois disso. Ele às vezes lembra de um ancião que visitava a casa, e de que os pais discutiam sobre algo... Ele não entende nada, mas precisa encarar tudo isso..."}
+{"id": "LocalText/mantun_3", "revision": "2f940e44a98f5510ccbd7c391482a2c198e0f7acd3ac3ac37246cb473a0ac3f6", "ptbr": "Ferraria é treino. Era sempre um prazer ver o metal tomar a forma que eu tinha em mente."}
+{"id": "LocalText/mantun_4", "revision": "f3b45015de4c85a6f060b57f658fe1539aeded9ec0042373a1df035719bd0c95", "ptbr": "Os meus pais não ficaram felizes quando eu saí de casa. Será que não ligaram?"}
+{"id": "LocalText/mantun_5", "revision": "86ae3362cb42d5d5afb6be5e61901bc79a10fac05625e5072b8d3af90eae98e8", "ptbr": "A princesa está sempre brava, provavelmente porque não sou muito inteligente e não faço o que ela quer."}
+{"id": "LocalText/mantun_6", "revision": "f1b8a20aaa5e020c9ad0145abd64782c016cd494d2875ded3ce146f18abd6233", "ptbr": "O nome me deixa quentinho por dentro."}
+{"id": "LocalText/mantun_7", "revision": "92913ba329c31a80fcf67a3d6f489d691cbe7554cb5c21da250c25072627b726", "ptbr": "Presas ameaçadoras e rugidos... isso não sou eu."}
+{"id": "LocalText/meiyouchengzhen1", "revision": "95ac44867c534ffd799a182bbeb9bcfdb05035876c3a31d693fbf9f0fb3d9780", "ptbr": "Nenhuma cidade por descobrir nesta área!"}
+{"id": "LocalText/mibaoshutips1", "revision": "086b6b38117818a4fdfbd852f041cda159cf7714b372a60aea2f7e34a9a00fe6", "ptbr": "O Rato de Artefato parece estar logo adiante!"}
+{"id": "LocalText/notActive", "revision": "32bcfe6d14347f5a798a2e93d592f6d947ada376855c478a266328ee2aff7c70", "ptbr": "Não ativado"}
+{"id": "LocalText/pimeng_1", "revision": "c49b163a519f6531fc89f3c0fa17468bb451e23dc7bc24a5915c13ac891c8d69", "ptbr": "Clã do Urso"}
+{"id": "LocalText/pimeng_2", "revision": "3282027aa288f7a658560e1e107b9301829628876421dc815f9df399b6bf963b", "ptbr": "Lingge é da família Jiang do clã do Urso. Quando os Ji usurparam o trono, os Jiang quase foram eliminados por eles. Lingge e a mãe, as últimas da linhagem Jiang, mudaram de nome e fugiram para uma vila pequena. Mas os assassinos do líder Ji acabaram as encontrando. A mãe sacrificou-se para deixar Lingge fugir, e Lingge viaja pelo reino celestial desde então, preparando a vingança."}
+{"id": "LocalText/pimeng_3", "revision": "38fd25e4f782a7d8a721e545f27624c692fb6bfb6b5d02b800182ae8b7293a9f", "ptbr": "A rixa entre os Jiang e os Ji vai acabar comigo."}
+{"id": "LocalText/pimeng_4", "revision": "4a29fcc8a546d2998ed6075c678c5ae68168f7c64df182c03ccc9a8477ee35b6", "ptbr": "O melhor ataque e a melhor defesa..."}
+{"id": "LocalText/pimeng_5", "revision": "fb333977e0d322c6a77528ec53f9abfb9864cd8ea0c3cb6b354c587e6ff50b0f", "ptbr": "No que a minha irmã estava pensando?"}
+{"id": "LocalText/pimeng_6", "revision": "dc94f68983338dbf21e3769e3990e9f4c6c9ba2c4d15955042f6428368d66039", "ptbr": "A esta altura, não importa se eles não falavam sério."}
+{"id": "LocalText/pimeng_7", "revision": "e7ac572f3b7821ae33157efb012e114d2f1b84cd385de995dcc4ea07f849e6f2", "ptbr": "Só a sensação de viajar pelo reino celestial me faz esquecer o ódio por um tempo. Vou começar outra jornada quando tudo terminar."}
+{"id": "LocalText/playerInfo_jiyitishi5", "revision": "74af444ef40a589d269c1e8b31410ecbd3718564a56ebc5c89502d8f268bf212", "ptbr": "Você ainda não aprendeu esta perícia de Artesanato!\\nOs Manuais de Identificação podem ser comprados no Mercado de várias cidades."}
+{"id": "LocalText/playerInfo_kuangcaitishi", "revision": "53f2126ef5c08398cd423e891438ec66689e3da8a120e3c6fae7034954451468", "ptbr": "Dica: os Manuais de Identificação podem ser comprados no Mercado de várias cidades."}
+{"id": "LocalText/playerInfo_kuangcai·", "revision": "54970e7d864be74609dff89cbd3d9980f7720e08a2931357ca5100be25ff264f", "ptbr": "Minério"}
+{"id": "LocalText/qiling_bangdingchenggong", "revision": "cd7e4e2dde5b1de236ccb8c60d98bf9369dd640e9bd7ad9d53a07683b6c0bd28", "ptbr": "Pacto formado!"}
+{"id": "LocalText/shuanghu_1", "revision": "6c77756f9303d7714d36b8d59c4e6e90bf0c8f4a4f08d4bb15646ade2159910d", "ptbr": "Clã da Raposa da Neve"}
+{"id": "LocalText/shuanghu_2", "revision": "bed09da2f5ef5e3c97ddaced2d0f25332476fcb586e68c8eb689920e25504791", "ptbr": "Mengyi é a sucessora da facção Huofa do clã da Raposa da Neve, com um talento incomparável em feitiços de fantasia. Os pais dela estavam ocupados com as guerras, então ela aprendeu tudo sozinha enquanto esperava o irmão voltar da guerra para brincar com ela. Quando cresceu, a mãe lhe ensinou coisas que ela bem que não gostava: matar, estratégia, guerra... para torná-la mais forte e garantir que a tocha fosse passada. Mengyi nunca se acostumou com as batalhas e o sangue, até que um dia..."}
+{"id": "LocalText/shuanghu_3", "revision": "ab0186d69a1636040d359752e52d1d60da681192448b409bdb39f2bca3e266a8", "ptbr": "Eu não quero parecer outra coisa."}
+{"id": "LocalText/shuanghu_4", "revision": "41f0162e3e1bd88fd181c01bd53accbd6ffc552bcd240ce17308e6acc7d0c618", "ptbr": "Se a minha mãe me pediu para fazer isto, ela deve ter um motivo..."}
+{"id": "LocalText/shuanghu_5", "revision": "03c165beeb9c881e57cd9f63f1120e438b3ced252d48eb579d8eed8f90d8abae", "ptbr": "Esta tribo é extremamente feroz para ter uma linhagem tão... fraca."}
+{"id": "LocalText/shuanghu_6", "revision": "22e859e6a61cc87265538f98f6571a76f071476ab2c87f6a970b9ddd095669fe", "ptbr": "É a primeira vez que sinto medo de verdade de você."}
+{"id": "LocalText/shuanghu_7", "revision": "bbba63c81f76658ebf94428e24adeab219cce7198e91957de118821767637ab1", "ptbr": "Eu já aprendi esta técnica proibida."}
+{"id": "LocalText/spriteAddStamina", "revision": "bf754a3cfd4f4d206bc7f4ddf27dec40b7edcf8426b7c1a24ea3b476c0bd73f0", "ptbr": "Restaurar Vigor"}
+{"id": "LocalText/spriteAddStaminaTip", "revision": "cccddaddfafbe5e5ddf9711fc18d91a382cfc3cf3960765691b84380f4671753", "ptbr": "Gaste ervas para restaurar o Vigor dos Espíritos de Artefato."}
+{"id": "LocalText/spriteTalent_unlockDesc100748", "revision": "1473f3802b51d803e201eaa7ecb1cfed33fd755b29c1be56d9bf6d8ee112b473", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100749", "revision": "a32e3b275f508ec615bcb17a37bce93b5e141371650408c8be6ffd70283dfee5", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100750", "revision": "586578269fa386483f8b2653878236d74cf3afac00c5e7a526b4fc7b193c7249", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100751", "revision": "89cb2622907c176442b9a55c315be7eb5d5a85c762153bd28c02f26e2d3cbd84", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc100752", "revision": "261eaa1412555e863307d8fdc0417449c016b65346d484742ad7f3a1fd8066a3", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc100753", "revision": "9576f14534d9a12226aa828cf7103aa7454e021ab9e707714f0ba341ac426a8b", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc100801", "revision": "9c602d551b7dea3880aafe92b0c1a6eb1e00f4d7707c036508694528686645b3", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc100802", "revision": "ccb5bc9eb26e68a088a8a3e51bf53f2717711c5d7cb4a46420b930b7ffbb69cd", "ptbr": "Entregue Manual de Técnica de Movimento x{0}/1 com raridade Épica ou acima para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc100803", "revision": "5b17083b5b244455689208bb557cf11ee34c64b5327033191bf5aa0e1473939d", "ptbr": "Entregue Manual de Técnica Marcial (Espiritual) x{0}/1 com raridade Épica ou acima para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc100804", "revision": "32c68f9cf7cea2cfc042351ec0aa12267b029744273560d8730acc19a3afea6b", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100805", "revision": "3af083811eb2d101cccaa3df164b9598034b28d528487f03b5f886c64ef3d734", "ptbr": "Entregue Manual de Técnica Especial x{0}/1 com raridade Épica ou acima para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc100806", "revision": "b0fbc7a9b209c08ed5f78fc8e6cd201fda9db19d375500fd4f61327b07004782", "ptbr": "Requer Pedra do Submundo x{0}/5."}
+{"id": "LocalText/spriteTalent_unlockDesc100807", "revision": "28e6cf9afcf8d610ec6e47b705b0749ceab0dde5bf8dd00d774a394064e746d2", "ptbr": "Requer Trepadeira de Raio Ardente x{0}/3."}
+{"id": "LocalText/spriteTalent_unlockDesc100808", "revision": "b60a6cc06bcb0c0de7dcc1ae32dbc5ea0cacea487ac946f07193d9c856a351fc", "ptbr": "Requer Lírio-anão x{0}/3."}
+{"id": "LocalText/spriteTalent_unlockDesc100809", "revision": "b421c144e8585168a8644e1b0db96df623a46d0581c21b3968d80980b9c03ad6", "ptbr": "Mate {0}/1 Cão Bípede para desbloquear. (Monstro - chance de achar em Obter Pergaminhos (Alliance Mission) and Onda de Monstros)"}
+{"id": "LocalText/spriteTalent_unlockDesc100810", "revision": "c5806aae9ca3d67ba8ca6b5d2ac1d2187895a733bdcaceae5d15b7bdd2da8bb1", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100811", "revision": "2e8d58db4ebc62d7086e50ec6c0d82a60a220d2783b1476a2b322e6d7e342b52", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100812", "revision": "98e899bfea95570925f0da46afaf9b1edf6292132f6fb082191ae5841cca4604", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100813", "revision": "8c1625e41fad1562f2b31d0eff8f3813de1c0c34592010e5827003959b236009", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100814", "revision": "cdffc5be9ad2df0d16ea004d12a19a3775531beecd887f512f55de2bdacada3b", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100815", "revision": "3bc2358fb4dcfbdb03e55f1fb8e264725cb054cace913fa4965dc64dac0db841", "ptbr": "Requer Quartzo de Forja G2 x{0}/3."}
+{"id": "LocalText/spriteTalent_unlockDesc100816", "revision": "db110dae6d9c0bc740a0f968d393a95acfeb7194b55e3e11b7426a84bcdf1a52", "ptbr": "Requer Rosa Laevigata x{0}/3."}
+{"id": "LocalText/spriteTalent_unlockDesc100817", "revision": "4eed544bf613c3ff363619f4ec061dbc0962ced54ceb927b8663a0435487f916", "ptbr": "Requer Rosa Laevigata x{0}/3."}
+{"id": "LocalText/spriteTalent_unlockDesc100818", "revision": "780fb38c3df21c4195d79cd8bf802cdf4729c342d548839952cd72e1a90fc10e", "ptbr": "Mate {0}/1 Cão Bípede para desbloquear. (Monstro - chance de achar em Obter Pergaminhos (Alliance Mission) and Onda de Monstros)"}
+{"id": "LocalText/spriteTalent_unlockDesc100819", "revision": "95311fd722027e6179a88b6974136faa49091f3653edc3f818647a807d1435da", "ptbr": "Mate {0}/5 Cultivators Hosted by Nether Tree para desbloquear. (Monstro de Elite - chance de achar em Onda de Monstros)"}
+{"id": "LocalText/spriteTalent_unlockDesc100820", "revision": "7416879c2ba70e66542392746748b9b63a324005c9a8aaa169f2137e15742abc", "ptbr": "Requer Pedra do Submundo x{0}/5."}
+{"id": "LocalText/spriteTalent_unlockDesc100821", "revision": "3047f3a45abee22555007c31193ee4da123b3130cbd0244998f44e2ba227e661", "ptbr": "Requer Hálito Abençoado do Caos x{0}/1."}
+{"id": "LocalText/spriteTalent_unlockDesc100822", "revision": "d8ace26e442e6540d81de3aeea7b8128a52ba899040bc373a3b05cf9474a7b14", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100823", "revision": "851bce8439ec784d8b62307c9317f7ee6880d7f95e70a8c55497e37c49bb770a", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100824", "revision": "0f7e567ec8e42983ca8268f0d360319927a6c14ecf7f51d5bff301e7cc11d8e5", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100825", "revision": "8e5fb03d933115dcb4182dcc4b2f9222aa45decf2e31f6199cacd95b2502d1bd", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100826", "revision": "2410514f3a099d561a9bf65181642366958a574d26078b66788953624e583010", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100827", "revision": "abf4d85600d1fd4c0f496315202ca33134328913b694777b964a5658a5bb8f97", "ptbr": "Requer Ametista de Raio x{0}/3."}
+{"id": "LocalText/spriteTalent_unlockDesc100828", "revision": "d5adddbae824697af7cbcdbaf6b0fdda905fd5d559b6b747e407ec749b1dd868", "ptbr": "Requer Talismã de Harmonia Quebrada x{0}/5."}
+{"id": "LocalText/spriteTalent_unlockDesc100829", "revision": "a36d5f779d856a31f0b8a2fdc21df42c663c660832857c5a37ff4d18e9b108c8", "ptbr": "Mate {0}/1 Yu’er Shen para desbloquear. (Fera Mítica - chance de achar em Onda de Monstros)"}
+{"id": "LocalText/spriteTalent_unlockDesc100830", "revision": "6525ede242c83b23131369b7c28e8b41a0fcc4afecaf8293f53d7a49a78f99ff", "ptbr": "Requer Essência de Sangue Etéreo x{0}/5."}
+{"id": "LocalText/spriteTalent_unlockDesc100831", "revision": "149cac619e3cf195271cc91e0413cf77970e2f6ae0ca097c74d184b76e839121", "ptbr": "Mate {0}/1 Human-faced Feline para desbloquear. (Monstro - chance de achar em Guarda do Ar Sombrio (Alliance Mission) and Onda de Monstros)"}
+{"id": "LocalText/spriteTalent_unlockDesc100832", "revision": "d448493de838e54db3e2574da692160c86a20ce1cf894784c5664f72f02c921e", "ptbr": "Complete Monstros Atrás (Missão da Aliança) ou Resgate (Missão da Cidade) {0}/Town Mission vezes para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc100833", "revision": "7c031bb05610cc3e57e37d93efed60cbce1cb512f7145fe25320ed1e5daed424", "ptbr": "Complete Discípulos Enlouquecidos (Missão da Aliança) ou Coletar Itens (Missão de Seita) {0}/Sect Mission vezes para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc100834", "revision": "5c79a8f39494dfec029e0242229dadbda8292334402e72390ee2ccac05099708", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100835", "revision": "9414e30a8e4e610da6ab52cd20657783e4bce1506fffaa773ca0bec392c286e3", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100836", "revision": "dfca8399fb4c5a296fff8ade6f05a622d96a17e210e387a0d874754dcef94b41", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100837", "revision": "2c8ad77be96d9f67510df0d301d0cc062e6f7e47ae99fb4f482adf5ec11ca077", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100838", "revision": "703ffda37db64fe8160ba04abb90d0749a4888883c430cfa185b4f49f1ae4022", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100839", "revision": "895ed94c002572b539174a4f52ca9e680f95a7613c72b724562ee2dff0719706", "ptbr": "Complete Begônia de Fogo (Missão da Aliança) ou Achar Manual Arcano da Seita (Missão de Seita) {0}/Sect Mission vezes para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc100840", "revision": "28b7ec5f929ca6506f182ba2fde7105312b688ccac868463c775220bb0e67a93", "ptbr": "Complete Reparar o Muro (Missão da Aliança) ou Recuperar o Anel Interspacial ou Matar o Inimigo (Missão da Cidade) {0}/Town Mission vezes para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc100841", "revision": "cd9c332a7d256044c781bde56dc0f3fe0d92ee911dfbbbde2cd42b722b2b4b49", "ptbr": "Complete Obter Pergaminhos (Missão da Aliança) ou Matar o Cultivador com Qi Desviado (Missão de Seita) {0}/Sect Mission vezes para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc100842", "revision": "26c05c05900b74438fb7055d2d8861160865c4287200276724d65b19c7eeb05c", "ptbr": "Complete Arroz Indica Quintuplo (Missão da Aliança) ou Localizar o Covil do Monstro (Missão da Cidade) {0}/Town Mission vezes para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc100843", "revision": "691ff8e22144a6014ef3c0d59762249c997ad81172c881d24ffbb1678daafe61", "ptbr": "Requer Elixir Sagrado do Sol G6 x{0}/1."}
+{"id": "LocalText/spriteTalent_unlockDesc100844", "revision": "5c43b5f1dbc6759985cad730e2a11c971bb2e002cc9b0bcbd442c2e2a430ef53", "ptbr": "Requer Elixir Sol Sangrento G6 x{0}/1."}
+{"id": "LocalText/spriteTalent_unlockDesc100845", "revision": "1880c4115d1e4fa64e56c86c23deb6fa668c1790c994f2a396887225df0a8044", "ptbr": "Requer Hálito do Caos x{0}/3."}
+{"id": "LocalText/spriteTalent_unlockDesc100846", "revision": "1701d0e33d84dddb8b94f095b89cbca9c22b24f9663054df77edb14a80d3d162", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100847", "revision": "28e9f180bfa0534f8907196970dcf46d76db24a2631933f81f79c80c6a8f3837", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100848", "revision": "92a87a396afa294f451acd64e0977626216c5cbf7d4059bcbcd8548acbf7bad5", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100849", "revision": "cf5516bd4b1bdbe971ce6435ca07d7cce3bc90696542e6f5a8da5cabf1f1ee4a", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100850", "revision": "4d5da6014fd2119f3a7baf8e0dae89aa3da13400e093b47b64c4031f71d27d23", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100851", "revision": "340b04a62f423b5fe9028ff2facf204ed8b25aafff71bc23dacef2ad4e997be9", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc100852", "revision": "22f44fcde1b6dbe3011c8337b1dbaab9e729b86e5e55bd9d5dec99fb6a670d13", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc100853", "revision": "e49497bea8b1ca7fe8f4cc2cdd741824283ea3798c44ecb606398dd932352a8e", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc201901", "revision": "aafc65aebe0f0a111383668ae65945ed68a2ea53526c0c2c2d4a9a970089a31f", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc201902", "revision": "7595145a8cc7dd3155b82aa6501e73da4e702e6c067083c666bbfd1c8d048249", "ptbr": "Mate {0}/1 Cão Bípede para desbloquear. (Monstro - chance de achar em Obter Pergaminhos (Alliance Mission) and Onda de Monstros)"}
+{"id": "LocalText/spriteTalent_unlockDesc201903", "revision": "64e0c103afea3f99e1c736a166319f60da7e26b2940bc87275491be4b5b7ef37", "ptbr": "Requer Hálito Abençoado do Caos x{0}/1."}
+{"id": "LocalText/spriteTalent_unlockDesc201904", "revision": "83dccd80cd6ca33d885aac386c0b2502cd4e5e2f44c7aa4391f93ea73dbd0b94", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc201905", "revision": "025f4230acb1b9353b07db28927bfbba1f3edbe19c0abdd46b564a544b1e1f7b", "ptbr": "Mate {0}/1 Human-faced Feline para desbloquear. (Monstro - chance de achar em Guarda do Ar Sombrio (Alliance Mission) and Onda de Monstros)"}
+{"id": "LocalText/spriteTalent_unlockDesc201906", "revision": "a12392d5f5553108e2cd7f4a664992c8ec6b57b4030009fd3012ec2a09f298e9", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc201907", "revision": "a63aaee68612cdfb4c3fa4bf3fb87269e8424d91ed86d4ba2291e6094ea351e3", "ptbr": "Requer Semente de Wutong da Tempestade x{0}/3."}
+{"id": "LocalText/spriteTalent_unlockDesc201908", "revision": "81cb8d2189ffee95a9ae8c7892379a651c7279b178fb4e83f598c76d3f598c6d", "ptbr": "Mate {0}/1 Cão Bípede para desbloquear. (Monstro - chance de achar em Obter Pergaminhos (Alliance Mission) and Onda de Monstros)"}
+{"id": "LocalText/spriteTalent_unlockDesc201909", "revision": "e330719e328a318d494b55bc28ac367356be024d4f55c0f84fd5693ebfa0ba7a", "ptbr": "Complete Matar o Cultivador com Qi Desviado (Missão de Seita) {0}/Sect Mission vezes para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc201910", "revision": "2edf9829ed8284949c0f83e2def1b2095ecb70c24afeece27ad466e95615b30a", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc201911", "revision": "06012b5cae72a5a94d8b3b35a48fbcccfb1989359e073bd2810cfcf7c52dfef3", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc201912", "revision": "68ebbc725e71228cdc2cbf6ab22ad52c5e23a2775d5141a1c4f9b07f80966b3b", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc201913", "revision": "6475a0dc253a1418fdb01ca2b90c77392809228369a8329b31468bb2eca25019", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc201914", "revision": "c1b93c1b12421e9f93d5574c4b2c97e59dece5a8e87482b634059077da85ea3e", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc201915", "revision": "e4a84ff4ca41477e4b2c2c9c0dd648afa0abb0fc43ec547a2a7596be7563d499", "ptbr": "Requer Hálito Abençoado do Caos x{0}/1."}
+{"id": "LocalText/spriteTalent_unlockDesc201916", "revision": "c5b62166075217f2b430b0b05347bc6b4b218f6407cb6e4f288cc400f99e29bb", "ptbr": "Mate {0}/5 Graveyard Elite - Haunted Trees para desbloquear. (Monstro de Elite - chance de achar em Onda de Monstros)"}
+{"id": "LocalText/spriteTalent_unlockDesc201917", "revision": "f4a2881f645b2823530dd436cc0949f3ca169e408b5ccd6c1c4a366d86354b70", "ptbr": "Mate {0}/5 Sapos Venenosos para desbloquear. (Monstro de Elite - chance de achar em Onda de Monstros)"}
+{"id": "LocalText/spriteTalent_unlockDesc201918", "revision": "3ca6a66922d5ac380d06ff7aa69b5c29ff078008ee2949430ff886f7fd6be202", "ptbr": "Mate {0}/5 Macacos Terríveis para desbloquear. (Monstro de Elite - chance de achar em Grutas Ocultas Além do Muro (Alliance Mission) and Onda de Monstros)"}
+{"id": "LocalText/spriteTalent_unlockDesc201919", "revision": "1e9b866fcdfbd3cf4f9d405e3269a973defbe4c414e1844562db6f9a110c2d7b", "ptbr": "Requer Hálito Abençoado do Caos x{0}/1."}
+{"id": "LocalText/spriteTalent_unlockDesc201920", "revision": "a6fdfb27a0908f29beed570a0779197d45d8c7a5d781540c123891009d9d5ee6", "ptbr": "Acione a Aventura: Lago Congelado {0}/1 vez ou entregue {0}/1 Técnica Marcial/Espiritual Lendária ou acima para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc201921", "revision": "f7dcd0f924b61a254a840fae43bbf86f12966dbb9f3b12c9125e0a3671223b9e", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc201922", "revision": "a59dd36be0db63b674ccb1a08958892ded70014a71dba1ac3961c982f0937196", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc201923", "revision": "cf5485a2f8083531755dcbf6f4867fa54cb26e6fe85bf920a872e1d56b623240", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc201924", "revision": "11f6818d8148d8469ba60db0989a9c59ebd6a4acf9eaaf76af15f7882658d3c3", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc201925", "revision": "06872175001e3fa59fe70e61d849be0ab3abbb5557cfa2c99857e7e11ffb51fd", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc201926", "revision": "66372bd3a920fb0751e9797b4b64332d77facb49faa9b1f45a3328d70efb9a74", "ptbr": "Mate Esgrimista (Monstro normal) x{0}/20 para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc201927", "revision": "c82c4ce1286b4584b10927867e493779f8a8a500c5edf9efd93cdd1dfffb1c12", "ptbr": "Requer Spirit Stones x{0}/2000."}
+{"id": "LocalText/spriteTalent_unlockDesc201928", "revision": "1d197bc10bc676862a24491a8ba63541f4ace01dc0cb73a83f7d720e1a43916d", "ptbr": "Requer Fruto de Lança G3 x{0}/5."}
+{"id": "LocalText/spriteTalent_unlockDesc201929", "revision": "510688b9ee9afbc1374a890fcbde1f5897d6b43816fafab66aada85718eb69b8", "ptbr": "Requer Fruto de Raio G5 x{0}/5."}
+{"id": "LocalText/spriteTalent_unlockDesc201930", "revision": "3bc10105de647f594a0fc1a3b9b4920ba34719ea5b62327c9c43cf0cd57b5c36", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc201931", "revision": "33d41d372707d934df5c2bd6b3a843b6017f20bc9d179671acdfe4151b2978ae", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc201932", "revision": "1a741acc7cb1c8205ef85f643e96d06e42faffd8266f407941496fc2f35696e7", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc201933", "revision": "a82d81ab8e5b64858e52c29266e7315f0387eb059aaf14c20b0d3a4ad077f301", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc201934", "revision": "8748cda38e3c403d1b4cfcaf97fcdbd45c53baea596dd45ed27231fe10a36125", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc201935", "revision": "f27adcb03a63239580b5af3d24d6a976cdf954edd616e201e6025db5adc8b1e0", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc201936", "revision": "73dd8c054ad2c939f3e3a472103b0a0bc8d536e03345e8e1e86165fe983b8c6f", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc201937", "revision": "a0a3bc82ddb783c8c6822e136f12ec876a7edce4af07b213b19b2635448d00e8", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc201938", "revision": "b286c08900891bb7fd3ebed030e8cc6122ad5cd8587145cdd9edfb7eaafe4c63", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc201939", "revision": "0a51ae032fd9808f2e59036988b7ed56ca88ddba4bf10a389d4280d9a25eaffa", "ptbr": "Requer Fruto de Raio G3 x{0}/2."}
+{"id": "LocalText/spriteTalent_unlockDesc201940", "revision": "a675760a2055155260f5e55248697f42b07804f6429062571260314ff8ada88c", "ptbr": "Requer Fruto de Vento G2 x{0}/2."}
+{"id": "LocalText/spriteTalent_unlockDesc201941", "revision": "7f231da6aaeb659781376cc4025401d5042c59de2a9ab120f3f945257009a567", "ptbr": "Requer G1 Earth Fruit x{0}/2."}
+{"id": "LocalText/spriteTalent_unlockDesc202001", "revision": "9b7229895180e7a36e00e77015fd0607e89ace7a8300fc2b44af9d8f9bb53507", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc202002", "revision": "e060de5124e0d4f4a79cbb29a441a2cce27602778753a57e8f2c1e181998b959", "ptbr": "Mate {0}/1 Human-faced Feline para desbloquear. (Monstro - chance de achar em Guarda do Ar Sombrio (Alliance Mission) and Onda de Monstros)"}
+{"id": "LocalText/spriteTalent_unlockDesc202003", "revision": "c06e5e469d71f856db39da488b30f28e5b932c2463750ba5df94129c1467fe89", "ptbr": "Requer Ametista de Raio x{0}/3."}
+{"id": "LocalText/spriteTalent_unlockDesc202004", "revision": "c1e3874412516770cf6566b20adb4ee6cf760ec4cf567b0da7e520043c97a4c4", "ptbr": "Acione a Aventura: Fruto Espiritual num Penhasco {0}/1 vez ou entregue {0}/1 Técnica Especial Lendária ou acima para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc202005", "revision": "3a745666e195f06f5e66b2bc4744867d86c44202718a81ee9862cefabc02aa5f", "ptbr": "Entregue Manual de Técnica de Movimento x{0}/1 com raridade Épica ou acima para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc202006", "revision": "6d25539886e62eb9c1ddd1296c7f59f6439ffa765947129db46192d3dae09783", "ptbr": "Entregue Manual de Técnica Marcial (Espiritual) x{0}/1 com raridade Épica ou acima para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc202007", "revision": "b5730409ca64840557f3d1731eb0f5e2405ce1803e2a3743d6535673f5aefe84", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202008", "revision": "2d3280e01d47e13e1aa2eec65856d67c30fe2128a409e14e3ef258cbf711287f", "ptbr": "Entregue Manual de Técnica Especial x{0}/1 com raridade Épica ou acima para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc202009", "revision": "a18321e47121c4e6e06eb6bc574c2b75fe23adb0e6e73e9ed93933c409f30c64", "ptbr": "Entregue Manual de Técnica de Movimento x{0}/1 com raridade Épica ou acima para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc202010", "revision": "462b087cdcbc04af39cf4a6a479cf26bcc13d2b820aa40bf89022dbc34beeab8", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202011", "revision": "178305f2d81c7d23c7684c72c674bd95d5dd2b375f5f8c7cfc62d1ac93e070d7", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202012", "revision": "989944cf9c5372d205196e3e344957afc3ddd86f0d52a3c47a518cc239ccf216", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202013", "revision": "2d23d303a4239f3e59cbd854387613e237f710584a39b880ff1939cd70179b62", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202014", "revision": "e679667f1f9b75ccd7d13008f643f0e3347d89163f73e542f0a6b7e92308abd6", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202015", "revision": "d1d9dfec2bbf5a28becac72d9378504dc436661b97813d221b8253b81e9f5e9b", "ptbr": "Mate {0}/5 Macacos Terríveis para desbloquear. (Monstro de Elite - chance de achar em Grutas Ocultas Além do Muro (Alliance Mission) and Onda de Monstros)"}
+{"id": "LocalText/spriteTalent_unlockDesc202016", "revision": "8563fd47c6f30b1bba3ff95f6c109180ee6decc0d813d5e63cdca0fd32b40c50", "ptbr": "Requer Quartzo de Forja G2 x{0}/3."}
+{"id": "LocalText/spriteTalent_unlockDesc202017", "revision": "40dc45b4fd4c44b3cee03dc3632d507b809d0be8a8173322c164dfdaf07743d1", "ptbr": "Requer Rosa Laevigata x{0}/3."}
+{"id": "LocalText/spriteTalent_unlockDesc202018", "revision": "4e399d8b6e75076deee23315c7baa441721b71266f7630895dafed1ca4e7ee50", "ptbr": "Requer Rosa Laevigata x{0}/3."}
+{"id": "LocalText/spriteTalent_unlockDesc202019", "revision": "887922e2af2aa9119b5460f89167b446e9ad730bca9125e1df0d407dce508d48", "ptbr": "Mate {0}/5 Demonized Evergreens para desbloquear. (Monstro de Elite - chance de achar em Onda de Monstros)"}
+{"id": "LocalText/spriteTalent_unlockDesc202020", "revision": "7bfb91dd9798136f829d0392cf24060294b4a4b5e29a60c63d0396125e3bc70a", "ptbr": "Mate {0}/1 Cão Bípede para desbloquear. (Fera Mítica - chance de achar em Obter Pergaminhos (Alliance Mission) and Onda de Monstros)"}
+{"id": "LocalText/spriteTalent_unlockDesc202021", "revision": "e4469b765046b489fd365599ce7f14b377c2c9736dbf845ad41e54c7db6d8e29", "ptbr": "Requer Ametista de Raio x{0}/3."}
+{"id": "LocalText/spriteTalent_unlockDesc202022", "revision": "a7744a0d72a5b4722cb214b95fbe096ec63686bd6a98368f4cc424fc07ff16e2", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202023", "revision": "b1a5f615c15022111a83b79d64ee075a04a2fbe74fd2fe2dd88609cffef345be", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202024", "revision": "717b78aaa0175f7d1488b84bc506e259a10cd8b40a88c89de0b66eb20d758355", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202025", "revision": "08d708e2e2160b9de92d20f40553dfc2480a029e8c3401f68bef616f91591659", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202026", "revision": "9291e2297c93b84524840f8d82fc83be393a038cdd5d166f770f29d503389b00", "ptbr": "Mate Esgrimista (Monstro normal) x{0}/20 para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc202027", "revision": "195e968aab7176fac75ac7aae1f364eadeb67fbbd4b4fafe38bee00b0830cb49", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc202028", "revision": "a9af571d3b60136f76057b7b211f5ce7f044ec5f818d4bb885e7e0a1936316e5", "ptbr": "Requer G1 Spear Fruit x{0}/2."}
+{"id": "LocalText/spriteTalent_unlockDesc202029", "revision": "820ff600664140d3d7aa65d1eccc917d4b180cb281728413373fe6262ab16398", "ptbr": "Requer G2 Fist Fruit x{0}/2."}
+{"id": "LocalText/spriteTalent_unlockDesc202030", "revision": "854a44814e530e0940a59235096a781fc51a825893c7ccdf9619de96c43498a4", "ptbr": "Requer G2 Palm Fruit x{0}/2."}
+{"id": "LocalText/spriteTalent_unlockDesc202031", "revision": "4257712eaf5e80b3c45ea5ce908c8be1618896347f309fdb03884bf26ba10b3c", "ptbr": "Requer G3 Blade Fruit x{0}/10."}
+{"id": "LocalText/spriteTalent_unlockDesc202032", "revision": "091819c4eb7adec3392b5c5225573d804eeb8b1065fa1799255837597746cdaf", "ptbr": "Requer G5 Sword Fruit x{0}/1."}
+{"id": "LocalText/spriteTalent_unlockDesc202033", "revision": "ff341eba7482fccfdcd250996462fd2340a118d888d63ba0320b7079bc961c5d", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202034", "revision": "a62df6a07c204012b560dc984db715a4ebb4f021f6dc3229cddcd52f019fd194", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202035", "revision": "f42c96d2cc6b7934616d95d52014a08a39a1aeb151f57099666b1b0f05b64e22", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202036", "revision": "98ba7f8f5e4e305d15aeab7d577b6de67fd238b4e4bfc482b378964e3305a3de", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202037", "revision": "2a8915061cd20152f6ae323e9b2e7984fa1234fa2634a2dc6bd68652b52ffcb5", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202038", "revision": "b029f7f5c64f33bcd0aefa615d1da7371d042f7c9ccfdd024da05b9e81c7fd5a", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202039", "revision": "2612dd7732ca5833f4aedc379b63b04d35c4b22ee2176dbfe2e5924f459cfa52", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202040", "revision": "f791c23bc68cf4af81c708589511ec106baed6a16e0eca8c746e1dc35ae5f899", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc202041", "revision": "581709532498cbbe6dcf2b98389de88c1dd8d4c9a4c30fd2089954f7b49f7e50", "ptbr": "Requer Holy Spring Stalactite x{0}/10."}
+{"id": "LocalText/spriteTalent_unlockDesc202101", "revision": "8951bb9abcc5a7a8fba9cbb60816426317c112b13325c47a7a4bfbb23adbf075", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc202102", "revision": "53b1fd544974e909f81945531e80abf03c539422751e2aeb4d2ceb528688319d", "ptbr": "Entregue Manual de Técnica Marcial (Espiritual) x{0}/1 com raridade Épica ou acima para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc202103", "revision": "dc68f64261a8f0995ff3a285d10333574835bf1c3c049bf9419039ecf50e8b90", "ptbr": "Requer Trepadeira de Raio Ardente x{0}/3."}
+{"id": "LocalText/spriteTalent_unlockDesc202104", "revision": "09cc65ec4b890744f97df5df59ffbbbfb08b52697e4152fcff2e3189a7e28061", "ptbr": "Acione a Aventura: Fruto Espiritual num Penhasco {0}/1 vez ou entregue {0}/1 Técnica Especial Lendária ou acima para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc202105", "revision": "d4e71a96ff88a1e348fe01c51b7d8729661178ec5e8dba835a7b8757d11ed0a2", "ptbr": "Entregue Manual de Técnica Especial x{0}/1 com raridade Épica ou acima para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc202106", "revision": "19d0c381c4f505045a3a3e02847811ade4388d132598363b61ff4a0ab5d9630e", "ptbr": "Mate {0}/5 Dire Apes para desbloquear. (Monstro - chance de achar em Hidden Caves Beyond the Wall (Alliance Mission) and Onda de Monstros)"}
+{"id": "LocalText/spriteTalent_unlockDesc202107", "revision": "10fb961be1c380586ba14efb5d77e3d20b2ac0e272e2114cc16f382a6cab3044", "ptbr": "Requer Lírio-anão x{0}/3."}
+{"id": "LocalText/spriteTalent_unlockDesc202108", "revision": "88161ddbecb2dbfd5f925d054b995ec4244aec5aad04fd6d67696baacb62973e", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202109", "revision": "5696cb092c235538fda5210418fad034aac66c0c4dbba80e93d067e141c9c44f", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc202110", "revision": "9781f1d1c126173a51db81e06e1ac758301fa884012e341302ae08a5ca01e2ad", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202111", "revision": "f5803b25e0a971b75b2bfadb163ad32d483dc3996af983472d18fd89041da4fb", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202112", "revision": "e90e9317573b5edd1bbf8c07c7451e567445ec7b47b5c1a08b8d13e46d61052f", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202113", "revision": "6831c0374472aa8648493dc6b741e0a5b353a31616fd226830b2f0251f42dcda", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202114", "revision": "91469324ed2e8db20d7de9cdf61049971ef48d1fc8a8febbc5d6cd67f9dc4856", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202115", "revision": "ba9313cdf51932b7a29b3b57e1c85ddfd33017fbe3d7b5576038f70a4bf0296d", "ptbr": "Mate {0}/5 Macacos Terríveis para desbloquear. (Monstro de Elite - chance de achar em Grutas Ocultas Além do Muro (Alliance Mission) and Onda de Monstros)"}
+{"id": "LocalText/spriteTalent_unlockDesc202116", "revision": "f3235c50b5d3911d7faa1d1a6dc3ec676b0444a7a1347f6b95e6b73b00ee88d7", "ptbr": "Mate {0}/5 Macacos Terríveis para desbloquear. (Monstro de Elite - chance de achar em Grutas Ocultas Além do Muro (Alliance Mission) and Onda de Monstros)"}
+{"id": "LocalText/spriteTalent_unlockDesc202117", "revision": "7318f3c8baee45f1bcf194abf01041574c9289aaf285a1364d2f6592e96ea6c4", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202118", "revision": "2b72bfef387658534a230dc5c362914a38eb48e4c527ca444461074514252224", "ptbr": "Requer Rosa Laevigata x{0}/3."}
+{"id": "LocalText/spriteTalent_unlockDesc202119", "revision": "da5d82bc29d83326cf814e4e2ca4abe8cf4c0591b105f63b84ded997fbd900ee", "ptbr": "Acione a Aventura: Cavalo Cantante {0}/1 vez ou entregue {0}/1 Técnica de Movimento Lendária ou acima para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc202120", "revision": "255644f0ccf6419f38dceb37d1afcb57213dd99b80f41b2718880bd53b597a3d", "ptbr": "Requer Ametista de Raio x{0}/3."}
+{"id": "LocalText/spriteTalent_unlockDesc202121", "revision": "374ea3156a5d707ae94e404249ce47e8757492624d956acc64f49341fc8db866", "ptbr": "Requer Talismã de Harmonia Quebrada x{0}/5."}
+{"id": "LocalText/spriteTalent_unlockDesc202122", "revision": "062d8b28dae4554094739af622aae4b4aa18b4dee3ecc4c77a546811fb82c3fb", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202123", "revision": "dd817852b3af0f8dd7e3b23509be4c9eff7e518ab339cd5e0fa1879383ad1c9c", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202124", "revision": "a09b4120bc6dde9336f9fb5b7f0f38be29de503c00158372254ab74c4be053f7", "ptbr": "Mate Mago (Monstro normal) x{0}/20 para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc202125", "revision": "959dd4519f661fbd14beced00170d176e952b5b22d05ac96926c0ac58b612a4a", "ptbr": "Mate Mago (Monstro normal) x{0}/20 para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc202126", "revision": "b4b2e6362e48f22d58ad0b66791a57fb3da3ed3e239a2fbe0724111f4d321b3c", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202127", "revision": "2071875ef7304ab683a7535c6a5f2268bdff96c5d2c1f1b468366b506e1ae78d", "ptbr": "Requer Traceless Wind Flower x{0}/10."}
+{"id": "LocalText/spriteTalent_unlockDesc202128", "revision": "9be41515bf7b68428daf0c0f03198013c2ab290de3f72ce099d5d67a285af728", "ptbr": "Requer Aquatic Sage x{0}/10."}
+{"id": "LocalText/spriteTalent_unlockDesc202129", "revision": "41ea8f6e176d4ca8ac4011c0aa20549cdfa6926fb1158d447c55d265fba4d6e2", "ptbr": "Requer Blazing Sun Berry x{0}/10."}
+{"id": "LocalText/spriteTalent_unlockDesc202130", "revision": "06d9da8e2f0279cc648d37f91f776b076e60c80ffc7f097de0da1bf82d3747c5", "ptbr": "Requer Thundercall Flower x{0}/10."}
+{"id": "LocalText/spriteTalent_unlockDesc202131", "revision": "a3b79fc68b2be412208596e3cf5b95db8854c3fd99ca18a9de77b72be98c3e8a", "ptbr": "Requer Holy Sun Root x{0}/10."}
+{"id": "LocalText/spriteTalent_unlockDesc202132", "revision": "46fc13da282075fe5c27f7bfc64871a7f5ef25ae2b63e3ec20d7a29b7a65cd00", "ptbr": "Requer Millennium Yam x{0}/10."}
+{"id": "LocalText/spriteTalent_unlockDesc202133", "revision": "50bfc852e37f701072b2f1a92daba6aea8804b2c08d871e6bac5ddecd7f33ac5", "ptbr": "Requer Beauty Fruit x{0}/10."}
+{"id": "LocalText/spriteTalent_unlockDesc202134", "revision": "2e6a4cdbad36690cb411e8009cace118335b47392769b70e0d76ae1aec999038", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202135", "revision": "9f452086abe96c7eda4698655ca579b06e2e8ca6f1021ff567ed895e7c520229", "ptbr": "Requer Elixir de Reconstrução Corporal III x{0}/1."}
+{"id": "LocalText/spriteTalent_unlockDesc202136", "revision": "dd07b545d93f760c71daf1ab67177b9f2e50c4addbf7b94e070491af97094d2a", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202137", "revision": "25f744cf0f00b343f7f10705b4b65ee1df128a48ec9b3ebb23c02a0020db7b51", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202138", "revision": "a0cd7daf99e942611029604b3feebbacc0de021bb7a385db42232ddab34c6ba3", "ptbr": "Converse de bobeira com amigos Cultivadores {0}/10 vezes para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc202139", "revision": "b601af85f9b2c442b0c2829076b7186de7420189d73c4a85a415774f1e35fcd5", "ptbr": "Requer Warm Jade Grass x{0}/10."}
+{"id": "LocalText/spriteTalent_unlockDesc202140", "revision": "bdcc47e152306ff91e89aac0d8b7b598de0febc3c6e27a922c9c0a0cb2a1e431", "ptbr": "Requer Fire Spirit Lingzhi x{0}/10."}
+{"id": "LocalText/spriteTalent_unlockDesc202141", "revision": "4e1f4062723c834dcd444a4c27e2ff36bd6406c8d9f0be97363db58ff2d2c41f", "ptbr": "Requer Blood Musk Mallow x{0}/10."}
+{"id": "LocalText/spriteTalent_unlockDesc202201", "revision": "0ea5ffb52cfaf7cc4760f4db157116eaf58e6e479619850447fb1992a54a888a", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc202202", "revision": "0476dc058cc33db28c3df90ad993c5bcf57abd43a25f719a6a54b799153ef70f", "ptbr": "Requer Spirit Stones x{0}/2000."}
+{"id": "LocalText/spriteTalent_unlockDesc202203", "revision": "c2bc870a8900619483ddb4a12a3c0c5f805151236b2424377d452a149364039b", "ptbr": "Requer Fruto de Lança G3 x{0}/5."}
+{"id": "LocalText/spriteTalent_unlockDesc202204", "revision": "3d0dc34df8eed1d3cc2b64b32818bf84a2fd93e56a5234cec8492be43a3063e3", "ptbr": "Mate Tyrant Turtle (Monstro de Elite) x{0}/5 para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc202205", "revision": "1ce09931f7c134ea13a7c9011df16bdd4aeb2a533d9c529ca335728a637d4bdd", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc202206", "revision": "e18a3bd794dcda6016bfe2f02a4b694deefbdf40923d1bebaf6254e9cb48d1e7", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc202207", "revision": "d1cb37ef1112a79178436288aab954eb61fc9b50e583ac8d8461400f49513c3e", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc202208", "revision": "5345712db44680a92c41a5177b02aa48d41cbdc7066cad7a157562038b017ec2", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc202209", "revision": "82fc8cf714982c0a9a86007a0120897b1a2442d60170c7965f1094dbe3f9213b", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc202210", "revision": "cc449c4e55a3a6005bcd449edaf069b370f019ba49d99dd7d1ba77a41f0acc1b", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202211", "revision": "3b37f1417473a5d612cf1506e5e91969244fd58889248f5b3b64a1f75ac5a7c5", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202212", "revision": "955f19496564d0fdba86f1ce266ec2d2fcfb0c36116338f4eab2c05beebf3ccc", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202213", "revision": "5a210ea89e7fd541af77dc2469064dca38d2a99ccf3a33b228c440986cb83825", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202214", "revision": "7971642fdd5e36625f35b31c211f01547164b0126b4238d11b488fcdf0aebeae", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202215", "revision": "58a650df397676642987e39323312479d8002359a37ced1457e006a1017f9f22", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc202216", "revision": "529bcdc486ac2b06bdee74a729ac1e5cba0259e7bdaeb03a7f6854f49bf8a3c6", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc202217", "revision": "2d06bcbf2600009107b5a5a2e6caf4d13955f7efbd0c17b88c9e54685067d0fe", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202218", "revision": "181fe2839e9cfbc484f500037c52c9ad5d4af20d99d5ed266272057d30587385", "ptbr": "Requer Fruto de Raio G5 x{0}/5."}
+{"id": "LocalText/spriteTalent_unlockDesc202219", "revision": "98d78b32c43ed658e639422ee4cdfda266f8f71cb7cd0d39ecbdaeb647256f61", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc202220", "revision": "29c44799defa31b46c11373cfd73ad6149963ab9fb5582acca5f3221f586ff88", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc202221", "revision": "672e25f8653f842d55942fa37ef0672c7a94280f86d7d79e6ea5e3f61af1b97f", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc202222", "revision": "054dec17ae0aabc14efeaafc4eebfe9704a60f07bc049f04ae1454151eebc088", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202223", "revision": "2f81520006a9e6fb863a707f2695bb87107797259874f3ea665164a4b8d514ba", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202224", "revision": "0987922517aa68a97901b09e2fa94603349f4eae7aadfbb2cd7d6dd463a69c09", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202225", "revision": "236d308ceefa857960630fa749d85ba9ed8db836d74aa8f4248b32469a352b6c", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202226", "revision": "65cbc0c64b8d9cce60253210414746f1897868e820caeefd202d406c0c6a78f7", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202227", "revision": "e4c75fd31aab6a4e18306c75e6ae7331584e271265055c4892a12404239c6a12", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc202228", "revision": "2ea72ea7068734d6bac90bba9d3520c82fc8a7ebb09414b3c6e0523bd005c748", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc202229", "revision": "e76cf9287914254acc1e09bc023fd8491fb4712df35d7f1c6235aebab05d6473", "ptbr": "Mate {0}/1 Yu’er Shen para desbloquear. (Fera Mítica - chance de achar em Onda de Monstros)"}
+{"id": "LocalText/spriteTalent_unlockDesc202230", "revision": "a5d47653f2803bc53d589e134c86e350739e01a003fa0c2716280095f41a6399", "ptbr": "Requer Essência de Sangue Etéreo x{0}/5."}
+{"id": "LocalText/spriteTalent_unlockDesc202231", "revision": "335cccae4e30f4df6009824db40bc1c9a3724f004adc2ca28fdf4565b2d23142", "ptbr": "Requer Rosa Laevigata x{0}/3."}
+{"id": "LocalText/spriteTalent_unlockDesc202232", "revision": "e367257fe9ba860d5bfc215b0e91ea1b601fbf9c03608c53ad76d49c061825e8", "ptbr": "Mate {0}/5 Demonized Evergreens para desbloquear. (Monstro de Elite - chance de achar em Onda de Monstros)"}
+{"id": "LocalText/spriteTalent_unlockDesc202233", "revision": "7f6646c7670f9e4ac677bea57e7479cc9c1f6d9ca10022d2bb7b12d990d515a2", "ptbr": "Mate {0}/5 Cultivators Hosted by Nether Tree para desbloquear. (Monstro de Elite - chance de achar em Onda de Monstros)"}
+{"id": "LocalText/spriteTalent_unlockDesc202234", "revision": "e35662227d56c5895b6e84b9251f8d4911d28d85f49143d816b18a25c6e4e221", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202235", "revision": "476c4eb07242608737b567ccff3bc773884d9e5bbd12b670ade3e3eb81fdbc64", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202236", "revision": "47ee0d71a1c7fcac579935e9f7e779941319d164db6733d82928513a4d05fa08", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202237", "revision": "79f2384c981dcdabacc8c4f38d9ba8390f83c826f0d38420e78752edbfe9d9bd", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202238", "revision": "8c684aa140470492261dbbb758dda61b60422c1fe991a8bfb13c0483f22c7f40", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202239", "revision": "ea6a69fd6d6b79a3c731eee871bc039fbe9c9d0c6d16c4cdb848a7fe94b61e1a", "ptbr": "Requer Semente de Wutong da Tempestade x{0}/3."}
+{"id": "LocalText/spriteTalent_unlockDesc202240", "revision": "7281e907fbf4fc58e2d37c242155aaeb3c81cc12bdd5d8bec8c7eb1d5d67b6bc", "ptbr": "Requer Ametista de Raio x{0}/3."}
+{"id": "LocalText/spriteTalent_unlockDesc202241", "revision": "90c8ebc530afe60d76d48a49ab07ee77ffaa1d861847e41ec993369a74c47273", "ptbr": "Mate {0}/1 Cão Bípede para desbloquear. (Monstro - chance de achar em Obter Pergaminhos (Alliance Mission) and Onda de Monstros)"}
+{"id": "LocalText/spriteTalent_unlockDesc202301", "revision": "8d395cd57c849b89b00b479288bdabc6c9117eef620aec115557e47ec1524356", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc202302", "revision": "ea8fd9bb45aa2621da0cfc72b85f8b9f754c83e951b8f9985ffc46b5994d82f7", "ptbr": "Requer Hálito Abençoado do Caos x{0}/1."}
+{"id": "LocalText/spriteTalent_unlockDesc202303", "revision": "f7419d60cc13c40521cd78cdda3ed1c387589ed22b0914e30aee4ab7cfe67869", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc202304", "revision": "f61296aac79982ca2f9fa0d377fa0bed9c1dc58120313c6f797c0183fbaee0bc", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202305", "revision": "a10ac5a067c4c6130ed0dd042f80433a463f660acfc2b7c4c46545e497f9de7f", "ptbr": "Mate {0}/1 Human-faced Feline para desbloquear. (Monstro - chance de achar em Guarda do Ar Sombrio (Alliance Mission) and Onda de Monstros)"}
+{"id": "LocalText/spriteTalent_unlockDesc202306", "revision": "9ef322d578fb0e2d028ebc85e97ee39ac072d4aa7d47f8ba93597fbb92021790", "ptbr": "Requer Trepadeira de Raio Ardente x{0}/3."}
+{"id": "LocalText/spriteTalent_unlockDesc202307", "revision": "ddc3ebd78d6e7e1e7257e80221e30a4ed0eb4b90d943e569801a6e051d18d023", "ptbr": "Requer Lírio-anão x{0}/3."}
+{"id": "LocalText/spriteTalent_unlockDesc202308", "revision": "43708244d8fc9c1819c104353bb9844e8d0ce5d62fd4ef1f1356e0163de54b6e", "ptbr": "Requer Semente de Wutong da Tempestade x{0}/3."}
+{"id": "LocalText/spriteTalent_unlockDesc202309", "revision": "5034b6b2d5a719ea8cedc4986a40f6834da5db4b56463683cfae99f45fcc3485", "ptbr": "Requer Hálito Abençoado do Caos x{0}/1."}
+{"id": "LocalText/spriteTalent_unlockDesc202310", "revision": "d041eecec87845b99a5b787126c49c817166fba0dacc1ae342ff39f1fc3a45ae", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202311", "revision": "36def9b30c441727f3dd3795bd06bc8c1ba056a6e71c0940ea9583694f3025d9", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202312", "revision": "c510438ddd881468b677ac34bd6e776c73dd6bed196d80be5e00a134ac3997a7", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202313", "revision": "57befea161e40c1db401344bfd13c184ec5c4fa0a70eef35d1f8c588242919de", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202314", "revision": "33a33962952b091d0e05efa26c9ada7dd2b074d02324777d33cd2c58efd552d7", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202315", "revision": "fcfb9b1c6f263599d21e354d54d5d30e0621fc07fb376ca4a505c2388b55ee2d", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202316", "revision": "f069fa913102c3d25b40ca540415bd120bad939b2c0766cee5cd1270b04fb023", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc202317", "revision": "c9a67b98b2f1e07635c9dfbd1a23d57672a4917c0df015da243bf69945a2c728", "ptbr": "Requer Quartzo de Forja G2 x{0}/3."}
+{"id": "LocalText/spriteTalent_unlockDesc202318", "revision": "30d95cdff6471f8f22f7126db49213300a38981495a1a9e204a511e3835f6fe2", "ptbr": "Requer Rosa Laevigata x{0}/3."}
+{"id": "LocalText/spriteTalent_unlockDesc202319", "revision": "7a629b63aa00ba7bfdb7e46087ab287157e05295b9896db6c4b71ffd50c2edb6", "ptbr": "Requer Rosa Laevigata x{0}/3."}
+{"id": "LocalText/spriteTalent_unlockDesc202320", "revision": "d2f9ef270ab15156f039f01b53759c3f8eccffcca01a0c9bbb460565e8d71aa1", "ptbr": "Mate {0}/5 Demonized Evergreens para desbloquear. (Monstro de Elite - chance de achar em Onda de Monstros)"}
+{"id": "LocalText/spriteTalent_unlockDesc202321", "revision": "99bfa55fae573c6e0f837af1a70eedd4ad74e1ae1a082303fa25810b1ad024dc", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202322", "revision": "4114d5069830a3a2371f47a5951bea5ac7234012e4e9fec269b9b16f1d461e87", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202323", "revision": "09e2923dfe2f4dc693d85f42225c754ead15ff8454bdec0e14e161441e97b99d", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202324", "revision": "0fc1ba9dd3aaf9cb9a81a91d7fc27c95216397316a7c45c0a8c1eb3c57eaa2b6", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202325", "revision": "c30ca7bad00f7990038906e5e146ca5635ec86561e6b9f80fb2c241bf6e5bffb", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202326", "revision": "5af5d81924dfe1abb83a56ed734ec8460a9bccc7bdeeb5eca743279b0d400fd1", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202327", "revision": "83009de9b1c644bf677d64931073af3e5c9fe8bea1bc413a02a988eb832cf032", "ptbr": "Requer G1 Wood Fruit x{0}/2."}
+{"id": "LocalText/spriteTalent_unlockDesc202328", "revision": "c3f042ae168e30b180ecc2b5b12885de78d408dc798bdf670dcef4c072fb95cc", "ptbr": "Requer G2 Blade Fruit x{0}/2."}
+{"id": "LocalText/spriteTalent_unlockDesc202329", "revision": "76390a47c51fa8b952e3bcfd9b453a3369d08c6f4fd1eed45539ba37d28a6cc2", "ptbr": "Requer G3 Sword Fruit x{0}/2."}
+{"id": "LocalText/spriteTalent_unlockDesc202330", "revision": "5bbc7b26d24180e73a4b943070616b8ec18d82ccf37b771efc6b45cd77801f84", "ptbr": "Requer G1 Palm Fruit x{0}/2."}
+{"id": "LocalText/spriteTalent_unlockDesc202331", "revision": "2464c82cf89440509f12f6832c75f1338db483ed41b769e0311284cb0e609af6", "ptbr": "Requer Elixir Sagrado do Sol G6 x{0}/1."}
+{"id": "LocalText/spriteTalent_unlockDesc202332", "revision": "637db9d5a4e1d7776e79a2ae0564bff113546fcbd38be22f4d35d364718fd4fa", "ptbr": "Requer Elixir Sagrado do Sol G6 x{0}/1."}
+{"id": "LocalText/spriteTalent_unlockDesc202333", "revision": "723b51d9dbc7ab5c8de9023b854e840758f4bb9cddf10c7c2d418d15b6d39190", "ptbr": "Requer Elixir Sagrado do Sol G6 x{0}/1."}
+{"id": "LocalText/spriteTalent_unlockDesc202334", "revision": "e003489eb78d7fde6779b77c880a270a4a5efdf23251585631855f5a4caf14a6", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202335", "revision": "ef3bbbd15226764d04beaa0fbf7c46ac2cc61f56337743a58474386dc7768cc4", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202336", "revision": "7f46921f16ba209b91473ee74f5372fd79234f0f2eeb60b3d9b5b0087920b7e7", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202337", "revision": "53bf5e3231226af48a087425fe3233f894b87b7ba3cb10747adcc873be4852f8", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202338", "revision": "7f9089f40ec7a3e5e6a98ad6d27fcedaec09f219f22d6d2d6fc26bc4968aa5b3", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202339", "revision": "cf90c06ca0eb3a1cd34cd2e5b7b129e997c951e277cdf5dd839c2006746bba06", "ptbr": "Requer Elixir Sol Sangrento G6 x{0}/1."}
+{"id": "LocalText/spriteTalent_unlockDesc202340", "revision": "613a21b957d6ef77b3dad30ee47fa8b977cf33a1f4c6bc82fb1fa1b5384000a2", "ptbr": "Requer Elixir Sol Sangrento G6 x{0}/1."}
+{"id": "LocalText/spriteTalent_unlockDesc202341", "revision": "838ab1b44b091a392d12dc4a2f720680b8ff68fff5faa6d173db0836a7156017", "ptbr": "Requer Elixir Sol Sangrento G6 x{0}/1."}
+{"id": "LocalText/spriteTalent_unlockDesc202401", "revision": "470ed280300e03051d9a9fe6aaa7c0e6a7c58d57ab67238a67f896b9f9dcb132", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc202402", "revision": "fbea0d70b0aa6b929240ac825c6aa4d7a3a92a08c4654ab57e9f42bb47b225f8", "ptbr": "Requer Elixir Bebedor de Almas G6 x{0}/1."}
+{"id": "LocalText/spriteTalent_unlockDesc202403", "revision": "83730476701e1d3cbdb68e07bb00003c62cb613a4725d7edf6876014be47331b", "ptbr": "Requer Elixir Bebedor de Almas G6 x{0}/1."}
+{"id": "LocalText/spriteTalent_unlockDesc202404", "revision": "70656f361417d01a2aa97d344218620b30217c494bf3f30dfe54025ebde081c3", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202405", "revision": "ab05f9efa3ca6f14190bcbad4ff1f90ec9680a6c9f4fbe341c1ea7cee85e1bfc", "ptbr": "Requer Elixir Bebedor de Almas G6 x{0}/1."}
+{"id": "LocalText/spriteTalent_unlockDesc202406", "revision": "123a72b01641f9d31b4a4528a0ac553fa4267f1ccf5472faf4a07256122c7d34", "ptbr": "Requer G1 Spear Fruit x{0}/1."}
+{"id": "LocalText/spriteTalent_unlockDesc202407", "revision": "e370215d433b4f62d24fcefd4aa3062a41d996fdc3b76f1d4372239bf0c0225e", "ptbr": "Requer G1 Sword Fruit x{0}/1."}
+{"id": "LocalText/spriteTalent_unlockDesc202408", "revision": "03430f49e7b2fad3e7dbf35b506ce068d71d78f1eefb285cc74da493daf1db36", "ptbr": "Requer G5 Finger Fruit x{0}/1."}
+{"id": "LocalText/spriteTalent_unlockDesc202409", "revision": "b5cd8171d6804a004c2c9c1c80394000a902acf534216da037ea0de0d122dda4", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202410", "revision": "dfdb2bad9cb3361b7f288df4de353d48c2fcd18e54c2a6196b00d68b86ffd57d", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202411", "revision": "16c7b7d1aac6b4c49b9760b718cb9d1c3b1a16f314d55c5d47d8451083d66eee", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202412", "revision": "9d8495eee78ee508feedeb407cf741924b8ec4f69365a320dbe9ce087f9a14a4", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202413", "revision": "69100697ae5913c2391416342eb121d0c83232c46f0a8c257143c884d2e273be", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202414", "revision": "2286ea628cb1afd72515a109a7eefc35b374c4e0bd39ca6da4c7a191728109ff", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202415", "revision": "83d80f08db2ee7e3c55b834ce22f13c42cd058fc4ede53dfed0e0164143b300d", "ptbr": "Mate {0}/1 Cão Bípede para desbloquear. (Monstro - chance de achar em Obter Pergaminhos (Alliance Mission) and Onda de Monstros)"}
+{"id": "LocalText/spriteTalent_unlockDesc202416", "revision": "32321d9c1089d2bb46d70b411ad93ebe2b91610387d498c1631036ef4808cdc8", "ptbr": "Entregue Manual de Técnica de Movimento x{0}/1 com raridade Épica ou acima para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc202417", "revision": "947adcce8fbe60e16b4e232b12490a1fce47f010aa5bba1680dd1d88f6f69e32", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202418", "revision": "fee4f0d0bef538779d95599200c8815e4f9514bc401b18bda4abc6cf9809a935", "ptbr": "Entregue Manual de Técnica Marcial (Espiritual) x{0}/1 com raridade Épica ou acima para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc202419", "revision": "c761d051eab198908eb6bb0349ae14419ed716572f6744227813977bc020eb1d", "ptbr": "Entregue Manual de Técnica Especial x{0}/1 com raridade Épica ou acima para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc202420", "revision": "2204fef57dc564eb4a86e4e34823f47a595d5d0cb50c04029bd1b3967fbb587f", "ptbr": "Entregue Manual de Técnica de Movimento x{0}/1 com raridade Épica ou acima para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc202421", "revision": "84dd50286a20120da06ad445965242c96e432aae14bd9a02902fc2ed7c1e78b6", "ptbr": "Entregue Manual de Técnica Marcial (Espiritual) x{0}/1 com raridade Épica ou acima para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc202422", "revision": "a5f1cdedb10d225bf191599de45e9cdf6c477146c426a9e0e145d4a79a7f3176", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202423", "revision": "3df3498756b605c64158934c078921aadfdc1c8f274cf8f9427a4b0208d8606d", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202424", "revision": "dd94a67126d713c1cbf939f3c91cc77f7e1d30c17e553688a4827b28986eace1", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202425", "revision": "933dfabc940047fb2f26b15a485287a74a5218c62cf349a67a7341cc4a1e3dd9", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202426", "revision": "71ce24e5694c64fbeb097fcca34c8fe847ddbfb8b6ef4b365a58cb6d3cfcece8", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202427", "revision": "620852bf207f848296103d0d64f439434ea443728681fea99d72c53015a7c6bd", "ptbr": "Requer Pedra do Submundo x{0}/5."}
+{"id": "LocalText/spriteTalent_unlockDesc202428", "revision": "4dc862000c225cb87e9c69aabaf61219847dafc65260ef27754d3943d0e014a7", "ptbr": "Requer Ametista de Raio x{0}/3."}
+{"id": "LocalText/spriteTalent_unlockDesc202429", "revision": "4552fda48bdfed2c8f6d9d0e37f024ed0335bfd17afaa55f9075b87ea8d71e9a", "ptbr": "Requer Trepadeira de Raio Ardente x{0}/3."}
+{"id": "LocalText/spriteTalent_unlockDesc202430", "revision": "9c3412142ad82b34e524d01793bf55658d221381cf80b72e1b784afc86304453", "ptbr": "Mate {0}/5 Macacos Terríveis para desbloquear. (Monstro de Elite - chance de achar em Grutas Ocultas Além do Muro (Alliance Mission) and Onda de Monstros)"}
+{"id": "LocalText/spriteTalent_unlockDesc202431", "revision": "13f2a7fc2e1d503c3baef3778ef90d85fb715da396819e6cf578578f94c5a4a9", "ptbr": "Requer Quartzo de Forja G2 x{0}/3."}
+{"id": "LocalText/spriteTalent_unlockDesc202432", "revision": "9662d834da853389618954f588e3e04c432d18d2260fa950cf1dcda511a7d806", "ptbr": "Requer Rosa Laevigata x{0}/3."}
+{"id": "LocalText/spriteTalent_unlockDesc202433", "revision": "b4a15789336acce0ba0180764f31ac2cb810eb21268723ff41d0442a49d08708", "ptbr": "Requer Rosa Laevigata x{0}/3."}
+{"id": "LocalText/spriteTalent_unlockDesc202434", "revision": "ffc574c0af2ad874958d0773a88eb209563b181b148e5cc042ce89a244997754", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202435", "revision": "c77f0c33c4d3ad953b423debea44881b5a7b226ba9cbfd284b34c59009de9d69", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202436", "revision": "b9fff43bb279f0c42c06125da59225e67866834b6708e99481a28106b57abb5d", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202437", "revision": "89898bda038c69c5b2ebbbbac461056640fba144b96c86987299f24e4e74b595", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202438", "revision": "753c892611946080b1b0f26de0c48bfdb398f710086454eacab96907a13531a3", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc202439", "revision": "739a063f99b2fc371d390be773ad741919777f3ffbf2503e39adb8f005d5509a", "ptbr": "Mate {0}/5 Demonized Evergreens para desbloquear. (Chance de achar na Onda de Monstros)"}
+{"id": "LocalText/spriteTalent_unlockDesc202440", "revision": "2412b55ab0d7145de9a8c4773aff8a5f6f9c38defc62dee4a625d24aa45171e4", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc202441", "revision": "a0a8937d86de67e25386892a3fd9967cf85eec1a7ed81b00eec53e7143d36a3f", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/talent_unLockTip", "revision": "397ca3116910bd16dd1fb6401c575ac714a56d113f4aa098a04c06261c63c285", "ptbr": "Desbloqueado"}
+{"id": "LocalText/wasActive", "revision": "4ae081c9722960cb997fed967e06edf93c4c51be51bda04aa198ac4a55741c2d", "ptbr": "Ativado"}
+{"id": "LocalText/xiusi_1", "revision": "c13da4bbb386b9f8c70516d709413e8ca3199c9cfe014475ac75076570725983", "ptbr": "Clã do Rinoceronte de Jade"}
+{"id": "LocalText/xiusi_2", "revision": "dfa070c37f032f7773307baea7266b7818f1db703446414b88aa4f12c6ac0658", "ptbr": "Cangya é um general veterano do clã do Rinoceronte de Jade. Ele queria seguir a carreira militar quando crescesse, e o objetivo dele era virar comandante. Depois de anos de expedições e conquistas, hoje é um soldado dominador. Mas esses anos também mudaram o jeito dele de ver as coisas, e, refletindo sobre o significado da guerra, ele fez uma escolha que mudou a vida dele para sempre."}
+{"id": "LocalText/xiusi_3", "revision": "458c3eda2c7e71f84da28b81a571d2fe03465ce63ff3599881ed2773f18e2aa4", "ptbr": "Eu costumava vagar pelo campo de batalha e avançar contra os inimigos."}
+{"id": "LocalText/xiusi_4", "revision": "00f512fc5db4d6858af573639c2d18a8622a0ad61704daa5f77eadce4f6c5dba", "ptbr": "A tribo volta sempre em lágrimas das expedições, com gente lamentando parentes mortos."}
+{"id": "LocalText/xiusi_5", "revision": "b7d23fa1037885525b77c7a029a5631697844006fd211807cf8b3b0c78d83856", "ptbr": "Isto é só para mostrar a minha sinceridade."}
+{"id": "LocalText/xiusi_6", "revision": "cf647adaeb14d3a66c9789f169d0f7f0e5e8ea8976aba5e6cc1960c03a01f39f", "ptbr": "Eu não acho que essas tribos queiram lutar entre si."}
+{"id": "LocalText/xiusi_7", "revision": "07b744b1bc881ac4b01f481cb8891f071c15c790a7f8eb3bd8c98b5c924baed3", "ptbr": "O que eu fiz naquele dia... não foi razoável. Mas ainda não sei bem o que aconteceu."}
+{"id": "LocalText/yuluan_1", "revision": "117a09c6dfb54dda685cde01f8e0b8b230c1539f61242f94a858180bfeb87ce7", "ptbr": "Clã do Pássaro de Jade"}
+{"id": "LocalText/yuluan_2", "revision": "d7d81d2566a6101b589df26bf07f01b4687083144aeb9639bbe835d9c5b42dab", "ptbr": "Muqing é uma garota misteriosa do clã do Pássaro de Jade. Saiu com o avô muito cedo para vagar pelo reino celestial. Depois de herdar a Qingui, uma guqin famosa, apaixonou-se por música e começou a viajar sozinha. Seguiu os passos do avô e visitou muitos lugares majestosos do reino enquanto compunha músicas. Teve algum sucesso, mas achou que faltava algo na música dela. Um dia, o som de uma flauta despertou a competitividade dela e derreteu a inquietação de esperar o avô. Enquanto um feixe de luz desce do céu, Muqing está pronta para a sua última jornada musical."}
+{"id": "LocalText/yuluan_3", "revision": "3c6bcd0aa50d71498484808865b3c368e55ec122db0b1527affc6c22e3dfc390", "ptbr": "O meu avô dizia que a música transmite significado. Nada melhor que cantar ao vento dedilhando as cordas."}
+{"id": "LocalText/yuluan_4", "revision": "fe9f7a89a579996072039348929113d6355a63142c59d226fb266e01d27a6335", "ptbr": "Se eu pudesse ver tudo o que há no mundo, então tocaria todas as notas que existem."}
+{"id": "LocalText/yuluan_5", "revision": "1938cd4f20a65a40477179f3bb9d1523347e6d590831b0d86cd2a9f977a5b7e1", "ptbr": "A Qingui, uma guqin famosa, é capaz de ocultar os rastros de quem a carrega, escondendo-a do resto do mundo."}
+{"id": "LocalText/yuluan_6", "revision": "b1677e739f52aedb69cdef723fb1b9978cb11269713ce2cfc57393c78b2f1c9a", "ptbr": "Este é um demônio iluminado! E ele mente!"}
+{"id": "LocalText/yuluan_7", "revision": "5a001fbf9df3c021929b5708a9b9d9eeff24b51d59d348186d8eb1a156b57086", "ptbr": "Eu adoraria tocar junto com a flauta de novo..."}

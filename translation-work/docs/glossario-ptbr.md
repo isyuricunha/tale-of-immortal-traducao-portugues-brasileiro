@@ -781,3 +781,24 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Elite Monster drop notes (Haunted Trees, Poisonous Toads, Dire Apes, Fly Mouse, Human-faced Feline, Bipedal Hound) | Árvores Assombradas, Sapos Venenosos, Macacos Terríveis, Rato Voador, Felino de Rosto Humano, Cão Bípede | Onda de Monstros |
 | Blessed Breath of Chaos / G6 elixirs | Hálito Abençoado do Caos / Elixir Sagrado do Sol G6, Elixir Bebedor de Almas G6, Elixir Sol Sangrento G6 | itens de desbloqueio |
 | Focus Cost of the artifact … -N% | Custo de Foco do artefato … -N% | — |
+
+### Lote 0062 (Interface dos Espíritos de Artefato, clãs de raças, drama de Tushan/Vale do Caído)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Soul Orb | Orbe de Alma | item que melhora Espíritos de Artefato |
+| Soul Realm 1-5 | Reino de Alma 1-5 | estágios do espírito |
+| Stamina (espírito) | Vigor | distinto de Energia em batalha |
+| Spirit Power / Capacity | Poder de Espírito / Capacidade de Poder de Espírito | — |
+| Form a pact / Cancel the pact | Formar um pacto / Cancelar o pacto | — |
+| Core/Supplementary/Earthly/Heavenly/Upgrading/Refining Materials | Materiais Centrais / Complementares / Terrenos / Celestiais / de Melhoria / de refinamento | origens no Vale do Caído |
+| Darkfire Mask | Máscara de Fogo Sombrio | alvo de refinamento |
+| Soul Devouring Pagoda | Pagode Devora-Almas | origem de Materiais de Melhoria |
+| Purity / Impurities | Pureza / Impurezas | forja com Materiais raros |
+| clãs: Snow Fox / Jade Rhino / Wild Boar / Jade Bird / Brute Mark / Ursus | Raposa da Neve / Rinoceronte de Jade / Javali Selvagem / Pássaro de Jade / Marca Bruta / Urso | biografias Mengyi, Cangya, Jiuchen, Muqing, Ningshuang, Lingge |
+| Nether Mountains | Montanhas Sombrias | drama dos Espíritos de Artefato |
+| fox clan in Tushan / fox fiend | clã da raposa de Tushan / raposa demônio | — |
+| Inner Demon unleashed | Demônio Interior foi solto | — |
+| Artifact Rat | Rato de Artefato | espírito revelado no drama |
+| Rare Materials | Materiais raros | caixa de forja |
+| Restore Stamina | Restaurar Vigor | botão |
