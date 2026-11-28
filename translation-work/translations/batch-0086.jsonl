@@ -1,0 +1,500 @@
+{"id": "LocalText/AltarStartText", "revision": "70c6c5dc3672142b1a7e9ea2a13e1453c0d9a9f556781d6c9bc2b45fd060da93", "ptbr": "O Altar Estilhaçado está transbordando de energia!"}
+{"id": "LocalText/MonthLog_title21424", "revision": "3660063386054dedd708431d821058112d9cb6f6ce15abcae8ac309d9bc0a033", "ptbr": "Altar Disponível"}
+{"id": "LocalText/MonthLog_title21425", "revision": "24dd8de46b2590ee402bbde0cf3849c38a01f8c7c72128f880b8e588d1bb3464", "ptbr": "Mercadorias Novas à Venda no Pavilhão"}
+{"id": "LocalText/MonthLog_title21431", "revision": "b45067347370dc04d2653cd9cd68b968bdec74a8e024944d2dc634ee7c1c8f26", "ptbr": "Demônios Sombrios aparecem perto de <b>{positionName|1401}</b>"}
+{"id": "LocalText/MonthLog_title21432", "revision": "ff3ca9b21a8b58dc5b2fda3007f8e85376eea950b55ea864c2adf6bf7c338f01", "ptbr": "Demônios Sombrios aparecem perto de <b>{positionName|1402}</b>"}
+{"id": "LocalText/MonthLog_title21433", "revision": "ddd5291a4f83cd68f8c48e450d6fd8c6f38e49d615d18853279f74056a183c94", "ptbr": "Demônios Sombrios aparecem perto de <b>{positionName|1403}</b>"}
+{"id": "LocalText/MonthLog_title21434", "revision": "a17612e82484f1d042cf17d302ea0273244697af8c3c965997b677a1b5299a4a", "ptbr": "Demônios Sombrios aparecem perto de <b>{positionName|1404}</b>"}
+{"id": "LocalText/MonthLog_title21435", "revision": "6d86289908a81deb5b1c821da200a7e6f76ddd9252a3accef9d436d4ecc40eda", "ptbr": "Demônios Sombrios aparecem perto de <b>{positionName|1405}</b>"}
+{"id": "LocalText/MonthLog_title21436", "revision": "e6e390428c11bf66d20cadf9bc4fdabc5dd91594ec9cffc63a7eefa5d3b2fa12", "ptbr": "Demônios Sombrios aparecem perto de <b>{positionName|1406}</b>"}
+{"id": "LocalText/battle_dungeon_name101011", "revision": "83a14991bb428ef5c620410924bdb835f15450d63a4a2e73145e72ae5cfd6e18", "ptbr": "Aldeia Misteriosa"}
+{"id": "LocalText/battle_dungeon_name101012", "revision": "1bdd6ca192e407c0fe9a6f1450ca9909a979dad3032eb58a8b7c15b89249eea3", "ptbr": "Aldeia Misteriosa"}
+{"id": "LocalText/battle_unit_name1020", "revision": "4009d21e27258d4eb5588ee59eee7c68ef351b3f2f327e8b50163d8a1828bc7d", "ptbr": "Discípulo Insano"}
+{"id": "LocalText/battle_unit_name8551", "revision": "d0ed01b12c1972a5c42da4281e1408e1bdbf28ed4956b979c6ace554af315d77", "ptbr": "Xingtian"}
+{"id": "LocalText/brokenAltar_boosName1", "revision": "a1abab860c4cf88d9afffc56017338058c9eaf88c6bcb94f3c3ff28c643e411d", "ptbr": "Imagem - Leopardo Carmesim de Cinco Caudas"}
+{"id": "LocalText/brokenAltar_boosName10", "revision": "e013b091081c34ed6dc829c08c9b2207053d811a668b3613b173eef7cd9ada3a", "ptbr": "Imagem - Jianyi"}
+{"id": "LocalText/brokenAltar_boosName11", "revision": "a93ad90cf8fc5ef9a6385f0963516ccb1f6497a95e4cf0abfc4e0cb8bf860452", "ptbr": "Imagem - Lizhu"}
+{"id": "LocalText/brokenAltar_boosName12", "revision": "3bf6e3b1b28a5b8bddb944ff151f7b8b00428ab8d37def5b3d1240bdd2fb6cbd", "ptbr": "Imagem - Rei Luhua"}
+{"id": "LocalText/brokenAltar_boosName13", "revision": "c429f9d588143799129279c355374b9d01096652600b140166b3485df7832f51", "ptbr": "Imagem - Manada de Monstros"}
+{"id": "LocalText/brokenAltar_boosName2", "revision": "62732f69434f985d80762aaa588bdae169daa6a5411f910b87add091789f57de", "ptbr": "Imagem - Felino de Rosto Humano"}
+{"id": "LocalText/brokenAltar_boosName3", "revision": "70959e50d07696b07b19b6e76a81dacba6dd7a419fc705a412e96403ef526656", "ptbr": "Imagem - Goumang"}
+{"id": "LocalText/brokenAltar_boosName4", "revision": "a64cfe3b6fcff429914fdd2645dc51f5b5f257a6a2737d7415f1135da21a8243", "ptbr": "Imagem - Xuanming"}
+{"id": "LocalText/brokenAltar_boosName5", "revision": "e98888c7888ef0745d77478bdbc9919e64e3a27053af061731300e4ffd06bb78", "ptbr": "Imagem - Houtu"}
+{"id": "LocalText/brokenAltar_boosName6", "revision": "70b275f5134f00daaaacfa695f72577b07a9101bed1f4680821652feb256c326", "ptbr": "Imagem - Sunny"}
+{"id": "LocalText/brokenAltar_boosName7", "revision": "df6a88f282de3e4728c2f7fef191f91988149c8f32876e28b26e38c78779386a", "ptbr": "Imagem - Bingyi"}
+{"id": "LocalText/brokenAltar_boosName8", "revision": "034b97903448b04a81f7c0a53a0564a507716807c039949529c7613cce0db84f", "ptbr": "Imagem - Canglong"}
+{"id": "LocalText/brokenAltar_boosName9", "revision": "8dc079f04463ea107820bb3d0e90ccd17174992a1768f660cfce72b620507acc", "ptbr": "Imagem - Mingxue"}
+{"id": "LocalText/brokenAltar_yijihuo", "revision": "cbcc3516e4f06e2befe5ccc805a0fab20845618fa3bb2e165ca5eee40230f353", "ptbr": "Estela Ativada"}
+{"id": "LocalText/dragonDoor_gongxiao", "revision": "46d50a058388d835202f4757cee4827bb040b457ce9f319471a40847ab4288ad", "ptbr": "Modificar Efeito"}
+{"id": "LocalText/dragonDoor_upgradeMax", "revision": "47366c74f26b3282f2624e89cc9c8058abdbc9e785302b63013c30db06345c59", "ptbr": "Lago de Escamas Verdes: Nível Máximo Alcançado"}
+{"id": "LocalText/drama_dialogue2036000", "revision": "ec4cae6b9b37769bdfe44c39f1dc566c2652a619cb841f8379e818646ba1b946", "ptbr": "Recentemente a Aliança está atormentada pela onda de monstros. Assim manda uma mensagem a todos, dizendo que esperamos que as Seitas possam colaborar conosco e resistir aos monstros juntos."}
+{"id": "LocalText/drama_dialogue2036001", "revision": "4a7c69a5dccb19207223e9c4c30205e98fda6f6bdfa9ce10d13d1e6058d09d1f", "ptbr": "Para fazer isso, qualquer um que obteve contribuição na Aliança também pode <r>trocá-las por Contribuição de Seita no Salão do Conselho</r>."}
+{"id": "LocalText/drama_dialogue2036002", "revision": "d3917f2793fec7caa669120dfc028338a380e7f644b75e5ac8ad66523ed2a4d9", "ptbr": "As Seitas também preparam alguns prêmios para os membros delas, e desejamos que todos os cultivadores aqui possam ficar mais poderosos e virar excelentes guerreiros da Aliança."}
+{"id": "LocalText/drama_dialogue2116653", "revision": "15f14b97231f88c2a1027e40541470a658d24202bad63eea418422525e82ba35", "ptbr": "A batalha contra Jiuying que travamos da última vez foi realmente dura, e esqueci de contar um assunto estranho a você. Achei uma coisa estranha no campo de batalha, mas não sabia a função dela. Tome este {itemLink7000319} se for útil a você."}
+{"id": "LocalText/drama_dialogue6108792", "revision": "171a5473a18417346276a196c0a2da37e178146cf5c4251b6d9bc394f746eab2", "ptbr": "Uma <r>fera</r> avança contra você!"}
+{"id": "LocalText/drama_dialogue6108793", "revision": "c5823ad45a6b4a3782a7fe2a7c25a9c1531a4fa3cd946741d39bfa742f099497", "ptbr": "Uma <r>fera</r> avança contra você!"}
+{"id": "LocalText/drama_dialogue6108794", "revision": "9ad67da58b280316485be1902c0c279880a5a0e3320895c578c2ff726ff1cdb2", "ptbr": "Uma <r>fera</r> avança contra você!"}
+{"id": "LocalText/drama_dialogue9012041", "revision": "915598ceeed73101a2637c18bdd0f2448133c7d28900bf2eb6655798f3950d05", "ptbr": "Você se aproxima do muro e olha ao redor. O interior de Chi You é tão árido, coberto de plantas chamuscadas e corpos mortos desconhecidos. Vendo isso, você sente que o Céu é tão apático e afunda numa melancolia profunda."}
+{"id": "LocalText/drama_dialogue9012101", "revision": "6e20f217054574df891fbda88b4cb635be6a24bcf4a07d49944f92e9aa22ae62", "ptbr": "Você acende o incenso e se esgueira para algum lugar perto para se esconder. Uma fumaça quase irreconhecível flutua para longe da madeira e, em breve, você vê uma sombra vindo de longe: um Demônio do Submundo sentiu a fumaça e está correndo para cá."}
+{"id": "LocalText/drama_dialogue9012111", "revision": "53feca9276af1591715f81aabea6c8c2f6f8f6ab25bfcf7e016faa01a5afc54f", "ptbr": "Escondido por perto, você espera a chance chegar e desfere um ataque surpresa enquanto o demônio inala inerme o cheiro do incenso. O Demônio do Submundo é pego desprevenido e só consegue entrar em combate às pressas com a mente turva."}
+{"id": "LocalText/drama_dialogue9012112", "revision": "8a485696565d70cf4c3ebb8586fb35f6102b3cd8c6864de041d33d1110f5f4e7", "ptbr": "Escondido por perto, você espera a chance chegar e desfere um ataque surpresa enquanto o demônio inala inerme o cheiro do incenso. No entanto, o Demônio do Submundo desperta imediatamente do efeito do incenso e desvia do seu ataque com uma perícia de movimento incrível. Então, o demônio se transforma em fluxos de Ar do Submundo e some diante dos seus olhos."}
+{"id": "LocalText/drama_dialogue9012121", "revision": "0327c9dec1b16bef3792292d86e6c52829caf6ed52f4ce27cc898d18cdf9956d", "ptbr": "Você começa a concentrar o poder Taoísta para um ataque direto, mas o Demônio do Submundo bloqueia o seu ímpeto com um sorriso sarcástico. O Ar do Submundo ao redor do demônio também vibra mais ferozmente, talvez devido ao efeito do incenso."}
+{"id": "LocalText/drama_dialogue9012122", "revision": "bb9f389003f706e8cfeee85376abaa629683a7be058bfc4ff6a4d30af1785c25", "ptbr": "Você começa a concentrar o poder Taoísta para um ataque direto, mas o Demônio do Submundo está inalando inerme o cheiro do incenso e não sabe do seu ímpeto. Logo, o demônio é espatifado pelo seu poder."}
+{"id": "LocalText/drama_dialogue9012131", "revision": "218c97c34642fa6e83684894a392b80110c27e3f7d950c6daca0b87448814d6d", "ptbr": "Você acende o incenso e se esgueira para algum lugar perto para se esconder. Uma fumaça quase irreconhecível flutua para longe da madeira, mas, para a sua decepção, não há Demônio do Submundo aparecendo aqui apesar da sua longa espera. Talvez a localização seja recôndita demais ou os Demônios do Submundo sejam poucos demais, e, infelizmente, os seus esforços para atrair os demônios são em vão."}
+{"id": "LocalText/drama_dialogue9012141", "revision": "1241cad94d380e6bb0cde813e91412bbfe0ac09e012de7157b4f95d6c5a48efa", "ptbr": "Procurando algo mais? Se nos der 3 <b>Jades Sagrados Exóticos</b>, o nosso Mestre vai reabastecer a prateleira imediatamente para você."}
+{"id": "LocalText/drama_dialogue9012142", "revision": "678ee02761da17466b537eea20ee07207fd4340ac672b8e4f02f2847ef4e72ca", "ptbr": "Como o nosso Mestre disse, uma vez que pague as jades, vamos imediatamente pôr outro lote de mercadorias na nossa prateleira. Agora veja se há algo que queira."}
+{"id": "LocalText/drama_dialogue9012143", "revision": "215f302b91a695d4021869a3a3a8cc4c5ead6226ef7e40ce4a56b89e0fe143ba", "ptbr": "O nosso Mestre vai levar algum dia para compilar os manuais, então recentemente não podemos reabastecer a nossa loja. Desculpe por qualquer inconveniente."}
+{"id": "LocalText/drama_dialogue9012181", "revision": "e3b70e2708081e80bbe0882928900a20c6867ccbef883c5a9b24a1669f61857b", "ptbr": "Para facilitar o cultivo dos nossos amigos, a Aliança dos Cultivadores permitiu que os cultivadores trocassem a Contribuição de Batalha deles por Contribuição de Seita. Quer fazer isso?"}
+{"id": "LocalText/drama_dialogue9012182", "revision": "79ad9e8c64e94951fc7c4c1e9dab2966b0632ee2c20d3f139dd15199108aeafd", "ptbr": "Feito. Concedemos a Contribuição de Seita trocada a você. Agora está à sua disposição."}
+{"id": "LocalText/drama_dialogue9012183", "revision": "88f307949ca5d95d12e1e2258ecf356dc67918c10ebfb619183de9a9da45737b", "ptbr": "Venha aqui da próxima vez se quiser trocá-las de novo."}
+{"id": "LocalText/drama_dialogue9012185", "revision": "0287aadb18a6df7a981523bcfd5e84aa092eef3b38a1febca0670aeb891ead85", "ptbr": "Aqui pode trocar a sua Contribuição de Batalha na Aliança por Contribuição de Seita. Pode perguntar mais se estiver interessado."}
+{"id": "LocalText/drama_dialogue9012191", "revision": "e5a05c70c9a9e700e62aa923be05d78909777b0524febb086b7143fed7a0a692", "ptbr": "Vários dias se passaram desde que você abateu Xingtian. Hoje, uma corrente de vibração de matança indomável jorra do fundo da sua mente, e você desmaia."}
+{"id": "LocalText/drama_dialogue9012192", "revision": "897237a8ef3579e9dc9e04b070e3c03e1b471d635489ec67ba1f8b54ab8a762a", "ptbr": "Matar, MATAR... O meu mestre... de fato... pereceu..."}
+{"id": "LocalText/drama_dialogue9012193", "revision": "b1359ce3505d3a3c1b12498c94e5093a687f235d1831c7f51803b76d376778aa", "ptbr": "Sim, como sabe. Então por que ainda se agarra à fé da matança? Desista!"}
+{"id": "LocalText/drama_dialogue9012194", "revision": "4f9a32dbe697feabdae0d4b134917a0d607ad25044a55f68939844fd5896b700", "ptbr": "NÃO! Este machado enferrujado é só um pedaço de sucata. Vou recuperar a minha força total assim que houver uma chance de encarnação!"}
+{"id": "LocalText/drama_dialogue9012195", "revision": "e146567ae94e43c7406b80665fb4cd153f2f2f7e61950ee11f572bc777622b8c", "ptbr": "Ha. Muitos anos se passaram, e agora acha que é um Espírito de Artefato? O nosso mestre morreu, e o machado e o escudo dele se estilhaçaram. Não há chance de sobrevivermos. Desista desses pensamentos, pois o destino nosso está selado..."}
+{"id": "LocalText/drama_dialogue9012196", "revision": "f77d497b054662c132dc30ed56849f2a1f0a706a9daa8791af859c679e66dc95", "ptbr": "..."}
+{"id": "LocalText/drama_dialogue9012197", "revision": "e777d887358160dafce7084c63ecb1c05123309079acb37727753f70ff1e469a", "ptbr": "Você finalmente acorda depois de muito tempo. Um fio de alma flutua diante de você: o último traço do Machado e do Escudo de Xingtian neste mundo."}
+{"id": "LocalText/drama_monthLog21425", "revision": "1691d16c54ca8e9a5feff2e4a52328b8ccae79843df2503d082fec2ab91dc647", "ptbr": "Alguns dizem que há manuais Tradicionais novos de Artes Marciais disponíveis no Pavilhão dos Manuais Principal da Aliança! Talvez seja uma oportunidade de achar manuais incomuns lá."}
+{"id": "LocalText/drama_option20101101", "revision": "d930789e7b0b6356ee0b28c20970d211edad630f199a4503119c3ae97c256d8c", "ptbr": "Pegar o item às escondidas"}
+{"id": "LocalText/drama_option20101102", "revision": "aee4a1766a6241e0c805bb1ffda97311ebe7133f7b7e3ec8212a6de40a15ec38", "ptbr": "Partir por enquanto"}
+{"id": "LocalText/drama_option20102211", "revision": "027ba03b3bce2d14aab0f73688afcba58e7a74e87d354753911d38d7073bc3e5", "ptbr": "Seguir em frente"}
+{"id": "LocalText/drama_option20102212", "revision": "3bee4a98e8230c8eae39c7b28c7edf31e72d7d062fc5ecb10f5629c3484515c1", "ptbr": "Investigar estas pessoas"}
+{"id": "LocalText/drama_option20200321", "revision": "ba6911af7044b49fde3afb2e12f6209e806d2da92497aba1a99c3c58a9dc272a", "ptbr": "Como você soube disso?"}
+{"id": "LocalText/drama_option20200831", "revision": "d1865582b1908c61a5a548d4e89b5844fba1f3952e88879612eb6c71896c2709", "ptbr": "Avisar do perigo"}
+{"id": "LocalText/drama_option20200861", "revision": "8d4cd7b4774397b8cfc6a5ecff6bbc22e2b1852d73f929bc8cea4d2cacdf02ea", "ptbr": "!!!"}
+{"id": "LocalText/drama_option20200871", "revision": "45fc8ca85d9ac499cb749fa340b253b2bb7044584ed23dba09c1ba8bb4754322", "ptbr": "Estas palavras..."}
+{"id": "LocalText/drama_option20200881", "revision": "ab8f8745ed6d7da82836610f5e1cb8665d25e1025453def9899b5d50869284c3", "ptbr": "O artefato já não é eficaz"}
+{"id": "LocalText/drama_option20200921", "revision": "46e5efcb1b69555c4bedc90da55219cabc476fd6226cac3225ec2f9fd12c291d", "ptbr": "Buscar a Condensação de Ar do Submundo"}
+{"id": "LocalText/drama_option20200981", "revision": "4063252e4f5723ad299c4c7f088db2461849311ff36009e17ffd0c03c50c0271", "ptbr": "Obrigado. Posso saber o seu nome?"}
+{"id": "LocalText/drama_option20201041", "revision": "bf0191cf861ba8fda770a552ab4cd2700a2bc0fc70dce1edcf4cbca63c2b152a", "ptbr": "Entendi"}
+{"id": "LocalText/drama_option20201531", "revision": "f5308abb92629649d1802a18fd4107c90ae16d0b8bf9bc854cee0bb01e79f7a2", "ptbr": "Atacar"}
+{"id": "LocalText/drama_option20201532", "revision": "1869d9a688103b460a452da2eedb3ec1d7dd15d03f34d67538d8740840cd976f", "ptbr": "Preparar-se primeiro"}
+{"id": "LocalText/drama_option20201591", "revision": "c268a41cf1a35de96fd42d6091b95bcfb1662ff596d880fed9a918d327ab45b1", "ptbr": "Por favor, me diga o que fazer"}
+{"id": "LocalText/drama_option20201592", "revision": "0558c62ce44c64404577762ef8c3a8d88668014853c96141ae9c55d02e9e1ebb", "ptbr": "Foi só sorte"}
+{"id": "LocalText/drama_option20201721", "revision": "2a1049adf5dbaeea42cbbe7515e685802a435dc3de38b5add6bd4433ffe49cc7", "ptbr": "Contar o que o Espelho do Sonho do Coração revelou"}
+{"id": "LocalText/drama_option20201791", "revision": "dae5ae39c4efbeb68c1c3ce657cc683b045640587ef382c4f9eda17fecb55dea", "ptbr": "Explicar o que aconteceu"}
+{"id": "LocalText/drama_option20201801", "revision": "c85c0721740e12963ad8d1892071526dd9a6410cea6a307eac50dbfd816126ed", "ptbr": "Por favor, me conte"}
+{"id": "LocalText/drama_option20201811", "revision": "eb178b690b23e99060212d0de256ab5b31706aad6c147a132b0cd7a9bd377599", "ptbr": "O que está procurando"}
+{"id": "LocalText/drama_option20201831", "revision": "3ba4e5be64ac7cd44f73e1b611f835a71b62680d1bf021e4ff22aa742afe0662", "ptbr": "Aceitar"}
+{"id": "LocalText/drama_option20201832", "revision": "058c2608023694801e7a4ca9eeafcc42123b4c78943a4df900f1b4dfae1e1495", "ptbr": "Preparar-se"}
+{"id": "LocalText/drama_option20201851", "revision": "384020c9d9b4ebc0d7801eccc5334d2e6040fe21e439bd2bce0dcce42d9620fe", "ptbr": "Cuidado!"}
+{"id": "LocalText/drama_option20201871", "revision": "2f1727b752c4d99bc15cade4f7f98577ad8a31fef96df28daa6db9542e77d78e", "ptbr": "..."}
+{"id": "LocalText/drama_option20201931", "revision": "80debc5b2ba2444aeb48f2281746a6f56e6a851a4c72f09051bb8e7e1e37ae73", "ptbr": "Espelho de Gu Nangang"}
+{"id": "LocalText/drama_option20201932", "revision": "39e7039d47068bd03470317db8a9a7a962c5184daf804cf57cc3f01da4cf81fa", "ptbr": "Filhote de Jiuying"}
+{"id": "LocalText/drama_option20201933", "revision": "c03a97bb521d51eef08246866d8d2077ba816a433bb6e377b30526ce69f1ef4d", "ptbr": "Menino na prisão"}
+{"id": "LocalText/drama_option20201934", "revision": "3cdbfe3fa10678f87465415579623d571b0544746828df4f4a5a9d4f00ff91ad", "ptbr": "Jiuying escapou"}
+{"id": "LocalText/drama_option20201935", "revision": "654ca4cfacdc92ca55979b6fa34f2eb7fe240ea6e64cbe335e0e8f56bc75fcf1", "ptbr": "Exortação do Caos"}
+{"id": "LocalText/drama_option20202261", "revision": "0c1f0654df51399d81599ccbb86675096fe70ad0a43f114f1fbfc30c05a54e29", "ptbr": "..."}
+{"id": "LocalText/drama_option20202281", "revision": "0ed240d64b5f22387124395bfdc7789c021ecc0a19d17c19140b529c4e1bcc8f", "ptbr": "?!"}
+{"id": "LocalText/drama_option20202291", "revision": "b9536fe12595bab38c67ea73c60255de09e08754f015e6ed9306b44a85860029", "ptbr": "Entendi"}
+{"id": "LocalText/drama_option20202891", "revision": "ba3e70f8d39251256a80e34acb2ec254cd824d974ce88eecb4da63782b7efdb3", "ptbr": "Entregar o Artefato"}
+{"id": "LocalText/drama_option20202892", "revision": "dd1dddee8f93c12fd7fa24aac344609b4257cae58f25e5d0aa759738c4e91b02", "ptbr": "Reter o Artefato"}
+{"id": "LocalText/drama_option20203001", "revision": "f00ae0bf89a8652bf2aa519ea1364850335294d99ce197aad7c7aa41648fd16e", "ptbr": "..."}
+{"id": "LocalText/drama_option20203011", "revision": "eadcb35014fd17c6c75e8646ed6561407c750196e11244e8241bfdd71ebed63c", "ptbr": "Cuidado!"}
+{"id": "LocalText/drama_option20203121", "revision": "53a495906e15355861d33345d19020dc4b487075e301fc641149b1e5ef8e261f", "ptbr": "Vamos"}
+{"id": "LocalText/drama_option20203122", "revision": "c2700db09488da42c40ffbd46741676c3f1124c774415817950c928f8158c458", "ptbr": "Esperar"}
+{"id": "LocalText/drama_option20203731", "revision": "4684568e2ed30971896a22e367429e9dc7c92e906037baa4fb7365154bf49995", "ptbr": "Por que você reativou o Espelho do Sonho do Coração para mim"}
+{"id": "LocalText/drama_option20203771", "revision": "177cabf143ae4b3d17a3c3677e24fd4cfc9357f6e18e0630848aff4044dc5543", "ptbr": "..."}
+{"id": "LocalText/drama_option20203791", "revision": "8dd7be976a16109b4014df814bea833c40d2a7eb511fbea05d992c55de1d64f0", "ptbr": "!!!"}
+{"id": "LocalText/drama_option20203801", "revision": "63a0327586f6ea46113afc5c66be04d14c4f72071cfb47bbc38c409576827844", "ptbr": "Mostre o que pode fazer"}
+{"id": "LocalText/drama_option20203802", "revision": "0d824a496f3bb174083c7b3309d148b9ba4d604b14abc06416a7376d74e8fce9", "ptbr": "Não precisávamos lutar"}
+{"id": "LocalText/drama_option20203851", "revision": "471c209eed24ed01394db24aa0facfca505db995cd78e4781cbe0ad98b188bcf", "ptbr": "..."}
+{"id": "LocalText/drama_option20203931", "revision": "7ac526ccaedc8a14b7bab0c09009ef4038b8ba898300dcb79c96e908d2e26c21", "ptbr": "..."}
+{"id": "LocalText/drama_option20204501", "revision": "96f0821bfedfdb6475a5396827ace42f10308a03e57b90acddbc5c88b8da73e0", "ptbr": "Ler a primeira página"}
+{"id": "LocalText/drama_option20204502", "revision": "d43ff0939d5691c33d867143cda49f4a960b0103aaa1910b7cd6320c9f7f80f9", "ptbr": "Ler a segunda página"}
+{"id": "LocalText/drama_option20204503", "revision": "b158c0cea3cd82b25e24246d7ded98bda23f244e78365fe1c17276d3dc7057c8", "ptbr": "Ler a terceira página"}
+{"id": "LocalText/drama_option20204504", "revision": "087cc0000d68426cbdaa582f87d82507f35d1d53d67431a4e8f56888402a59c8", "ptbr": "Ler o resto"}
+{"id": "LocalText/drama_option20204505", "revision": "c30344eb8246b34b10f0b5b35a209ee0841300ddc189f07956c4d294964404d6", "ptbr": "Guardar a carta"}
+{"id": "LocalText/drama_option20205211", "revision": "3dce819e76c819f418456fd4b10ff7159c4b1ed1296435cd03e75569a8eac5c5", "ptbr": "Entendi"}
+{"id": "LocalText/drama_option20205212", "revision": "fe17ff29a22dbde7373157897a1a8e6ddea46c647e2e634e437f0f2634be2af4", "ptbr": "Esperar"}
+{"id": "LocalText/drama_option20205231", "revision": "659d6868eba1bf2a91a7da3647199c6f7350e4172ab552ddd9a4ac5603ecad05", "ptbr": "Cumprimentar o Mestre"}
+{"id": "LocalText/drama_option20205232", "revision": "cfed0509ee64c6cc37da3ae44001e25ab314f9f97f893cb98865a589218b78b3", "ptbr": "Partir por enquanto"}
+{"id": "LocalText/drama_option20205261", "revision": "15a36d72372de56a96b997f4e32b53abd66dac3242352bea7c716536e29e3016", "ptbr": "É o meu dever"}
+{"id": "LocalText/drama_option20205262", "revision": "f609a76fb66cc851b2ab5f191564e84f9af6d470948ed6cbe458bcca2447d754", "ptbr": "Preparar-se primeiro"}
+{"id": "LocalText/drama_option20205321", "revision": "8af86e0b7d82b2a20cab41e0048954c03d31f0967256067f74039433948efc4f", "ptbr": "Obrigado pela ajuda"}
+{"id": "LocalText/drama_option20205331", "revision": "1119ef18bf741173e5f4bb54cd57e47f67649e0d91beb9426d832e658803454e", "ptbr": "Está ferido?"}
+{"id": "LocalText/drama_option20205391", "revision": "6d18aaa0ece8b1d71ab3fe97e2303281b7d3f1b0811446735ca3651a1f816f15", "ptbr": "Obrigado, Mestre."}
+{"id": "LocalText/drama_option20205401", "revision": "2c6141b490b9b719006fc832b9378bb82e67801ae06a36327c526e63c017a779", "ptbr": "Jiuying parece estranho"}
+{"id": "LocalText/drama_option20205402", "revision": "5c38574cd67fdd2d6a8957273e9f3a53057fbb1463124f69ffc622d9966a2b30", "ptbr": "Foi só sorte"}
+{"id": "LocalText/drama_option20205531", "revision": "549696b23e8a21cfab84522be334b0693e5eab0542fc9e73bac47a81f7be7695", "ptbr": "Estou bem"}
+{"id": "LocalText/drama_option20205532", "revision": "a10c2818b393a37cc29b10a179a2b5237ead1c9caf3cd708e2bf3cdf91fde865", "ptbr": "Há alguém discutindo?"}
+{"id": "LocalText/drama_option20205601", "revision": "537307924c68451f205f655aa31d9e461b2d8bdd75b0fd3e5187d32022a8789b", "ptbr": "Entendi"}
+{"id": "LocalText/drama_option20210011", "revision": "8942705dd280dc59018a90a4113e65866a277bed14d759c2d7846e2608efe954", "ptbr": "Perguntar sobre a causa"}
+{"id": "LocalText/drama_option20210301", "revision": "1002811f46f5af20eca24f1a2294b2135170844eb9587f71f70f995791bf4a16", "ptbr": "Perguntar sobre a situação recente"}
+{"id": "LocalText/drama_option20210311", "revision": "fcd05a48126ea351756ce033f49143d87e98a61983098aea69e3f89bfc7156b8", "ptbr": "Você consegue dar conta"}
+{"id": "LocalText/drama_option20210321", "revision": "2752c4ce1c8d9d018c6422bbfc3db38ab5df22a922fdcaa085285cb16551b3d4", "ptbr": "Analisar a situação"}
+{"id": "LocalText/drama_option20210351", "revision": "4a6d211457411225e47813cd8d67a3a05b40411e7ffe0c1e6f78d10809e97eac", "ptbr": "A ideia da Anciã é muito boa."}
+{"id": "LocalText/drama_option20210601", "revision": "971f47d267324fbb64b6378ebd3ae2e152790aa433b3df1939c0db514f372c50", "ptbr": "Contar a ideia da Anciã"}
+{"id": "LocalText/drama_option20210611", "revision": "86f4458fe5535f989fba913f6882accfa310fff04f4983f751fcf688555c1af2", "ptbr": "Sobre o Artefato Furador Afiado"}
+{"id": "LocalText/drama_option20210651", "revision": "39e398f0c87418fac0796bcd41f118a0d08be3e6140c666a182f1ab42b4ece64", "ptbr": "Entendi"}
+{"id": "LocalText/drama_option20211301", "revision": "86674eaa18c1b03386c3b92a2e7619635dee185adcb65ef661c9e4c837c2e82f", "ptbr": "Puxar o Furador Afiado"}
+{"id": "LocalText/drama_option20211302", "revision": "d37f5bf6e8e25f53f894909f90071d079f394fb354043c203021ad4114fc74ca", "ptbr": "Observá-lo de perto"}
+{"id": "LocalText/drama_option20211601", "revision": "5f1db8f9891456f7c9d287ae65432a0472de42a8c9cf672ee04670050338cb91", "ptbr": "Eu serei o Mestre da Aliança"}
+{"id": "LocalText/drama_option20211602", "revision": "4c12886f4e221debfa296271a9dc01891402e674fd9734b31b4b7a5c70bc6294", "ptbr": "Pedir à Anciã para ser a Mestre da Aliança"}
+{"id": "LocalText/drama_option20211641", "revision": "36b82db3530d0ccd8ab08a5c41bdd1d36b793b5da2e8bb3a2e40a72cd6692556", "ptbr": "Aceitar"}
+{"id": "LocalText/drama_option20211642", "revision": "5dc113e8e15b9944e4010ae83742c028d199b461bd5ec3ff400d91828b1e09da", "ptbr": "Recusar"}
+{"id": "LocalText/drama_option20211681", "revision": "2c0de380b92aa43fbdde6320bf8191b80fe6a202b642c10498071bc8e36b469e", "ptbr": "Aceitar"}
+{"id": "LocalText/drama_option20211682", "revision": "1bea70df2245ec45dd88f8964af4fe7bae906c2bf48b1dfb383fea4f231ce6f3", "ptbr": "Recusar"}
+{"id": "LocalText/drama_option20211901", "revision": "b924ca9e6f7bf8df21ba398c5daf8ec216dac70c03cdd22e7db7427814cca8a6", "ptbr": "..."}
+{"id": "LocalText/drama_option20211911", "revision": "b1ac58b753b63b96f184e6d24465601b2072fc639d944cced28b9c1c5fdd5799", "ptbr": "O que quer dizer?"}
+{"id": "LocalText/drama_option20250021", "revision": "c7abd6f7ee2216bda34aa01961029c9389514f28faa0839ad7ce1b1c2d234175", "ptbr": "O que está te atormentando?"}
+{"id": "LocalText/drama_option20250041", "revision": "9cc1d73d539d768bc587c2e2f590ee494c25f3dd8dc67754ac6a706d9f2872ba", "ptbr": "Descobriu?"}
+{"id": "LocalText/drama_option20250061", "revision": "5a94ce1d02c9e013d3cb0015b866fe8e217c54cb81f99d3a465a696fb130b6ea", "ptbr": "O que achou?"}
+{"id": "LocalText/drama_option20250062", "revision": "b7684335d978c90334b7251039ecd228b53c7de7db9c4c05977716ce5de7230c", "ptbr": "O que aconteceu com o Mestre Xiang?"}
+{"id": "LocalText/drama_option20250063", "revision": "15a9d9cd85e5ad633aa9db15b02bd589e55b7c6e667c563ea3e3b8b66ed6a3a4", "ptbr": "Deve ter havido algo fadado"}
+{"id": "LocalText/drama_option20250121", "revision": "687b1ddb4c533e7683148bcfdaedd43dc4b0d058a3650510f4cd458e25f56944", "ptbr": "É o meu dever"}
+{"id": "LocalText/drama_option20250122", "revision": "f20a815db7f00d196ffb7f9fd61ffebd9c7f65fe0a72f21a9ccf6c8e493bf466", "ptbr": "Ainda não estou preparado"}
+{"id": "LocalText/drama_option20250131", "revision": "8d3a6f401fe2a55e4e417c09e97dd7204f4e79879b96badad253760ca4e28a39", "ptbr": "Debater-se para se soltar"}
+{"id": "LocalText/drama_option20250191", "revision": "6a2e8fa631117237c09a0d838fe3360dda28dccdc3d9bae7600ec2cd69941b8d", "ptbr": "Entrar na formação de raízes de árvore"}
+{"id": "LocalText/drama_option20250192", "revision": "77f5e624bb9f71a8c4cb3f9f7f471e8db05a0f781413016d35c0d89e7216d826", "ptbr": "É perigoso demais entrar lá"}
+{"id": "LocalText/drama_option20250231", "revision": "5d59b88f71d442536f719276d5a53b6c18851b96b2b323010a81037252ad87bf", "ptbr": "Explicar o que aconteceu"}
+{"id": "LocalText/drama_option20250241", "revision": "c5c10e4fab76b9681ca01a31cd35b2a3bf19a2be8d870af3ff88083bbeac0cc6", "ptbr": "Despedir-se"}
+{"id": "LocalText/drama_option20250261", "revision": "16976b6bf0f94fc7f2d0ee9b86fb08b0c4bb74e28448e9e277b4617462f4bc0f", "ptbr": "Então por que está aqui..."}
+{"id": "LocalText/drama_option20250691", "revision": "b1d10e95975d4a638fe0a47cad8cf5785134ccc214a2cdefea50a65cba743449", "ptbr": "Como aconteceu?"}
+{"id": "LocalText/drama_option20250711", "revision": "09801eddd129b27922730a1731772e8c4115ef876a3c727cf17fca5ea521357e", "ptbr": "A sua situação"}
+{"id": "LocalText/drama_option20250712", "revision": "c7cb6e0789c0a7f7aaf9381cebd9db590823b990458881681b674e66982eecc1", "ptbr": "O ferimento de Feng Yunchuo"}
+{"id": "LocalText/drama_option20250771", "revision": "e9814390a5fe7edf334f15bb3fb7efef441303fd0255cbed5df8242b60034f7f", "ptbr": "Sair para resgatar os presos"}
+{"id": "LocalText/drama_option20250772", "revision": "80bbcd71f9843ba66d2b23c964bf6b14a3651545d881a47a02c9ac189748b58e", "ptbr": "Ficar para observar"}
+{"id": "LocalText/drama_option20251211", "revision": "a4ae39aaad9d55fba02c61a2d0e0dd0cb9f630d138e3701b83aee35bfb7127f6", "ptbr": "Repelir o monstro"}
+{"id": "LocalText/drama_option20251212", "revision": "6fa8303200b10dff9fd57d3acd0c43027f3b9cd3f84a8db97cf91ed05c9a96ff", "ptbr": "Preparar-se antes de agir"}
+{"id": "LocalText/drama_option20251291", "revision": "8f935d1e1922a9338e1c8ee6b8aafd72397f9655c4944a911d0a63d8c28fa6a5", "ptbr": "Por favor, conte-me mais"}
+{"id": "LocalText/drama_option20251311", "revision": "6065fdfb46d4b817ec8595236c0fecbd2099c1dc85ee83631f994b768fbd8cdb", "ptbr": "O que..."}
+{"id": "LocalText/drama_option20251701", "revision": "08615c7aac45542d46eb84b52e7b85916d849529e375499fc60ced59c2b0088d", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option20251702", "revision": "7ab7b9baa36e2a2d9c1dc6133c88c158d6eed88aba010e3a65a218689887e664", "ptbr": "Esperar mais um pouco"}
+{"id": "LocalText/drama_option20251731", "revision": "6eef4eb71723d749182a37a3c5dbbebc70234ba7b9bb55a9c18049c937106926", "ptbr": "Entrar"}
+{"id": "LocalText/drama_option20251732", "revision": "b79fb2119283840587c304abdb67ed6d1e6ca2d9760503e66b612f2fbe83aada", "ptbr": "Voltar quando estiver pronto"}
+{"id": "LocalText/drama_option20251761", "revision": "c62430a0f80dd81be3c16a0857c3e4ba5c6be781a045de97482572221a814915", "ptbr": "Entregar a placa de madeira"}
+{"id": "LocalText/drama_option20251781", "revision": "fa9257225fcfb632959921276d3348b46db9231032b760a8c09dda28aee8a00e", "ptbr": "Entregar o Fragmento de Ramo de Amoreira"}
+{"id": "LocalText/drama_option20252411", "revision": "2e9fbbdfb540d0357cc7d7309a9af7d5cf4be352dd399c7ace18e97d63390dd6", "ptbr": "Contar a Goumang o que aconteceu com Bihong"}
+{"id": "LocalText/drama_option20252421", "revision": "ae9f9949612fe59a64a141dbe8d8c208458198da03a463c49775947878747a23", "ptbr": "Talvez."}
+{"id": "LocalText/drama_option20252431", "revision": "01f282e7f89f5bf968995d9feee0cbb03e44bdc7a1acec0c055b1e3267bd201d", "ptbr": "Perguntar a Goumang como vão as coisas"}
+{"id": "LocalText/drama_option20252481", "revision": "a9a2a5bbb47ef5a8d02a29135cb652d0d24f9256978393fd944e47e20ba06355", "ptbr": "Entendi."}
+{"id": "LocalText/drama_option20252491", "revision": "a21663817c141a8255f86407c97ffacc952728993319643ea266e0cbf2fdb754", "ptbr": "Você e Goumang..."}
+{"id": "LocalText/drama_option20252541", "revision": "813dfeb41979a9d915dbb50b00a2e7ce7719ef2d88b464ed8af3286765784be1", "ptbr": "O que vai acontecer com você?"}
+{"id": "LocalText/drama_option20253001", "revision": "ebcb8c26e7e7da8a876eb610e0ef3f8aec5d399b4a44cd154da068bc014f6ddf", "ptbr": "Por favor, ajude-me a ficar mais forte"}
+{"id": "LocalText/drama_option20253002", "revision": "4106da5efa60b6390a68d22b1566f71ae111c3a34c51597a6f5b0e3e2a5a0060", "ptbr": "Não preciso da sua ajuda"}
+{"id": "LocalText/drama_option20253003", "revision": "9ad55bc97e9cb87fa5efd8dd66e99cf33ee23ed2c11d7d5df9541199f0bfeafe", "ptbr": "Ainda estou pensando nisso"}
+{"id": "LocalText/drama_option20253011", "revision": "f849ad1af92aa2fa58ec1b374d346be6704d36480ce127f682cf11038c35eae6", "ptbr": "Lutar contra Bihong"}
+{"id": "LocalText/drama_option20253012", "revision": "3c817b06361ee354355d4e7a6655f881c47e05742b4593cea5d0b91b25a0e03e", "ptbr": "Preparar-se primeiro"}
+{"id": "LocalText/drama_option20253031", "revision": "b782df10c21e725ee8790f6b7afd87bb7bd83085b7e85ebea5ac6cf744996602", "ptbr": "O que vai fazer?"}
+{"id": "LocalText/drama_option20253071", "revision": "36543c518b48fa68bf559453149f9a5a2d69e30f3e9bec084ea1a1af4145aee1", "ptbr": "Por favor, ajude-me a ficar mais forte"}
+{"id": "LocalText/drama_option20253072", "revision": "191d546387d48ea4d67ee684d8cf9e2063f018dd44fd0032f9565a53396305dc", "ptbr": "Não preciso da sua ajuda"}
+{"id": "LocalText/drama_option20253073", "revision": "c7bcf7379dc8d1d511e2856e1242659fe48a10997850219779c861844d891cb7", "ptbr": "Ainda estou pensando nisso"}
+{"id": "LocalText/drama_option20253081", "revision": "431029748dc5bc122de4a0af05952597dde949ee7c1ac6ce6c6c2832fbb53afb", "ptbr": "Lutar contra Goumang"}
+{"id": "LocalText/drama_option20253082", "revision": "43735673f710d45be4493d9fc0376996ada20498771d8ab6ea10eb20c2219782", "ptbr": "Preparar-se primeiro"}
+{"id": "LocalText/drama_option20253101", "revision": "2f8eb6d4123494257c11aaf38e2532f97f19cd7a72075a33fdf1ff1edcdb0555", "ptbr": "O que vai fazer?"}
+{"id": "LocalText/drama_option20253111", "revision": "db4915dfd1f557553e08c1e6f4a332faadd6922c54c21764ba592b1257ae0b8e", "ptbr": "Quê?!"}
+{"id": "LocalText/drama_option20253621", "revision": "a7f12862a68c578584735e83a12d54fe92d9389300314bad4213842f21dafa7e", "ptbr": "O que vai fazer?"}
+{"id": "LocalText/drama_option20254001", "revision": "186e185a67ca94433117018c3c97a5317e86214900a07f238b1544b0d3fba3ce", "ptbr": "..."}
+{"id": "LocalText/drama_option20254021", "revision": "d2bff08c6be420eb222444e4660809ae680ccadcfea3c8f69a6777f82c9d2e35", "ptbr": "Dominar o Caminho Celestial..."}
+{"id": "LocalText/drama_option20254051", "revision": "26a29facda0c13928d4a844160c471611f70830f0c07c68a59e1588bd7ebf534", "ptbr": "O quê..."}
+{"id": "LocalText/drama_option20254501", "revision": "0cb9f7cf77691c5bcb57273e0802cffe1c4876c0db37235e9f9f4b3b3cf1650a", "ptbr": "Estou pronto"}
+{"id": "LocalText/drama_option20254502", "revision": "2ce9bdd2086c03b3fefa005d3a9b2752c69ea1d04a62bf69671a68ea4d608d2c", "ptbr": "Esperar"}
+{"id": "LocalText/drama_option20254503", "revision": "930cdf51cabbf93b5892d5bf0f3226149d8c12611c05081efeeb54dd7a0ba1e8", "ptbr": "Onde está Bihong?"}
+{"id": "LocalText/drama_option20254701", "revision": "2df7d032d4e8fc3228c26adebfc61c7eb54da1bc02d152af92f3936df57d2a72", "ptbr": "Xingtian foi derrotado por mim"}
+{"id": "LocalText/drama_option20254702", "revision": "b6b07ffc18778382600cc9fd5fb4ae6bc9ae509d723cb749e09caa1c9d421b1c", "ptbr": "Não me importo se ele confia em mim ou não"}
+{"id": "LocalText/drama_option20254751", "revision": "7625d318f943fd370a94c403fe9e73f0240195bd8b3082e8560760443cc66a30", "ptbr": "Aliança dos Cultivadores"}
+{"id": "LocalText/drama_option20254752", "revision": "86fcea0c02a81b31d15187fba3f2736cdf993f288ba33f95d7708206059fcb04", "ptbr": "Poder"}
+{"id": "LocalText/drama_option20254753", "revision": "1d16031d47b72f3cfc28922f0eb2cba45af5a4e25dee56471ea48efd6efe401d", "ptbr": "Determinação"}
+{"id": "LocalText/drama_option20254811", "revision": "c1a616f5f5277f66af3da223db22a6f4ca391e098b2f52442410fcf7e66d2ee1", "ptbr": "Entendi."}
+{"id": "LocalText/drama_option20254812", "revision": "dccff2f5e4b189cdfca7008f1ac9ffe40a5142d6ff54bc915a4271b813bce5b3", "ptbr": "Não tenho medo dele."}
+{"id": "LocalText/drama_option20254841", "revision": "cebd6abf84ed1ea3fdb5e7d8dc6b25027b9365f7db7b3f68d0b60adc347fbb27", "ptbr": "O plano deles depois disso"}
+{"id": "LocalText/drama_option20258001", "revision": "2cfddec409a8d5fd264671f5832a74c8e6626a08f9fcf606cae748595786df5b", "ptbr": "Colher já"}
+{"id": "LocalText/drama_option20258002", "revision": "19758e7da496f3cd42985c78537a23602930f37d296e4a90bf14844a4e2a323e", "ptbr": "Voltar depois"}
+{"id": "LocalText/drama_option20258211", "revision": "7ec34b36ececb5b6843a0274926e2d4198bcdce53b9219258e0faee0e9e84a86", "ptbr": "Matar o monstro"}
+{"id": "LocalText/drama_option20258212", "revision": "b893854f95222d414410923d721d494359a108064e58f45f98b973ec3873422d", "ptbr": "Deixar em paz"}
+{"id": "LocalText/drama_option20258311", "revision": "6f0a4be6b2592fedfc5f9eb01ece448d18c2147a7abc9c0cbaa8b48c33c14548", "ptbr": "Sim"}
+{"id": "LocalText/drama_option20258421", "revision": "a6df3aceb225d07cd6bb639262a73efe5e5a5a1ea15091d6ffbb3861ae7bc1b8", "ptbr": "Entregar o pergaminho"}
+{"id": "LocalText/drama_option20258422", "revision": "ea4141524d500571db80cdfab648554b51a8ff79f82f5a87fc6403621ec27289", "ptbr": "Ainda não"}
+{"id": "LocalText/drama_option20258511", "revision": "636a2860400efc71b2283bdb84d33460c9449d0f08ac232ac58c603aaa6efdfa", "ptbr": "Ajudar"}
+{"id": "LocalText/drama_option20258512", "revision": "ea31dfde51d2d9d35813082ff4fa036785d6ca742563528299f7e3dccf4c88df", "ptbr": "Você deveria ir para casa (A história acaba)"}
+{"id": "LocalText/drama_option20258811", "revision": "362df4cac18a40be8808f29cc571811311f7f15cb657c3ab9fbd045bc1cf953f", "ptbr": "Contar a situação de Feng Lixi"}
+{"id": "LocalText/drama_option20259221", "revision": "f0c36caf5beed5acb8d5aa1f7708d111ac09ce83d877f3c68298903e522581ed", "ptbr": "Interceder por Feng Pingmo"}
+{"id": "LocalText/drama_option20259222", "revision": "afa22baebbf4333fde764662137a3b20d099ecc7ab3de2e407356bb21072ff30", "ptbr": "Voltar depois"}
+{"id": "LocalText/drama_option20259231", "revision": "05cb51b8dad0c4281d15bba905702f788de1e1baab5cbcc91c2f340153d5005c", "ptbr": "Interceder por Feng Pingmo"}
+{"id": "LocalText/drama_option20259261", "revision": "eb19912bdcf78e59cfaf2c55a3d28de4f2942ab7481ee442eda62666a84b5d1d", "ptbr": "Por que o Chefe Feng está agitado"}
+{"id": "LocalText/drama_option20259262", "revision": "4f7c87c5c34e4142653b0715d1e636916b6ac1165a9e03b223684b1cefdcf30e", "ptbr": "Por que Feng Lixi partiu para colher ervas"}
+{"id": "LocalText/drama_option20259263", "revision": "9e07a3bf7319d74b6f4cd4756a5f7131279a6b180ef94c2f6b8df4d47601d21c", "ptbr": "De nada (A história acaba)"}
+{"id": "LocalText/drama_option20263511", "revision": "f565e8606a43ba0c8499435dac787fa3e0649a7f6939d854aa04accf4c3b121d", "ptbr": "Quê?!"}
+{"id": "LocalText/drama_option20263521", "revision": "0f8c50ab79da58fb98b27b883a4de5ac14e273f3dfb263b83aaeae624eb29044", "ptbr": "..."}
+{"id": "LocalText/drama_option20263811", "revision": "7141936476abb28a2bf6f16f8354e4d75640bedb3842c3c9d5e03e9bd80aca5f", "ptbr": "?!"}
+{"id": "LocalText/drama_option20263821", "revision": "3e4632057a31a56f19dc2bb25b0a49366d9921c5fdaab6bde95f67a6c1d6bf94", "ptbr": "Isto é..."}
+{"id": "LocalText/drama_option20264221", "revision": "95c3a78eaecde9c91f91d08f74a45556c6f0bdf8bc6efb3e2e3969b5eb4332cb", "ptbr": "Avançar"}
+{"id": "LocalText/drama_option20264222", "revision": "9ddd47fb9049d74a38321eb3985a2768fb177289d5dc90cc60a84347170b6c72", "ptbr": "Recuar"}
+{"id": "LocalText/drama_option20264241", "revision": "798a08dcc6f6ed57fc0cb2b52b1f4c851386834685a5c8105ac92b22b6e798f8", "ptbr": "Quem é?!"}
+{"id": "LocalText/drama_option20264251", "revision": "1920a1c6da051e3a3f7c2c22304a466de11a33bf48cd6d949d06f14fd6348564", "ptbr": "Que lugar é este?"}
+{"id": "LocalText/drama_option20264252", "revision": "b2b2364b08a938ad3eb8dddef31125c9fc166bf2bfc95c53e51940e98421e45c", "ptbr": "O que pretende?"}
+{"id": "LocalText/drama_option20264253", "revision": "575bbd8c956e4eaba414e1c659d1159245e2c13c29b218b3e76764a1e2ad674f", "ptbr": "Que solo é aquele? (A história segue)"}
+{"id": "LocalText/drama_option20264291", "revision": "b1af37d5ab48da998a2dba6fa3b583bbe37e933b5e4a4c7edec98aca8f1485be", "ptbr": "Como você..."}
+{"id": "LocalText/drama_option20268821", "revision": "6d0ec5762f281d178884a064148261d20d4bdfd4e0760a41d87e71254a20774b", "ptbr": "Perguntar sobre a Família Duanmu"}
+{"id": "LocalText/drama_option20268822", "revision": "3aa36c0221e1d78546b222cff5ec0e46b66d02450bb4559c63e51fa6cd1de4b7", "ptbr": "... (A história acaba)"}
+{"id": "LocalText/drama_option20274221", "revision": "95a3131716a5222e6cdb7ce1bdef45ca757c39c23e0922cfe0283cd1c0424916", "ptbr": "Pedir a Wei He que descanse"}
+{"id": "LocalText/drama_option20274231", "revision": "40cc83271f2bfb54b3c59e8601324f9f8b86a755ff101609a19f0d77f7d5ef31", "ptbr": "Por que tanta persistência?"}
+{"id": "LocalText/drama_option20274291", "revision": "39bca547632041110524dbb67b13ee15c7ca9bed496e0a8b2681f6f5884fb497", "ptbr": "Querendo, pode-se."}
+{"id": "LocalText/drama_option20278001", "revision": "765e50e319c295c573c0641549bf4b8cbbe82ad74f6323bdc8b95fd7454cf981", "ptbr": "Destruí-lo já"}
+{"id": "LocalText/drama_option20278002", "revision": "9a3bf629f0dee4741d187e552b11cb37a2d98b464f228ccb70f6a7ddb01e91f7", "ptbr": "Esperar um momento"}
+{"id": "LocalText/drama_option20278411", "revision": "ae55846393f87ab6ebe07788e94998c616adb3911f778e013e315b9b01b2ffc9", "ptbr": "É você..."}
+{"id": "LocalText/drama_option20278441", "revision": "b42a44745fa020648aa5dbe5e930d034b9cf88008cbec86a8dde9335aad6cad5", "ptbr": "Você..."}
+{"id": "LocalText/drama_option20278821", "revision": "0795ed1b8d7baefe3a9d9649bd24a225b28c304cc9b56d873c18bd8cc32c4e65", "ptbr": "Você é..."}
+{"id": "LocalText/drama_option20283001", "revision": "0a9c95abae45141abcb27ea86e4e022696f64c99886688158f138ce3ed24ea4c", "ptbr": "Derrubar o oponente"}
+{"id": "LocalText/drama_option20283002", "revision": "6b2d0d7eb0916c5d0b77d2d7fa0b2ecf73b81959d75e1299ea5dd0b3287115de", "ptbr": "Esperar um momento"}
+{"id": "LocalText/drama_option20288001", "revision": "3009e44451e1db6f945bfeee9e1d099c7a8cb2094a8972c1d3759763be93e910", "ptbr": "Matar o monstro"}
+{"id": "LocalText/drama_option20288002", "revision": "2677a8586d69376d8da2929fdbbebcdd79b521d2b5b421550bd3591c48bb5961", "ptbr": "Preparar-se primeiro"}
+{"id": "LocalText/drama_option20288431", "revision": "f259db2e369875d49f927126d39a77fc58aede861e47a7d08f0941e2361a5ee2", "ptbr": "Quê?!"}
+{"id": "LocalText/drama_option20288441", "revision": "7c37d163cd2c31b125081e5bf56413dd8b9a3c07051f6000d65c3dc3ad0606bd", "ptbr": "Você é um humano..."}
+{"id": "LocalText/drama_option20288811", "revision": "608ef2586d6b773f9fac7d10e2a9b76379d1cc9a5e5bd849d3728f523cfc94be", "ptbr": "Era tão enganador"}
+{"id": "LocalText/drama_option20289221", "revision": "415c8a8002d8068313e78895c77b1ff5da6267d15012fdd2ebcb4e5fa0a03558", "ptbr": "..."}
+{"id": "LocalText/drama_option20289681", "revision": "31fe8251f08391e957d616a9c874e0dfae3acbd8d88aed57ffe0447de7fcf708", "ptbr": "Faria qualquer um hesitar"}
+{"id": "LocalText/drama_option20293001", "revision": "8ecb1216d4dbee99731744febd066c2dd8998080544967f37dc1028e07ad9d59", "ptbr": "Matar a criatura"}
+{"id": "LocalText/drama_option20293002", "revision": "aa624bf02e68e47a402065b060ebcb06504b167f7af4e8bcd655c553216dcb20", "ptbr": "Voltar quando estiver pronto"}
+{"id": "LocalText/drama_option20293411", "revision": "42b68e6938a17d4737567641c493d1c6408ac08f6bb3fa1ece448642ae97e9ff", "ptbr": "Você está bem?"}
+{"id": "LocalText/drama_option20293811", "revision": "14db13995ea4ac4ba01f42e182f4eed55e9cd1abae55b4c2a35857b84eb32939", "ptbr": "Subir para dar uma mão"}
+{"id": "LocalText/drama_option20293821", "revision": "922c10285d563828cdaf15ed59de285cdf34efceb731552202cad5e633fe44bf", "ptbr": "Por favor, não se exceda"}
+{"id": "LocalText/drama_option20294211", "revision": "b0df31221175f80acb991b454eb83fb62ca2183d514e4b1e6f673bdb3095ddd8", "ptbr": "Resgatar Sunny"}
+{"id": "LocalText/drama_option20294221", "revision": "54c94d4a44c1b936c688fdbca409cd9d39a64ec3b1b51eaddd959fafbed4328a", "ptbr": "Você se excedeu..."}
+{"id": "LocalText/drama_option20294441", "revision": "9cbbe4ce55000d10056e163c222256143bcc261cdd9eaa33922e36ab3130efa5", "ptbr": "Você..."}
+{"id": "LocalText/drama_option20298001", "revision": "fb8029f43eacfdf5fbe861171014cb3a6bfeef3f4138082e58ce095221fed733", "ptbr": "Matá-lo já"}
+{"id": "LocalText/drama_option20298002", "revision": "aa051a3f6686ed9e004d18d1e7a59cd54116762da3b3cfe7fae022fd6adb7c46", "ptbr": "Preparar-se primeiro"}
+{"id": "LocalText/drama_option20298841", "revision": "e7e3e35b57d1518c48d5e2245e5fe0e2f79f973be8c916d71463b4fcbdc8fe1e", "ptbr": "..."}
+{"id": "LocalText/drama_option20303001", "revision": "62b5b9927e943077aac5df20e92d8779b19ea1f8a10199feb887f1cb0409b7f8", "ptbr": "Purgá-lo"}
+{"id": "LocalText/drama_option20303002", "revision": "64701951db7f5264a6fd61664033c0bbc93cb6f58dbd7cdb1346aa70da6a3f68", "ptbr": "Voltar depois"}
+{"id": "LocalText/drama_option20303831", "revision": "5f88624ecf3082370b7bc6fea117907ba9a7a5236ea4c2ca03d6cf1b33bf3894", "ptbr": "Floresta Divina?!"}
+{"id": "LocalText/drama_option20303832", "revision": "3bda6b8941c1451e6040b87e01fc3cdef4646d285595679aae0b2c3a3e354bce", "ptbr": "Nenhuma pista"}
+{"id": "LocalText/drama_option20313001", "revision": "b1635104fc5b7cf31fce8a5b44b85ac08d43f2d8142bc9ba45a3cea503dc401f", "ptbr": "Agir"}
+{"id": "LocalText/drama_option20313002", "revision": "46da1e34be754a665416f0a5e59c3f86d336b9babd441b563ba459af64091e79", "ptbr": "Esperar"}
+{"id": "LocalText/drama_option20314611", "revision": "8b21904f4c011b87e29bfc97d0ee8175510fbdaea353e6791106b6a4257c64d2", "ptbr": "Entrar"}
+{"id": "LocalText/drama_option20314612", "revision": "918ec4af21faa788fac5d53934a479a7d9bf27826d57ac3462175b7d5c43ba0d", "ptbr": "Partir (A história acaba)"}
+{"id": "LocalText/drama_option20314621", "revision": "e5d16fd86f7aea118b000403e522501b0316a4225132db2f8d49ad3705397ca3", "ptbr": "Levar o monstro embora (A história acaba)"}
+{"id": "LocalText/drama_option20314622", "revision": "6e5891d93ce9e1ec8039f8c82b56909967236da6535d55e8300763ac15982fd2", "ptbr": "Inspecionar a mesa de pedra"}
+{"id": "LocalText/drama_option20314623", "revision": "d866443850a96e3d9a325e40d9df7f24cb2e025a6060f5f1168644a35f51c598", "ptbr": "Partir (A história acaba)"}
+{"id": "LocalText/drama_option20350061", "revision": "c75fe8cde19629abcbbb4563a1cdc4144eab5b8050687171c85a0ae465cf8be5", "ptbr": "Por quê?"}
+{"id": "LocalText/drama_option20350091", "revision": "9f4744e2d09ff81a9d75add172a62f034d70865a2b8c543419a8c0863fe9998e", "ptbr": "Pedir conselho"}
+{"id": "LocalText/drama_option20350151", "revision": "1e7db2ad14cd76a27dea42723a11a723b4dbf3d1b903310e6e58e6c053cb929c", "ptbr": "Fique aqui, Anciã"}
+{"id": "LocalText/drama_option20350152", "revision": "7f6bc400ffc654a733147fdfe16feb6440147da718d06bec1da704a90b938dc6", "ptbr": "Deixe-me lutar contra Xingtian"}
+{"id": "LocalText/drama_option20350153", "revision": "e6aa5e231469b3ff0e953eec551a1eefccc48aea8777e992403ec411e2e14041", "ptbr": "..."}
+{"id": "LocalText/drama_option20350851", "revision": "816da8b6578525157a2d6e8e9f937b598b2df84dbb39d30999885fde220f93c0", "ptbr": "Anciã?!"}
+{"id": "LocalText/drama_option20351201", "revision": "b67c562e66f90e973e0970cd3e251bb689913db28416d3e487890454d405c8d9", "ptbr": "Informar o que aconteceu"}
+{"id": "LocalText/drama_option20351281", "revision": "11048c86e76bd5f67cd858a3ce2a5957df928f09c062f20a1a56147e038b5f97", "ptbr": "Por favor, não se preocupe"}
+{"id": "LocalText/drama_option20351282", "revision": "150195aea94ea6156f428d73ad8e3d57b4dddc13021cf39275cb385361f6759c", "ptbr": "..."}
+{"id": "LocalText/drama_option20351601", "revision": "34c3baff714b6f54a85db745fa9a7888ce5167280c851e74b05295deec8b210c", "ptbr": "Não é você..."}
+{"id": "LocalText/drama_option20351621", "revision": "97b540f4660fd19a8f639d3b4cb6a5945fefd9e1f28409a8aed1d9ee45c5eb9a", "ptbr": "Claro"}
+{"id": "LocalText/drama_option20351622", "revision": "458566f675bfb5f37262f24d52b10acf182576876f93b0c494ad1fd28fa4608d", "ptbr": "Não sei"}
+{"id": "LocalText/drama_option20352301", "revision": "4b3f7e3a614f49fad23f803da1115fba285b96d450a35f0ea9fb4cd95b519b0a", "ptbr": "Perguntar sobre Yuan'er"}
+{"id": "LocalText/drama_option20352302", "revision": "473b622a20acbf573d4cd82706ff6a00ce233b73cf87f51e6e7dde837fdfd22d", "ptbr": "Perguntar sobre a Aliança"}
+{"id": "LocalText/drama_option20352303", "revision": "209096c0df8730a1881ab52acfdd0d266f42b758e93eb76e9eb13d45b50464d4", "ptbr": "Qual é a sua opinião?"}
+{"id": "LocalText/drama_option20352371", "revision": "dbbb12727da598ce0e113575d4f640eeb0163f64cb265609a5ae5780994f59d2", "ptbr": "O Ar do Submundo aqui..."}
+{"id": "LocalText/drama_option20352811", "revision": "9a1d2ef86d2798be61e305265d3b66a7010d2a1d33453f4e4544b3ce4b92e108", "ptbr": "Você..."}
+{"id": "LocalText/drama_option20352861", "revision": "6d1d160ecad0d8875bc414a4e6d536f299502c74416a74900e1ae65c507563d8", "ptbr": "Lembrar o mal do Ar do Submundo"}
+{"id": "LocalText/drama_option20352901", "revision": "e3a9ba295f58fe0fadc8eb1e938614dd99e31c7584654106bed74bf7c0e25c40", "ptbr": "Ordenar a retirada"}
+{"id": "LocalText/drama_option20352902", "revision": "984d912f128466555b5a471071232981e40e741a3659ff1809742451b20eaf91", "ptbr": "Voltar e lutar"}
+{"id": "LocalText/drama_option20352971", "revision": "3530a1a055b71bf7f1abf6479c9169e1b45a1d7c68b0bb03218243fc1689eec5", "ptbr": "Entrar no corpo de Xingtian"}
+{"id": "LocalText/drama_option20353301", "revision": "242c2376e1309b64ff65f015144b82d1b1f74071af812178b7c7b3c144c3aebd", "ptbr": "Olhar para trás"}
+{"id": "LocalText/drama_option20353302", "revision": "b2695159b7d993c557ebb8d4abd5a6cbbc77ded29a03a650b65cef4216df00a6", "ptbr": "Olhar para a frente"}
+{"id": "LocalText/drama_option20353341", "revision": "1582fd0ece0d4d1fb5dae47b2b4f247957f0e11d89ebfbab1c91b79c9d5d234e", "ptbr": "..."}
+{"id": "LocalText/drama_option20353401", "revision": "7de495510992fc185ae04ef90c9f7c6c212d44b6828e8b7fd494e06a1787714d", "ptbr": "E os outros?"}
+{"id": "LocalText/drama_option20353701", "revision": "0796fadda344bfde645985c94ff7651fa90d0097474825e0e6ab5d64ed2571b3", "ptbr": "Está bem?"}
+{"id": "LocalText/drama_option20353711", "revision": "b03150a8ec58bffdc13bc5167acf5020a3ce66ac80271645da19ce4f1688c054", "ptbr": "..."}
+{"id": "LocalText/drama_option20354631", "revision": "fec6c27dbe0fbc9869f79a70a7d3af70a39832fe9cd08d05824a08d300353288", "ptbr": "Sim"}
+{"id": "LocalText/drama_option20354641", "revision": "d0fc42414486f1568827f077d1c66ea07ec9bf2477997bddf150c245a45033e7", "ptbr": "Bem..."}
+{"id": "LocalText/drama_option61087921", "revision": "16860cecaa7f6391ed3ce2279131d63478a309eee0ea463ab8aa1e860e3f8508", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option61087931", "revision": "f5545d04af3e77e9a7b5a78862440c86492a6754ec073d695336a3662e9658b7", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option61087941", "revision": "7488917f19c9d0de1f23e09e33a360b451a6ea33cffff5101289b1b5d60b34d7", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option90121011", "revision": "6fd587528f77ad7f0e62b4bf3bd5ed041ab4a7bf901dd95c3d1094136ce96b58", "ptbr": "Desferir um ataque surpresa"}
+{"id": "LocalText/drama_option90121012", "revision": "b4f60a452d4ac5f0049bb88634cb03cc6b8469b21a53eea445f33cede2f10f12", "ptbr": "Desferir um ataque direto"}
+{"id": "LocalText/drama_option90121411", "revision": "83c0a843144972229634d1005616675e0e782c0e4be66715d5760cb04c05c568", "ptbr": "Dar Jades Sagrados"}
+{"id": "LocalText/drama_option90121412", "revision": "670ef0bad09e86a04b12f3085f857cb82c57f37fe95b97e6cfec48a3cd89df88", "ptbr": "Partir"}
+{"id": "LocalText/drama_option90121811", "revision": "ab08178c06700a281ae6c9f95363f7dc2054273bc5abdd8dfdff2ccf6d7ed074", "ptbr": "Trocar por 1000 de Contribuição de Seita"}
+{"id": "LocalText/drama_option90121812", "revision": "96ac0637782b30b71ef369d9d9e58fd91fd8ab3f3bcb7bcecb39b36c7b827d8f", "ptbr": "Não precisa disso"}
+{"id": "LocalText/dungenonSceneName5400", "revision": "a86d8ebdcce78dbc05b623a99de55e0a154c46e42211df775e440966ec66f898", "ptbr": "Altar Estilhaçado"}
+{"id": "LocalText/dungeon_typeDesc101011", "revision": "e0fd76e3472aedadf858574658921b823c1e3bcb1996f62111c2409777708ebc", "ptbr": "Labuta"}
+{"id": "LocalText/dungeon_typeDesc101012", "revision": "fee4efc9ad98f4299d9cf4783062782c1e586e44ddd1224c7329b99d93cfe720", "ptbr": "Labuta"}
+{"id": "LocalText/dungeon_victory_desc_101001", "revision": "494b2be5ee29ada285662ddb3596e7187369309a5e35d7f6ff8454484cdc1f90", "ptbr": "Encare o desafio de derrotar Xuanming, a divindade da Água."}
+{"id": "LocalText/dungeon_victory_desc_101004", "revision": "89b85d99494e8463017fd5db92b428a9fa9482b7fb757fcea736d314b7db223b", "ptbr": "Derrote Sunny e Bingyi."}
+{"id": "LocalText/dungeon_victory_desc_101005", "revision": "834c93baf8cb3d930489ad12627104d9d49f45d0d1a179a52759258d0e238c3d", "ptbr": "Encare o desafio de derrotar a Imagem Espelhada de Houtu."}
+{"id": "LocalText/dungeon_victory_desc_101011", "revision": "742ad1250570a7999da542386ab1ca6ecfb34a67c253ce31ef6738c75aedf5f8", "ptbr": "Complete o evento de vida diária."}
+{"id": "LocalText/dungeon_victory_desc_101012", "revision": "32a90b93506035c8880344a2aa7bf0c22d0746413f476dd37c0a2744cddf33e3", "ptbr": "Complete o evento de vida diária."}
+{"id": "LocalText/effect_desc8022006", "revision": "be91dd9c562c830957cd6e7bd7bc5a144cb5be3e156f8bbd7dd88009351ee500", "ptbr": "Dedo Bumerangue G1\\nO dano do Dedo Bumerangue aumenta em 50%; tamanho do projétil +20%"}
+{"id": "LocalText/effect_desc8022007", "revision": "e9f4863d13ef7cd47a7db3932224ed4c1948cea57e1fda8da5072b661c3a3169", "ptbr": "Dedo Bumerangue G2\\nO dano causado pelo projétil do Dedo Bumerangue que retorna aumenta em 50%; tamanho do projétil +20%"}
+{"id": "LocalText/effect_desc8022008", "revision": "70afd51183c6eb9a1a721511195c4fdadc8162c6d5aa94fda60b3bc077d93ee5", "ptbr": "Dedo Bumerangue G3\\nCada vez que você conjura Técnicas Especiais de Dedo, conjura um círculo adicional de Dedo Bumerangue."}
+{"id": "LocalText/effect_desc8022012", "revision": "047fd7b5c37e2534676065504a8b67902a403d4852b7879045e98ef3fad6beec", "ptbr": "Dedo Bumerangue G4\\nO Dedo Bumerangue pode voltar duas vezes agora"}
+{"id": "LocalText/effect_desc8022013", "revision": "cf9cf60775a941cba7c9e46de2888cfd86554fc5f194d2e62e6e0e25a83067cb", "ptbr": "Dedo Bumerangue G5\\nO Dedo Bumerangue pode acionar uma explosão a cada 0,2s"}
+{"id": "LocalText/effect_name8022006", "revision": "723df57deab1915d6817b48869f35e1a9af98719f56984d06134235769c836c1", "ptbr": "Dedo Bumerangue G1"}
+{"id": "LocalText/effect_name8022007", "revision": "2594eee3cb72e6b2c5dc74bfa2393d835fe91da15a3416463937ab9a68fb2821", "ptbr": "Dedo Bumerangue G2"}
+{"id": "LocalText/effect_name8022008", "revision": "02ea952e032ed963cee9d2ee3011ea07463cbe1a5dc76682a6f1e02bdd4839d5", "ptbr": "Dedo Bumerangue G3"}
+{"id": "LocalText/effect_name8022012", "revision": "69e57cbf0d9afff031e355093919ce8a8d1ffeb37913ff64e6e237f90706b3ab", "ptbr": "Dedo Bumerangue G4"}
+{"id": "LocalText/effect_name8022013", "revision": "e8089c0c0a94b58841dda31a35b2105be4ad39490571e311076d8c90d588170c", "ptbr": "Dedo Bumerangue G5"}
+{"id": "LocalText/getText1000", "revision": "5fcbdb171c9d0088add81d0149a465f5807b8c161445dbebf18eca3b0a52ee8c", "ptbr": "Obtenível do Kunwu Shrine."}
+{"id": "LocalText/getText10001", "revision": "a266a0a96097ea0609355f893d845afb3c96d5f51ed3db7cac0634d3c4cf3cb3", "ptbr": "Obtenível do Iridescent Cat Shrine."}
+{"id": "LocalText/getText10002", "revision": "3abd75eb74bd78e87ebd311e9934fcb508a65fd1c148f371bbf840f296f88f85", "ptbr": "Obtenível do Iridescent Cat Shrine."}
+{"id": "LocalText/getText10003", "revision": "00a70b789d76bc5a25feaf626f09385257c8081b3bd62cc54c43fcd5426b5c0d", "ptbr": "Obtenível do Iridescent Cat Shrine."}
+{"id": "LocalText/getText10004", "revision": "531bf2b88e3e4644d3d7eed23cc7d27a09cb81295d09e459b80de6c1192095f9", "ptbr": "Obtenível do Outlandish One Shrine."}
+{"id": "LocalText/getText10005", "revision": "014c03512e493986fd508d1f2bc5efb95a4eb7b74669fe770ac279cabb45f466", "ptbr": "Obtenível do Lunar Orchid Shrine."}
+{"id": "LocalText/getText10006", "revision": "65b484c2ac30ac05b7f65ec6c2775adf2f70abc7258562acc852afb24c822a13", "ptbr": "Obtenível do Gleaming Pieces Shrine."}
+{"id": "LocalText/getText10007", "revision": "69b9b397277c918b4d464c658729dce36a3a22454a12d329b581677e8deca20c", "ptbr": "Obtenível do Shadowslayer Shrine."}
+{"id": "LocalText/getText10008", "revision": "1ecf978523c51bd7517d2c3d769239f1eb8fe6f68b52c5365f4645c5378a339a", "ptbr": "Obtenível do Placid Water Shrine."}
+{"id": "LocalText/getText10009", "revision": "a224e7644a4cd48bb38e568cd529de62af9a5ef101919485b195d2a395061f70", "ptbr": "Obtenível do Jade Blossom Shrine."}
+{"id": "LocalText/getText1001", "revision": "2c5e3acb3746b1a0a02ca49f428b878bf9a036a3d82c934421e7b266eaba62f6", "ptbr": "Obtenível do Kunwu Shrine."}
+{"id": "LocalText/getText10010", "revision": "5b18383b20e19520b6ae9d3a80bce682231db907e0bd822b95bf95476c165cb1", "ptbr": "Obtenível do Destiny Catcher Shrine."}
+{"id": "LocalText/getText10011", "revision": "f892eaf487aaeadba190dfc5965ce30cb6d213b856591965ad700b742f1c22a2", "ptbr": "Obtenível do Shattered Altar."}
+{"id": "LocalText/getText10012", "revision": "b8af49d234713c3df6e91786eb28b26d326fab6cf40d51d8e6cda20d6c11fa6a", "ptbr": "Obtenível do Shattered Altar."}
+{"id": "LocalText/getText10013", "revision": "9d7a4ca879469372d7ae7690e744937b652ac53c61d485b5c55aa5f788ca39fd", "ptbr": "Obtenível do Shattered Altar."}
+{"id": "LocalText/getText10014", "revision": "ad09167a6596f75f9e5140ec6580adb13b78e49ea2ed88a1392edec0844edf24", "ptbr": "Obtenível do Shattered Altar."}
+{"id": "LocalText/getText10015", "revision": "9541b34fa5469c67fba29125b852cc66e6dc531562403fa101148e808f5d2d57", "ptbr": "Obtenível do Shattered Altar."}
+{"id": "LocalText/getText10016", "revision": "864a975aee5598fbd69a7d2f235c9ab1e2819107b8d49b681a55fd4c0185a4eb", "ptbr": "Obtenível do Shattered Altar."}
+{"id": "LocalText/getText10017", "revision": "3d8bc86753742ebc4194f29478be4b79e7d265f50ac124ae2e7341faaf5f1afa", "ptbr": "Obtenível do Soul Devouring Pagoda in Chi You."}
+{"id": "LocalText/getText1002", "revision": "619a3252abd2ddb03d8db9315c0ae5dc71bd13c56d51e073c6cc4f71b1455ca4", "ptbr": "Obtenível do Kunwu Shrine."}
+{"id": "LocalText/getText1003", "revision": "fff157a2446a5c7eafff12d4685b80953fcb11309b34fa12f78ed7f99c12b485", "ptbr": "Obtenível do Kunwu Shrine."}
+{"id": "LocalText/getText1004", "revision": "d31a30d750299c9140e0f1ee64262a63332e27fb98ecd4109d64b81010960573", "ptbr": "Obtenível do Kunwu Shrine."}
+{"id": "LocalText/getText1005", "revision": "30e7eca31c97a735633cdf43992f45cea900ea51ac9fe5cd136851f10bf7a7ac", "ptbr": "Obtenível do Kunwu Shrine."}
+{"id": "LocalText/getText1006", "revision": "0cc940984991c81b7ab638b1430b5e36edae2081e215727a30da6b6f872171c7", "ptbr": "Obtenível do Kunwu Shrine."}
+{"id": "LocalText/getText1007", "revision": "72d5ab12d96532482cb95aee40aea9ba0a8527ccb2694abbef7b71c02e9a8535", "ptbr": "Obtenível do Shattered Altar."}
+{"id": "LocalText/getText1008", "revision": "8cf57862851cb08ca5780d056a05aae6baae9bf4fbf2ef1de34ebdc9297c0991", "ptbr": "Obtenível do Shattered Altar."}
+{"id": "LocalText/getText1009", "revision": "9633de68921d7aa941585f5a2f53b0ed61755ad6db7d1208749ce7101b5f0745", "ptbr": "Obtenível do Shattered Altar."}
+{"id": "LocalText/getText2000", "revision": "c0aee090e8e6cbff62a31c9882bcfd34088e5e5d3ff4c8cc3b50c3f3f7e08aea", "ptbr": "Obtenível do Battle Soul Shrine."}
+{"id": "LocalText/getText2002", "revision": "aa87efcc95c422e2075dc6905fb9cc16f28d4ebe6bbe0426b3c54d16820bbb88", "ptbr": "Obtenível do Battle Soul Shrine."}
+{"id": "LocalText/getText2003", "revision": "03a797566fbc0a606380e92e251c8406443d47cee0b1621cb069ba2485ce9e79", "ptbr": "Obtenível do Shattered Altar."}
+{"id": "LocalText/getText2004", "revision": "d7b4ca9fa492c1a90147678ffbbc0e0f530f72fe9077b44f4960642c25a79d79", "ptbr": "Obtenível do Battle Soul Shrine."}
+{"id": "LocalText/getText2005", "revision": "d016a67ddd79653187cec95fa336b5864c00bc2490a0ea69133d53a673f12dbc", "ptbr": "Obtenível do Shattered Altar."}
+{"id": "LocalText/getText2006", "revision": "96f62aaf7ce5988aae5b8bea57390827122912f4ceef0e329e0776686f44f546", "ptbr": "Obtenível do Shattered Altar."}
+{"id": "LocalText/getText3000", "revision": "6b50d159485d63e31e156fbdfa3c8b2b4aa61e32e784e47e7b01c4af972157ca", "ptbr": "Obtenível do Sun Blocking Shrine."}
+{"id": "LocalText/getText3001", "revision": "3248ccec926e677099ef42b36548b047c867e3420fdd6057bee3218d9f365a55", "ptbr": "Obtenível do Sun Blocking Shrine."}
+{"id": "LocalText/getText3002", "revision": "1c80380dce58536cf07e458288312688d29c4179a2f9789b8fc299a473dc6a35", "ptbr": "Obtenível do Sun Blocking Shrine."}
+{"id": "LocalText/getText3004", "revision": "8b637d731b0b95d7eebb744b453ca9a711c08ab2d7f3bac7de4d5993258645a3", "ptbr": "Obtenível do Shattered Altar."}
+{"id": "LocalText/getText3006", "revision": "ddee6010d7a2c9b69452517965179211855dff12426067bb0cba8d8f72534197", "ptbr": "Obtenível do Shattered Altar."}
+{"id": "LocalText/getText3007", "revision": "2d6515eebb818a7caf4a8a0a7674ab570af9374080b6db5247755f88c34b9028", "ptbr": "Obtenível do Shattered Altar."}
+{"id": "LocalText/getText3008", "revision": "baf4af1f05163e02c5b9e3c0be52fe85130adb5ad52782ada4cdb6eacc530fad", "ptbr": "Obtenível do Shattered Altar."}
+{"id": "LocalText/getText3009", "revision": "b1e8506e74843b024926058b6c21cc2eeee5428c31cefc963bdf8ea55dc870fd", "ptbr": "Obtenível do Shattered Altar."}
+{"id": "LocalText/getText3010", "revision": "124a9722fc332e7b90b482bbed109c9d3c61ab76413643ca0278201b3e9b1d5d", "ptbr": "Obtenível do Shattered Altar."}
+{"id": "LocalText/getText4000", "revision": "2d42e5351e4dfaf8f7da40de96341fcb53d61a0cd5b2554296aa03f4d83c1d93", "ptbr": "Obtenível do Main Missions after reaching Transcendent."}
+{"id": "LocalText/getText4002", "revision": "d2dc92627b774fa1f15029022ea43f86b4e9ba02bc6d07166a0e2bd4d7960942", "ptbr": "Obtenível do Main Missions after reaching Transcendent."}
+{"id": "LocalText/getText4003", "revision": "a97da09a6959e49c7b0fe5f649168176caee69842c38d15a94e945d315128028", "ptbr": "Obtenível do Main Missions after reaching Transcendent."}
+{"id": "LocalText/getText4004", "revision": "0ac0abbe2031eb2b80188cab953a185f602e20016693fd21808d46bc631677e4", "ptbr": "Obtenível do Main Missions after reaching Transcendent."}
+{"id": "LocalText/getText4005", "revision": "c81cdb97dbadcefeddfb8426a8d98164c0d55b35dea7010a67e6fc34c1de4fef", "ptbr": "Obtenível do Main Missions after reaching Transcendent."}
+{"id": "LocalText/getText5000", "revision": "6a7c0f92589c3e1e94b5fdc8a0f66aea41a6c73cd65e3719e738be620ab82d01", "ptbr": "Obtenível do Ethereal Illusion Shrine."}
+{"id": "LocalText/getText5001", "revision": "f232bbfe70d73cbffa6d053c5fc88ed5c28255ce2cd7e944138f1d5ee0976dd6", "ptbr": "Obtenível do Ethereal Illusion Shrine."}
+{"id": "LocalText/getText5002", "revision": "19f9ce9f1958aa165fffbc39f871040b6216056f7d7f0102619adf14ecee8a6d", "ptbr": "Obtenível do Ethereal Illusion Shrine."}
+{"id": "LocalText/getText5003", "revision": "5a8849b4fa877def280502bd94dc9c00409cf6c731cbab679a72488d17de6114", "ptbr": "Obtenível do Ethereal Illusion Shrine."}
+{"id": "LocalText/getText5004", "revision": "30fe2282cefffb93a3a37542e1a9d9bf2457a8d8d13ceb8361895773c9e13c6f", "ptbr": "Obtenível do Shattered Altar."}
+{"id": "LocalText/getText5005", "revision": "8cc630a830b87e2e2839001179473c216830a55424360efa74ef1f47a69c974e", "ptbr": "Obtenível do Shattered Altar."}
+{"id": "LocalText/getText6000", "revision": "0997921af3f0e88e9aea6c738c5e6bbe1dd78488601eba3734ce58c64cb94891", "ptbr": "Obtenível do Divine Eyes Shrine."}
+{"id": "LocalText/getText6001", "revision": "23748e212578cfee82742e83483711a2d07c98d8c1495554c3dbb840e9c219c0", "ptbr": "Obtenível do Divine Eyes Shrine."}
+{"id": "LocalText/getText6004", "revision": "20f2bef98574f246e6fdaf91aecf04c025e00312af2331366f576c434328fc62", "ptbr": "Obtenível do Divine Eyes Shrine."}
+{"id": "LocalText/getText6005", "revision": "2029e362fc7c21dce8d3ca9ff86cab75d2a5e7237c9f1283b127da2649191f04", "ptbr": "Obtenível do Divine Eyes Shrine."}
+{"id": "LocalText/getText6006", "revision": "edac4df0a77427a1e85a876f593b031770f73918c8cc2f1f19b3051870909c82", "ptbr": "Obtenível do Divine Eyes Shrine."}
+{"id": "LocalText/getText7000", "revision": "d50acf0d9f2d14eb9c08dd963aef3d1709ab738ee2c6349042ca75b843959e56", "ptbr": "Obtenível do Flaming Wind Shrine."}
+{"id": "LocalText/getText7001", "revision": "a17b980b27e2b815be668945d813e0751093ffe92252827c4e4b0649d28ffe30", "ptbr": "Obtenível do Flaming Wind Shrine."}
+{"id": "LocalText/getText7003", "revision": "653bc9aa6bb7ed2ff0fd649a8df0bd3cc1d9ac8d22e60b07250ef0156cccb6f9", "ptbr": "Obtenível do Flaming Wind Shrine."}
+{"id": "LocalText/getText7004", "revision": "8c5721090059e4b447f8b7f1899f6ff6add67bf6c07af102d154f14d16b99e34", "ptbr": "Obtenível do Flaming Wind Shrine."}
+{"id": "LocalText/getText7005", "revision": "cc56f850bcb589781c4d70672fc4c4f0fa0ee6271b38d1b89158c46647c5e15b", "ptbr": "Obtenível do Flaming Wind Shrine."}
+{"id": "LocalText/item_desc2022051", "revision": "aad122d163775acd4ddc59d5b5e1606bcf9b1569e91f5b1fd6fcd0df6ff20ed0", "ptbr": "Um pedaço de jade antigo e exótico. Está cercado por uma aura celestial leve; talvez tenha vindo de algum lugar que não seja o nosso mundo. Segundo o Mestre do Pavilhão de Manuais, pode ser um tipo de dinheiro adotado pelos moradores no Reino Imortal, assim como as Pedras Espirituais neste mundo.\\n\\nDê-o ao Mestre no Pavilhão dos Manuais Principal da Aliança dos Cultivadores, em troca de uma chance de atualizar a lista de mercadorias na prateleira do Mestre."}
+{"id": "LocalText/item_desc2022061", "revision": "d04f4e791ff295fcfa5e0a297619811ee4917d8059f7a525326835c6d9efd1f7", "ptbr": "Alguns paus de madeira cercados por uma aura celestial leve. Uma vez acesos, produziriam uma fumaça mística inofensiva aos humanos mas irresistível aos Demônios do Submundo. Depois de detectar a fumaça, os Demônios do Submundo virão aqui às pressas e serão enfeitiçados."}
+{"id": "LocalText/item_desc3021241", "revision": "1457d6c10d975b267abd61035315d0d5690f01ac523e9c1b05e8863a4dd4043d", "ptbr": "Uma Espada Voadora condensada do Qi frio mais obscuro neste mundo. Não se pode achar traço nenhum de Ar do Submundo nela, e a qualidade dela é até comparável às espadas dos Imortais."}
+{"id": "LocalText/item_desc3021256", "revision": "cddb4040bbbaf0df801c6a894b218238bb60275bb49073390d7e3a5188fd043c", "ptbr": "Uma bússola projetada com base no cálculo dos Oito Trigramas, o curso das montanhas e dos rios, e a órbita das estrelas e dos planetas. A superfície dela parece espelhar o vasto céu estrelado do Reino Imortal. Segundo a inspeção do Mestre do Pavilhão, deve ser uma quinquilharia de outro mundo nunca conhecida por este, então é considerada um tesouro inestimável aqui."}
+{"id": "LocalText/item_desc5301108", "revision": "f9ac7caa1e51fa0891a5686d56c26ebde65b11e2f4d1de9d8064021556240682", "ptbr": "Um minério metálico cintilando com lustro iridescente, formado por séculos de evolução sob as Montanhas do Submundo. O Clã do Dragão Flamejante o valoriza muito."}
+{"id": "LocalText/item_desc5301109", "revision": "670b715e01ecd1ce8ef2c62c76691517de4ed21f4ff689fdb3f9e6664152a7b1", "ptbr": "Uma orbe misteriosa condensada de material desconhecido. A casca dela é transparente, mas pode-se ver líquido escarlate circulando dentro dela sem fim. O Clã da Serpente Feitiçaria a valoriza muito."}
+{"id": "LocalText/item_desc6381004", "revision": "696062b998d1c832a79a23d7a0e6a3b6158601ba17b21d77dc74f11ef3760643", "ptbr": "Uma lembrança que sela as mentes indomáveis de Xingtian nela. Pode-se sentir a luta dele entre matar e perdoar, bem como um traço do poder celestial da Lei. Use-o para Reescrever o Destino no reino Renascido e abaixo, disponível para 1 uso."}
+{"id": "LocalText/item_horse_desc_3021241", "revision": "e1ce904fc13e0793708a0446d9f51564c9cff75461660fecb7a1e18759c9dfd8", "ptbr": "Uma Espada Voadora condensada do Qi frio mais obscuro neste mundo. Não se pode achar traço nenhum de Ar do Submundo nela, e a qualidade dela é até comparável às espadas dos Imortais."}
+{"id": "LocalText/item_horse_desc_3021256", "revision": "f444e775a3c534d7d9df0fecaf825c6c0b55fd7313e9b16770935bfc08e1638e", "ptbr": "Uma bússola projetada com base no cálculo dos Oito Trigramas, o curso das montanhas e dos rios, e a órbita das estrelas e dos planetas. A superfície dela parece espelhar o vasto céu estrelado do Reino Imortal. Segundo a inspeção do Mestre do Pavilhão, deve ser uma quinquilharia de outro mundo nunca conhecida por este, então é considerada um tesouro inestimável aqui."}
+{"id": "LocalText/item_name2022051", "revision": "283c83324c7fda524a2e2021f97759e1254cd956be3b44a3a5e3e4165dd39480", "ptbr": "Jade Sagrado Exótico"}
+{"id": "LocalText/item_name2022061", "revision": "f31f504a669ef65d7ae04a56b88cf0ce9b564af196f392db3e070f1be6a4fa61", "ptbr": "Incenso com Cheiro de Orquídea"}
+{"id": "LocalText/item_name3021241", "revision": "65cb2ee180a41c98dbf927a3a1233a24b7e4fedeb70e3f85aca5d5432539592e", "ptbr": "Arco Boreal"}
+{"id": "LocalText/item_name3021256", "revision": "f8b3e121f0ff1b7c9f3931612f3527875af9946b93cdfc0337787f8542e1f948", "ptbr": "Bússola do Cosmos"}
+{"id": "LocalText/item_name5301108", "revision": "9b2640cd731dcf54170d69bae9cc186e353c75fb3b196be5ba7b7142f60382ef", "ptbr": "Ouro Escuro Reluzente"}
+{"id": "LocalText/item_name5301109", "revision": "24346cb16ca042150651b387133c490f63070f7145a7aee6b23660dfa634e179", "ptbr": "Orbe Escarlate"}
+{"id": "LocalText/item_name6381004", "revision": "035b3ea8ba98d25c444afb58e2550c1ea4650f5796e81b0aade9d0112af53276", "ptbr": "Memórias de Xingtian"}
+{"id": "LocalText/item_type_name654", "revision": "9540f78df56fc9781adf6f769d11f1d04b900eec674ff5b27aab9b2550e54dab", "ptbr": "Celestial"}
+{"id": "LocalText/item_type_name655", "revision": "943aae085d5d679d3fb0e5475b5186173fa51eaf83c3b4514e91ec78b6503359", "ptbr": "Madeira de Incenso"}
+{"id": "LocalText/item_type_name656", "revision": "303e7baadec6f7f9791e133015971a08c6898fd6db178a91420208c268902167", "ptbr": "Item de Santuário"}
+{"id": "LocalText/npc_name8208", "revision": "18ad9369886c0e5d63d03f316f88ee0dbff77e340d15842eebd9923ebe026757", "ptbr": "Escudo de Xingtian"}
+{"id": "LocalText/npc_name8209", "revision": "bc6b4311e258db078ce45a5be9adc6516a36b6321c1e37bd65a3caddd9655130", "ptbr": "Machado de Xingtian"}
+{"id": "LocalText/s_81091_swzhxkkg%1", "revision": "b5563b53131ed003761145a6e5cfc27d603e0cadc41ae14d9a7e3fe135e6fefe", "ptbr": "Cada vez que uma Unidade Invocada morre na área de efeito do Artefato, 1 {#battle_unit_name291} nasce na localização dela, durando &81091_xkcxsj&s. O {#battle_unit_name291} vai se aniquilar ao alcançar o inimigo, causando &81091_xkzbwl& de dano aos inimigos dentro do alcance de &81091_xkzbfw&."}
+{"id": "LocalText/s_81091_xbjskg%1", "revision": "eab1f2803df6083d2cd25508c04db9798e8b332144469aedce0b6890a9fa5bf2", "ptbr": "Agilidade &81091_xbjsbl&% para os inimigos afetados pela explosão de Qi. Empilhável até &81091_xbjscs& vezes por &81091_xbjssj&s."}
+{"id": "LocalText/s_81091_xbwl%1", "revision": "a1b79463d06b7fc224a57ee443eb6cc54c6bc1e23ce180d118b830585216bf07", "ptbr": "O dano da explosão de Qi aumenta em &81091_xbwl%1+1&."}
+{"id": "LocalText/s_81091_xbzskg%1", "revision": "2a750bba35b9906e0f7389e6b62ce4bfb54334d02347d538b6f4aa7b40d560bd", "ptbr": "Os inimigos afetados pela explosão de Qi tomam &81091_xbzsbl&% de dano adicional. Empilhável até &81091_xbzscs& vezes por &81091_xbzssj&s."}
+{"id": "LocalText/s_81091_xkzbzskg%1", "revision": "59206692b2dcf4bd328143e563ec8841b66300f0c55d22beb53b38b1f6e4d2f4", "ptbr": "Na aniquilação do {#battle_unit_name291}, as Unidades Invocadas aliadas dentro do alcance vão ganhar um bônus de dano adicional de &81091_xkzbzsbl&%. Empilhável até &81091_xkzbzscs& vezes por &81091_xkzbzssj&s."}
+{"id": "LocalText/s_81091_zhxkkg%1", "revision": "b547ab0e3cac54da4728b2148279f7c33a49b99422dd3f5f917dd28a1b4253ab", "ptbr": "O Artefato vai gerar 1 {#battle_unit_name291} a cada &81091_zhxkjg&s."}
+{"id": "LocalText/s_81091_zxgfw%1", "revision": "ba85d88550b38ea7e302369f3ff891a3ab6c9fcfb3121cd4eae896bb7d19f085", "ptbr": "A área de efeito do Artefato aumenta em &81091_zxgfw%1+1&."}
+{"id": "LocalText/s_81091_zxgjg%1", "revision": "d4e3cf631981f46a472b6735420110f32f80f9a432b41fd9851a7681811aaa25", "ptbr": "O intervalo de acionamento das explosões de Qi &81091_zxgjg%1+1&s."}
+{"id": "LocalText/s_81091_zxgjg%2", "revision": "c3b5a85aa4d13338a13f0081bf9c0d6dea1ff44cefd5a8403499b74de2f666ca", "ptbr": "O intervalo de acionamento das explosões de Qi &81091_zxgjg%2+1&s."}
+{"id": "LocalText/special77_activeEffect", "revision": "34ae83caf4a518eeebd4555029172067802deeb012fa0b21db06796d76cb963e", "ptbr": "Fechar o Efeito de Projétil dos Aliados"}
+{"id": "LocalText/uiBrokenAltar_guanbitishi", "revision": "da0ef008913b12fa7a016ee7d81fbec3b42fa605ccb9c0c4f8f16dc000e63792", "ptbr": "Fechar a interface? Uma vez que partir daqui, o Altar Estilhaçado vai ser travado. Vai estar disponível só depois de certo intervalo."}
+{"id": "LocalText/uiBrokenAltar_jiesuotishi", "revision": "b4b99aa0c1ab9fc1812cd266e1756e9a21dcc4d27a9161ea856f97309daa3b6b", "ptbr": "Ative todas as estelas para destravar o altar"}
+{"id": "LocalText/uiBrokenAltar_kaishizhandoutishi", "revision": "d347c5965b27cb3e5dbc8b2986073e2bc9844f51bf5f8f861ad7b0df138f6fa3", "ptbr": "Começar a campanha do nível selecionado? Uma vez que um nível é limpo, só pode avançar ao próximo. Uma vez que o seu desafio falha ou a interface é fechada, o Altar Estilhaçado vai ser travado. Vai estar disponível só depois de certo intervalo."}
+{"id": "LocalText/uiBrokenAltar_nandu1", "revision": "4adf290cd5a5ceabf0f9daa1331ea640f1a9314f1db54f0142110a066ae899e8", "ptbr": "Normal"}
+{"id": "LocalText/uiBrokenAltar_nandu2", "revision": "3350ed6ec7a362c0cdb9f63af9d74491bbe61c7d94e9705e3aefd46549d4bbd3", "ptbr": "Difícil"}
+{"id": "LocalText/uiBrokenAltar_nandu3", "revision": "4ff32630a07b926002419f4120548e7da9a2779554ceeff56ab44b14a6d90435", "ptbr": "Muito Difícil"}
+{"id": "LocalText/uiBrokenAltar_nandumiaoshu1", "revision": "89b29604897214c23f23dc96a5bcf5a9945575a44f3428772dbb96c6e4b27071", "ptbr": "Configuração de dificuldade padrão."}
+{"id": "LocalText/uiBrokenAltar_nandumiaoshu2", "revision": "12f1f12c61801d0353de3c8f105a9b82a428e5eb5787cf09299f91f88d05be4e", "ptbr": "O dano causado pelos Monstros de Elite aumenta em &8002201_gwzs&%\\nA Vitalidade dos Monstros de Elite aumenta em &8002301_gwtl&%\\nO dano causado pelos Imortais e pelas Feras Míticas aumenta em &8002201_bbzs&%\\nA Vitalidade dos Imortais e das Feras Míticas aumenta em &8002301_bbtl&%"}
+{"id": "LocalText/uiBrokenAltar_nandumiaoshu3", "revision": "98481e4873aefabfb8b1647fd8f2585eb5b49f42425545042bfa8135b28a9529", "ptbr": "O dano causado pelos Monstros de Elite aumenta em &8002202_gwzs&%\\nA Vitalidade dos Monstros de Elite aumenta em &8002302_gwtl&%\\nO dano causado pelos Imortais e pelas Feras Míticas aumenta em &8002202_bbzs&%\\nA Vitalidade dos Imortais e das Feras Míticas aumenta em &8002302_bbtl&%"}
+{"id": "LocalText/uiBrokenAltar_shibaitishi", "revision": "54a8e3ce9c9684fb26ee287455b7c8a4246e0e676fad77e148f72fe4cce8a3e0", "ptbr": "Desafio falhou. O Altar Estilhaçado vai estar disponível só depois de certo intervalo."}
+{"id": "LocalText/uiBrokenAltar_shoutonghuode", "revision": "f8cd9ad0b54c52333ca68bd135aa2fa4493b0d904c21c10baa7446eb6d7fe39a", "ptbr": "Obtido na Primeira Conquista"}
+{"id": "LocalText/uiBrokenAltar_tongguantishi", "revision": "fcb976fd315e1884b6b749978cd9c24729d4a90ddfc09806cba85b3fe1204b15", "ptbr": "Todos os {0} níveis foram limpos. Avançar a níveis mais difíceis? Se abandonar a campanha e voltar, o Altar Estilhaçado vai estar disponível só depois de certo intervalo."}
+{"id": "LocalText/uiBrokenAltar_tongguantishi2", "revision": "97f70868df5225ff2558db2af294e38256ef687580a2f81637bb2aaabe97c589", "ptbr": "Níveis sob todas as configurações de dificuldade foram limpos. Selecionar outro nível para desafiar? Se abandonar a campanha e voltar, o Altar Estilhaçado vai estar disponível só depois de certo intervalo."}
+{"id": "LocalText/uiBrokenAltar_tongguantishi3", "revision": "8eb6977ac79a711ae83fc9e8a92c7d28db0b22f47d2092291cf0968c073c4e77", "ptbr": "Níveis sob todas as configurações de dificuldade foram limpos, e a sua campanha acabou. O Altar Estilhaçado vai estar disponível depois de certo intervalo."}
+{"id": "LocalText/uiBrokenAltar_weikaifang", "revision": "a9651c25b111f91db5248aad2cb5b7cf9ae563c4ddd0f7e6647c4b97e52ff6de", "ptbr": "Em breve"}
+{"id": "LocalText/uiBrokenAltar_zaicitiaojian", "revision": "07b34c850815796bd8c470c01095afa07ecf24e498c31ded73d2738518a19385", "ptbr": "Desafio disponível depois de {0} mês(es)"}
+{"id": "LocalText/uiBrokenAltar_zongshichang", "revision": "f462f573f87f8935a14fec6979c08d8f03fb6b79919139cfb288c5200801847c", "ptbr": "Tempo Total"}
+{"id": "LocalText/uiBrokenAltar_zuigaocengshu", "revision": "39392de9363156fba128a5a99e4ffc7d0c98346d0a2db53f2dbd7bf85f78af25", "ptbr": "Nível Mais Alto"}
+{"id": "LocalText/uiChickenBattleInfo_descDeadStart", "revision": "207152a96003cdc7b78a8bacaac1d547a23d83c99d253b58a28ca625d446a553", "ptbr": "O tempo acabou"}
+{"id": "LocalText/uiChickenBattleInfo_namePlayer", "revision": "ce04e38089f1607c20d87e993dadebf23b7853b9cef58769e20ccec82d71d450", "ptbr": "Você"}
+{"id": "LocalText/uiChickenBattleInfo_textUnitDefeated", "revision": "232b1039a5ce502a5911446fc877a7c233c2b7eb72a7cb725a21291c935a5f20", "ptbr": "Derrotada"}
+{"id": "LocalText/uiChickenBattleInfo_tipsReleaseSuper", "revision": "428aa2709b2b14e2d9be9203398220177a395939c516c6b620690ceae959a6f9", "ptbr": "{0} (Técnica Especial) terminou de carregar. Clique com o botão direito para conjurar."}
+{"id": "LocalText/uiChickenBattleInfo_titleBattleWin1", "revision": "1385df6d679ed535932472c77393d8a9b509109106749d0352e2f6d7c29c000d", "ptbr": "Vitória"}
+{"id": "LocalText/uiChickenBattleInfo_titleUnitDefeated", "revision": "0a76da97572e336fb8509582024c92392db3a10866e5b891b2de364be731b27f", "ptbr": "Galinha Imortal de {0}"}
+{"id": "LocalText/uiChickenInfo_textDropButton", "revision": "0da50f5478082f958644a5645d28945c1bdb2f5284a1b4fdf239077aeb3d72de", "ptbr": "Descartar"}
+{"id": "LocalText/uiChickenInfo_tipsDrop", "revision": "f0efb21f6946e8e83d17a0ecad9e65e677aba25c921ea47ded3b846c25727429", "ptbr": "A {0} vai ser solta para sempre. Descartar mesmo assim?"}
+{"id": "LocalText/uiChickenReady_tipsChoosing", "revision": "bb28e937fc0e9aa2b9698bb574d85b8285b5072311ef5ec5c45e28ad802c7035", "ptbr": "Nenhuma Galinha em luta ainda"}
+{"id": "LocalText/uiFairyChickenFight_descCoinRemains", "revision": "d8621bc2213a49dd878e898e6f8c08904a3814911fec2968e316072baf43468d", "ptbr": "Penas:"}
+{"id": "LocalText/uiFairyChickenFight_descNextUpdate", "revision": "36772fc4f67dec888411af077796c0c75300cae8bca4bd46fe2d1aa4690927f8", "ptbr": "Atualiza depois de {0} mês(es)"}
+{"id": "LocalText/uiFairyChickenFight_textBuy", "revision": "596b1adc67cd8a87000582141cf50fe3985789eb540d65b3cdfb2e25f2d3fb52", "ptbr": "Comprar"}
+{"id": "LocalText/uiFairyChickenFight_tipsTradeFailed", "revision": "4522155321902e65740b071142d7d882f58795310342a11faecf12bc1ebad148", "ptbr": "Compra falhou"}
+{"id": "LocalText/uiFairyChickenFight_titleStore", "revision": "3b379d16b03447de3ca52d5aa93207be40b8e78f74a2cc94532142fb2ac7c08f", "ptbr": "Loja de Galinhas Imortais"}
+{"id": "LocalText/uiFairyLeague_clickTip", "revision": "5b9ccecdb609ffc1522aec3437fd0eabddd2369c083c884e61a57ac4987fc09d", "ptbr": "<color=#00ffff>Exige {0}*3 para ver uma vez</color>"}
+{"id": "LocalText/uiImmortalInfo_huoqutujing", "revision": "75ad3c6ef53e8dd24479a3e32361676cd692fca1ca37682e12d611f71d4d6940", "ptbr": "Fontes"}
+{"id": "LocalText/uiMystTreasureGive_me", "revision": "fd902d12c04e52d9e5669fa26f7da98ad06fb8f06bb4a616957fecc50b4ac53e", "ptbr": "Eu"}
+{"id": "LocalText/uiMystTreasureGive_tipsCanNotGiveMyself", "revision": "e18975cdac833ee0c9fb57ff679f10ec8d884bb5d8ebefff2b74be4eef589312", "ptbr": "Já o tenho"}
+{"id": "LocalText/uiWingmanScene_NeedTip", "revision": "083dbdb2e74c4bc5fbbd1658b218ec3c25fae21f8dc5253e904a9ace3799ca7c", "ptbr": "Hálito da Pena do Submundo insuficiente, incapaz de Atualizar"}
+{"id": "LocalText/ui_fairyLeagueStore_btntreasure", "revision": "cf5bc68711b9becd8d0b6f3864b8925ca73c6115f2ac5b86028b685ff9e7f6ed", "ptbr": "Ver Tesouro"}
+{"id": "LocalText/ui_fairyLeagueStore_martial", "revision": "af7c4a5f1ae43df657c12d96c6522e56acbd840078b4a55ac064a094bcc5ae8c", "ptbr": "Manual"}
+{"id": "LocalText/ui_fairyLeagueStore_props", "revision": "1e0247ae00f0a3712bb39c49ef21052cca80eb79aa2387d6287ab7d9e273bbc4", "ptbr": "Elixir"}
+{"id": "LocalText/ui_fairyLeagueStore_treasure", "revision": "d59c1798df2a0eb7584001411cb3d15c6ba7ba1fbc7f76bf923efea5be994180", "ptbr": "Tesouro"}
+{"id": "LocalText/ui_fairyLeagueStore_unLock", "revision": "70dc3bbc59c3147f12eb2d231986608dba99fb4c02e66dbe137ac3bf40c8567f", "ptbr": "Destravar com {0} de Contribuição de Batalha"}
+{"id": "LocalText/ui_minmap_cunzhuang", "revision": "fb0256d153a0dbbb488b876acb49d26141456d562dfa79ff7a5511ca8d7a66d0", "ptbr": "Aldeia"}
+{"id": "LocalText/ui_zhangonghuangongxian", "revision": "f4c5e657d27a5ca932a84161a9c5512e9df825857d40f8f7eca4ca80c3f2f420", "ptbr": "Trocar por Contribuição de Seita"}
+{"id": "LocalText/uifairyLeagueReward_clickFind", "revision": "cc6afd535046a1cb44b85228747372aca5be02fedef7526b5dfc277a99e1743f", "ptbr": "Clique para rastrear"}
+{"id": "LocalText/uifairyLeagueReward_finding", "revision": "01c219c4bafa49fad86c8952fea25fe12c3ef0bed8f29416ef87d385fd8605b0", "ptbr": "Rastreando..."}
+{"id": "LocalText/uifairyLeagueReward_getFind", "revision": "9128f9cab2c9b6ca55b34bf3a85cedca41ea6bb66801f1e4e40e4b0fb08e47ab", "ptbr": "Aceitar a Missão de Derrotar {0}"}
+{"id": "LocalText/uifairyLeagueReward_isfinding", "revision": "eab5104e98c7b10f529db4c8851bd142bf9709e670ce5db2a0721162a1c31ccf", "ptbr": "Rastreando {0}"}
+{"id": "LocalText/uifairyLeagueReward_killList", "revision": "b3fcb0081cc0676a01ffafa7c57b55fc1ef4924e68351ef42445c12d78f9c26a", "ptbr": "{0} Cultivadores"}
+{"id": "LocalText/uifairyLeagueReward_killReward", "revision": "b011ad6906da6bc758c929f1f334cfd4324f1d9e217956ddff00288681528386", "ptbr": "Quantia: {0} de Contribuição de Batalha"}
+{"id": "LocalText/uifairyLeagueReward_targetName", "revision": "e3244100f43fa6c067d1dca7e769b1e1dde27030b0b6ef575e5ddde94a512789", "ptbr": "Nome:"}
+{"id": "LocalText/uifairyLeagueStore_Title", "revision": "0d7eedf8bcf19858d7d73b49737a0980ea372dcc992aeed36bcde9bd01a4fc71", "ptbr": "Buscar na Biblioteca de Artes Marciais"}
+{"id": "LocalText/uifairyLeagueStore_Title1", "revision": "2b090f45d4879a59b76213516d2c5da718e485ced3eb98ee17e26074b0cd4a03", "ptbr": "Biblioteca de Artes Marciais"}
+{"id": "LocalText/uifairyLeagueStore_TitleTip", "revision": "a487d8343573e12932e56e031b62097825d786fbdc4b9c936088cbcd8e1449cb", "ptbr": "Clique para selecionar um tipo de Artes Marciais para atualizar"}
+{"id": "LocalText/uifairyLeagueStore_TitleTip1", "revision": "e819cd0806435ff433b4d93c0882a56e11367492769b4f9d1d99a85ab32a0404", "ptbr": "Selecione as Artes Marciais que quer"}
+{"id": "LocalText/uifairyLeagueStore_btnSelect", "revision": "8509f9a56bd000df4ddaeef3275f159d18d52e5171d15eb6e3a41e46075a64cf", "ptbr": "Buscar"}
+{"id": "LocalText/uifairyLeagueStore_nextMonth", "revision": "25e13a37cee5a702ecddd9beaffddfa8bfc3a8f6327f15d4192b04f26922d556", "ptbr": "As chances de atualização mensal foram usadas. Por favor, venha aqui no mês que vem"}
+{"id": "LocalText/uifairyLeagueStore_notSelectTip", "revision": "63cd828e968b085ee8e6b2488b16f1dfb83664ea388dd348dbe4dbd3f6ddf763", "ptbr": "Artes Marciais Não Selecionadas"}
+{"id": "LocalText/uiherdInfo_any", "revision": "6de34d7ccfa2f8cfdffb9e24ae0a87491534fa9737f0afa917ee211a9e9a514b", "ptbr": ", etc."}
+{"id": "LocalText/uiherdInfo_came", "revision": "b6fdb5aade36230537c7e8521f8819eb55d192591b7521d98f2c43382b129026", "ptbr": "...está atacando o Muro n.º{0}"}
+{"id": "LocalText/uiherdInfo_coming", "revision": "8704f39dc517efd727457d3e1e87769cc994d419199325f11a52250b8e8b925d", "ptbr": "Chega ao Muro n.º{1} em {0}s"}
+{"id": "LocalText/uiherdInfo_killList", "revision": "8d75ba0972a4218c47c6135580a5dd9a02d0b575d879a96843b7563633ac1bf4", "ptbr": "Abatidos Recentemente:"}
+{"id": "LocalText/uiherdInfo_member", "revision": "ebea9e4323b1da08498163c6ceebc8690bad73e8683de1f98050da0586efa943", "ptbr": "Cultivadores Guardiões: {0}\\n"}
+{"id": "LocalText/uiherdInfo_monst", "revision": "85feade44b87e0ebd9498856637cc32bb8eb8e44e292360eff90f306ff0c67ed", "ptbr": "Monstro Atacante: {0}\\n"}
+{"id": "LocalText/uiherdInfo_reward", "revision": "b9a69ed120473841c39fbcb9988aa31e997edf913892ca1a6615f7c71f2cad6d", "ptbr": "Contribuição de Batalha: {0}\\n"}
+{"id": "LocalText/uiherdInfo_school", "revision": "a0740aa69c33a8a77416635e34eafddf7dd6828287745f36b0dd84539d70cc63", "ptbr": "Seita Guardiã: {0}\\n"}
+{"id": "LocalText/uiherdInfo_state", "revision": "b9a827e13a5d30bd3032667205411fd23d1feb4d5365f0082c846b496e475cfc", "ptbr": "Intacto"}
+{"id": "LocalText/uiherdInfo_state1", "revision": "09c7b58ff1e3bf4dc055b5602f692b1e27197a54fa720135779bd8b8d2d933ed", "ptbr": "Quebrado"}
+{"id": "LocalText/uiherdInfo_stateContext", "revision": "c30ff2221d5d86ae6941fa120dc0f87cca19f02a6600c98a126c91ac21eacc6d", "ptbr": "Estado Atual: {0}\\n"}
+{"id": "LocalText/uiherdInfo_title", "revision": "6e6954498a9f0e551eb331207b587584e0ce9d6571898daa717ac2f3052a9674", "ptbr": "---- Muro n.º{0} ----\\n"}
+{"id": "LocalText/xingtian_duihua1", "revision": "ae39c74f0affee4e062d107590c274c7ffac2587c7a860ddf028f351ad15ab21", "ptbr": "Morra! Tudo, vivo e morto! MORRA!"}
+{"id": "LocalText/xingtian_duihua10", "revision": "99796cc09268b4124281b6e62be3fe1f24ce4820ce65a150cd379acbad883e7a", "ptbr": "Patético e incapaz. <r>Nunca serei destruído por você</r>!"}
+{"id": "LocalText/xingtian_duihua2", "revision": "594ad099fb06b7362bb42268841b949885f2274f4c332cd617fc0fbefe42b8a1", "ptbr": "Seu tolo. Venha me matar se quiser."}
+{"id": "LocalText/xingtian_duihua3", "revision": "5e0e35237f7ca9ad63994ab5ea93105531d77ec1245dfe141134630afad2b55d", "ptbr": "Quer me desafiar, metal enferrujado? Você. Vai. Ser. Estilhaçado!"}
+{"id": "LocalText/xingtian_duihua4", "revision": "57c12a2c5c8068c1417d5083476b02b4ffadc6d38d5f65f384e1368deb58c3fe", "ptbr": "(Risos.) <r>Serei eterno enquanto você existir</r>."}
+{"id": "LocalText/xingtian_duihua5", "revision": "50e7906ff2197392a092ce6d37c20f2c8b1ddff3a50abe945d305be71591bd48", "ptbr": "Arghhhhhhhh! Pare! MORRA!"}
+{"id": "LocalText/xingtian_duihua6", "revision": "58f2c15cb42f4244d7cd296222cafc72987050d7bfb0a01aa75179fb2c97b5af", "ptbr": "Não precisa tentar. Outra destruição, outra restauração."}
+{"id": "LocalText/xingtian_duihua7", "revision": "d9f859fc48c0d7344c02b62eb53617e9b00548d6b5c844373d1f7ea9401cdabe", "ptbr": "Matar, MATAR! Qualquer um que me impeça!"}
+{"id": "LocalText/xingtian_duihua8", "revision": "47ad731b3165f34e195b6e864db228514f8c5337695a7075e49d119800cd4f32", "ptbr": "<r>Se um de nós existir, o outro sempre vai recuperar a existência depois da destruição...</r>"}
+{"id": "LocalText/xingtian_duihua9", "revision": "566a2974e58a6ece883f7fe424e1970ade3edc6dbc45dca060fe0e0ed1512d90", "ptbr": "Covarde, você! Vou esmagá-lo, junto com este mundo!"}

@@ -1194,3 +1194,20 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Broken Altar / Stele Activated | Altar Estilhaçado / Estela Ativada | masmorra de desafio |
 | Immortal Shrine teleport / Essence Heavenly Power | teletransporte do Santuário Imortal / Poder Celestial de Essência | — |
 | I Ching array answers | Li, Tongren, Dayou, Qian, Song, Guimei, Wuwang | hexagramas mantidos em pinyin |
+
+### Lote 0086 (Altar Estilhaçado, troca de Contribuição e o legado de Xingtian)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Shattered Altar (13 imagens, 3 dificuldades) | Altar Estilhaçado | Imagens dos chefes, campanha em níveis |
+| Image - ... (13) | Imagem - Leopardo Carmesim de Cinco Caudas, Felino de Rosto Humano, Goumang, Xuanming, Houtu, Sunny, Bingyi, Canglong, Mingxue, Jianyi, Lizhu, Rei Luhua, Manada de Monstros | — |
+| Exotic Sacred Jade / Orchid-scented Incense | Jade Sagrado Exótico / Incenso com Cheiro de Orquídea | isca para Demônios do Submundo |
+| Battle Contribution -> Sect Contribution | Contribuição de Batalha por Contribuição de Seita | Salão do Conselho |
+| Martial Arts Library search | Biblioteca de Artes Marciais | atualização mensal |
+| Monster wall UI (herd) | interface dos Muros da Onda de Monstros (Seita Guardiã, Estado, Abatidos) | — |
+| Xingtian's Memories / Skygate | Memórias de Xingtian | Reescrever o Destino |
+| Boomerang Finger G1-G5 | Dedo Bumerangue G1-G5 | efeitos de grade |
+| Immortal Chicken Store / Discard | Loja de Galinhas Imortais / Descartar | — |
+| Xingtian's Axe & Shield epilogue | Machado e Escudo de Xingtian | final após o abate |
+| Boreal Arc / Cosmos Compass | Arco Boreal / Bússola do Cosmos | tesouros de outro mundo |
+| Gleaming Dark Gold / Scarlet Orb | Ouro Escuro Reluzente / Orbe Escarlate | Dragão Flamejante / Serpente Feitiçaria |
