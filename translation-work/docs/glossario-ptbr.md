@@ -1855,3 +1855,25 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Dual Cultivation | Cultivo Duplo | consistente |
 | spare | poupar | clemência |
 | wipe out | apagar | ameaças |
+
+### Lote 0126 (Guerra de seitas por pontos de recurso e recusas de juramento)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Sworn Bond / Sworn Son / Sworn Older Sister | Vínculo de Juramento / Filho de Juramento / Irmã mais velha de Juramento | relações |
+| Adoptive Father | Pai Adotivo | relações |
+| resource point / Resource Point | ponto de recurso / Ponto de Recurso | guerra de seitas |
+| resource node | nó de recurso | guerra de seitas |
+| territory | território | guerra de seitas |
+| Stamina | Vigor | recurso do assalto |
+| ransom | resgate | servo vencido |
+| lifeblood | artéria vital | metáfora |
+| pettifogger | chewbacka | insulto |
+| spear in the light... arrow from the dark | lança à luz... flecha do escuro | provérbio wuxia |
+| outbid | dar um lance acima | leilão |
+| Interspatial Ring | Anel Interspacial | item |
+| Heaven and Earth Treasure | Tesouro do Céu e da Terra | recorrente |
+| target practice | treino de tiro | recorrente |
+| Mount / Artifact / Ring | Montaria / Artefato / Anel | pedidos de item |
+| eventLogFeedback: Target | O alvo | logs de feedback |
+| fengshui | fengshui | mantido |
