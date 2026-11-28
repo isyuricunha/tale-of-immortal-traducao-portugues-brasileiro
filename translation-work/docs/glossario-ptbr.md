@@ -1410,3 +1410,22 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Nether Lord | Senhor do Submundo | npc 6099 |
 | Evil Monster | Monstro Maligno | masmorra de monstro |
 | Double Pupils / Feathers of Flame | Pupilas Duplas / Penas de Chama | destinos congênitos 8805505-506 |
+
+### Lote 0099 (Graus de talismã, Pedras Enigmáticas e o sistema de ensino)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Remnant/Exact/Star/Spirit/Flowing/Special/Specter/Ban/Dark/Path - Talisman | Remendo/Exato/Estrela/Espírito/Fluente/Especial/Espectro/Banido/Sombrio/Trilha - Talismã | 10 graus x 4 talismãs de batalha |
+| Enigmatic Stone (10 reinos) | Pedra Enigmática: [reino] | Lasca do Submundo, Fragmento de Estrela, Cintilação Gentil, Jade Imortal |
+| Merge Insights | Fundir Percepções | uso da Pedra Enigmática |
+| Taoist Mind Dedication / Taoist's Lotus | Dedicação de Mente Taoísta / Lótus Taoísta | tecla J |
+| Draw Charm / Start Drawing | Desenhar Talismã / Começar a Desenhar | minijogo de rabisco |
+| Ancient Ruins Teleportation Charm | Talismã de Teletransporte às Ruínas Antigas | 2 cultivadores |
+| The Nether Cave | A Caverna do Submundo | evento 60601 |
+| River God thug | capanga que finge ser o Deus do Rio | chefe dos capangas |
+| Zhuge Chen | Zhuge Chen | alquimista ferido |
+| Charts (talisman) | Diagramas | História dos Talismãs nas tavernas |
+| Talisman's Ash / Three Privations | Cinza do Talismã / Três Privações | destinos 8012111-12 |
+| Dutiful Teacher / Diligent Student | Mestre zeloso / Aluno aplicado | sistema ensinar/aprender |
+| Empyrean Edge / Scorching Eruption / Verdant Quills / Devouring Sand / Drunken Blade | Fio do Império Celestial / Erupção Escaldante / Espinhos Verdantes / Areia Devoradora / Lâmina Bêbada | substituições de técnicas 9300201-205 |
+| Violet Kid | Menino Violeta | destino congênito 9300203 |
