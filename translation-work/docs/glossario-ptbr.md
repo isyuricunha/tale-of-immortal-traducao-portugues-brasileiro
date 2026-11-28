@@ -1239,3 +1239,19 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Form-changing / Mythical Gourd -- Teaming -- Adventure Log | Mudança de Forma / Cabaça Mítica -- Equipe -- Registro de Aventura | — |
 | Qi Deviation | Desvio de Qi | — |
 | Stat Book | Livro de Atributos | — |
+
+### Lote 0089 (Técnicas de monstro, interface completa da Cabaça Mítica e refinamento)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| skill_name_middle (300) | técnicas de batalha dos 38 monstros | nomes canônicos; sufixo 66/166 = variante repetida |
+| Mythical Gourd / Heavenly Path Protection | Cabaça Mítica / Proteção do Caminho Celestial | proteção de morte; quebra a cabaça |
+| Guarding Imp / Guard | Imp Guardião / guardião | designação de batalha |
+| Bind / Bound (Imp) | Ligar / ligado | retenção na cabaça após mudança de forma |
+| Set Free / Refine Monster | Soltar / Refinar Monstro | descarte e captação de monstros |
+| potmonRace (46) | raças dos monstros (mesmos nomes dos Espíritos) | Bambuki incluso |
+| Imp Realm Elixir / Imp EXP Elixir | Elixir de Reino do Imp / Elixir de EXP do Imp | itens 2823002/2823001 |
+| Adventure Log / Team | Registro de Aventura / Equipe | abas da Cabaça Mítica |
+| Battle Skills / Adventure Skills | Técnicas de Batalha / Técnicas de Aventura | — |
+| Dying / Wounded | Moribundo / Ferido | estados de vida do Imp |
+| Chaos mode | Modo Caos | cabaça irreparável |

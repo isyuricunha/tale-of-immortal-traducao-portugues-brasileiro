@@ -1,0 +1,500 @@
+{"id": "LocalText/DevilDemonBattle_State1", "revision": "f6598743c5d7aed960ebb30f04de9bb139388ab332307aa4e2b112197c6f7520", "ptbr": "O Artefato está em recarga"}
+{"id": "LocalText/DevilDemonBattle_State2", "revision": "613294495758a9b645041c7bc9a23cf842a0e747062bf1649e84ce60ea76c96f", "ptbr": "O Imp foi derrotado"}
+{"id": "LocalText/common_monstNan", "revision": "96b5125368ca18abe69578bb8dbb46aa3c58a5bfc40e8a71b8c94c6ac9f5c038", "ptbr": "M"}
+{"id": "LocalText/common_monstNv", "revision": "d7ada62932f22477355a3a237ce950b4f724b1e61b0c0b4fc4f9630bd3d9174c", "ptbr": "F"}
+{"id": "LocalText/drama_option81004031", "revision": "5a2e6daec6c4be0755777459b17df1eb1c0ef067ce8202d8d26f6319b1319c67", "ptbr": "Concordar"}
+{"id": "LocalText/drama_option81004032", "revision": "ec2aacc0e35db9dd402a1aca8b3ea1984bd24aea2217b3063c74ac965e6f0495", "ptbr": "Recusar"}
+{"id": "LocalText/drama_option81010031", "revision": "2b6f70aec188cf445070e6069e165c4206d2a251e7b1615bebbf457d5474badb", "ptbr": "Como um monstro muda para a forma humana"}
+{"id": "LocalText/drama_option81010061", "revision": "5d457aa10b4bf657ff6446de6005a7cbde47393e69ba616a64dfc3b7f5813258", "ptbr": "..."}
+{"id": "LocalText/drama_option81010071", "revision": "371a1f76d13c49fedaf3765fe9662d7e57aba6ff9f6041507b457940d6e9a55d", "ptbr": "Como um monstro fica mais forte"}
+{"id": "LocalText/drama_option81011021", "revision": "624b4d1f7677f186b5050ba6bebebc6aa9586b028e66948b65262c7e5fb2fb8a", "ptbr": "Obrigado"}
+{"id": "LocalText/drama_option81011022", "revision": "e20bb69b02878a6add36712f605ca35cf1708a32af17d3399a26cdbadb5c15bb", "ptbr": "Recusar"}
+{"id": "LocalText/drama_option81012011", "revision": "847470cbc5117bf394c6d1e87889ce1cf92cb43dcc3eb39cb18c7928abb770b0", "ptbr": "..."}
+{"id": "LocalText/drama_option81017021", "revision": "82faa2efbf17dd369d9c688029520a7181160ad013058e3ba5075f6232cb2733", "ptbr": "O que ele fez com você?"}
+{"id": "LocalText/drama_option81018021", "revision": "d7fed4b8c7be334cafebd6005ac1fd5ee5a3c75ab5529b1a19c9e863c47b6e11", "ptbr": "O que você quer?"}
+{"id": "LocalText/drama_option81019021", "revision": "b00b95ac7709f0270bb61a6564d326773df5d192640c2956156bf2540750f280", "ptbr": "O que... quer dizer?"}
+{"id": "LocalText/drama_option81020021", "revision": "90e9041c43f2468fbe3f894e4a933aa34a85e1d04b4940a7427302512a632ac3", "ptbr": "Pedir ao Imp que se desculpe"}
+{"id": "LocalText/drama_option81021021", "revision": "633afe3a5efb65043ae6b2f297c0480105b82ec12f0b4b3ebb3060b397246be6", "ptbr": "Pagar a compensação"}
+{"id": "LocalText/drama_option81021022", "revision": "e355473611bec7428d81e2417c31d6e21109ff42184235809bd06994125df354", "ptbr": "Recusar"}
+{"id": "LocalText/drama_option81022021", "revision": "ef6845210eece5dcc545c41f7024ea90a1a2244e0107bad6638999b26d45ad5c", "ptbr": "Ou o quê?"}
+{"id": "LocalText/drama_option81023021", "revision": "aefb6f2b84e42840babf9ff3ddb6572fd5d50f4ca92e09066c7609076e0d8043", "ptbr": "Eh?!"}
+{"id": "LocalText/drama_option81024021", "revision": "4f273fe73f7a399720a21862f2180b689e45aaf7ad524f9a0be1634895500f71", "ptbr": "Isto não é seu."}
+{"id": "LocalText/item_quchu", "revision": "1ea9159602bd53dcbffc4c05b72169e3fec254ef3a4a6d616ab50a088f8dd215", "ptbr": "Extrair"}
+{"id": "LocalText/potmonRace10001", "revision": "6efc0bd7a488b9cede897cbbe4b7fdf4e546e0c2fad9e071a9a351d95eae9477", "ptbr": "Dangkang"}
+{"id": "LocalText/potmonRace10002", "revision": "dcd648196bc14f8615bab70d5d43e880e7776bc9998e0102429ab6c4f5d92114", "ptbr": "Hatuibwari"}
+{"id": "LocalText/potmonRace10003", "revision": "257ec25b5333272142eb11ff4bded397f08b50285ea964efaf324f352f1ec82f", "ptbr": "Coatl"}
+{"id": "LocalText/potmonRace10004", "revision": "38a16a7ae86ef699b84a6e43d69bd504b1d40c4a0989e535398af5eb468cb15f", "ptbr": "Espectro da Montanha"}
+{"id": "LocalText/potmonRace10005", "revision": "cf5b37ba2e2865d7ff4fbcd7c0eb20841d005cff8ab3ef3feb17e0672f4c65b6", "ptbr": "Leonid"}
+{"id": "LocalText/potmonRace10006", "revision": "926a3cbd4b5f7ea68e9fff34f72cd49613800a3c28fecf6de47a5b4affd83cac", "ptbr": "Carpia"}
+{"id": "LocalText/potmonRace10007", "revision": "df449742a318f29fc5f71ac3d69a24b4b8fb985b29095fbc9a74615ca94aa0b0", "ptbr": "Abominação"}
+{"id": "LocalText/potmonRace10008", "revision": "4efaa911555d089fc16c814ea6c3aaeedf95327a20c701f48f17822c5f563756", "ptbr": "Taowu"}
+{"id": "LocalText/potmonRace10009", "revision": "5db902628f5284c02caace96f815ef3b08e9e2e09ca78113cc825a9bfccbbb81", "ptbr": "Taotie"}
+{"id": "LocalText/potmonRace1001", "revision": "ac7028d54766af3d600a3696d02b2fa127f4a8a06b57f62eb388b649d23f8c57", "ptbr": "Sempreverde"}
+{"id": "LocalText/potmonRace1002", "revision": "6c95cfa8f7a62b1f40d8b78f72e49e301393987a31271b33d7b8077b07106a48", "ptbr": "Homem Cogumelo"}
+{"id": "LocalText/potmonRace1003", "revision": "67e80d75d745fd2099b80c9ea0ce28a1735f2b6f3203919700e086eb968ee831", "ptbr": "Senhor dos Cadáveres"}
+{"id": "LocalText/potmonRace1004", "revision": "d8c80fabaf77d86543803ac19a142ad09d8ed1b3a8b28a107e8be1b917f598e7", "ptbr": "Demônio de Minério"}
+{"id": "LocalText/potmonRace1005", "revision": "2d8b048ca3bde700a3079231454d584bf1d232b2e529300ec5a901dff9375a26", "ptbr": "Dispositivo Desviante"}
+{"id": "LocalText/potmonRace1006", "revision": "4b950fa1a2ad476ecb9424c5cff6d2e5825210ef479fbc5d8dcb8553f8ba3c56", "ptbr": "Caranguejo Golias"}
+{"id": "LocalText/potmonRace1007", "revision": "415c6b0674f014038b45465cd4bcf77c94c65cb830d8f28b6060c0feb770cb9a", "ptbr": "Seis Caudas"}
+{"id": "LocalText/potmonRace1008", "revision": "e9b46ad76ee37035d14dbe6375622c43186f0e22d24e31e1cfe73ed383497a44", "ptbr": "Macaco Albino"}
+{"id": "LocalText/potmonRace1009", "revision": "cd565d5584686c9b81dc53ea10644a53193ae03c66c2f57154ee0a3becbe47db", "ptbr": "Kui"}
+{"id": "LocalText/potmonRace1011", "revision": "df4177ef4a591472b23f1fe164ef5cf849db29930e2b7fdb6524a9dba95fdd73", "ptbr": "Zhujian"}
+{"id": "LocalText/potmonRace1012", "revision": "d3fa21b128dc8532d937d780fa191289962a19cf400c4402ffba6b8bd9654e9a", "ptbr": "Taotie"}
+{"id": "LocalText/potmonRace1013", "revision": "7d935fc7e5989cae9ef85ae8e4dab757a906bd68e471419f5820280bf735572f", "ptbr": "Filho do Inferno"}
+{"id": "LocalText/potmonRace1014", "revision": "5e0f7f178ffb06890ad154195f10bfd6aad8845a9d751be800c0440d40998855", "ptbr": "Águia Demoníaca"}
+{"id": "LocalText/potmonRace1015", "revision": "2be11f3980a7ca7ab4d66e370ece10f6866c1f0b6075f5e195cc87145b1b24c7", "ptbr": "Qiongqi"}
+{"id": "LocalText/potmonRace1016", "revision": "716a66e03fb894912c525b366431de3af837cf86fc44f158ab31a2aca1a11b2e", "ptbr": "Esfinge"}
+{"id": "LocalText/potmonRace1017", "revision": "935fbc348bdea7cfebfb6dcc385a756fcfff44646eb379259be0eaae90cc6d37", "ptbr": "Sagittar"}
+{"id": "LocalText/potmonRace1018", "revision": "a06dec179ab2ff3224881b6eca5bfec08649878f02f8166ca77cf0fe2a7df2ba", "ptbr": "Verme Felino"}
+{"id": "LocalText/potmonRace1019", "revision": "a08f0f27bfeada6ed3e0fd30479af937fbcabcd09a2953d4081cea73a46c43e0", "ptbr": "Dangkang"}
+{"id": "LocalText/potmonRace1020", "revision": "b4ac30d24cc56548b8779e4c0f8fbad203e8244b2fac8e88709067301690e5c1", "ptbr": "Harpia"}
+{"id": "LocalText/potmonRace1021", "revision": "64558f1a7e35b2691e4df1f2d310b322e63b8bd80e4b51f453e9f07f2fc566e8", "ptbr": "Lydra"}
+{"id": "LocalText/potmonRace1022", "revision": "25396ce641ec5e3205b2c85c842ee3b776a3961dd0df630979c566a8b537e726", "ptbr": "Espectro da Montanha"}
+{"id": "LocalText/potmonRace1023", "revision": "cb0f50996e0e9b51d254444da09649b7ea29eb101232d9b882a869225a848af3", "ptbr": "Jimeng"}
+{"id": "LocalText/potmonRace1024", "revision": "eba0dd6212e83acb6bae5df25757238be1d738d5a21f7e859d0faa8a41ab81f0", "ptbr": "Abominação"}
+{"id": "LocalText/potmonRace1025", "revision": "16d339bfefd4c27b85fd3325919923022cbf05418cbfe39f07f84862e503fbd0", "ptbr": "Felino de Rosto Humano"}
+{"id": "LocalText/potmonRace1026", "revision": "cf4b99637c93a8972c8ceb8557c1a984a2ebd089133265b7106927a1777d0e96", "ptbr": "Taowu"}
+{"id": "LocalText/potmonRace1027", "revision": "88c90de0fbf4b796e47926b143602288c78c38b42831ae6eb5e95b0514d4a28c", "ptbr": "Leopardo Carmesim de Cinco Caudas"}
+{"id": "LocalText/potmonRace1028", "revision": "4f53a6ada19e0b52a6cbac32867a4d7da36ee78da85379f03e49c5d34b05d5fd", "ptbr": "Cão Bípede"}
+{"id": "LocalText/potmonRace1029", "revision": "945aa583883139a5b77aa6b78a8867faa700e6cbbcc5bc13423a46a523502fee", "ptbr": "Coatl"}
+{"id": "LocalText/potmonRace1030", "revision": "fd74e746f14c257a08ac4e4eb1760c5bbce5a787a051a282c9977f3211640f18", "ptbr": "Hatuibwari"}
+{"id": "LocalText/potmonRace1031", "revision": "5d9d171872ed7a5855601ff4d33f12751debf10ed73ac08d69e5d6476211077c", "ptbr": "Suanyu"}
+{"id": "LocalText/potmonRace1032", "revision": "200d97c07f5df9b7dd8cd58e0095040bb192878157c244afc985817a726900ee", "ptbr": "Pardo Sanguessuga"}
+{"id": "LocalText/potmonRace1033", "revision": "88028fcc28a869e315aef4a30ba693f3c36b83185194155e0792fdca9c8d5ad8", "ptbr": "Rato Voador"}
+{"id": "LocalText/potmonRace1034", "revision": "cf3486298c6c2f8cf5f2f03d9567aada59141f4ef551ee401d6a339a6427be9c", "ptbr": "Nove Caudas"}
+{"id": "LocalText/potmonRace1035", "revision": "7aeca8cf53eb6fd04af9351de6200f5a4a7e772dafa9895c4586a89b16dec77d", "ptbr": "Leonid"}
+{"id": "LocalText/potmonRace1036", "revision": "3101b424753625bd93c9435bc8f425a97894b4839d4a2c26ce4387c60d961579", "ptbr": "Carpia"}
+{"id": "LocalText/potmonRace1037", "revision": "21c75098a87a10b4ec8abf4e382830d2e983502d1990b4decbd0f10a497081cb", "ptbr": "Demônio da Seca"}
+{"id": "LocalText/potmonRace1038", "revision": "17048e1a727915fcb97d7006209b45a360ae813df5654276c1ad5759eda92d46", "ptbr": "Bambuki"}
+{"id": "LocalText/potmon_fangshengtishi1", "revision": "bd8d30b56f72207d8da95376ceb2a62d3c1a248045f78c1cb4b1b5ce9cf24203", "ptbr": "Não é possível soltar um Imp ligado"}
+{"id": "LocalText/potmon_fangshengtishi2", "revision": "442620e1a2b6c06be2f938befe6fbd06ac63bb5caa2945b510e71c3be1e4585d", "ptbr": "Não é possível soltar um Imp em aventura"}
+{"id": "LocalText/potmon_fangshengtishi3", "revision": "a9a336ea8d53de6b73a815d34a7bd20690ae781ccf7a2e9e830485da1dfa38ee", "ptbr": "Não é possível soltar um Imp guardião"}
+{"id": "LocalText/potmon_huaxingchenggong", "revision": "40c379d1bdf6aa006e10e872d0f9104c0d16d4ea4467418e8a1795139d7e6cee", "ptbr": "Mudança de Forma bem-sucedida"}
+{"id": "LocalText/potmon_huaxingtishi", "revision": "2ef169acbc4a18ed356c5ea443933e9ef29f459333826031dc256bf9010e514b", "ptbr": "Mudar a forma de {0}?"}
+{"id": "LocalText/potmon_huodexiuwei", "revision": "b2b0b36464c3c59baf911ae9adb5fa962a99a8b13279674d58f33b94de615041", "ptbr": "EXP Ganhado"}
+{"id": "LocalText/potmon_likaitishi1", "revision": "ffe4983eeff43dfce199ae1d4ce61b73c2194a370fe221801041f96861364059", "ptbr": "Uma vez terminada a mudança de forma, o Imp vai deixar a Cabaça Mítica a qualquer momento. Se quiser que ele fique aqui, por favor, Ligue-o."}
+{"id": "LocalText/potmon_likaitishi2", "revision": "d3ea227135867475b3b1fb3bd532a03c393e87dead9afa412f670c4149593fd1", "ptbr": "Uma vez terminada a mudança de forma, o Imp vai ter a chance de deixar a Cabaça Mítica depois da recuperação. Se quiser que ele fique aqui, por favor, Ligue-o."}
+{"id": "LocalText/potmon_propusetip1", "revision": "7f53a09d2b300092ed1be9a47f5fe7cc8d088023df34c619553e8c6288fb3e0c", "ptbr": "Não pode ser usado no momento"}
+{"id": "LocalText/potmon_propusetip2", "revision": "a7b7833fe99015726efd1f88e403a6b09f19053af6b8185c6a3f9ca96c622916", "ptbr": "Não pode ser usado em Imp ferido ou moribundo"}
+{"id": "LocalText/potmon_propusetip3", "revision": "27b8befe9f4b603071339c1bb2a8474cc9ff552a97aed86a63520185a6e917db", "ptbr": "O Reino do Imp não pode exceder o do jogador"}
+{"id": "LocalText/potmon_propusetip4", "revision": "fdc4abe2fd991339fdff9d65cf4c3b04e1b63ae258319c58c6dbb1115f8c6b24", "ptbr": "Não é possível fazer o rompimento por EXP insuficiente"}
+{"id": "LocalText/potmon_propusetip5", "revision": "dad9567f79e940d8ae51150bd3f2fb2fb1454743b7e9e7d360f2c2e261b8892d", "ptbr": "Não é possível usar este item para alimentar o Imp"}
+{"id": "LocalText/potmon_propusetip6", "revision": "ea1cf4de882ab99db2bfea136513281fbc754239fde3c7950fa3fe4f6ea9c371", "ptbr": "O Imp já mudou de forma"}
+{"id": "LocalText/potmon_propusetip7", "revision": "457062093e953561ca91a34f83c6542683623cd538cf8cc52e51dc30deb0334f", "ptbr": "O Imp não pode mudar de forma por falta de perícia relevante"}
+{"id": "LocalText/potmon_wufahuaxing1", "revision": "560f6f371170becb1696ba51662d5f29e59ab98af1b067b045f8c7a7b62b0ce1", "ptbr": "Imps aventurando não podem mudar de forma"}
+{"id": "LocalText/potmon_wufahuaxing2", "revision": "54d504604ed2d44da6f010e58fdd0f0bfa97d382d9199e1bb6f97831eec52e5c", "ptbr": "Não é possível mudar a forma de um Imp ferido ou moribundo"}
+{"id": "LocalText/potmon_wufahuaxing3", "revision": "225233de26733be7e22d2d93a1ee188dd286a3dd762fb23062c61dd5b5351023", "ptbr": "{itemName2823004} insuficiente. Obtenível da aventura do Imp."}
+{"id": "LocalText/potmon_wufaqiyue1", "revision": "006c1f5645ff417766624e248c652445e3806fa0db4f8aad279edaf03a6ba01b", "ptbr": "Não é possível ligar um Imp em aventura"}
+{"id": "LocalText/potmon_wufaqiyue2", "revision": "bd0606e0e92d77230102432ed640fa8fc6cec89553843a615299ceaf11e43d4e", "ptbr": "Não é possível ligar um Imp ferido ou moribundo"}
+{"id": "LocalText/potmon_wufaqiyue3", "revision": "221fba77b0415f6fe4449f6d2650825174db66911aa64bbfc0bcd09101551ad3", "ptbr": "Você já não pode ligar mais imps."}
+{"id": "LocalText/potmon_wufatupo1", "revision": "e392fc67a9f71ff9df310fb77fdfb75fc0ae2a24a9808e98d44ec8c0bb3d21ff", "ptbr": "O Reino do Imp não pode exceder o do jogador"}
+{"id": "LocalText/potmon_wufatupo2", "revision": "4a318f5f6710351f2326789de4634f68bab812c83a409c34342cafd2f76a81f3", "ptbr": "{itemName2823002} insuficiente. Obtenível da aventura do Imp."}
+{"id": "LocalText/skill_name_middle100721", "revision": "7a6206d82ced6bb3575743e2b52b7c79f4f21528bdd4c5daf0425e8987ad0c1a", "ptbr": "Difusão a Distância"}
+{"id": "LocalText/skill_name_middle1007211", "revision": "2e964edefcace5320914d08f59e1cb77c888090503316b49e6a70f763f7668f4", "ptbr": "Difusão a Distância"}
+{"id": "LocalText/skill_name_middle1007212", "revision": "b1c0e6a15851be6c485c62add825ee31065d0ea18cecf4533411f911f34f201e", "ptbr": "Folhas e Pétalas"}
+{"id": "LocalText/skill_name_middle100722", "revision": "00fec5af83f37d20abeb0226727c35aa27c7edbf2f9f9ce89864736f4baa9168", "ptbr": "Folhas e Pétalas"}
+{"id": "LocalText/skill_name_middle100724", "revision": "6bb4fc92064486ca29e32420c153d18ba995b4e31b1559cbcb9fc9111f3f8180", "ptbr": "Broto de Bambu"}
+{"id": "LocalText/skill_name_middle100727", "revision": "899e29bb4b717ab97e2e53c56c4a5e12c781f982c61ac0eb4a7da59324a203ea", "ptbr": "Guarda da Terra"}
+{"id": "LocalText/skill_name_middle100729", "revision": "99167ea632238d76e99f22ba5c58534cbe8d7b5d3c5a7b3dfdd52f830ca93cd5", "ptbr": "Broto de Bambu"}
+{"id": "LocalText/skill_name_middle110011", "revision": "10187949b6414162aad9b320359e130de176b093f1de0ad53a3d804957b9d878", "ptbr": "???"}
+{"id": "LocalText/skill_name_middle110012", "revision": "86a5b41bea16c57190c0623e547448572d9205b47bbfa87dbe907b3ee6af32ef", "ptbr": "???"}
+{"id": "LocalText/skill_name_middle110013", "revision": "0ac6421a26042904da8d5ce872d2cb1e5123e0d97e2e93221c4a405c2185ab59", "ptbr": "???"}
+{"id": "LocalText/skill_name_middle110014", "revision": "67d5a61b7ba74daaf18ad433215f5ffe901e56732348b8622ebed3c6d376f201", "ptbr": "???"}
+{"id": "LocalText/skill_name_middle110015", "revision": "a7f7fd3db230add4e4fa474e2d103f6c286cf7c207f15189579f831c58e94d72", "ptbr": "???"}
+{"id": "LocalText/skill_name_middle110021", "revision": "afe2da29daef17aae0aed493fae3a707ec9d41128e648d3ebaa6900b5c3273c0", "ptbr": "Vento Gravador de Ossos"}
+{"id": "LocalText/skill_name_middle110022", "revision": "b60efc5507ce14b2a9bdeb42f0e14f39a6bd0229f460c0a1f71ef67d097cbb97", "ptbr": "Queda de Pedra"}
+{"id": "LocalText/skill_name_middle110023", "revision": "16dcdd5987914fa2609d23350278ec6fa92f3c2c6a268aea5fdd57a03bf2f40b", "ptbr": "Tornado"}
+{"id": "LocalText/skill_name_middle110031", "revision": "b5c74c70a3f2b49f7c037e01b9b5c8053ade905b809128a361b0442f738a9cd1", "ptbr": "Chama Raposa"}
+{"id": "LocalText/skill_name_middle110032", "revision": "4475f73089d1d9a580cc963c47090c8be4507441ed8e0611d48677a0873add58", "ptbr": "Encantamento"}
+{"id": "LocalText/skill_name_middle110033", "revision": "2e94b7d7b30efb9d5bcdd2584ea8b70993ab2938b0ba3fe815ce7bcd04ea8256", "ptbr": "Necromancia Raposa"}
+{"id": "LocalText/skill_name_middle110036", "revision": "e04834d41e79e46f46c9b955723ccee246ed912a4a0c5fc24c9402dbf2aefe2c", "ptbr": "Beijo Maligno"}
+{"id": "LocalText/skill_name_middle110041", "revision": "a1d4a07424cca61574e160ccdfdf48c3f812e66f6af1e875447db86d4373badd", "ptbr": "Campo de Surto de Relâmpago"}
+{"id": "LocalText/skill_name_middle110042", "revision": "8f2797d5721a00f7ec119fc557a7eacb2032bf3ba02b0dacff435dc940fd5ca2", "ptbr": "Bola de Relâmpago"}
+{"id": "LocalText/skill_name_middle110043", "revision": "66eb14f9c728eea1a3f99f473b35de3dba5062b96ebea9c1e2faed69d22488a6", "ptbr": "Nuvem Esmagadora"}
+{"id": "LocalText/skill_name_middle110062", "revision": "ffd19d974f4a56691cca0d086d4a7b8bb4c6350939abdb4b5bc2cb57790354c1", "ptbr": "Trilhas de Sombra de Sangue"}
+{"id": "LocalText/skill_name_middle110063", "revision": "22f08ba285cd6621b46594aa884d05a8fa42b8aab616b2f0b53ace0725071cf8", "ptbr": "Lápide Letal"}
+{"id": "LocalText/skill_name_middle11006366", "revision": "a58c733c37e5f016c692f3c5d83d11663171734045e84d626cc1b31491d89eb8", "ptbr": "Lápide Letal"}
+{"id": "LocalText/skill_name_middle110064", "revision": "f937bda580269eb06d675613dc2f02de875857fd3af9274b9e1833112e801b32", "ptbr": "Garra Sanguinária"}
+{"id": "LocalText/skill_name_middle110065", "revision": "8d60984c70361bcdc74375c03093b4b4faa2d496953aefc8084b397fa86defaa", "ptbr": "Marionetismo"}
+{"id": "LocalText/skill_name_middle110077", "revision": "3e9b3ddf8e461a56ba9c277972e7a4b5edfe54b7f3fdfe1ed6111f7d1e8f6e36", "ptbr": "Espírito da Flora"}
+{"id": "LocalText/skill_name_middle110078", "revision": "ef2d86298a8632c61102bb9c4d512d34e0b5b3b311e9f37b3a854d41506b65fe", "ptbr": "Flora Animada"}
+{"id": "LocalText/skill_name_middle2141", "revision": "795dd9a2eb0f20b465f54780b4eb2f48ba98ee596eb6af652f12cd751bddd8e0", "ptbr": "Jaulas"}
+{"id": "LocalText/skill_name_middle214166", "revision": "d35c2da85020c493a8f5ff7a005d1533297149a0e8fb03d2c06b4fdc044c9706", "ptbr": "Globo Ocular Demoníaco"}
+{"id": "LocalText/skill_name_middle5151", "revision": "bb2ce89a30e19a3ba2cdb0e91df129f603e90bc442cf6160a72581726a9d1b88", "ptbr": "Punho de Fungos"}
+{"id": "LocalText/skill_name_middle5152", "revision": "28e881885eca85d3b5f294e143723102e3c99774d72e6a008173fe7ba919c455", "ptbr": "Cogumelos Pequenos"}
+{"id": "LocalText/skill_name_middle5153", "revision": "f5aec22c67ce9aa3d65e6f150891ed50871bbcd55093408a55036ac4349d2ad5", "ptbr": "Cogumelos Grandes"}
+{"id": "LocalText/skill_name_middle5191", "revision": "9a1ef248da700156f6efe3b364db44ab695dbcf5ea2902a4977591344073f2f1", "ptbr": "Almas Possuídas"}
+{"id": "LocalText/skill_name_middle7051", "revision": "8215f39442149efb5904e06fb8a5b0628ba14c0790a7b8bde567a5489e157f4c", "ptbr": "Conta de Raposa"}
+{"id": "LocalText/skill_name_middle7052", "revision": "b175779309b29d182ae492302eb3cb4356dc024ce7278e3e5f788e9246832ea4", "ptbr": "Fogo Frio de Raposa"}
+{"id": "LocalText/skill_name_middle7053", "revision": "7ed5d52f31f5f03c6766ed10e554ed6b83ed068f8a26e6993007d20dffc9c679", "ptbr": "Inferno Vulpino"}
+{"id": "LocalText/skill_name_middle7054", "revision": "7eb81e00b9a9ed99fadcc9702ef4d7a8b2a16639766e77c158fdbde35bbd9b0c", "ptbr": "Explosão de Chuva de Chamas"}
+{"id": "LocalText/skill_name_middle7111", "revision": "2f2927e52477eb38e5f34b7ac85fd46bb72db320902b28a936b147c8a373a88f", "ptbr": "Investida Rápida"}
+{"id": "LocalText/skill_name_middle7112", "revision": "b1529039f1e5727effb94074bbf4645135c3a3645f70220a4bc27d2b860ccd89", "ptbr": "Tempestade de Areia"}
+{"id": "LocalText/skill_name_middle7113", "revision": "45406216cd26301e6688e6a6cab543447a5c41630efe2def674f22953128c165", "ptbr": "Galope"}
+{"id": "LocalText/skill_name_middle7121", "revision": "86d6ba54cc76511ab4fdcac07ccb603b7a1d77fa89511d75ac54cae3084d52ee", "ptbr": "Lâmina de Vento"}
+{"id": "LocalText/skill_name_middle7122", "revision": "616212562bbde394d9182cafcc996a1d3d33d7e85702b47e123ba1d849be710d", "ptbr": "Feitiço Impuro"}
+{"id": "LocalText/skill_name_middle7126", "revision": "081778c725ba56fea0cce92075081b340ef8c44362b31efdda0d2112393bcf33", "ptbr": "Machado Rodopiante"}
+{"id": "LocalText/skill_name_middle7129", "revision": "c6eff4cf9a8844a0fd95eeb5c3d13759bbb9f07043366fda18712e676005658a", "ptbr": "Feitiço Impuro"}
+{"id": "LocalText/skill_name_middle7131", "revision": "25e0ef397a574e527534072093be62a61ff52ee111913246ae65c9f54b9ae3d3", "ptbr": "Vento Gravador de Ossos"}
+{"id": "LocalText/skill_name_middle713166", "revision": "8f05bf7fc7e36421c119e1b7438999a64e5233cb202a06a2dcea9e4bf65e6d78", "ptbr": "Pequeno Redemoinho"}
+{"id": "LocalText/skill_name_middle7132", "revision": "3991d96c7473086e8f944dc9fdfd9dc568adae6f5f4e5b4b4557ff1f7a1f061d", "ptbr": "Queda de Pedra"}
+{"id": "LocalText/skill_name_middle7133", "revision": "a1e8ec1ba05dd590175a99ea443c7e548a596e69e61060450fde88c5af8fe6df", "ptbr": "Tornado"}
+{"id": "LocalText/skill_name_middle7134", "revision": "ab8955391c9266e0c12555a5fdebbc844859018a591fe25878e75d9d84ff735b", "ptbr": "Vento Gravador de Ossos"}
+{"id": "LocalText/skill_name_middle7141", "revision": "08205c3b210e88936d4596976d59ba509b94ea757315c718b87bfda9d8665d6b", "ptbr": "Precisão Sem Igual"}
+{"id": "LocalText/skill_name_middle7142", "revision": "93fc91797412cfabf0345091a096aced89bb14837b389ba739c09fc4577c4c03", "ptbr": "Arco Esticado"}
+{"id": "LocalText/skill_name_middle7143", "revision": "3e8e0fe3622fa36e1dbe9b16bba1cd17c7bf800dd3f77b737dd27cbb58a389b3", "ptbr": "Chuva de Flechas"}
+{"id": "LocalText/skill_name_middle7144", "revision": "5ae5285af18f61c15883d68a371645fda193914bd800ba6ba83b07483a64564b", "ptbr": "Comandante de Feras"}
+{"id": "LocalText/skill_name_middle7151", "revision": "a99d42844f85ff45502d31f51de5c3379d8652ea4d57c327df3a510a34166ade", "ptbr": "Estilhaço em Cruz"}
+{"id": "LocalText/skill_name_middle7152", "revision": "d5092ee70a803736827ea7e9ccb75cdc38218aed0619be7d3804b44cda22685d", "ptbr": "Pântano Tóxico"}
+{"id": "LocalText/skill_name_middle715266", "revision": "c2af12e9374d761069d54f34bfdda2f4247930cfb88f8fb7dae2b885bf934045", "ptbr": "Pântano Tóxico"}
+{"id": "LocalText/skill_name_middle7153", "revision": "9aae8025ed59b6b2451ff39ecfcb47932bde26dbb5bfbe82a9debe6f2e8eb74a", "ptbr": "Muralha Reforçada"}
+{"id": "LocalText/skill_name_middle7154", "revision": "14a921628ae4cf8e48749c112c012fddc65f217037a541284a7197f3ea4a35ed", "ptbr": "Golpe Escavador"}
+{"id": "LocalText/skill_name_middle7161", "revision": "319e80786295456498c7fd535700533fb01b0bde9c3f53a8f12e02c04606fc7b", "ptbr": "Hálito Flamejante"}
+{"id": "LocalText/skill_name_middle7162", "revision": "9d0d5b0f5d543e5c864e12daf5c49a3c70f635af876d464842a88215ecbd58f6", "ptbr": "Vento Escaldante"}
+{"id": "LocalText/skill_name_middle7163", "revision": "50f2457161cc00382de631237d1aba936e53ec7fd303df4e4a70a5610b4d4ce2", "ptbr": "Trilha Chamuscada"}
+{"id": "LocalText/skill_name_middle7171", "revision": "e2dae6f5d9f1b7309130143ca6fe4a6e5da0ee9c62a37f9f78eff1d3cc5eebff", "ptbr": "Explosão de Chamas"}
+{"id": "LocalText/skill_name_middle7172", "revision": "7c84dc400ec733939fe6e4ada311bc4f8e77f5a0b0621bb6d82787c3f35b836f", "ptbr": "Penas de Fogo"}
+{"id": "LocalText/skill_name_middle7191", "revision": "139916922d240dd87b9aca4670a26f445adfb1e26024c9c00225525ae6d4e401", "ptbr": "Folhas Sussurrantes"}
+{"id": "LocalText/skill_name_middle7192", "revision": "e94c2c78ee314adda8a84a03a3a39857db65108981062d4cbe046ad91dddf755", "ptbr": "Vagalumes Flutuantes"}
+{"id": "LocalText/skill_name_middle7193", "revision": "d94a312bab5982351d27910da3a10eff44ed91773026250790291210775ddab9", "ptbr": "Pétalas Caídas"}
+{"id": "LocalText/skill_name_middle7194", "revision": "4145cd79735463a1b01a491726f6deed05574240968ffbe8a4777347450ca3e7", "ptbr": "Gravidade da Flora"}
+{"id": "LocalText/skill_name_middle7195", "revision": "44d88fd26c39a00fbf2be6d9cf9e3f879e0f0b054e8dbebf656a8a36053427dd", "ptbr": "Capangas da Flora"}
+{"id": "LocalText/skill_name_middle7201", "revision": "034d5f822f61c678e402715870e6e343bf1b6b8dcaebdf989771c80b80020731", "ptbr": "Clarão de Arco"}
+{"id": "LocalText/skill_name_middle7202", "revision": "2a7615cd1514f144a8c1c83cc401e295b1f0537c0c6417f073fb791f0a97b127", "ptbr": "Ferrão do Coatl"}
+{"id": "LocalText/skill_name_middle7203", "revision": "234db65dc9b73689aba00f177a3132785c87df40050293525e871293e58b64e3", "ptbr": "Devoração da Mente"}
+{"id": "LocalText/skill_name_middle7204", "revision": "fb0803076fe45797b1b00e82e3a7f7482cc2e6ec4ab6a039521fcdfa549d56ae", "ptbr": "Relâmpago Rastreador de Alma"}
+{"id": "LocalText/skill_name_middle7211", "revision": "34ba8ac076b77934cd5595835ea22a264ec28bf13e8bfcb2c0638b3ae7690f71", "ptbr": "Ventania Rasga-Terra"}
+{"id": "LocalText/skill_name_middle7212", "revision": "3a2bdabbafd1d6ff0b356310c4690b9dda939a7af9c1bc425a632e780ad8c8a7", "ptbr": "Tornado de Areia"}
+{"id": "LocalText/skill_name_middle7213", "revision": "a9a678de9f65e0e66c2a5b5ec1b3dae6ff3f1d5c90745d662528ac9b303cf964", "ptbr": "Frenesi"}
+{"id": "LocalText/skill_name_middle7214", "revision": "12bb0e5ebd0fa921c65834f18ee2da097a5ae5724ac7d754b7c8500ddba86cbd", "ptbr": "Jorro de Rajada"}
+{"id": "LocalText/skill_name_middle7221", "revision": "1973633e1f2f1fc1715201d8da2da04f8c9ca7b124295d847e1035b0e58c45b9", "ptbr": "Bola de Fogo Escaldante"}
+{"id": "LocalText/skill_name_middle7222", "revision": "738f9e2929320acbe09578a54d55405f17a391d347dd9dbe0bf4b6fd9cd035b5", "ptbr": "Estandarte da Terra de Fogo"}
+{"id": "LocalText/skill_name_middle7223", "revision": "8d92eff7ca58aa05ff140b2dc09a590ae368fa6c9c598eca2755000e088b0323", "ptbr": "Chuva de Fogo"}
+{"id": "LocalText/skill_name_middle7224", "revision": "aa88824ab727e60c612ef05e0f377d08b6e3936d168a96ffa58434291eebbabf", "ptbr": "Faixa Flamejante"}
+{"id": "LocalText/skill_name_middle7251", "revision": "5bee27586030f95f4957b6ede015065d332f0105caec9d331dcafc8153295b8e", "ptbr": "Tentáculos do Leviatã"}
+{"id": "LocalText/skill_name_middle7261", "revision": "e5aa99e43f0675d492340fa3cbd0ca86cd4db0cd9316d9bd11ef273b38099577", "ptbr": "Tentáculos de Cima"}
+{"id": "LocalText/skill_name_middle7271", "revision": "6efe4463476b680cc35cf96963afb3df72bd191f54f223636d7c1fbdbdf08ac3", "ptbr": "Feixes de Água"}
+{"id": "LocalText/skill_name_middle7281", "revision": "29a1a36ac0346d6dfa792e46838ab1d5627c6b6e4f2f528b061c0775e84984e7", "ptbr": "Salto na Presa"}
+{"id": "LocalText/skill_name_middle7282", "revision": "657ce6d7741c408bcda153ee46684942f455701e5f99aa4840d57ea4dc8f1da1", "ptbr": "Veias de Chama"}
+{"id": "LocalText/skill_name_middle7283", "revision": "681e8a34ff287e434c7feca8e688296d4b87fa043e3130776082a9a1ea368bc5", "ptbr": "Círculo de Chamas"}
+{"id": "LocalText/skill_name_middle7285", "revision": "6f2e6277cf1779fbc42eac79b0a98d87bd6baf2b4e734c5a74d5d4f22555e22f", "ptbr": "Espíritos de Fogo"}
+{"id": "LocalText/skill_name_middle7301", "revision": "db0ff06b2292e19219d377b9b1f003a40aaf8a6d1e5d4e701dac4663a1f9c24a", "ptbr": "Chicoteamento"}
+{"id": "LocalText/skill_name_middle7302", "revision": "32585bb48e82796d6c3cfe6eb162ceb44a2dab01fd0fc2b52e3577600b6e6c93", "ptbr": "Vidas Preservadas"}
+{"id": "LocalText/skill_name_middle7311", "revision": "0e07508f7e5acc832dcaa77fa3bc5c6bcece03e65c41edecedcaed6938f8529c", "ptbr": "Mísseis de Chama"}
+{"id": "LocalText/skill_name_middle7312", "revision": "ff11e2447b2fd91699db5bc11d707e781290df1292ce274d32b72c3e7c48ddf3", "ptbr": "Trilha de Chama"}
+{"id": "LocalText/skill_name_middle7313", "revision": "20cc5a2cd90ee879e4658c30f3cf4b5678241dc18360681ab5322fb82d703bdf", "ptbr": "Raio de Sol Escaldante"}
+{"id": "LocalText/skill_name_middle7314", "revision": "163408fef19952b6c07a527671f762ae93e0120b6cb6980fab73a82f9cf7a40b", "ptbr": "Incineração"}
+{"id": "LocalText/skill_name_middle7316", "revision": "3577a0a92d29000ee417e10e338550d8b0238f6722ba3bd41c2077afaa48c429", "ptbr": "Essências Flamejantes"}
+{"id": "LocalText/skill_name_middle7317", "revision": "15536f8f13117545467e579998dcc0738c2eb2ef19fb33a6847b323809f687c5", "ptbr": "Mísseis de Chama"}
+{"id": "LocalText/skill_name_middle7321", "revision": "1106a2cb0a7b1a07db5b7e723593b9619f11185ea6a76038b4812c8947b22b02", "ptbr": "Sarjeta Perfurante"}
+{"id": "LocalText/skill_name_middle7322", "revision": "d98e3d5785e65e86fd7209bfbea70c1edfbf8ea3c902a8c63c00f8e10ed3485f", "ptbr": "Redemoinho Letal"}
+{"id": "LocalText/skill_name_middle7323", "revision": "66a5f3d14ba319bb7c9b1f3969757b3b550ca18daba00383b9fd1592d791f099", "ptbr": "Campo Gélido"}
+{"id": "LocalText/skill_name_middle7324", "revision": "104f3f605a124ba86081cb8676b76e5431f49acb5afc58a27a965bc03e0cd3fc", "ptbr": "Dardos de Sarjeta"}
+{"id": "LocalText/skill_name_middle7326", "revision": "fd7e202af42e5591e4f465317d5c6d094075200f5e7cea56843aef3ee61ee7db", "ptbr": "Tempestade Cósmica"}
+{"id": "LocalText/skill_name_middle7341", "revision": "55ce067d6f34d37b398bd713ad1f17ab2b08765a6cddc183a19a296ba518d5af", "ptbr": "Clarão de Feixe"}
+{"id": "LocalText/skill_name_middle7342", "revision": "ef8cf8f2b2c2a5ba211081ce4422b5a0b2d9be63ff6a76b12fbf030f0ac82bd9", "ptbr": "Feitiço de Relâmpago"}
+{"id": "LocalText/skill_name_middle7343", "revision": "28bfbd1cbaec14337342fbdffc90762d011882edceabf1ea574c5c6b8a593840", "ptbr": "Tempestade de Relâmpago"}
+{"id": "LocalText/skill_name_middle7344", "revision": "a06eb6a3212790d902f6b9b988cf3830402314d857dbdc5226c55d71f3cdf34c", "ptbr": "Relâmpago Tridente"}
+{"id": "LocalText/skill_name_middle7351", "revision": "9bbc18b0c6cdf5c89198c8a34d6a4335a3e013fa72e87e7ab345485a433379a5", "ptbr": "Tornado de Gelo"}
+{"id": "LocalText/skill_name_middle7352", "revision": "9be9dcd7f5295d937bb278dbc0c0488e941d957023406915213a2242643c8730", "ptbr": "Rajada de Sargentos"}
+{"id": "LocalText/skill_name_middle7353", "revision": "350c5d42ff1f9713ce035fba3ffbdb241191cb6dd1f5e684c660f4f870175d2e", "ptbr": "Chuveiro de Gelo"}
+{"id": "LocalText/skill_name_middle7354", "revision": "4f3f63ab18fe665880d94056095aa58d4f1b7a056f7ddc1f1adf7cf4efb40d35", "ptbr": "Prisão Congelante"}
+{"id": "LocalText/skill_name_middle7361", "revision": "c49827632b7c60e6ca7d31d062e35d6638de111e2384d645133a73bd51ba7c5b", "ptbr": "Meteoro"}
+{"id": "LocalText/skill_name_middle7362", "revision": "ca0c3161c775e18c5d13fa2111d1c61511a2a43f39489bdbff42073588e0e44a", "ptbr": "Criador de Montanhas"}
+{"id": "LocalText/skill_name_middle7363", "revision": "7dfa2c6e294b40007e5de5cae957a66808b18d6beadaf7d28673e95292d680d8", "ptbr": "Quebrador de Montanhas"}
+{"id": "LocalText/skill_name_middle7364", "revision": "24c6f03b97c85b072d5882f45d92677c8cf4dd13bc2cbd38c581e0a391f4320d", "ptbr": "Chuva de Lava"}
+{"id": "LocalText/skill_name_middle7371", "revision": "e25562f6cf897f163159362c515e9aa471690146cdecaa2f259c1da0673f5ed1", "ptbr": "Mísseis de Vento"}
+{"id": "LocalText/skill_name_middle7372", "revision": "b945f6a4a1a6017699b7ab4ab491800126cf077cd488de058d6454722d85861c", "ptbr": "Ventania Ululante"}
+{"id": "LocalText/skill_name_middle7373", "revision": "df74f9624e733c094e62920f4671e9abe42a96061288238cb9fbe089f8b014f5", "ptbr": "Vento Denso"}
+{"id": "LocalText/skill_name_middle7374", "revision": "15d33821defd7450b90cc65958d0124ae53c5aa6107bbfe495f24f14b1f10ed5", "ptbr": "Rajada de Vento"}
+{"id": "LocalText/skill_name_middle7381", "revision": "d17ff42a08e4dac070ecc754d35d7d9ac85b6cc4854ff50b6fb6edac479618e5", "ptbr": "Pedra Voadora"}
+{"id": "LocalText/skill_name_middle7382", "revision": "47a0a4504083853cfb0c3e9f85fa9d5ed0ad57eb565fb17a2d31c37feda5c5c4", "ptbr": "Meteorito de Lava"}
+{"id": "LocalText/skill_name_middle7383", "revision": "7a32ff9ba35acc842bfc9d5ef427d00f6a33ef2a70c05f4bdad5585eae7dfb8b", "ptbr": "Golpe Cindente"}
+{"id": "LocalText/skill_name_middle7384", "revision": "e6547e5cb3ccdb3d0ec02c436c590cb707a2080b2f0c6fe2dbb4cf2ca248452b", "ptbr": "Terra Inquieta"}
+{"id": "LocalText/skill_name_middle7391", "revision": "d7781cccabf7f8c36e9dbe9311175d5d3f3009ef1b30c89ecdf856f452f39969", "ptbr": "Dança da Espada"}
+{"id": "LocalText/skill_name_middle7392", "revision": "5a71fe436e2d0b30b3512f8b1dd8a9c515cd3c349bcb40bc4ee3ce91cfd4ca30", "ptbr": "Espada Fantasma"}
+{"id": "LocalText/skill_name_middle7393", "revision": "3c90b852661fac585ea7f7bc6170a14d1a693601e19054f9ecdb1174dfaa68b6", "ptbr": "Chuva de Espadas"}
+{"id": "LocalText/skill_name_middle7394", "revision": "d4975cf4a2560a481bd0306d30992bbd886ed96ea0be02bce5b5244c1af1faa3", "ptbr": "Rajada de Espadas"}
+{"id": "LocalText/skill_name_middle7401", "revision": "7a8a587a7a498bf0a1d6723e039fe2c55e0a9c25b13201c510a2fc6b0357084b", "ptbr": "Salto"}
+{"id": "LocalText/skill_name_middle7402", "revision": "1ef381f016e0f6a3cb78ff10db93608a1a6d2b1934478c8972719524bd14cee6", "ptbr": "Mísseis Demoníacos"}
+{"id": "LocalText/skill_name_middle7403", "revision": "2fa1147c2f9f833c6dc6a28065656a0c50ff0a07146ac5fd32bdbf588f520192", "ptbr": "Mal Avançante"}
+{"id": "LocalText/skill_name_middle7404", "revision": "69af75cbe8e0fb3bd18a953874eefd93fce795346fff76e80c58d0e3b2b6ef62", "ptbr": "Salto Triplo"}
+{"id": "LocalText/skill_name_middle7411", "revision": "fa949065b26134aadb40425c58f2a9a1b0a13a6853d5fb33ff2057ac5ad3d926", "ptbr": "Orbe de Relâmpago"}
+{"id": "LocalText/skill_name_middle7412", "revision": "75edc7d7364a5b9f5d9f219b3809ca9e7505f12432422fb0562b5218b1732a72", "ptbr": "Ataques Rápidos"}
+{"id": "LocalText/skill_name_middle7413", "revision": "8c810f135e1c932d30b47fae9b61ce17c62950c49edf4fcad04057d1a63767e9", "ptbr": "Mísseis de Relâmpago"}
+{"id": "LocalText/skill_name_middle7414", "revision": "33fcc80f7ee5b3ed32eb25a519899a57d64423b06d70b1850103f5ea586b2e83", "ptbr": "Cortina de Relâmpago"}
+{"id": "LocalText/skill_name_middle7421", "revision": "447363da35afd58f42df43600fc80f0fe030a8450bd7be665b8f2e2d5e0c8459", "ptbr": "Terra Trêmula"}
+{"id": "LocalText/skill_name_middle7422", "revision": "5dfa2f18a188aad70463d96eec35830ca7fed8d3493a9a70adb19fd050f2d738", "ptbr": "Formação Trava-Espírito"}
+{"id": "LocalText/skill_name_middle7423", "revision": "f7211801372780229b9d3ae427cc88dd8ab84d1bb0ca49918cd1d49ff7c92f8c", "ptbr": "Tornado Divino"}
+{"id": "LocalText/skill_name_middle7431", "revision": "c1daae99ed8aca32871abd1be39a607f04bac6912d150ef3d7a1b27a62972cae", "ptbr": "Rugido Retumbante"}
+{"id": "LocalText/skill_name_middle7432", "revision": "ec94d3c61319967a89ee362e436c1ee05d25b15813f30e7c5307fd13a929621d", "ptbr": "Físico do Xuangui"}
+{"id": "LocalText/skill_name_middle7433", "revision": "34e3d5a866c8fe537dc3a4805ea15e46e26ff800f291d32ed03fbcf8cfe388fd", "ptbr": "Chicote de Cauda"}
+{"id": "LocalText/skill_name_middle7434", "revision": "9c3289b7bde4df70ce59734795e395cfc466528b482a9355de092f4f4f8a466c", "ptbr": "Campo Solitário"}
+{"id": "LocalText/skill_name_middle7451", "revision": "4c1dd9fa0972182f4e106ef6e1a6c07eb07ac924fb51de88290ee6f68e771e77", "ptbr": "Mísseis de Chama Sombria"}
+{"id": "LocalText/skill_name_middle7452", "revision": "81d4eecf68a1f8edc01c8a8c216a914a55be6d2e4b86c920d671269b57ce2916", "ptbr": "Estouro de Chama Sombria"}
+{"id": "LocalText/skill_name_middle7453", "revision": "fc817bc7ed388511057a2a55881e2929d9f53a599fc1120c046a11fb89079b4e", "ptbr": "Golpe Sorrateiro"}
+{"id": "LocalText/skill_name_middle7454", "revision": "a2ec00b7d3302d20229bcce77786f559cf3f386651a9fee5032f209e28aa3e03", "ptbr": "Estocada Poderosa"}
+{"id": "LocalText/skill_name_middle7461", "revision": "bb38e4ddbfd6eba06cb4316f5e16007cbe8837df2b42036765d0efa69361617b", "ptbr": "Bosque Florido"}
+{"id": "LocalText/skill_name_middle7462", "revision": "543eae22bababe88cfea35a3e4c41bb9dfc4207787197bc7ed12b79038fd787c", "ptbr": "Penas Folhudas"}
+{"id": "LocalText/skill_name_middle7463", "revision": "a5ff053bcd84b47fc3b870821bbd4ff570e6129ff24eda1122276bed201050d8", "ptbr": "Rapidez do Chongming"}
+{"id": "LocalText/skill_name_middle7471", "revision": "71b3dcad4b5bf16e664016ad3b8c92df622fcba08578c3745af61c35420f6d19", "ptbr": "Círculo de Fogo"}
+{"id": "LocalText/skill_name_middle7472", "revision": "c10ffe9ef0d79d3442ea4547df914eaa81e0ae2350b39cb1f4aec29af1a04531", "ptbr": "Terra Chamuscada"}
+{"id": "LocalText/skill_name_middle7473", "revision": "d533a05e31495d307057d72aee0fc5d03763b4a2d13ce817ab2bf1b2c907e71d", "ptbr": "Tempestade de Chamas"}
+{"id": "LocalText/skill_name_middle7474", "revision": "05d637a3aa00ca76ca99344627c6b51228f633dc929701ecf416ca9e41cb5f86", "ptbr": "Estrada Ardente"}
+{"id": "LocalText/skill_name_middle7481", "revision": "16c673306a0310862525941269991cf65926488c8043dbfc1448061fc3b11230", "ptbr": "Estouro de Água"}
+{"id": "LocalText/skill_name_middle7482", "revision": "042de9161a54df62b4447ae3004539836eeb31a52ee891f11c52504b7f0fe2f7", "ptbr": "Tornado Congelante"}
+{"id": "LocalText/skill_name_middle7483", "revision": "8db16b0e6fcad42951c8bd9230b0c5485dc5c87de09b082366e072e371297fc1", "ptbr": "Esferas Friosas"}
+{"id": "LocalText/skill_name_middle7484", "revision": "8b09835ae76581a44f2fc571d441cb22ba9e856803a4360d98d43d2cade95852", "ptbr": "Clones de Água"}
+{"id": "LocalText/skill_name_middle7491", "revision": "d6fafbad68a7408137e386dfd2e318b83c3540ded1ca35d01fe35d5201976631", "ptbr": "Teia de Relâmpago"}
+{"id": "LocalText/skill_name_middle7492", "revision": "3b728e70b5b80b0606505f984aed6757ccf7d4da93c41e0a495be06094df2585", "ptbr": "Cortina de Relâmpago"}
+{"id": "LocalText/skill_name_middle7493", "revision": "d1bcaeaee677c9052ffd0dc196eb368d7561e0b2a322abf95a25739ed01dd9b7", "ptbr": "Globos de Relâmpago"}
+{"id": "LocalText/skill_name_middle7494", "revision": "747b49a25cd7f820c80b2f08a1bd21706592de899dee222fc2afbe990efda3eb", "ptbr": "Trovão Súbito"}
+{"id": "LocalText/skill_name_middle7502", "revision": "68e571ed0ab69ff77ae94d54ea9634642e814579fbeddcdc2f6300bfa7c1725e", "ptbr": "Tornados Dispersos"}
+{"id": "LocalText/skill_name_middle7503", "revision": "192cf22a49580058517dd68672caa8d237a2d5bdf48714060f3ca0f5698e9110", "ptbr": "Ventania Implacável"}
+{"id": "LocalText/skill_name_middle7504", "revision": "33b0cd8eda84026445084f56fa2e0e0944d5cb210c081ba28dbb75e4b5bddf9f", "ptbr": "Reunião de Espíritos do Vento"}
+{"id": "LocalText/skill_name_middle7511", "revision": "26433e19d0446591da81f971ec850ba42b6580c313748ce66010bdb0c2ea1ecf", "ptbr": "Comandante do Vento"}
+{"id": "LocalText/skill_name_middle7512", "revision": "d09b48ada7d59f902022d1c74bf145900c0fb0469eafa6382ece65a4c2d5e50f", "ptbr": "Marionetismo de Pedra"}
+{"id": "LocalText/skill_name_middle7513", "revision": "8f4a135d285262aee03a2a73bad64278ef568c592c00daeda8d3026a6f4cdcb4", "ptbr": "Pedras Móveis"}
+{"id": "LocalText/skill_name_middle7514", "revision": "7b342e7a431dec94f12f4e86fd2211a2263b00ab5eeda0a36394d02340bfc234", "ptbr": "Mísseis de Seixo"}
+{"id": "LocalText/skill_name_middle7531", "revision": "bda284cd5569c82cc36bfdfab6de804c22e73d08f6d22e6de915de47f1a287a0", "ptbr": "Orbes Perseguidores"}
+{"id": "LocalText/skill_name_middle7532", "revision": "39da9d46bd4538c0ebbc411afd3d8e4e487fca1c977c6980c511ef263805873b", "ptbr": "Espada Perfurante"}
+{"id": "LocalText/skill_name_middle7533", "revision": "db5720653478756d756d61c248c81037d09d1edfc663e03db558fb43081ea04b", "ptbr": "Granizo de Espadas"}
+{"id": "LocalText/skill_name_middle7534", "revision": "5c3d0ddfd94c7144f53000a4bee63ff9b61aab510b9d2a74b4aa078ef45de032", "ptbr": "Lâminas do Portão do Céu"}
+{"id": "LocalText/skill_name_middle7541", "revision": "3b8c73581e41647ceb844c3bbc3d1193027d9730e0a25d538055a237a10301b7", "ptbr": "Olhar Vil"}
+{"id": "LocalText/skill_name_middle7542", "revision": "f64b3775ea05780034b399dff4357d9667b138d8ebff43ae35ca752fd8552bae", "ptbr": "Terremoto"}
+{"id": "LocalText/skill_name_middle7543", "revision": "e75c987b6f28e42b9dfa08f10c3a835bccfb8bbc88935c7ec9d4757a9da9a827", "ptbr": "Onda Estremecedora"}
+{"id": "LocalText/skill_name_middle7544", "revision": "0a57ba0f13c6644822253f7c86a90838d810c161bb917cfa73fa2c6e734d740a", "ptbr": "Flechas Perfurantes"}
+{"id": "LocalText/skill_name_middle7551", "revision": "17e015dc86c849d0b0c6e245f842642f2646fff2e699718d1f78d983f536b3c9", "ptbr": "Bolas de Relâmpago"}
+{"id": "LocalText/skill_name_middle7552", "revision": "014f5a661fa4674bf33de3a0bf7f39780416bc30f69970aa490fdb59c60bcb3e", "ptbr": "Ofuscamento de Relâmpago"}
+{"id": "LocalText/skill_name_middle7553", "revision": "8036775bb6c52754307f0781205a61b3f86b7ad13770ce23f27851d33b7e3a67", "ptbr": "Nuvem de Raios"}
+{"id": "LocalText/skill_name_middle7554", "revision": "f8d652c5c1e16471b0a1f9da1ed56db0aebb8c9f982653e29b0fa2e388b82db4", "ptbr": "Faixa de Bolas de Relâmpago"}
+{"id": "LocalText/skill_name_middle7571", "revision": "0b08f2cf63b3a8d660dcf57e9805303126bfb482f5f884aa4cd397aec7101c22", "ptbr": "Golpe Sanguinário"}
+{"id": "LocalText/skill_name_middle7572", "revision": "c22c21fe6fd8d09505a63f4e6b7e018c72685f1f2aa431420f0b2ca2a0499317", "ptbr": "Investida do Pesadelo"}
+{"id": "LocalText/skill_name_middle7573", "revision": "b073dad55134a3755cea7c46481d0a847803ebd126900141cc715e1a9698d15b", "ptbr": "Trilha Carmesim"}
+{"id": "LocalText/skill_name_middle7574", "revision": "da437110719c761a902e4f962f6d526be82a9314f3e9bd51757fcd03c10ac5af", "ptbr": "Flores Vermelhas"}
+{"id": "LocalText/skill_name_middle7576", "revision": "dd9106d51be60cf4f0d7e575b3fc23791c4ca9272bd09fbdc814e098a0cdcf2f", "ptbr": "Frenesi Sanguinário"}
+{"id": "LocalText/skill_name_middle7581", "revision": "b88da4dca792dcbe3c0e7c1e375767004a2dabd6936c3a984ac158c0f0c04f4d", "ptbr": "Esmagamento"}
+{"id": "LocalText/skill_name_middle7582", "revision": "0c716e68a77369c946ee9fd9a821adc0baaa7ba18f9769f4e58061f1a39d1a06", "ptbr": "Caldeirão do Dragão de Água"}
+{"id": "LocalText/skill_name_middle758266", "revision": "6f37def44b895bc146f69fe4223d932c2eb6dfb8a0e93b8032912380d615dd49", "ptbr": "Caldeirão do Dragão de Água"}
+{"id": "LocalText/skill_name_middle7583", "revision": "cd5f6310fcee31cd7936e6eacd78e3ee36e64801ca10713111281548880fe293", "ptbr": "Arte do Caldeirão"}
+{"id": "LocalText/skill_name_middle7584", "revision": "7ca55eef5144edfa98e8b17174f2a0bd26b39aba0396f49162ef66d0678cbcba", "ptbr": "Chuva Corrosiva"}
+{"id": "LocalText/skill_name_middle7601", "revision": "650f9218da8eaab019807cbddcb69df6d504b55f848118d9a54f7a37f4adc47c", "ptbr": "Estocada"}
+{"id": "LocalText/skill_name_middle7602", "revision": "7fb6edf3e200291b7c064e954eed0eef40a80e38a8b42ea76270e5853fecb482", "ptbr": "Folha Verdante"}
+{"id": "LocalText/skill_name_middle7603", "revision": "40ac9e9562148a690494d0e32ea417b8ee1d17c0ed1793382f6d307a2f6870b2", "ptbr": "Ferrão de Bambu Demoníaco"}
+{"id": "LocalText/skill_name_middle760366", "revision": "a3ed5128b3d89d27045b5a87d2dbeff7f68be069769bd203c04f3552cf73d733", "ptbr": "Ferrão de Bambu Demoníaco"}
+{"id": "LocalText/skill_name_middle7611", "revision": "834305d16fadc74903d5f423fa692f2c2767fa8aa105df46a83634084e8a483b", "ptbr": "Chicotada"}
+{"id": "LocalText/skill_name_middle7613", "revision": "da8fd0dcd8a34ce3b565f40c641d8c8b56258ced798c9d66a909a8893fbd23d1", "ptbr": "Aura do Senhor do Sangue"}
+{"id": "LocalText/skill_name_middle7614", "revision": "a6c67c8e73b01e2ab1552d0feac2fbd35c4367bc559bf42cbe8a9dd9a5e80351", "ptbr": "Buda de Sangue"}
+{"id": "LocalText/skill_name_middle7631", "revision": "fad38f96f3a4561a2c7811f149d682d56549f44bd3efab60601daacfbc676c2c", "ptbr": "Garra Ganhante"}
+{"id": "LocalText/skill_name_middle7632", "revision": "b9b28a2e6260f38d5f3947d1c269a282b27344ebfd277b059f633f05958d3687", "ptbr": "Redemoinho Enorme"}
+{"id": "LocalText/skill_name_middle7633", "revision": "5a6afa632ab0ed4e7aedd5af095646e19e662e0560224b761fad9391ae039a62", "ptbr": "Pena de Sedução"}
+{"id": "LocalText/skill_name_middle7635", "revision": "7b15101a2b54323bd8f5aaa3a6cb02920cbb5d9e899d74b7475fd6b2ed6cc82c", "ptbr": "Transformação"}
+{"id": "LocalText/skill_name_middle7661", "revision": "0a90b37dcbf6f16b998628a4d382af6a2e24d953f406fd35500f27771ff374b3", "ptbr": "Estouro de Lava"}
+{"id": "LocalText/skill_name_middle7662", "revision": "6fc2a710a8758707c2d08c090cd2fe31837a1bf1ba4864be21af542f2807cd89", "ptbr": "Chuva de Areias"}
+{"id": "LocalText/skill_name_middle7671", "revision": "c7fada8b46f76c6b35723c3eb530463f1594bbe8f3d0e75b63e3cc6bc8fe1c51", "ptbr": "Chama Sombria: Quebra"}
+{"id": "LocalText/skill_name_middle7672", "revision": "29a64925e4b3a0dcf9af2decc4bcc12135fd00108e47b88a0ae99354eaea7905", "ptbr": "Chama Sombria: Aniquilação"}
+{"id": "LocalText/skill_name_middle7681", "revision": "2fb3594fabd7f065ad4da4b8592861a45bdf1c28d50fa1d26da70d8d0495f346", "ptbr": "Névoa Tóxica"}
+{"id": "LocalText/skill_name_middle768166", "revision": "76a32d49feb560c54c4ad0166b16cbd8e2af5efbb937af43999f30838f6944e2", "ptbr": "Névoa Tóxica"}
+{"id": "LocalText/skill_name_middle7682", "revision": "b76550cca6c8d058da881684c324b1f428fe822dfa0a4bd512b1e9750fee02d1", "ptbr": "Pisoteio do Submundo"}
+{"id": "LocalText/skill_name_middle7683", "revision": "9401b56fbbd2153ca256eafb69f234aafc11502d30c13948b7d7defde0f57516", "ptbr": "Olhar Feiticeiro"}
+{"id": "LocalText/skill_name_middle768366", "revision": "691561bd780bbb4bdd43dc88a9376d8f92c7df61cd135e878c5b79d88ec2adb1", "ptbr": "Globo Ocular Demoníaco"}
+{"id": "LocalText/skill_name_middle7684", "revision": "9c85c1c3fd089fdbf7b440f6b90bbfca605ef70a74f99e686dc53b4c1635f7bf", "ptbr": "Mil Globos Oculares"}
+{"id": "LocalText/skill_name_middle7701", "revision": "1d723a7ec8063ad25ceca3e56d604f738f4ee26f50059dd903ccaa95a4034f34", "ptbr": "Flecha Escarlate"}
+{"id": "LocalText/skill_name_middle7702", "revision": "76dd1982eb124a23a0e0fa358b7d6edb0c68072a296c1fc94e5446516e6bde6e", "ptbr": "Pisoteio Brutal"}
+{"id": "LocalText/skill_name_middle7703", "revision": "a39729247ff1f65710fe26f03c9b8b51a8795bd8c79d41d49739eaeb12a473c7", "ptbr": "Formação Restritiva"}
+{"id": "LocalText/skill_name_middle7704", "revision": "d8973bb7aa3e99efd140bd8695b5ce674c524f807cc474977c97e59bc9919155", "ptbr": "Espada da Divindade"}
+{"id": "LocalText/skill_name_middle7705", "revision": "f01f994f9d6deb77f02d9b2b6ccb19138e897370b4664a23db01f6a1f3a67d97", "ptbr": "Garra Afiada"}
+{"id": "LocalText/skill_name_middle7761", "revision": "545c751a88786e9e20b79359e93803c785b6b5474304aaa3add9929caf2a5310", "ptbr": "Cristais Guardiões"}
+{"id": "LocalText/skill_name_middle7763", "revision": "3f2df2c309e1babdea2104672d4bb13c2c6e4207a8b467e2763cd41c44781c88", "ptbr": "Manto Congelante"}
+{"id": "LocalText/skill_name_middle7764", "revision": "3978390e97ad618b8657968933d3db6f56139fddf373b4f9c6b6483e9a0e4781", "ptbr": "Pilar de Gelo"}
+{"id": "LocalText/skill_name_middle7765", "revision": "0a5e654632979a85d3073bb21116e96f96bfc6de2d8c90e2afb68be165653b29", "ptbr": "Nevasca Ártica"}
+{"id": "LocalText/skill_name_middle7871", "revision": "e7a007368a359f2fef8fa785a3075928dffa6a2cb0eaae8b912c3900c64b6a45", "ptbr": "Golpe de Ferrão"}
+{"id": "LocalText/skill_name_middle7872", "revision": "226801110cb1f0866ccde780769984006979ae84954c83e31f120c118c2ca792", "ptbr": "Investidas Febris"}
+{"id": "LocalText/skill_name_middle7873", "revision": "87dcb4f7d4f21d7e7a670bb411cb101199a5868a8fc99d61c802209c37b86572", "ptbr": "Contaminação"}
+{"id": "LocalText/skill_name_middle7874", "revision": "d26d89c55d8c50ce3dd354644300f562bfcec234965e627bc217dcd19a5b3c56", "ptbr": "Golpe de Ferrão"}
+{"id": "LocalText/skill_name_middle7875", "revision": "c347e8a45df201b355a66944e4ed83e5a0e704280d929d37ad9706d6791fd2fd", "ptbr": "Investidas Febris"}
+{"id": "LocalText/skill_name_middle7876", "revision": "4fbbba2be578c801a1add6189765d7fa37cc7cd0885805b104cfcea6044afef4", "ptbr": "Contaminação"}
+{"id": "LocalText/skill_name_middle7881", "revision": "8e3630200cf4dad56750e2e2762671e0647f5800c7a7e3c49077a9b380189bed", "ptbr": "Ira de Tiangang"}
+{"id": "LocalText/skill_name_middle788166", "revision": "7bd0e042c04f2f2c6128b0f4c439794b9b6e6d4e0f7134ee1339da27b40ddd21", "ptbr": "Ira de Tiangang"}
+{"id": "LocalText/skill_name_middle7882", "revision": "8cd0b5830044f397f556a7192c73177597d068089abfd64ba7d3104cbb08bb73", "ptbr": "Pose de Arrogância"}
+{"id": "LocalText/skill_name_middle7883", "revision": "9fec2cb65a539071451f5aca06a4006a1d5b87f7c8d36fcffe7b06103a176562", "ptbr": "Pose do Torturador"}
+{"id": "LocalText/skill_name_middle788366", "revision": "d3143b22bd17d1b5e11e4da51ac8b9358d9f4bc1939a7f37b90907daa0e46038", "ptbr": "Pose de Arrogância"}
+{"id": "LocalText/skill_name_middle7884", "revision": "a27ebdb1711d48fdd57efe4aae577ea73944aa2b43c066845a4688e9be1f8ca3", "ptbr": "Pose de Rendição"}
+{"id": "LocalText/skill_name_middle7891", "revision": "0d383e53f0ac7d13098dadf3f3f132d6c5781eba8ecee2ee5a6e1706ffdbb4fa", "ptbr": "Erupção de Rocha"}
+{"id": "LocalText/skill_name_middle789166", "revision": "b705ac047e1565da5396791bfcfa753ea7d607f98c9a6486a7118eea3db15260", "ptbr": "Erupção de Rocha"}
+{"id": "LocalText/skill_name_middle7892", "revision": "3b9f0e0df67b3b1a7623db4fabce80ff92ba1088f5631ef3e42246857a45ade2", "ptbr": "Investida Corajosa"}
+{"id": "LocalText/skill_name_middle7893", "revision": "48d9895d27d063f60ddd00bd34e7e64d4e0c3cf0768c16f3dce453a46488b2a8", "ptbr": "Escudo de Cauda"}
+{"id": "LocalText/skill_name_middle7901", "revision": "1f9aec5b95a42beb83a869800b5a8004eaf9c10639c9de5881c894ed3681d1a0", "ptbr": "Penas Pontudas"}
+{"id": "LocalText/skill_name_middle7902", "revision": "3d853603231ceeb81f407de9eaf2754bddbb2df10be2f18b24ddebb58bfe1c46", "ptbr": "Bicada"}
+{"id": "LocalText/skill_name_middle7903", "revision": "ea8c4890aa0dd5bd6b47c8fa8df05289a0dfa0053887929d2c4590721501d2b9", "ptbr": "Ventania Potente"}
+{"id": "LocalText/skill_name_middle790366", "revision": "061e56b32ae98d4e7bcb86c0fd797b3783f859e991c4f31912072bdddcb887c9", "ptbr": "Ventania Potente"}
+{"id": "LocalText/skill_name_middle7905", "revision": "1eac7967d2498166615e79eee32e1f28e83bfbf6866fcfa4ab5e6d69976a42f9", "ptbr": "Penas Pontudas"}
+{"id": "LocalText/skill_name_middle7906", "revision": "43e7b932c644f3b828f0d23ff63f5cc6bb16b9806d908fe7a21df8980fe4b3f8", "ptbr": "Mergulho e Salto"}
+{"id": "LocalText/skill_name_middle7921", "revision": "2488ccc38e0ef6c5d9eeee82e345d8d8d76f7f4bef3559d87ca77475b9248cec", "ptbr": "Esmagamento"}
+{"id": "LocalText/skill_name_middle7922", "revision": "387f9dfe02e79c5b8af2aba18a4628ed50c0f22eee8566e9ba6a8e957a1b95f3", "ptbr": "Pedra da Calamidade"}
+{"id": "LocalText/skill_name_middle7923", "revision": "e02c959ada33249dad57e76daf504d9b768358404ba4b04a956183cb8f98b480", "ptbr": "Rugido do Abismo"}
+{"id": "LocalText/skill_name_middle7924", "revision": "24b8fc76ed0d7c3c6c65e3c2cf5fa52b1a0951e4825d6b6a53724367f1ed0018", "ptbr": "Sangue Enfurecido"}
+{"id": "LocalText/skill_name_middle7931", "revision": "17d63dd786bdb67705ef4889564ffb78d1d118a0273d3fc6c303ef38f39f7945", "ptbr": "Cicatrizado"}
+{"id": "LocalText/skill_name_middle793166", "revision": "b99d08fead2583e3a934e0a9809560cd9309483164a6ae8e5d0f3cdb256b62df", "ptbr": "Cicatrizado"}
+{"id": "LocalText/skill_name_middle7931661", "revision": "896ca7ba5ea70d94d9ef06515c385e59af77cb2391fc0e5cd865a551f0eeab8f", "ptbr": "Cicatrizado"}
+{"id": "LocalText/skill_name_middle7932", "revision": "87c1f265d843277f8a252f7a0ea3f37068c40c3a37a5ff4df0b5abb28b8ce774", "ptbr": "Bater e Correr"}
+{"id": "LocalText/skill_name_middle7933", "revision": "f5f47594dbe6d241caa902a1dae1108f526ec9ef0efdc6f926246086ce7bb20e", "ptbr": "Cicatrizes Ressonantes"}
+{"id": "LocalText/skill_name_middle793366", "revision": "898e5d590c5560a62c25bfafc42ab364748b25383be8b15f9d297171446c938b", "ptbr": "Cicatrizes Ressonantes"}
+{"id": "LocalText/skill_name_middle7934", "revision": "b2168a2e658487e2c4ee0cbb45b15bbd947f78df26eae0e9d71f3fdac6bc574f", "ptbr": "Fantasmas do Juízo Final"}
+{"id": "LocalText/skill_name_middle7935", "revision": "682e52726b301568aefa32ce403276c3f27cc539c8ea7058d6ebe92f86390e87", "ptbr": "Cicatrizes Ressonantes"}
+{"id": "LocalText/skill_name_middle793566", "revision": "0e097a240fc39eb77861b22c87c9208dd1d5ddb754877a1475e86962a1cfbe70", "ptbr": "Fantasmas do Juízo Final"}
+{"id": "LocalText/skill_name_middle7941", "revision": "c34caf11a9847c5966711434c4292506258910b7fc203a256df2bf59a1fafbb9", "ptbr": "Ossos de Alma"}
+{"id": "LocalText/skill_name_middle79411", "revision": "81e89c4109b6975ed8fde186ff02885086ccf14d4a17445932135473e57b1689", "ptbr": "Grilhões"}
+{"id": "LocalText/skill_name_middle7942", "revision": "81e04e76dde470f53f96c7ec3a6350fd67ce286f08649c36bf738bdb273a75ed", "ptbr": "Salto"}
+{"id": "LocalText/skill_name_middle79422", "revision": "b4a47a66a27a0518d13732237b16bf8a2bbc450db8a86b70e71e226986d9e18d", "ptbr": "Chuva de Espinhos"}
+{"id": "LocalText/skill_name_middle7943", "revision": "f81103176aaa93b4f7c1cc5a1bbbf3fd2cd846ff1c52089d79d83b9782bbc7e9", "ptbr": "Enfurecimento"}
+{"id": "LocalText/skill_name_middle79431", "revision": "0dc0e7be99da2dda10662b8a87175f3344934944eac71030a76fce322cb3dd68", "ptbr": "Enfurecimento"}
+{"id": "LocalText/skill_name_middle7951", "revision": "db2a1f7067a19f7c2097fbaf3b99c7bb37da444df06eb4dac2d05baa690f4be8", "ptbr": "Flechas de Pena"}
+{"id": "LocalText/skill_name_middle7952", "revision": "2c9891d4b99191ef0d04f4b65fe8cade07a45c590fbdc7975894dd34b3e26738", "ptbr": "Tornado de Penas"}
+{"id": "LocalText/skill_name_middle7953", "revision": "8bcd8d1c9d5ce025307212873dfd52d1d63c7895d6c38cbdbab9aeae41ab1247", "ptbr": "Penas Malignas"}
+{"id": "LocalText/skill_name_middle7981", "revision": "87f3fc592996ce3c3501528c2e4a58adf4131ae562eddda37efed628d34caced", "ptbr": "Serpente Púrpura"}
+{"id": "LocalText/skill_name_middle7982", "revision": "b6158411856d7df3a37629dda729e199e87fcdc485bfd2cd0ca79a0bd1cfa33c", "ptbr": "Serpente Dourada"}
+{"id": "LocalText/skill_name_middle7983", "revision": "bea6a43f786c44439570b746d8462f4ddd21b18426973e1e27dc439722f64540", "ptbr": "Serpente Enorme"}
+{"id": "LocalText/skill_name_middle7984", "revision": "bf6cd56679768abf5c3aa782f619e2d7612d9c91d9868c8811d27975f6e2cd5e", "ptbr": "Veneno de Serpente"}
+{"id": "LocalText/skill_name_middle8001", "revision": "3e1eaa913e5c358adcdb1525a66ad22980f7b9c0f5bd032c14ca73aaf8aa41e0", "ptbr": "Chama Radiante"}
+{"id": "LocalText/skill_name_middle8002", "revision": "8093b3641a1d416967fa8d132217fad3ef7bf62ddea3602e443f462039356660", "ptbr": "Meteoros Flamejantes"}
+{"id": "LocalText/skill_name_middle8003", "revision": "77a02dd370114a588b6af02bb5949225c3a41ec6439ead7bb5b672c57cb01f42", "ptbr": "Golpe Flamejante"}
+{"id": "LocalText/skill_name_middle8041", "revision": "4df05b6a696da8e470dba009b76002e4ebdded73a4d2a773abde0dab9a73ca11", "ptbr": "Espinhos Vilos"}
+{"id": "LocalText/skill_name_middle804166", "revision": "4c05543aa2cfdfef53e573af4ad1c3588a73c4715bb0e7d309ce423209b00c76", "ptbr": "Espinhos Vilos"}
+{"id": "LocalText/skill_name_middle8042", "revision": "16a831ac41e81767a49756312a775c30bf1a10a63dc1e04b18dd9cc5ead7f509", "ptbr": "Atacante Insidioso"}
+{"id": "LocalText/skill_name_middle804266", "revision": "19467e8b4561d303055b9441280d9aaa2e6ff0c351f6169287d7cbf56a0c25db", "ptbr": "Atacante Insidioso"}
+{"id": "LocalText/skill_name_middle8043", "revision": "dd9f675fbe8b5b67d63e4e95610034d5a17669f123785125af39de199e16689b", "ptbr": "Todos por Um"}
+{"id": "LocalText/skill_name_middle8044", "revision": "b9c34fdf255cf0e8334d9e3d9b470bf45a11b71c1ea216bcf0e89cede0bd473d", "ptbr": "Quebrar o Selo"}
+{"id": "LocalText/skill_name_middle8051", "revision": "9b9e6de4c86d2a79a1116b66789aac5a59d6c5d32b7de56e53f77d4b927b501d", "ptbr": "Renascer das Cinzas"}
+{"id": "LocalText/skill_name_middle8052", "revision": "04e84f7080945335d18f509c5621b400a44f47960e17be91975fb3eb24dce1d3", "ptbr": "Chuva de Fogo"}
+{"id": "LocalText/skill_name_middle8053", "revision": "95b47b2d4086a84b048e360518f6a24de258d4c9cbb2e66e51d3176f720fc16a", "ptbr": "Chamas Fantasmagóricas"}
+{"id": "LocalText/skill_name_middle8061", "revision": "0111a4568add7d9fa758c75609797260234272a0a7f2df56d508bb5502411379", "ptbr": "Garras do Roc"}
+{"id": "LocalText/skill_name_middle8062", "revision": "9d5c3b2372e751a67026fa5383a66da49d695785e5930794a75d6e3f41787800", "ptbr": "Tornados Tridentes"}
+{"id": "LocalText/skill_name_middle8063", "revision": "fbad5f8adde6d569895dcee0f2b85616467ad7cc47dc82ab68603992dc74703e", "ptbr": "Oceano Sem Limites"}
+{"id": "LocalText/skill_name_middle8071", "revision": "87da61507b75e52ee6de544e095ef13e43739d2835212abadb8c0b0b78bf11de", "ptbr": "Tentativa Rápida"}
+{"id": "LocalText/skill_name_middle8072", "revision": "cc40daa4fc2970cb3a757e1bdde10fda678efaa8dff7d9e85808b0c115ff19b9", "ptbr": "Flechas Douradas"}
+{"id": "LocalText/skill_name_middle8073", "revision": "28d6fac5d223150bb7f19a51ef33bdd6d4c2be7c983886f57ee0bbb4e9342459", "ptbr": "Dardos de Pena"}
+{"id": "LocalText/skill_name_middle8111", "revision": "81f500368b46b534835eb20e14cddc14d48aa5391552d95aa401b0adad6b37e0", "ptbr": "Trovão Jorrante"}
+{"id": "LocalText/skill_name_middle8112", "revision": "9b5bacfea9fdf52317ac07d7ed2938cb9dba2c9587b22860aad3ddf94540dd1c", "ptbr": "Relâmpago Planador"}
+{"id": "LocalText/skill_name_middle8113", "revision": "7b23ef09023ade5ac740e571cf12dbe32c2d544a523bcacb67b2eb6e3250f7f4", "ptbr": "Trovão Rachador de Sol"}
+{"id": "LocalText/skill_name_middle8121", "revision": "724e3b4db19ef35059e1cf30c68667a162cb4e39f684e11f7a045103950c87d9", "ptbr": "Penas Erriçadas"}
+{"id": "LocalText/skill_name_middle8122", "revision": "6dc20c65265874c7b9d96b16bc141fc32f9bb02668d831d692e4ffa81f06fcfc", "ptbr": "Garra Ganhante Rápida"}
+{"id": "LocalText/skill_name_middle8123", "revision": "d82b269451dc06080c23a64bb324513eaf600263d43939b47d769a0ad87a246c", "ptbr": "Fio da Pena"}
+{"id": "LocalText/skill_name_middle8131", "revision": "185b8be44758929ccd481c0ed36180e74d8cbdcfda51d48e6f31a75d3bb35dbe", "ptbr": "Veneno Impercebido"}
+{"id": "LocalText/skill_name_middle8132", "revision": "d787aca8421014a51d63967b04b01a0250e5c6c7a24214324e62e7bffed35bea", "ptbr": "Toxina Maliciosa"}
+{"id": "LocalText/skill_name_middle8133", "revision": "0e6f2f7418b8ee524eda5b15bd3267db10a7cbe03f9f9d86744618ae46228e5c", "ptbr": "Telas Venenosas"}
+{"id": "LocalText/skill_name_middle8134", "revision": "d5acbc0048bec89026b54691212363a62d53fd99038abd934c08b96b4f4909d4", "ptbr": "Essência do Veneno"}
+{"id": "LocalText/skill_name_middle8141", "revision": "fce2cb45eb041009059b686a3f1af426cc0d38cf8758c267149f581fad2b78ba", "ptbr": "Chegada do Inverno"}
+{"id": "LocalText/skill_name_middle8142", "revision": "32aef96f25348a33b2a96ea5120d4d4e8661adf0f19fa831ad75e20206c26d96", "ptbr": "Sargentos Afiados"}
+{"id": "LocalText/skill_name_middle8143", "revision": "0a1984fec056fa5bee80da683cd7e5c7e38fea7d0fde2ea3cd5052c262dd3ecc", "ptbr": "Armadilha Gélida"}
+{"id": "LocalText/skill_name_middle8161", "revision": "f95014a3680d91a41b44b8ddf3c0f7862f88e886f7c1da9aee8c89a34d972319", "ptbr": "Chamas Brancas Ardentes"}
+{"id": "LocalText/skill_name_middle8162", "revision": "3d55ee6987ba46d029b5b6f503105c222db77e4f10777c94f2f6828ee8153daa", "ptbr": "Bolas de Fogo Sinistras"}
+{"id": "LocalText/skill_name_middle8163", "revision": "c4a17a2db6ccf1c8b5ae64870bf3f5f85650b1030a64a565833bbdc7b875da10", "ptbr": "Estouro de Chamas Brancas"}
+{"id": "LocalText/skill_name_middle8171", "revision": "ee178772c8a7577491cba21ac7307c63461bfdb6d63ac8459f9d71ce4eaa1af8", "ptbr": "Sabor de Cogumelo"}
+{"id": "LocalText/skill_name_middle8172", "revision": "57c158f1b2027a580de4a9f55d82591b8801e93611268e8347a20c762cf7d459", "ptbr": "Golpe de Cogumelo"}
+{"id": "LocalText/skill_name_middle8173", "revision": "351bfd4a55ea811beb9e70af00f3c53c48319bae663c50dd3c8c9f645eed10d1", "ptbr": "Golpe de Muitos Cogumelos"}
+{"id": "LocalText/uiBattleInfo_notSetPotmon", "revision": "1c8f7f14def9cfa50eeba94529e46960d4151bcef5a6216f35589771b62995ad", "ptbr": "Nenhum guardião designado."}
+{"id": "LocalText/uiBattleInfo_potmonDie", "revision": "d7721005dc9bc5b15484ce56f2e7dc8253dd92a5f9c5fe773e1ae94e8baa6ab6", "ptbr": "{0} morreu;"}
+{"id": "LocalText/uiBattleInfo_potmonHurt", "revision": "d77985f48877b78e037878d741b21c72ac0ce000a90e78678a0112bdc8f5cf21", "ptbr": "{0} está descansando;"}
+{"id": "LocalText/uiDevilDemonBag_tip", "revision": "865c0912744ed143726d358f9233f2064d5a4dbcca9aa5dda8bb8ba01a048d2a", "ptbr": "Um inventário preparado para os itens especiais relacionados aos Imps da Cabaça. Esses itens podem ser achados durante a aventura do Imp."}
+{"id": "LocalText/uiDevilDemonBag_title", "revision": "8e5622cc6fd2bdb9587b7f47fc4f3755d6ce5d23bbf8e4f48c2312257a280f69", "ptbr": "Inventário"}
+{"id": "LocalText/uiDevilDemonRefine_result1", "revision": "ad16677390d549309feb747597c075450ba8e5fb18ad1561a56c2f1b14e4480e", "ptbr": "Selecionar todos os Imps?"}
+{"id": "LocalText/uiDevilDemonRefine_result2", "revision": "30c71428d8c96628d28abc482cda83231b29fcc1d51eb7996a14729a99a3a18d", "ptbr": "Soltar todos os Imps?"}
+{"id": "LocalText/uiDevilDemonRefine_result3", "revision": "3c13c6263e8b233eecc7061d0791b64f9220483c9e47f5954689c7babd03f89c", "ptbr": "Selecionar {0} Imps e soltar {1} Imps?"}
+{"id": "LocalText/uiDevilDemon_LifeState1", "revision": "dfec5978792d4884f891e2455394cfa1ec9b3c9c4204472e8d3b662a08725a7c", "ptbr": "Não alocado"}
+{"id": "LocalText/uiDevilDemon_LifeState2", "revision": "14f8ae4818d7b5e6318152e322a832fbf974f1224f5f3bea3fd4e03ef7a7e2ab", "ptbr": "Destravável em {0}"}
+{"id": "LocalText/uiDevilDemon_absorbtip", "revision": "026899ca25eb0b676feac0dd1515e442db6a90b5f0354fba3a1406adee49a81c", "ptbr": "A quantidade máxima de monstros absorvidos da Cabaça vai aumentar com o Reino."}
+{"id": "LocalText/uiDevilDemon_allPotmon", "revision": "22edb23a60ce8a9090e9c4556b8d352e6b17b291c511db82a467cbad0dfdfaae", "ptbr": "Todos os Imps"}
+{"id": "LocalText/uiDevilDemon_bag", "revision": "e1db70ef4cf9e5d53f5ed787a844d6e68bed3a3a2308071227765b50b0698454", "ptbr": "Inventário"}
+{"id": "LocalText/uiDevilDemon_battletip", "revision": "751fb2fc0e605dd039acdac950e1a901a0bfc638cd4d60c9c17468d01074badf", "ptbr": "Para acionar a Proteção do Caminho Celestial, por favor, garanta que o seu Imp Guardião está [Não Moribundo].\\nQuando estiver em batalha, pressione <r>F</r> para invocar a forma verdadeira do Imp Guardião para assisti-lo por 12 segundos."}
+{"id": "LocalText/uiDevilDemon_canUpgrade", "revision": "c6031c403c0b87f7af10f678b6bc6c5ee96fe85c68b8c8163bf7e603e24ccd66", "ptbr": "Pronto para o Rompimento"}
+{"id": "LocalText/uiDevilDemon_collect", "revision": "4e7f69ec52a656aa41de4299daf3986dc283dd225a17639848a775f1e00ebcc3", "ptbr": "Monstros absorvidos: {0}/{1}"}
+{"id": "LocalText/uiDevilDemon_lifeTeamTitle", "revision": "73947eaccc9d4c6248ea5e963db7633b8efc0f8edcf5f7e5c27d01e1d0d9a447", "ptbr": "- Equipe"}
+{"id": "LocalText/uiDevilDemon_lifetip", "revision": "f06c108ca9d2a113462d7ee0474bcb646cb76154da25b4b28c96b36a238c7b06", "ptbr": "Você pode incluir Imps da Cabaça em Equipes de Aventura e arranjar uma aventura. Os Imps podem ganhar experiência durante a aventura; também podem trazer alguns tesouros de volta."}
+{"id": "LocalText/uiDevilDemon_livePotmon", "revision": "baf0bf35c23cd0dc06a8a5d94c5e219d87d2d01963feef0306ea682477516369", "ptbr": "Ajustar Equipe"}
+{"id": "LocalText/uiDevilDemon_potmonState1", "revision": "535b4c9aab6906110ad68c0337b52627d942fa42d018a105f2b353b50101964f", "ptbr": "Imp Guardião"}
+{"id": "LocalText/uiDevilDemon_potmonState2", "revision": "d5167c98dca76b078adbfdaf6ad90a39939f6c9b81c9e25765cdf2d3c223b1d4", "ptbr": "Equipes de Aventura"}
+{"id": "LocalText/uiDevilDemon_reborn", "revision": "31dc9461ae3c20fe933c6df1384ba3c1aa7a18e6fb802c2e85b9a89856258f93", "ptbr": "Proteção"}
+{"id": "LocalText/uiDevilDemon_rebornTip", "revision": "d4001adcf809e7ac5bfb674b3b8e4cedd5989b4f394cc866b7c0fea7ad1fc13f", "ptbr": "Quando você está em perigo (morrendo) em batalha, a Cabaça Mítica vai ativar a Proteção do Caminho Celestial para salvar você. <color=#a04c4c>(A Proteção do Caminho Celestial só pode ser acionada quando você traz o Imp Guardião à batalha)</color>"}
+{"id": "LocalText/uiDevilDemon_refine", "revision": "e1bb6eec0888068c0454b97612ea64cfee809cdd1f4dd3fe3ed1f9e81ef289b5", "ptbr": "Refinar Monstro"}
+{"id": "LocalText/uiDevilDemon_refine0", "revision": "0f372a1c076ab4e1fc7b7a1534f2e345a1ae25e41a8919dcc4d740b58363ee30", "ptbr": "Nenhum monstro disponível para refinar"}
+{"id": "LocalText/uiDevilDemon_refine1", "revision": "48185e418f8182e27261ee460c5558818535bd2ed3546564f85ee60d31a9ad1f", "ptbr": "Sem espaço para mais Imps"}
+{"id": "LocalText/uiDevilDemon_repair", "revision": "a3911d0d599e845d28ff58676ef835eb4da97fdd4d87bf85c3e4d02bebfdb64c", "ptbr": "Reparando"}
+{"id": "LocalText/uiDevilDemon_repair1", "revision": "f0816f30ec6fa86480091ad389b6c87f858eb257dea1ae3a36aef5b05ffcd71d", "ptbr": "Termina depois de {0} mês(es)"}
+{"id": "LocalText/uiDevilDemon_setPotmonTip", "revision": "db9af0b9a30997956bb49b532aeec0cb9607e2329eebde395f875cde9e9378fc", "ptbr": "O guardião está Ferido"}
+{"id": "LocalText/uiDevilDemon_usetip", "revision": "2f09ba2832db6adf57994260d91fa9828012fba28c6c6a41713917e2f1a0bf4c", "ptbr": "<size=20>Sobre a Cabaça Mítica:</size><size=2>\\n\\n</size><r>1. A Cabaça Mítica vai marcar automaticamente as Feras Míticas no campo de batalha. Uma vez derrotadas, aquelas Feras podem ser absorvidas na Cabaça.</r>\\n2. As Feras Míticas absorvidas podem ser refinadas e receber inteligência da Cabaça; então elas viram Imps da Cabaça.\\n3. Há múltiplos modos de interagir com os seus Imps da Cabaça. Por exemplo, você pode designar um imp como guardião ou arranjar uma aventura para coleta de recursos.\\n4. Quando você está em perigo, o Imp Guardião e a Cabaça Mítica vão proteger você ambos.\\n5. Depois de <r>acionar a Proteção do Caminho Celestial, a Cabaça Mítica vai se quebrar</r>. Se estiver jogando em modos que não o Caos, pode repará-la, mas o tempo exigido vai aumentar com as tentativas de reparo. <r>(A Cabaça não pode ser reparada no Modo Caos)</r>\\n6. Uma vez que a Cabaça se quebra, todos os Imps nela vão ser afetados. A atividade deles vai estar disponível de novo só depois que a Cabaça for reparada.\\n<size=2>\\n\\n</size><size=20>Como usar a Cabaça:\\n</size>1. Quando estiver em batalha, pressione <r>F</r> para invocar a forma verdadeira do Imp Guardião para assisti-lo por 12 segundos; então o Imp vai voltar à Cabaça para a próxima invocação.\\n2. Você pode arranjar aos Imps uma aventura para ajudá-los a ganhar experiência e também recursos.\\n3. Quando um Imp está Ferido, pode deixá-lo descansar na Cabaça por certo tempo para recuperar, ou alimentá-lo com certos Elixires para curar os ferimentos dele. (Elixires usados para curar um Imp Ferido podem ser achados durante a aventura dele)\\n4. Quando um Imp está Moribundo, deve alimentá-lo com certos Elixires para resgatá-lo. (Elixires usados para resgatar um Imp Moribundo podem ser achados durante a aventura dele)"}
+{"id": "LocalText/uiFairyLeagueReward_curReward", "revision": "6ab1706878638b9cbe868526bd6ef33ba96fff9cb1ab204ae06d409bae13b5ad", "ptbr": "Contribuição Atual:"}
+{"id": "LocalText/uiFairyLeagueReward_rewardCount", "revision": "038a7dcbf9c6a895b5c80244ccffb503089640d91c564e0436060e7b2abd423f", "ptbr": "Recompensa"}
+{"id": "LocalText/uiPiscesPendant_yisiwang", "revision": "b60a1b0b0e1c9e7cf2fd792d50eef6df103a6392320190cc88f54dd6397bcaed", "ptbr": "Morreu"}
+{"id": "LocalText/uiPotmonRefine_tip", "revision": "f2e4b03b583845a36bc0cfa324d7da5428aec993a9334489ef455e6e7818f49f", "ptbr": "Marque os imps a serem incluídos na Cabaça. Imps não marcados vão ser soltos."}
+{"id": "LocalText/uiPotmonRefine_title", "revision": "91ef72e55a243071c355a4b1c994cdee9c250beb10cafe7b81cbd9a57d49540c", "ptbr": "Refinação bem-sucedida"}
+{"id": "LocalText/uiPotmonbattle_tips", "revision": "995dac6af65c2012e7d7b13878592486d8e2bd69a22e8d41c3044d39d246f3fb", "ptbr": "<o>Pressione F</o> para invocar a forma verdadeira do seu Imp!\\n\\nQuando o PV da Fera Mítica está baixo, a sua Cabaça vai Marcá-la. Então, <o>pressione E</o> para absorver a fera na sua Cabaça. A absorção tem mais probabilidade de ter sucesso conforme o PV da fera declina."}
+{"id": "LocalText/ui_battleDie_lyhts", "revision": "034aea792d306cfaea1873a781e4ded39675314ee6d83074c531e32e8c2c3a18", "ptbr": "Cuidado! O Imp bloqueia um golpe crítico iminente contra você!\\nA Cabaça Mítica flutua no ar, e um feixe gentil de luz emana dela e envolve você.\\nA Cabaça Mítica acionou a Proteção do Caminho Celestial e vai se quebrar por causa disso.\\nVocê vai perder todos os itens que obteve nesta batalha."}
+{"id": "LocalText/ui_battleInfo_skill", "revision": "d7354f3c46883cc3b206657e55ab993ec07a107e28df3708f04d8d5240c5d1da", "ptbr": "Técnicas"}
+{"id": "LocalText/ui_lianyaohu_posui", "revision": "efac7f051175f96df5e058b9865073386b30a2141d9fb32677afac253ea9f0c7", "ptbr": "A Cabaça Mítica está quebrada"}
+{"id": "LocalText/ui_potmonListWork_again", "revision": "58f3ba6708cdc2e072c5afb4d6447746b7b946506b3b622e21851aebf5d190bd", "ptbr": "Mandar de novo"}
+{"id": "LocalText/ui_potmonListWork_againAsk", "revision": "80b398dfef1b401fd7d95ba0e7365397c0d4fab272f6ca65cb701ee215e29ebc", "ptbr": "Mandar a equipe atual para a aventura de novo?"}
+{"id": "LocalText/ui_potmonListWork_rest", "revision": "18ca9f12930d5802516cb2de3a7afeeaeab88f14313ed63294debda2f2aedf61", "ptbr": "Descansar"}
+{"id": "LocalText/ui_potmonListWork_studyBattleSkill", "revision": "3ed6e99e0c183f06d371d0f655f917857840861f9c92a332cd3390427f8d96a7", "ptbr": "Técnica de Batalha Aprendida"}
+{"id": "LocalText/ui_potmonListWork_studyFileSkill", "revision": "c83557d9912407f8d69e69128ab640f56a4ce98ea85a10d5ba49bf51762bf3c5", "ptbr": "Técnica de Aventura Aprendida"}
+{"id": "LocalText/ui_potmonListWork_title", "revision": "997ce406f427a53eea4115cd4d5cd07cefd5ec2415c6d5ea261ece2de866c167", "ptbr": "Registro de Aventura"}
+{"id": "LocalText/ui_potmonListWork_workDesc", "revision": "ece04cf402fe3c926364e4716e9ee73293d9ee0b4eeb53122d46303f3cde1b74", "ptbr": "Histórico de Aventura"}
+{"id": "LocalText/ui_potmonListWork_workProp", "revision": "8b1d9a7ef01cf2389651d03367640bb686d02d25919d38a652cc714cecc6b963", "ptbr": "Itens Obtidos"}
+{"id": "LocalText/ui_potmonList_BattleSkills", "revision": "b521821b486ed471bcdd39c542e340566496f468e2db96e096c6029fbad1479f", "ptbr": "Técnicas de Batalha"}
+{"id": "LocalText/ui_potmonList_BattleSkillsTips", "revision": "5015166542c0430a06d0079bd737fe251037bb6bedd5efcb8207dc35630e1137", "ptbr": "Sobre as Técnicas de Batalha: uma vez aprendidas, o Imp Guardião vai usá-las durante a batalha. Os Imps podem aprender mais técnicas de batalha participando de batalhas. Técnicas de batalha novas também podem ser aprendidas na aventura de um Imp."}
+{"id": "LocalText/ui_potmonList_BattleState", "revision": "d42a678befaf56aa0349120961225058bddc087892a9e2f6fb870e328b0ac0fb", "ptbr": "Designar como Guardião"}
+{"id": "LocalText/ui_potmonList_CanFurry", "revision": "d41591578040886465ac6d9e554ef0c260c8c96fe6b0fb82dd172b5bc672a319", "ptbr": "Pronto para Mudar de Forma"}
+{"id": "LocalText/ui_potmonList_Dying", "revision": "cfd16a359bb2c4603c9b9487ac3885cf2ee263153f5e0600012cfd336caa70ad", "ptbr": "Moribundo"}
+{"id": "LocalText/ui_potmonList_DyingTips", "revision": "e196a7d65450de832fffa1ea26e0bb2216a4af597d31fe48d66408b9d6c83715", "ptbr": "Pode usar {0} para uma recuperação rápida."}
+{"id": "LocalText/ui_potmonList_Feed", "revision": "69591c16a036b986e369610c5cdf7d6ba80a0c34058c6af84fde5d3a12eb4a8e", "ptbr": "Alimentar"}
+{"id": "LocalText/ui_potmonList_FurryNoStayState", "revision": "8d7ddce54e6b03162541aa5e5487ae29328f30b452279c86901d2a32879be0ac", "ptbr": "Não Ligado"}
+{"id": "LocalText/ui_potmonList_FurryStayState", "revision": "65fb6511dd97cb64ffcdcc900bd06187224a0ebc858e982f16c7c1e9376089a2", "ptbr": "Ligado"}
+{"id": "LocalText/ui_potmonList_Give", "revision": "6682e30a173fa1e5d3bf6fb91081751b38cdcae048fc64708b573112d135b9e1", "ptbr": "Transmitir Artes"}
+{"id": "LocalText/ui_potmonList_GiveUp", "revision": "a2256c9e10866b8ec83ea03023e0fb2c2ad6514c30b2f39b4274ad3132217d7b", "ptbr": "Soltar"}
+{"id": "LocalText/ui_potmonList_Hurt", "revision": "35a90f8e948caf646257cab7d477b0e09375e045c5826e6c8614429875099ba3", "ptbr": "Ferido"}
+{"id": "LocalText/ui_potmonList_HurtTips", "revision": "4cddd7dfa6002e85611a0b6dbb62ce6fc1ff990e7d4a11dc5d1de6e95a0df471", "ptbr": "Precisa de {1} mês(es) para recuperar. Pode <color=#C21414>alimentá-lo com {0}</color> para uma recuperação rápida."}
+{"id": "LocalText/ui_potmonList_InputName", "revision": "e06f8a80e5a89815b8043d6b7e39d84659b49124da2c64747365918c516eba2d", "ptbr": "Digite um nome novo"}
+{"id": "LocalText/ui_potmonList_LifeSkills", "revision": "ba449db36889626a1015cdd7765e9d02765738482c6752707a3570ce9aaa124f", "ptbr": "Técnicas de Aventura"}
+{"id": "LocalText/ui_potmonList_LifeSkillsTips", "revision": "081430723f488f4863be91b9d185a736789b534ce3232c859c6c880de788832d", "ptbr": "Sobre as Técnicas de Aventura: estas técnicas podem ser eficazes durante a aventura de um Imp. Os Imps podem aprender mais técnicas de aventura na aventura deles. Técnicas de aventura novas também podem ser aprendidas participando de batalhas."}
+{"id": "LocalText/ui_potmonList_PotmonAttr", "revision": "7f05190e29dd50a70f12363b0ad3bc51e4e0b5aae65fb38407bf275a4862fe83", "ptbr": "Atributos do Imp"}
+{"id": "LocalText/ui_potmonList_Stay", "revision": "92d95d8df4aa7d3147f851509a5932d233c3b990cea5c1d3bd30baf9bbf56255", "ptbr": "Ligar"}
+{"id": "LocalText/ui_potmonList_TipsGrade", "revision": "8ade0a7a1776851154d357d29dc75a93d12ed4a62cf2cd2f382402545f01cc0a", "ptbr": "Depois de obter EXP suficiente, o Imp da Cabaça pode fazer o Rompimento ao próximo reino. O Rompimento exige um item especial: o <r>Elixir de Reino do Imp</r> (obtenível da aventura do Imp). Os Imps podem obter EXP da aventura ou usando o <r>Elixir de EXP do Imp</r> (obtenível da aventura do Imp)."}
+{"id": "LocalText/ui_potmonList_Tran", "revision": "a741e858f6487670657d4312cc0c480b6a7e599c515424640a697115e11cefc0", "ptbr": "Mudar de Forma"}
+{"id": "LocalText/ui_potmonList_bagMaxTips", "revision": "484ecbdbad333fb394a9f47ed95eef6cc9668af0e0180f2c16c1b0c50cc4d311", "ptbr": "O inventário do Imp está cheio"}
+{"id": "LocalText/ui_potmonList_battleCantWork", "revision": "77db50f0f3ca6c7d798335ac84129d2278f83d67bf3fe76ff0ac63b14167dd03", "ptbr": "Ele não pode entrar na aventura quando está guardando."}
+{"id": "LocalText/ui_potmonList_battleingTips", "revision": "bfda87ce5d7c888bf4b7f2f1fcec64a769d8d8c11867c7641aeb0d24c9f5363a", "ptbr": "Ele está designado agora."}
+{"id": "LocalText/ui_potmonList_btnClear", "revision": "d4d010f35661f58705d20c53d36283a2864ba2ab8b978b16108838aa7e3fe19f", "ptbr": "Limpar"}
+{"id": "LocalText/ui_potmonList_btnRecall", "revision": "a4811ca71da3d23b3d3a5a687d191900d0f8991b49d14a049d56cd6ed40643b6", "ptbr": "Chamar de Volta"}
+{"id": "LocalText/ui_potmonList_btnSend", "revision": "6a3bf50631150b941f81c9f35e76b1639d37223a4f0f312db637f4fbf03a4e47", "ptbr": "Mandar"}
+{"id": "LocalText/ui_potmonList_canUpLevel", "revision": "725303ee0b1ed784dbb95e41bcd8ee810658e91c438ddf558855a20661736ee1", "ptbr": "Pronto para o Rompimento"}
+{"id": "LocalText/ui_potmonList_cantBattle", "revision": "4d88384859ff6fbdec468bf68ce0adb44e53007adddfaba6cde947788c31329e", "ptbr": "Ele não pode ser designado agora."}
+{"id": "LocalText/ui_potmonList_cantConver", "revision": "da4c452310f16ee334aa2b5129552da0e3612e71c66103fd472edcc5c66e1782", "ptbr": "Ele não pode mudar de forma agora."}
+{"id": "LocalText/ui_potmonList_cantUpGradeTips", "revision": "7cf303d4b18c58e815cea36b83013e263d685d4dbf59a87b522064e20b99c6a2", "ptbr": "Os requisitos de Rompimento não foram cumpridos"}
+{"id": "LocalText/ui_potmonList_checkRecall", "revision": "33851e108f1b7ad1eea4dc1655668115477785f351c658328975e4b17750f76f", "ptbr": "Chamar a equipe de volta agora? (A recompensa da aventura deste mês vai ser perdida)"}
+{"id": "LocalText/ui_potmonList_converCantWork", "revision": "81473c6db22683442a8a644da0999bd68ef2a31f01c655c38a19c9bc5b059bae", "ptbr": "Ele não pode entrar na aventura agora."}
+{"id": "LocalText/ui_potmonList_count", "revision": "72212f2eec1d7ee4ed7f4d1fa65722f0d0bd0423d017b280e31bb87c60aab662", "ptbr": "Imps: {0}/{1}"}
+{"id": "LocalText/ui_potmonList_dying", "revision": "1206996a09c178715fdecbad0ffe5f5f327304052800bd77f229a1a1881fcc79", "ptbr": "Moribundo"}
+{"id": "LocalText/ui_potmonList_giveFail", "revision": "3ddaae5250d12d0beaf0c73bbef7a8162918bf24b890c1e21798936a9263fc9a", "ptbr": "Já aprendeu manual este mês"}
+{"id": "LocalText/ui_potmonList_giveupTips", "revision": "38ea1f8e7ea08e7170308cd3475245928a2034b45d0a954be15f9ceb81eec5da", "ptbr": "Soltar o Imp?\\nEle nunca vai voltar depois disso."}
+{"id": "LocalText/ui_potmonList_healthCantWork", "revision": "9b42257e68857c3ddb56073e5c88b66a64e6a1d155f77e62fc069e53a01a1692", "ptbr": "Ele não pode entrar na aventura depois de mudar de forma."}
+{"id": "LocalText/ui_potmonList_hurt", "revision": "8aec05bb7a6f9a868164a893a194d9def036367a1ebc750a46c9ee6c5f21f654", "ptbr": "Ferido"}
+{"id": "LocalText/ui_potmonList_isOnTeam", "revision": "27750b8aacdc62e230f207633fdc7db3e055ea1f7308635146cc9b3bd9421e32", "ptbr": "Ele está numa equipe agora."}
+{"id": "LocalText/ui_potmonList_lockTeam", "revision": "f2292860ac964d511d7a605ffe8cfd6535e0a33450f2446221eb5fe4d4a98fb5", "ptbr": "(Alcance {0} para destravar)"}
+{"id": "LocalText/ui_potmonList_lockUnit", "revision": "f1c97b0df7690001851ac96125c446b8f88e05b906796990cd824e7de6da67c4", "ptbr": "Destrava em {0}"}
+{"id": "LocalText/ui_potmonList_needGradeProp", "revision": "eb95fedfed1ae569f00f3d590ae527dbfdfac2065fda855d26573559883be001", "ptbr": "{itemName2823002} insuficiente. Obtenível da aventura do Imp."}
+{"id": "LocalText/ui_potmonList_opTips", "revision": "16e59947a89b5650119b158136cba595bae27e7df1b56574fa0813b5c022803b", "ptbr": "Clique ou arraste com |shubiaozuoji| para ajustar a equipe"}
+{"id": "LocalText/ui_potmonList_teamName1", "revision": "91768c08e676ea37e5fedf8a8eb25be920f77cfdd26d102f3f5bb03c6a2b8b9d", "ptbr": "Equipe 1"}
+{"id": "LocalText/ui_potmonList_teamName2", "revision": "eb3effe3ef38c12ae7cd4b604c4ea0da831efbd562102df086d32b633b095872", "ptbr": "Equipe 2"}
+{"id": "LocalText/ui_potmonList_teamName3", "revision": "9cc6fae363847100cc188bb323c3ffe4766492d57e684e6339476066ac1ae79d", "ptbr": "Equipe 3"}
+{"id": "LocalText/ui_potmonList_teamName4", "revision": "63f3a15c3911f73e7bc888e888d6f60076a7274a42362eb6ab378600e2775ddb", "ptbr": "Equipe 4"}
+{"id": "LocalText/ui_potmonList_tipsDesc", "revision": "f3c07d1feaa8d41165d6028e06f35e9d81b2e239ca203be8da9721644732e489", "ptbr": "Depois de refinados, os Imps obtidos vão ser exibidos na lista. A quantidade máxima de Imps vai aumentar com o Reino do personagem."}
+{"id": "LocalText/ui_potmonList_title", "revision": "dba49b502bbb29cc589aa1d928a45853804f820eeb7cad34780fbbac1189cb80", "ptbr": "Lista de Imps"}
+{"id": "LocalText/ui_potmonList_title1", "revision": "6df134fe778693cd90256b3a6ee86c2de84ded780264db4d8ede81ff34349a94", "ptbr": "Informações do Imp"}
+{"id": "LocalText/ui_potmonList_title2", "revision": "9fce272a2f79edc632590e1e3363fee96f7e1f08ed8effc9314bb4d71c604d37", "ptbr": "Equipes"}
+{"id": "LocalText/ui_potmonList_unlockTeam", "revision": "fcff375ded56d2a2f6c89bba79e3d2d2c888bd32b662f19a2fdfed168e6e529a", "ptbr": "(Destrave em novas equipes)"}
+{"id": "LocalText/ui_potmonList_unlockUnit", "revision": "539ccc015cd001aaaf999cf307e644202209f8faf7ec7231cd2b663dad8c9921", "ptbr": "Destravável"}
+{"id": "LocalText/ui_potmonList_upGradeTips", "revision": "8eeb4a48fe932dafd088ec5deb8f620e43d1c7091b1bc4dd82c32ec736ac4547", "ptbr": "Usar {itemName2823002} para ajudar {0} a fazer o Rompimento?"}
+{"id": "LocalText/ui_potmonList_workCantWork", "revision": "16e48e5877ea7949a941002bbb302712dec29c3319c225de28662c854e229fa2", "ptbr": "Ele não pode trocar de equipe durante a aventura"}
+{"id": "LocalText/ui_potmonList_working", "revision": "6c48ac09150afe2b9fde75c5371df1644d5809fabbd5c8067123c5c949e6011c", "ptbr": "Aventurando"}
+{"id": "LocalText/ui_potmonList_working2", "revision": "51729029a6af1f95798f225cda2b6bfe8fd92c50e4ce0a512a375bbdab534b93", "ptbr": "Aventurando:"}
+{"id": "LocalText/ui_potmonList_workingTips", "revision": "bed4f6669eda2da91d6f48f40c158417c853ac07df8268d2484d3527a6f3bdcc", "ptbr": "Ele está numa aventura agora."}
