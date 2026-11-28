@@ -3022,3 +3022,38 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | ice sculpture | escultura de gelo | morte |
 | Haste makes waste | a pressa faz desperdício | provérbio |
 | self-destruction | autodestruição | selo |
+
+### Lote 0163 (Ao Yao, o líder que ri e os amores não correspondidos)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Ao Yao | Ao Yao | consistente (lotes 148-149) |
+| dragon princess | princesa dragão | |
+| Mystic Realm | Reino Místico | consistente |
+| spider silk | seda de aranha | teia |
+| arachnid | aracnídeo | forma verdadeira |
+| spatial rift | fenda espacial | |
+| Immortal Wardrobe | Guarda-Roupa Imortal | consistente |
+| Sect Leader | Líder de Seita | consistente |
+| hysterical laughter seal | selo do riso histérico | cena |
+| sectarian supremacy | supremacia sectária | |
+| enjoy the view | desfrutar da vista | ironia |
+| to purg the cold energy | expurgar a energia fria | doença de Gelo |
+| cold energy | energia fria | consistente |
+| sea of Qi | mar de Qi | |
+| Dual Cultivation | Cultivo Duplo | consistente |
+| leaps of clarity | iluminação | |
+| Sworn sibling | irmão jurado | |
+| Bitterfly | Bitterfly | nome próprio |
+| Nether Demon | Demônio do Submundo | consistente |
+| Humiliate and shatter Taoist Mind | Humilhar e espatifar a Mente Taoísta | opção |
+| Eight Wastes | Oito Desoladas | consistente |
+| Fallen Valley | Vale do Submundo Caído | consistente |
+| residual souls | almas residuais | |
+| oito desoladas | Oito Desoladas | |
+| Ay | ei | interjeição |
+| Miss | senhorita | vocativo |
+| regozijar | atesourar | grafia |
+| Puf | Puf | riso chinês |
+| Dao partners | parceiros de Dao | vínculo |
+| Yang / Yin Mirage Sand Table | Mesa da Miragem Yang / Yin | consistente
