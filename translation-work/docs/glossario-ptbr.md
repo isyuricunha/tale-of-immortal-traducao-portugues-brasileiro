@@ -1056,3 +1056,24 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Sect Dispatch Authority | Autoridade de Despacho da Seita | autonomia de anciões |
 | Lei Ze / Bingyi / Jingwei Sea / Suiren Tree / Drought Demon Tomb | Lei Ze / Bingyi / Mar de Jingwei / Árvore Suiren / Túmulo do Demônio da Seca | ruínas míticas |
 | Eye of Providence artifact guide | Guia do Artefato do Olho da Providência | tecla F, Rompimento por Percepção |
+
+### Lote 0078 (Aliança dos Cultivadores em Chi You, Percepção Celestial, Provação Transcendente e Galinhas Imortais)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Cultivator Alliance / Alliance Master / Alliance Guard | Aliança dos Cultivadores / Mestre da Aliança / Guarda da Aliança | — |
+| Luo Ying / Gu Yuan'er / Gu Nangang / Xiang Lingjun / Bihong / Goumang / Duanmu Yinglan / Mu Kuiyuan | Luo Ying / Gu Yuan'er / Gu Nangang / Xiang Lingjun / Bihong / Goumang / Duanmu Yinglan / Mu Kuiyuan | personagens |
+| Heavenly Insight (mirror artifact) | Percepção Celestial | espelho de bronze que rastreia Jiuying |
+| Nether Air Condensation / Nether Condensation | Condensação de Ar do Submundo | — |
+| Heaven Sacrifice Altar / Monster Resisting Altar | Altar de Sacrifício Celestial / Altar de Resistência a Monstros | — |
+| Jiuying / Taotie / Taowu / Xingtian / Chaos | Jiuying / Taotie / Taowu / Xingtian / Caos | monstros de Chi You |
+| Wave of Monsters / Lair of Desolation | Onda de Monstros / Covil da Desolação | — |
+| Breath of Chaos / Blessed Breath / Spirit Breath of Chaos/Peace | Hálito do Caos / Hálito do Caos Abençoado / Hálito Espiritual do Caos/da Paz | Qi Antigo para domar a Semente do Submundo |
+| Transcendent Trial / Heavenly Glass / Mirage Qi Orb / Sea Sparkle | Provação Transcendente / Vidro Celestial / Orbe de Qi Miragem / Cintilância do Mar | rompimento ao Reino Transcendente |
+| Mirage | Miragem | lugar que produz o Orbe |
+| Immortal Chicken / Cockfight Chicken / Immortal Power Pts | Galinha Imortal / Galinha de Briga / Pts de Poder Imortal | hall de galinhas (Imortais: Rei Luhua, Jianyi, Dijiang etc.) |
+| Mushroom Man / Heavenly Card | Homem Cogumelo / Cartão Celestial | Imortal Zigu |
+| Ancient Scroll / Penta Indica Rice / Lead Residue | Pergaminho Antigo / Arroz Índica Penta / Resíduo de Chumbo | missões da Aliança |
+| Flame Begonia | Begônia Flamejante | — |
+| Reborn Artifact / Transcendent Artifact | Artefato Renascido / Artefato Transcendente | bonecos de sangue e melodia com variações |
+| Divine Mulberry Guardian | Guardiã da Amoreira Divina | — |
