@@ -2433,3 +2433,41 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | lapdog | capacho | insulto |
 | eight desolations (八荒) | Oito Desoladas | cosmologia |
 | lain of the plum poem (2823621) | verso poético mantido com \\n literal | poema de Lou Ye |
+
+### Lote 0146 (Pupila Luminosa de Seis Olhos e Xiang Laichi)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Six-Eyed Bright Pupil | Pupila Luminosa de Seis Olhos | a aranha <ta4> |
+| Xiang Laichi / Lan You / Ao Yao | nomes próprios mantidos | personagens |
+| Miss Ao | Senhorita Ao | vocativo |
+| arachnid monster | monstro aracnídeo | recorrente |
+| spider silk | seda de aranha | rede de <ta4> |
+| silk knot | nó de seda | item de rastreio |
+| web-weaving technique | técnica de tecelagem de teias | investigação |
+| ley line | veia terrestre | consistente (lote 145) |
+| purple crystal / nether crystal | cristal púrpura / cristal do submundo | condensação |
+| Nether Air condensation | condensação de Ar do Submundo | mistério do mundo |
+| Frost Palace of Snow | Palácio Gélido da Neve | santuário |
+| Upper Realm | Reino Superior | frio |
+| Mu Xian | região mantida | região |
+| Hua Feng | região mantida | MonthLog |
+| Greater Demon | Demônio Maior | MonthLog |
+| demon monster king | rainha monstro demoníaca | ameaça |
+| monster kings | reis monstro | Chi You |
+| orb | órbe | tesouro da aranha |
+| frostbite / frost damage | congelamento / danos de gelo | consistente (lote 110) |
+| Mirror Images | Imagens Espelho | técnica |
+| Guqin | mantido | instrumento |
+| Celestial Chart | Carta Celestial | consistente (lote 110) |
+| Celestial Palace Universe Map | Mapa do Universo do Palácio Celestial | mapa ritual |
+| Eight Wildernesses | Oito Desoladas | consistente (lote 145) |
+| Way of Heaven | Caminho do Céu | despertar final |
+| playing house | brincando de casinha | idiomática |
+| game of cat and mouse | jogo de gato e rato | idiomática |
+| silver tongue | lábia | idiomática |
+| buried six feet under | enterrados a seis palmos de fundo | idiomática |
+| cut from the same cloth | feitos do mesmo pano | consistente (lote 145) |
+| ignorance is bliss | a ignorância é felicidade | provérbio |
+| Langya Pavilion (琅琊阁) | Pavilhão Langya | log chinês |
+| Vale do Submundo Caído (陨幽谷) | tradução do log chinês | eventLog 2840003 |
