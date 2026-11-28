@@ -2636,3 +2636,42 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | garrulous mother | mãe tagarela | Yuan'er sobre Luo Ying |
 | a handful | um punhado | criança difícil |
 | heaven-chosen | Escolhido do Céu | consistente |
+
+### Lote 0152 (Espelho do Sonho do Coração, a queda do Mestre e o Cofre da Árvore)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Heartdream Mirror | Espelho do Sonho do Coração | artefato de Nangang |
+| Wu Yiman | Wu Yiman | cultivadora misteriosa |
+| monster Chaos / beast Chaos | monstro Caos / fera Caos | Taotie morto |
+| Tree Vault | Cofre da Árvore | reino da árvore gigante |
+| Muzheng Goumang | Muzheng Goumang | divindade da Madeira |
+| Divine Mulberry | Amora Divina | legado dele |
+| Divine Mulberry Guardian | Guardiã da Amora Divina | Bihong |
+| Bihong | Bihong | espírito auxiliar |
+| aide spirit | espírito auxiliar | Bihong |
+| Wood Qi | Qi de Madeira | poder de Goumang |
+| Wood Spirit | Espírito de Madeira | hálito condensado |
+| Fire Nether Essence | Essência Nether de Fogo | despertar |
+| Heavenly Power | Poder Celestial | Transcendente |
+| Heavenly Shell | Casca Celestial | provação do relâmpago |
+| True Sight Smoke | Fumaça da Visão Verdadeira | proteção |
+| Spirit Shackles | Grilhões Espirituais | tortura de Xiang |
+| Spiritual Root | Raiz Espiritual | removida |
+| Mind Sea | Mar Mental | consistente (lote 150) |
+| Mind Skill | Perícia Mental | ensino de Luo Ying |
+| Evergreen | Sempreverde | monstro atacante |
+| Mulberry Branch Fragment | Fragmento do Ramo de Amora | isca |
+| wood plaque | tábua de madeira | perfume |
+| Wenshu Mansion | Mansão Wenshu | local |
+| sunflower / fire sunflower | girassol / girassol de fogo | coleta |
+| Flame Begonia / Icy Begonia | Begônia de Chama / Begônia Gelada | coleta |
+| apothecary | boticário | aliança |
+| Spiritual Item | Item Espiritual | recompensa |
+| schoolmates | colegas de escola | Xiang e Luo Ying |
+| lump of charcoal | monte de carvão | corpo do Mestre |
+| once in every three years | uma vez a cada três anos | Dia de Céu Claro |
+| battlewise | experiente em batalha | cultivador |
+| pull the wool over my eyes | puxar a lã sobre os olhos meus | idiomática |
+| where there is a will, there is a way | onde há vontade, há um caminho | provérbio |
+| bigwig | grande figura | Yuan'er sobre o Mestre |
