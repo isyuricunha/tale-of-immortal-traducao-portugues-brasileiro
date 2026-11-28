@@ -1681,3 +1681,16 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | spar / sparring | spar / spars | mecânica (mantido) |
 | {gradeV|1|B} / {grade|B} / {item} | tokens intactos | cobranças e presentes |
 | Body Reconstruction | Reconstrução do Corpo | consistente com o lote 108 |
+
+### Lote 0115 (Duelos: clemência, execuções e vinganças de missão)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| battle lines have been drawn | as linhas de batalha foram traçadas | recorrente |
+| unfinished business | contas pendentes | recorrente |
+| tear you limb from limb | rasgá-lo em pedaços | recorrente |
+| favorite protege | pupila favorita | vingança do mentor |
+| consolation prize | prêmio de consolação | suborno de misericórdia |
+| Ugh—aaaaaah!!! | Argh: ááááh!!! | grito de morte, sem travessão |
+| Do you submit? | Se submete? | vitória de spar |
+| easy pickings | presa fácil | provocações |
