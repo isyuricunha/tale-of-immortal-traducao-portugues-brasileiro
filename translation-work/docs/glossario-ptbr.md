@@ -3057,3 +3057,35 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Puf | Puf | riso chinês |
 | Dao partners | parceiros de Dao | vínculo |
 | Yang / Yin Mirage Sand Table | Mesa da Miragem Yang / Yin | consistente
+
+### Lote 0164 (os pretendentes e os prefixos de combate)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| BattleSkillPrefixName | prefixo de técnica de batalha | 297 prefixos |
+| Hoverer's / Dancer's | Voo / Dança | prefixos em possessivo |
+| ley lines | veias telúricas | |
+| nemesis | nemesis | rival |
+| Lou Ye | Lou Ye | consistente (lote 145) |
+| cookie-cutter landscapes | paisagens padronizadas | idiomática |
+| free as the wind | livre como o vento | |
+| wild crane | grou selvagem | |
+| to be cooped up | ficar enjaulado | |
+| pauper | mendigo | |
+| Ab-so-lute-ly not | De jei-to ne-num | ênfase silábica |
+| pearls of wisdom | pérolas de sabedoria | ironia |
+| no can do | não dá | coloquial |
+| troublemaker | encrenqueira | carinho |
+| little rascal | pestinha | |
+| to go to such lengths | ir a tais extremos | |
+| to turn to mush | virar papa | |
+| child's play | brincadeira de criança | desdém |
+| dregs | borra | |
+| passing guests | hóspedes de passagem | |
+| Have at you! / En garde! | En garde! | duelo |
+| joões-ninguém | nobodies | consistente (lote 163) |
+| 敖瑶 | Ao Yao | chinês direto |
+| 青影 | sombra verde-azulada | |
+| 木糠之气 | odor de serragem | |
+| 留书一封 | uma carta deixada | |
+| 道侣 | parceiros de Dao | consistente |
