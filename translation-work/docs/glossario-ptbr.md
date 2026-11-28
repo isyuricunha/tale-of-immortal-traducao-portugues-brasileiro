@@ -2260,3 +2260,33 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | sunny | solar | caráter |
 | average in humor | mediano em humor | caráter |
 | {garde|A} token | typo do EN mantido verbatim | recrutamento |
+
+### Lote 0140 (Dramas de resgate, romance e sacrifícios)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| damsel in distress | donzela em apuros | drama de resgate |
+| molestation | molestação | assédio |
+| Reincarnation Stone | Pedra da Reencarnação | romance |
+| everlasting promise | promessa eterna | romance |
+| Breath of Soul Formation | Hálito de Formação de Alma | elixir de reino |
+| Soul Formation | Formação de Alma | reino, consistente (lote 108) |
+| Hellish Dangkang | Dangkang Infernal | chefe da caverna |
+| Monster Mystic Realm | Reino Mítico dos Monstros | evento |
+| Interspatial Ring | Anel Interspacial | consistente (lote 130) |
+| bodily injury | ferimento corporal | logs |
+| retain my innocence | manter a minha inocência | logs |
+| drive a wedge between us | fincar uma cunha entre nós | intriga |
+| speak ill of someone | falar mal de alguém | intriga |
+| slandered | caluniou | intriga |
+| noble bearing | porte nobre | appellation |
+| gracefulness | galhardia | appellation |
+| bowls one over | derruba qualquer um | idiomática |
+| world-dominating existence | existência dominadora do mundo | consolo |
+| suppress groups | subjugar grupos | consolo |
+| blockhead | tronco | romance cômico |
+| erase you from my heart | apagá-lo-ei do coração meu | separação |
+| stall it | segurá-lo | sacrifício |
+| frail form | forma frágil | fêmea |
+| steady form | forma firme | macho |
+| Spirit (address) | Espírito | vocativo do espírito de artefato |
