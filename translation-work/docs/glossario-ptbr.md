@@ -1538,3 +1538,24 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Enigmatic Stone / Enigmatic Soul | Pedra Enigmática / Alma Enigmática | tesouro de Fundir Percepções |
 | Rewrite Destiny | Reescrever o Destino | consistente com o lote 87 |
 | Constellation Archery / Feathered Form / Unstoppable Wings / Violet Cosmos / Qi Triplication / Thunderous Barrage / Ally of Spirits / Mirrored Move | Arquearia das Constelações / Forma Emplumada / Asas Imparáveis / Cosmos Violeta / Trilocação de Qi / Barragem Trovejante / Aliado dos Espíritos / Movimento Espelhado | técnicas dos personagens |
+
+### Lote 0106 (Terra do Sem-Retorno, Unicórnio Flamejante e corcel cerúleo)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Haoran Breath | Hálito Haoran | 浩然之气, guardado na Terra do Sem-Retorno |
+| Originverse | Origenverso | plano do pó do cosmos, fonte das passagens |
+| Ground of No Return | Terra do Sem-Retorno | masmorra da DLC |
+| drawing force | força de atração | força de ascensão |
+| Golden Crow(s) | Corvo(s) Dourado(s) | dez sóis de Hou Yi |
+| Jade Bird Clan | Clã do Pássaro de Jade | clã ancestral |
+| Sky Double Pupils | Pupila Dupla Celestial | dom de Chuva da Noite |
+| Fiery Unicorn / azure steed | Unicórnio Flamejante / corcel cerúleo | criatura do arco |
+| Immortal Rope | Corda Imortal | artefato de captura |
+| Rosy Gum | Goma Rosada | remédio do corcel |
+| Mountain Specter | Espectro da Montanha | monstro |
+| Mythical Gourd | Cabaça Mítica | consistente com o lote 87 |
+| Supreme Anvil / Supreme Forge | Bigorna Suprema / Forja Suprema | masmorra e provação |
+| Nil Root Constitution | Constituição Sem Raízes | traço congênito |
+| Gone with the Chicken's Wings | Fugir com as Asas da Galinha | arte secreta do Homem Cogumelo |
+| Just Notes | Notas Justas | música do Clã do Pássaro de Jade |
