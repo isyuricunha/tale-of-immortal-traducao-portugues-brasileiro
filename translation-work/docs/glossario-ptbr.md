@@ -2791,3 +2791,40 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | shouting out | parabéns | |
 | eyesore | incômodo | tributos |
 | tribute | tributo | extorsão |
+
+### Lote 0156 (mediações, bênções de pai e a Constituição de Raiz Nula)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Nil Root Constitution | Constituição de Raiz Nula | destino do viajante |
+| feeble spiritual roots | raízes espirituais fracas | |
+| Supreme Forge | Forja Suprema | lenda de Pangu |
+| Pangu's shin bone | osso da canela de Pangu | cosmologia |
+| Manual Pavilion | Pavilhão de Manuais | consistente |
+| librarian | bibliotecário | cargo |
+| Reverse Blood Technique | Técnica de Sangue Reverso | manual |
+| Dangkang | Dangkang | fera das Colinas de Cem Mil |
+| miasma | miasma | Colinas de Cem Mil |
+| mystic realm | reino místico | consistente (lote 148) |
+| Heaven-chosen | Escolhido do Céu | consistente |
+| Taoist Mind | Mente Taoísta | consistente |
+| Divine Thought | Pensamento Divino | detecção telepática |
+| playerIsParentBless* | bênção do pai | mediação |
+| in cahoots | coligados | idiomática |
+| taste of your own medicine | provar a própria medicina | idiomática |
+| no smoke without fire | não há fumaça sem fogo | idiomática |
+| royal friends | amigos nobres | parentes |
+| blow into smithereens | espatifá-lo em cacos | ameaças |
+| blood will have blood | sangue pede sangue | vinganças |
+| pushover | mole | duelos |
+| high and mighty | toda poderosa | duelos |
+| get on my nerve | me tira do sério | idiomática |
+| death warrant | sentença de morte | ameaças |
+| all bets are off | nada mais é garantido | idiomática |
+| turn down / declined | recusado / declinado | visitas |
+| narrow escapes | fugas por pouco | consistente |
+| low spirits | abatido | humor |
+| whimsical | caprichoso | consistente (lote 129) |
+| Alas | Alas | suspiro do viajante |
+| inside and out | de dentro e de fora | idiomática |
+| deal | combinado | acordos |
