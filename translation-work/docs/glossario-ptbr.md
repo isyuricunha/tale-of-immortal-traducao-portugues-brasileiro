@@ -724,3 +724,13 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Spiritual Fox / Phantom Orb / Immortal Blast / Brutal Storm / Ball of Lightning | Raposa Espiritual / Orbe Fantasma / Explosão Imortal / Tempestade Brutal / Bola de Raio | invocações |
 | sprite_race passives: Energized Vitality / Ice Queen / Vitalization / Sound of Clarity / Shadow Stalker / Bestial Power / Savage Wrath / Motivated Fighter / Will of Stone / A Horn for a Horn / Thirst of Blood | Vitalidade Energizada / Rainha do Gelo / Vitalização / Som de Clareza / Perseguidor das Sombras / Poder Bestial / Ira Selvagem / Lutador Motivado / Vontade de Pedra / Chifre por Chifre / Sede de Sangue | passivas de raça |
 | Diálogos dos espíritos 1006-1008 (Leng Jingtang, Dragão Flamejante Caronte, Voodoo) | traduzidos por completo | — |
+
+### Lote 0057 (Desbloqueios de talentos de Espíritos de Artefato)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Kill X (Normal/Elite/Mythical) x{0}/N to unlock | Mate X (Monstro normal/de Elite/Fera Mítica) x{0}/N para desbloquear | monstros: Esgrimista, Garota da Tundra, Zumbi de Gaiola, Demônio da Seca, Espírito Raposa, Horror sem Cabeça, Macaco Albino, Esqueleto Arqueiro, Marteladores… |
+| Requires X x{0}/N | Requer X x{0}/N | Elixires G2-G4 e materiais (Pelo de Raio Roxo, Escama de Raio, Bracelete de Jade…) |
+| Trigger Adventure: X {0}/1 time or submit {0}/1 … to unlock | Acione a Aventura: X {0}/1 vez ou entregue {0}/1 … para desbloquear | aventuras: Fruto Espiritual num Penhasco, Guaxinim e Raposa, Luz Colorida, Fera Estranha, Rato Estranho de Asas Roxas, Lago Congelado… |
+| Sect/Town/Alliance Mission unlock rules | Missões de Seita/Cidade/Aliança nos mesmos termos do lote 45 | Varrer Monstros, Reparar o Muro, Dominar Monstros, Matar Inimigo da Seita… |
+| Debate/Spar/Send gifts/Invite/Small Talks … times to unlock | Debate/duelos de treino/presentes/convites/conversas de bobeira … vezes para desbloquear | ações sociais |
