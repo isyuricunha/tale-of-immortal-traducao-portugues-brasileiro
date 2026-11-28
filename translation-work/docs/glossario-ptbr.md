@@ -1467,3 +1467,23 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Enigmatic Stone (crimson) | Pedra Enigmática (carmesim) | metade destruída por Sanguira |
 | Fallen Valley / Ancient Soul Fragment / Frostsoul Gem | Vale do Caído / Fragmento de Alma Antigo / Gema de Alma Gélida | lote 100 |
 | Blood Lord's lair | covil do Senhor do Sangue | masmorra final do arco |
+
+### Lote 0102 (Aprimoramentos de técnica da DLC, Fundir Percepções e a morte de Yu)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Crazeblood Cleave / Ruthless Cleave / Felblade | Talho Sanguefrenético / Talho Impiedoso / Lâmina Vil | técnicas de lâmina da DLC |
+| Crackling Jade Spear / True Dragon Rising / Splitting Dragon Spear | Lança de Jade Estalante / Dragão Verdadeiro Ascendente / Lança Divisora de Dragão | lança |
+| Shadowless Sword / Sunset Sword / Supernova Sword | Espada Sem Sombra / Espada do Pôr do Sol / Espada Supernova | espada |
+| Serene Fist / Hillbreaker Fist / Ironbody Fist | Punho Sereno / Punho Quebra-Colina / Punho de Corpo de Ferro | punho |
+| Greenwave Palm / Landslide Palm | Palma de Onda Verde / Palma de Deslizamento | palma |
+| Upgrade (prefixo) | Aprimorar | 66 ocorrências |
+| Leech Chance / Leech Rate | Chance de Drenagem / Taxa de Drenagem | drenagem de vitalidade |
+| Execution Threshold | Limiar de Execução | Talho Impiedoso |
+| Recharging Point | Ponto de Recarga | Dragão Verdadeiro Ascendente |
+| Merge Insights / Enigmatic Stone | Fundir Percepções / Pedra Enigmática | uso dos 10 graus |
+| Battle VFX / Graphics Quality | Qualidade de VFX / de Gráficos de Batalha | configurações |
+| Store categories (Move/Sutra/...) | Movimento/Sutra/Técnica/Guia/Compêndio/Manual Secreto/Poder Divino/Domínio | loja da DLC |
+| Ultima Sand | Areia Última | item do Vale do Caído |
+| Artifact Spirit | Espírito de Artefato | transformação da alma de Yu |
+| Foolish Old Man / Wise Old Man | Velho Tonto / Vô Sábio | chefe de Bai Yuan |
