@@ -802,3 +802,25 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Artifact Rat | Rato de Artefato | espírito revelado no drama |
 | Rare Materials | Materiais raros | caixa de forja |
 | Restore Stamina | Restaurar Vigor | botão |
+
+### Lote 0063 (Forja de artefatos, clãs interativos, Sábio Tianxuan e Tianbao, papel de parede)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Forge Chart | Diagrama de Forja | consolidado do corpus |
+| Forge (função/botão) | Forja / Forjar | Forja = função; Forjar = ação |
+| Core/Supplementary/Rare Materials | Material Central / Materiais Complementares / Materiais raros | forja |
+| Orbs of Impurity/Purity | Orbes de Impureza / Orbes de Pureza | refinamento |
+| Array of Bloody Eye / Suanyu / Nether Breath | Matriz do Olho Sangrento / Suanyu / Hálito Sombrio | masmorra especial 58 |
+| Lifespan | Expectativa de Vida | primeira ocorrência (tumba) |
+| Tao Power | Poder de Dao | 道力, alinhado a Pontos de Dao |
+| Tree Vault | Cofre de Árvore | consolidado |
+| Master of Weather | Mestre do Clima | talento da Yaoyue (sunny/rainstorm/cloudy/rainy/snowy = Ensolarado/Tempestade/Nublado/Chuvoso/Nevado) |
+| Coerce Monster | Dominar Monstro | alinhado a Subduing Monsters = Dominar Monstros |
+| Strange Mushroom | Cogumelo Estranho | 9 variantes do Jingtang |
+| Small Talk | Conversa | talento Social |
+| Outfit Material | Material de Traje | alinhado a Traje |
+| Sage Tianxuan / Sage Tianbao | Sábio Tianxuan / Sábio Tianbao | NPCs do drama |
+| Mystery Man Jo | Homem Misterioso Jo | tesouros do bilhete |
+| Wallpaper / Save Wallpaper | papel de parede / Salvar papel de parede | UI do celular |
+| Journey of You Yuanzhi · … | Jornada de You Yuanzhi · … | cadeia de tarefas (Pântano Sombrio, Lei Ze, Fundo do Poço, Viajante Congelado, Noite na Casa do Demônio II, Reflexões, Testamento) |

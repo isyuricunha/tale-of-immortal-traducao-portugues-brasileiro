@@ -1,0 +1,499 @@
+{"id": "LocalText/LifeSkill_CD", "revision": "7f9b0a4bd9d300721009630599da49b2439153b52ec64d294690b0a19e7a70dc", "ptbr": "Em recarga"}
+{"id": "LocalText/LifeSkill_CanUse", "revision": "ca97c354813665f13a7846ee9d5ee6afa93937daf482ffdb2c498dc80000835a", "ptbr": "Disponível"}
+{"id": "LocalText/LifeSkill_Cost", "revision": "3648aadf6a0c7610d610719d1a7e4c5d8bbe9fcfc48bb99bbad91dffeebd3546", "ptbr": "Custo de Vigor: "}
+{"id": "LocalText/LifeSkill_NotUse", "revision": "9ebe50068d37fe62593201ab09693f36e68de0a538d85d468c92918fa6a84ed8", "ptbr": "Já está em efeito."}
+{"id": "LocalText/LifeSkill_State", "revision": "9722c767813df5624667b5682ba5699ee0e9c2969b2c5ad0aae9d733d1b55386", "ptbr": "Status da técnica: "}
+{"id": "LocalText/LifeSkill_Time", "revision": "1ebf5927e57834925a096c7aac6d3b71d53455105e71785212588e561e5972ff", "ptbr": "Recarga: "}
+{"id": "LocalText/LifeSkill_Use", "revision": "fef723f7d1cb3f02357287cf61d703482b88bedd91384efb69a89c4e4d64fabe", "ptbr": "Usar a perícia de vida: "}
+{"id": "LocalText/TalentTip_AddSoul", "revision": "ed39646e49c5fa7db91f2a61f0afcf60027daf98777b582bf33efda80a1b99e1", "ptbr": "Depois de ativado, o Espírito de Artefato ganha {0} de Poder de Espírito."}
+{"id": "LocalText/UnitMonth", "revision": "14ef208261b9e9b2d43d0c775eb72a5cdf80eb7a9037fa748325bbd880546760", "ptbr": " mês(es)"}
+{"id": "LocalText/artifactBook_hexincailiao", "revision": "dafe7e426350c68fbb4505d3f1274a739da3448dd9050e58b98dab790cfbe8c1", "ptbr": "Material Central"}
+{"id": "LocalText/artifactBook_lianzhi", "revision": "02b04aa8f9623817f6007bce25d75b00fb60b13365176fef7bb8669af00dfe8d", "ptbr": "Forjar"}
+{"id": "LocalText/artifactBook_tongyongcailiao", "revision": "d94079996fcc41bce1f3e06a9892c0eb040c82bd626df91661eef9a3fa401947", "ptbr": "Materiais Complementares Normais"}
+{"id": "LocalText/artifactBook_xiyoucailiao", "revision": "aca2cf377597ebbccb3205d5f8f44082426581cd61b22e2d37b7d9068909cf0e", "ptbr": "Materiais Complementares Raros"}
+{"id": "LocalText/artifactShapeUpgrade_wasWear", "revision": "04c52eea6a3e88090d3828be874f2934e2e841edb175a7b0837d55df915c7159", "ptbr": "Este artefato está equipado no momento. Remova-o antes de melhorá-lo."}
+{"id": "LocalText/artifactShape_LevelMax", "revision": "af09c67afc675ff06f13b7e920f90aefbf7e405c53664b0aac413ff50d0feb9a", "ptbr": "Este artefato alcançou o nível máximo!"}
+{"id": "LocalText/artifactSpriteShow_btnOkExit", "revision": "b9609b1c0a3cd28648c75dcc72b274d4652bfe0a8e75610af60a401ab0396da4", "ptbr": "OK"}
+{"id": "LocalText/artifactSpriteShow_btnOkNext", "revision": "bf174bea32bae7e58ba4a9631f349d78d27239d89a85cf929e3c600c16c92961", "ptbr": "Avançar"}
+{"id": "LocalText/artifactSpriteShow_level", "revision": "60cec21c012ee47ffb92aa6afc9e356dbe7b9be5bba7e927a60e89c8d4a3db36", "ptbr": "Nv.{0}"}
+{"id": "LocalText/artifactSpriteShow_produceTips", "revision": "9cd16c51a8dd1704d573805ca598af93ca051c25061c347224d38e7e0703288b", "ptbr": "Espíritos de Artefato possíveis nesta área"}
+{"id": "LocalText/artifactSpriteTalent_qianzhitianfu1", "revision": "39d57f2d48798a7354e9329dadbed5eb91dd88fe7cdbe634277f4b79ec34770c", "ptbr": "O talento de pré-requisito ainda está bloqueado!"}
+{"id": "LocalText/artifactSprite_hunzhu", "revision": "59f22a1f6dd1f9a0c48a96f83254a710e83bb51da4ba5c52eba35baea199aeb6", "ptbr": "Orbe de Alma"}
+{"id": "LocalText/artifactSprite_removeWeapon", "revision": "37db15832d96a7835e0db97162936e93c23c1d6a0cd8c935abc5b7d750c5cbfd", "ptbr": "Remover esta Orbe de Alma?"}
+{"id": "LocalText/artifactSprite_songlilengque", "revision": "30fc73f146a462ff07e6875f49f0ecdca00b425255c28afecb7ef2e0e022a059", "ptbr": "Você mandou presentes demais! Tente de novo em {0} mês(es)!"}
+{"id": "LocalText/artifactSprite_wufabao", "revision": "763bcaf7524dfe5dcdd0818ae28d1f4e09c0812514abbebfebd11573ee7a8463", "ptbr": "Não combinado"}
+{"id": "LocalText/artifactSprite_wumiji", "revision": "a6ae1129e17d73e94552ba413f10156af50c48c2e144aab074f045d0a6be5151", "ptbr": "Nenhum Manual para aprender"}
+{"id": "LocalText/artifactSprite_xuanzemiji", "revision": "dd7fa1016fd049fd2bcce47505f13328ce99163181db5b93c3535de3eadd8e41", "ptbr": "Selecionar Manual"}
+{"id": "LocalText/artifactTalent_title", "revision": "b2d3487984129f2fb466f49930d1e7e71afc569e6dc896cce7a92a032ecf35c4", "ptbr": "Talento"}
+{"id": "LocalText/artifact_yironghe", "revision": "d14652ede1dc2874dc33ca948160ae5b4618b232997be92d16e41e7272fb9760", "ptbr": "Combinado"}
+{"id": "LocalText/banben", "revision": "8cef0b956e69432ed77dc92d1ae94133c9daaf264c57cd10d8970f74d7b4d23a", "ptbr": "Patch"}
+{"id": "LocalText/battle_unit_name771", "revision": "be4bbf61f6ffb257f7e3779c54525f5599ab5e6364f70f277b525565aa9223c9", "ptbr": "Demônio Changju"}
+{"id": "LocalText/battle_unit_name772", "revision": "35af6c9da940ecac2abf73e4a1c62e074ddd8166c3c0d5dd1ef0b6a1abe655ba", "ptbr": "Espírito Eviscerado no Lei Ze"}
+{"id": "LocalText/battle_unit_name773", "revision": "5ddf9984dd926cb89a6abb1019a8e8348311eaa4bbadbb84fca962f8c037b1bc", "ptbr": "Líder do Acampamento"}
+{"id": "LocalText/battle_unit_name774", "revision": "b3589367587138e4b1e5bed810e97c293fba5a0532cf0c22b6e08eb6942511f2", "ptbr": "Empregada Xuefang"}
+{"id": "LocalText/bizhibeijing1", "revision": "4722d6466624dc5b85954f36ca8475abe89dbb6107098af5beaa643f14bba3c1", "ptbr": "Papel de parede 1"}
+{"id": "LocalText/bizhibeijing10", "revision": "9d7dfaf7f093b22c2b9af295120c7f564514da2ba41a7799e1248efbe6cb8e7d", "ptbr": "Papel de parede 10"}
+{"id": "LocalText/bizhibeijing11", "revision": "ffa60d8d7585a07e20964320352b49135564cd533d5aa74a721b5c3efff42e29", "ptbr": "Papel de parede 11"}
+{"id": "LocalText/bizhibeijing2", "revision": "9bf4acd4cf4c7e99fa6989b9d63eb7bfe0825a704fa3cf3e279eb8b598c8725d", "ptbr": "Papel de parede 2"}
+{"id": "LocalText/bizhibeijing3", "revision": "3dc2a9b874e20ba6f2d4a669eb5e02b246e98e051dd67adc5dbb2db59f8b72dd", "ptbr": "Papel de parede 3"}
+{"id": "LocalText/bizhibeijing4", "revision": "f0ffd2cdb93a6a7a3a7f4f2a695bb4ee643ea4b572df1e1197f1633b68fc604d", "ptbr": "Papel de parede 4"}
+{"id": "LocalText/bizhibeijing5", "revision": "82d0f13c4d2f7b92655aa8ffc167ab81b948b4056f81789778a92aa8c0aca1b5", "ptbr": "Papel de parede 5"}
+{"id": "LocalText/bizhibeijing6", "revision": "c3f94f9b9ae541c07edc6611195c9a43b0bc041fec7be32aed32f59798629178", "ptbr": "Papel de parede 6"}
+{"id": "LocalText/bizhibeijing7", "revision": "64d757a3a171b888efe58eeef525d4a431637bc672694f6de738b68c90483149", "ptbr": "Papel de parede 7"}
+{"id": "LocalText/bizhibeijing8", "revision": "f1719bc1e9989028eb67af31eb1ed1a4cd70c5cabf48ca9a7e18f6fae87a4964", "ptbr": "Papel de parede 8"}
+{"id": "LocalText/bizhibeijing9", "revision": "1b375008b88686d663f328530d0fc6b55ac29f24b8e18d8cae77944a923818f3", "ptbr": "Papel de parede 9"}
+{"id": "LocalText/book_next", "revision": "059cd6c5870e761a379a4fd9b64f5db9ecdca279b7f6ee1e3542b49c53731f11", "ptbr": "Avançar"}
+{"id": "LocalText/common_familyName", "revision": "1d5ce55f4fe71a41d004120b0c76bf8c95631d92a9cde233190f6cdb85d09ddf", "ptbr": "Sobrenome"}
+{"id": "LocalText/cundangtishi", "revision": "b337b5d0de950009805328a49fdd146619736390d70511c174b23512d22a426c", "ptbr": "Clique em Salvar para entrar no jogo"}
+{"id": "LocalText/delecttishi", "revision": "01c47a11f7f7451aab08ec6e5aa5589147d907022bfdb09379c22b10b5e61dc1", "ptbr": "A exclusão não pode ser desfeita"}
+{"id": "LocalText/dramaFunction_xiulianmanji", "revision": "3382ffa244f23625c57704deb792b3d31ff0a6917532343952babc5db89ae257", "ptbr": "O seu cultivo em {0} está completo."}
+{"id": "LocalText/drama_dialogue873001", "revision": "0ade44a7549d6d145af573ad94aab72e9ef1a4bbdbde519d5bf5aedf12d9b286", "ptbr": "Você está com pressa, mas vê Cangya fervendo algo num caldeirão."}
+{"id": "LocalText/drama_dialogue873002", "revision": "5bf4b991052be2cef1b6188ca7175e74dad77313d8bc5e7fcbc1904d441d7c57", "ptbr": "É isso aí!"}
+{"id": "LocalText/drama_dialogue873011", "revision": "082a79d52bab76b25459587a224bd7b1d683eef1c618e60dcbfdd2250c0fddad", "ptbr": "Cangya segura um prato de ervas deliciosas, olhando para você com expectativa."}
+{"id": "LocalText/drama_dialogue873021", "revision": "391ad6c02efee303d42557d1816eced88f4e0bb30f2372696a1efe08df02ab9a", "ptbr": "Que tal? Sou um dos melhores cozinheiros do exército!"}
+{"id": "LocalText/drama_dialogue873022", "revision": "1113a92ed49eff3e78c04b645da42ec2ee6e75878503c948e0eabc8d313ae43a", "ptbr": "Você come um pouco e se sente renovado, com uma porção de Qi irradiando do seu abdômen para o resto do corpo."}
+{"id": "LocalText/drama_dialogue873031", "revision": "f6c51669c5c94893c91eb0074944906d844c01c7bd306885b8ceac97a637be7f", "ptbr": "Acho que vou comer sozinho então."}
+{"id": "LocalText/drama_dialogue873041", "revision": "f6ed28f89ea552be87365ee2c87a4afc1ea9cc7f582554342504450c7b045382", "ptbr": "Cangya segura um prato de algo... escuro. Não parece comum."}
+{"id": "LocalText/drama_dialogue873051", "revision": "d559697dacd73ba8b93c07ede9d55078a161437648823bc6c815f2a03b50d394", "ptbr": "Que tal? Sou um dos melhores cozinheiros do exército!"}
+{"id": "LocalText/drama_dialogue873052", "revision": "a4529ce36401828b6356c0813543d67060004d741252b29107e36437c3e2c12c", "ptbr": "Você come um pouco e sente o estômago virar. Vomita o que acabou de comer."}
+{"id": "LocalText/drama_dialogue873061", "revision": "8b1395199c592189a84ad3497ccde04ecdd530d13d31fa1c4622bcaf1a43e073", "ptbr": "Acho que vou comer sozinho então."}
+{"id": "LocalText/drama_dialogue880001", "revision": "53a894ed27e7b03420d65f29e821596a09c7b51204a5e4a0c1ecaa51202b8e28", "ptbr": "Neste dia, você pede a Cangya um duela com você, e vocês combinam que nenhum vai usar energia."}
+{"id": "LocalText/drama_dialogue880002", "revision": "dcc4b4d0556409bff41a8dd253d6d04a5bd96b747c46c5184fba61b69879fac0", "ptbr": "Depois de algumas horas, você e Cangya caem no chão, sorrindo um para o outro."}
+{"id": "LocalText/drama_dialogue880011", "revision": "9c346c9af0be0250e0c513e95a51937c6961bb52ce76e62cbfb38460181dba2a", "ptbr": "Você aprendeu algo novo durante o duelo, e as suas artes marciais melhoraram."}
+{"id": "LocalText/drama_dialogue880021", "revision": "cbd1ae57629554d3a0205fd451f617393b3f242e86b07384527b6012e2dfbffd", "ptbr": "As suas costas doem por dias."}
+{"id": "LocalText/drama_dialogue880031", "revision": "caf526f61abd3230763791b2afc6033d0376b3b5135daa191808e55f47f7972b", "ptbr": "Você aprendeu mais sobre cultivo durante o duelo, e o seu treinamento melhora significativamente."}
+{"id": "LocalText/drama_dialogue880101", "revision": "2e620d4fe4251de9ddcf5555bbaf0990e807f3cdfa1e839e78bcdaf30096c8c6", "ptbr": "Hoje, você decide pedir a Muqing para tirar o instrumento dela e tocar na rua."}
+{"id": "LocalText/drama_dialogue880111", "revision": "d220663ef7379ccee0faba393722c1651d9322007199fa49f6e541f7e1ae53a9", "ptbr": "Mas não há ninguém por perto, e você é a única pessoa ouvindo a música de Muqing. Vocês saem depois de você aproveitar bem a apresentação dela."}
+{"id": "LocalText/drama_dialogue880121", "revision": "4ac2a56f2601a319b59c46ff60245853d51033b1c5d5c42d81100416f37dd2c3", "ptbr": "Em pouco tempo, há uma multidão grande ao redor de você."}
+{"id": "LocalText/drama_dialogue880131", "revision": "889df4ca419d9f344929858b18c70db98ba0a25c696a7aca349c4b98360924a6", "ptbr": "Agora que ouvi algo tão maravilhoso, não tenho arrependimentos."}
+{"id": "LocalText/drama_dialogue880132", "revision": "5fa34e17430a6cf8e7bd58ae499f9c7f734f3a2a819e459f81e1e6b1a30c8ab8", "ptbr": "Que música maravilhosa... e eu fico sem palavras. Que vergonha."}
+{"id": "LocalText/drama_dialogue880133", "revision": "9a5db193c360ab566f036eb686957689f3a74ef9bdd8ed3b462134846d310d11", "ptbr": "Dizem que boa música ecoa por dias. Eu não acreditava até hoje."}
+{"id": "LocalText/drama_dialogue880151", "revision": "394d79cafa35c32ead5ffc41bba36488d91aad4cb32711b072ec9327a13f737f", "ptbr": "Depois de ouvir a música maravilhosa, a multidão joga Pedras Espirituais em você como recompensa."}
+{"id": "LocalText/drama_dialogue880201", "revision": "ca947788d96b324cbe6a95bdd5026599369b790c65409d5588233d3f9b4d19c1", "ptbr": "O que exatamente ela está tocando?"}
+{"id": "LocalText/drama_dialogue880211", "revision": "d369ccc7cc52ddfbf6a24da83b2ec3c21afd4620c059b16aaba792b5b0aa769b", "ptbr": "Que muita gente. O que estará acontecendo?"}
+{"id": "LocalText/drama_dialogue880221", "revision": "6213a0e8dc71340138615d58f8448073d03dba9f9916709402740321aae8681a", "ptbr": "Preciso ir para casa dormir."}
+{"id": "LocalText/drama_dialogue880231", "revision": "b995039007838df88fd0b03eab9fc95cea04d3a5c059846d0a30eea6311933ef", "ptbr": "Você olha para os espectadores e nota o olhar vazio nos olhos deles. São só curiosos de plantão."}
+{"id": "LocalText/drama_dialogue880301", "revision": "d074ec5b946e6ab809a9092a99fcc0be3e67644df1c2bd82ff43bcce4b51ae79", "ptbr": "Ningshuang está inquieta ultimamente, então você sai para uma caçada com ela. Ela monta logo uma armadilha por perto."}
+{"id": "LocalText/drama_dialogue880311", "revision": "659d8d45cf5f1fe6ebeeda66760a32084df3477dfa11179d498ebacb4353d57a", "ptbr": "Depois de um tempo, você abre a armadilha e vê um demônio morto dentro."}
+{"id": "LocalText/drama_dialogue880312", "revision": "4d79f5533a9666b65775b2fd65f2e47499e2d4341764826ddcb8c9c5a9038c48", "ptbr": "Depois de um tempo, você abre a armadilha e vê muitos demônios mortos dentro."}
+{"id": "LocalText/drama_dialogue880313", "revision": "e7c5f74a93634a70cf71659f5f567d974243808bfb5ded364b72b4ecb88f3a09", "ptbr": "Depois de um tempo, você abre a armadilha e não encontra nada."}
+{"id": "LocalText/drama_dialogue880321", "revision": "aa52df7be7a8af31d480783b0e72b4826b1d347200442ff99afbcd3b97eb3c90", "ptbr": "Depois de um tempo, você abre a armadilha e vê um cultivador irritado curando os ferimentos dentro dela."}
+{"id": "LocalText/drama_dialogue880322", "revision": "8cdcb872835eb20a8863ff595366e6cead0ff5a6e57b628816968dee2524e4e1", "ptbr": "Não ache que pode cavar armadilhas só porque é tão poderoso!"}
+{"id": "LocalText/drama_dialogue880323", "revision": "cace59a87dec8e12ed37f6c8c1f33ee6c1e27cdf8b9c30724b806572fda9be10", "ptbr": "..."}
+{"id": "LocalText/drama_dialogue880331", "revision": "2d4a77cd4a5d780d5fdd3f9ffa4bc07b5bdd4f6db8963b9fb50656a775ed70ea", "ptbr": "Acho que posso te perdoar."}
+{"id": "LocalText/drama_dialogue880341", "revision": "331b7f56524f96684e4770718723c0cace2371a8307cfc8f34711290a23d7047", "ptbr": "Não ache que pode fazer o que quiser só porque está mais adiantado. A minha tribo não vai te perdoar tão facilmente!"}
+{"id": "LocalText/drama_dialogue880401", "revision": "73f6cf35e44b8bbc68f665e3265440a2c3bdba0b839c4457d81d463ecd645095", "ptbr": "Você pergunta a Mengyi se ela sabia ver o futuro. Ela dá um tapinha na sua testa e você adormece imediatamente."}
+{"id": "LocalText/drama_dialogue880411", "revision": "32729ee2fd97f56e9a49c1cdc6a27d4888661959d21cd71e82fe7ca9e68357f5", "ptbr": "No sonho, você vê um homem e uma mulher abraçados e sente felicidade."}
+{"id": "LocalText/drama_dialogue880421", "revision": "cbe1b8a7ce3efc8e53340a3e5a8f63eef2291e12efae1d4ae5715fa598c083e9", "ptbr": "Você sente o mundo se deformar no seu sonho. Os demônios trocam de cabeças e corpos, e tudo parece estranho."}
+{"id": "LocalText/drama_dialogue880431", "revision": "e9f59b67294c607701ff13276321d02bdbda7adcb3ca49e6bb98272d3be915bf", "ptbr": "No sonho, você sente um raio atingir você. O seu rosto fica dormente e você acorda com um tranco."}
+{"id": "LocalText/drama_dialogue880451", "revision": "9949e12430c64418cec537236bb63e50998a9fd626cc3b25b93f0e0bdef58183", "ptbr": "No sonho, você vê Mengyi vestindo algo bonito."}
+{"id": "LocalText/drama_dialogue880501", "revision": "cbdd3024b0b0843074542039daa2fea394865bdc65bf674abfab1505604e7562", "ptbr": "Você acha o mundo muito perigoso e quer pedir a Lingge algumas ervas para fazer elixires. Por coincidência, Lingge está viciada em alquimia e colecionando ervas."}
+{"id": "LocalText/drama_dialogue880511", "revision": "78f7ce2c1833fd8f3e129a70b6c8ac15ed4504ecd71bf5dc59fa41d0bfbd35e9", "ptbr": "Lingge concorda depressa e prepara elixires."}
+{"id": "LocalText/drama_dialogue880521", "revision": "d22f5da5c9684984a9086ff98e4178b5bc248b416af28f064939d1f9c6e8fc7f", "ptbr": "Lingge logo começa a preparar depois de dizer sim. Mas ela está com pressa e coloca o ingrediente errado. Veneno sai da fornalha."}
+{"id": "LocalText/drama_dialogue880601", "revision": "dd4f1baf188d99427bd6c30e0d14e0f24ca5e5f5ca976e7cd29bb3d99fc360aa", "ptbr": "Você vê que Jiuchen adora forjar, então decide conseguir alguns minérios raros dele, por precaução."}
+{"id": "LocalText/drama_dialogue880611", "revision": "8ea9701dd70fe50c34c3283695c3d228e12cd731512309566e02ea26474c7bed", "ptbr": "Jiuchen concordou com o seu pedido depressa, mas as mãos trêmulas dele continuam segurando o minério com firmeza."}
+{"id": "LocalText/drama_dialogue880621", "revision": "7f5d06c6f2f59adc908542f3ec1b0ae2efde84eb0cf87a90450c5d23e1f4fb1e", "ptbr": "Jiuchen tira um minério preto alegremente e entrega com cuidado para você. Ele explode assim que toca a sua mão."}
+{"id": "LocalText/drama_dialogue880701", "revision": "70a4d86287cd3705a52714a2002f38a7f620dde71c46347d30f669d85bc195bf", "ptbr": "Mengyi fica muito feliz com o seu pedido. Ela logo maquia você, e você se sente o cultivador mais bonito do mundo agora."}
+{"id": "LocalText/drama_dialogue880801", "revision": "a4c55b0c4457195a1d4676b6e30f8fcc7b717f67ad9e94b76ed3b92519e334c6", "ptbr": "“Oh, tem trabalho para fazer?” Jiuchen olha para você com a ingenuidade de um adolescente."}
+{"id": "LocalText/drama_dialogue880901", "revision": "4044bf1376bc9c95f594c06a52ce2cf8f72a1f28bfcfb425d33086a93eed00a3", "ptbr": "Cangya brilha em verde e uma formação de anel aparece sob os pés dele. Talvez você possa usá-la para viajar para onde quiser."}
+{"id": "LocalText/drama_dialogue881001", "revision": "89c0359f9b592a1334cd2045eac817c4598fde9618b381aa2e430025b1a8f15b", "ptbr": "Embora eu não possa treinar as técnicas humanas, os princípios por trás são os mesmos. O cultivo transcende raças."}
+{"id": "LocalText/drama_dialogue881101", "revision": "cd68d27ff1394f339f94a8ff491949ad1435b70878cff71930a252259e90e844", "ptbr": "As mãos de Muqing brilham, e então um broto rompe a terra. Você usa a sua energia e percebe que está conectado ao ramo principal do Cofre de Árvore."}
+{"id": "LocalText/drama_dialogue881201", "revision": "27ecc21827519cace83bb6e59e8160502f16fd8280ce2e2a3486d02008f0fdf4", "ptbr": "Você pergunta a Yaoyue se ela pode invocar vento e chuva. Ela comprime os lábios num sorriso e pergunta que tipo de vento e chuva você quer?"}
+{"id": "LocalText/drama_dialogue881202", "revision": "43f9c787ac817b4d6a3a11b7067fff5aa625144dbb81669a5b63baf793d147b3", "ptbr": "Num piscar de olhos, o céu se abre com uma brisa suave. A luz quente do sol escova a ponta do seu nariz. Você não poderia estar mais satisfeito."}
+{"id": "LocalText/drama_dialogue881203", "revision": "16af45dfc6ce7f00e4edfc19a81fcf1de103e64719ed764f278fbe903a0f7662", "ptbr": "Num piscar de olhos, você é pego por um dilúvio, mas, estranhamente, nenhuma das gotas grandes consegue tocar as suas roupas."}
+{"id": "LocalText/drama_dialogue881204", "revision": "4ac361ceaea0e431d0daa8d0c7528ee10bce87b913b7eb8d9e3addb9701d08b1", "ptbr": "Num piscar de olhos, o céu fica cinza, e o mundo inteiro parece silenciado."}
+{"id": "LocalText/drama_dialogue881205", "revision": "040955974213c8ef14352ad99e9cd76aa0b8172591c51670d65c4ff309b8822b", "ptbr": "Num piscar de olhos, começa uma garoa leve, envolvendo o céu numa névoa. Gotas caem na sua palma, frias e gentis."}
+{"id": "LocalText/drama_dialogue881206", "revision": "980a6860bcea30553471e230a7ce57961090ce4770d96bb666cdf0353ce81654", "ptbr": "Num piscar de olhos, um vento frio começa a soprar, trazendo uma nevasca. Os seus ombros logo se cobrem de flocos de neve."}
+{"id": "LocalText/drama_dialogue881207", "revision": "e92f71d1e3275d001d96b33fb612fdff27b820a8d9d6f42b42232a1f58b0c28f", "ptbr": "De repente, você é envolvido por um Hálito de Dragão Flamejante, e os animais por perto fogem para salvar as vidas."}
+{"id": "LocalText/drama_dialogue881208", "revision": "6748e10de44e031fccd1b1bb8f0f4ab37e4edd25e78f477e8692cd46be678236", "ptbr": "De repente, você é envolvido por um Hálito de Dragão Flamejante, e os animais por perto fogem para salvar as vidas."}
+{"id": "LocalText/drama_dialogue881209", "revision": "9c75601bfca7fddd111ebeec810daf56c917a76702f3714bba67ec3f150cec11", "ptbr": "De repente, você é envolvido por um Hálito de Dragão Flamejante, e os animais por perto fogem para salvar as vidas."}
+{"id": "LocalText/drama_dialogue881210", "revision": "dab3a65e798f9d2ea9929808d22d356e9596f298572d4946db82885496585bc3", "ptbr": "De repente, você é envolvido por um Hálito de Dragão Flamejante, e os animais por perto fogem para salvar as vidas."}
+{"id": "LocalText/drama_dialogue881211", "revision": "931add7420a64c42874e05910e096c34f966ed759502caa6db6e6bf4e7f8d0b1", "ptbr": "Você começa uma discussão com Yaoyue sobre como administrar pessoas. Ela usa todo tipo de citação para explicar a arte de governar dela."}
+{"id": "LocalText/drama_dialogue881212", "revision": "be8241802d3f64ac57661e5dce84c6343fce3d679ab5684affd3aaffa692c9df", "ptbr": "Quando você passa pelos habitats dos monstros, todos se deitam prostrados e tremem de medo."}
+{"id": "LocalText/drama_dialogue881213", "revision": "d98f940cf9f76a0f44b7afbf2a8af256737822b8a80650a40f38ebb5fcf6ce20", "ptbr": "Você caminha pela rua e ouve as pessoas falando do retorno do Sábio Tianbao a Chi You. Ele disse que sentiu o nascimento de um verdadeiro dragão, e que isso significava que um novo senhor do mundo estava para surgir. Só não sabia quem seria esse senhor."}
+{"id": "LocalText/drama_dialogue881301", "revision": "b00a85b7d2dac9a10595167453236c9ef1aadec5574a922a5f7b0d4628f5422c", "ptbr": "“Precisa do seu sangue como gatilho. Escolha a hora certa para fazer isso, para que os seus inimigos não aproveitem a chance de te atacar enquanto você está sangrando.” Jingtang olha para você preocupado."}
+{"id": "LocalText/drama_dialogue881302", "revision": "ce82f58fd272715c19dc7cddd3e132a9fd799051898938175cb595e30a5d6c4a", "ptbr": "Você confere com o seu foco. Essa pessoa de fato terminou a Reconstrução Corporal, mas ainda não recuperou a consciência. É só uma questão de tempo."}
+{"id": "LocalText/drama_dialogue881303", "revision": "aa9ec8f1824464967d1189441829f10b0df2be1a9090e1bc3173d29e1d3d1cdc", "ptbr": "“Um penteado novo? Não será difícil. Posso mudar o seu chapéu e o acessório de rosto junto. Mas se você quiser mudar o penteado de outra pessoa, deve pedir permissão antes.”"}
+{"id": "LocalText/drama_dialogue881304", "revision": "cb88cf828f853baedc3f62541d58d09ac04be21ace70e2119b80dd4453fc65b0", "ptbr": "O chicote de osso prateado atrás de Jingtang gira rapidamente e trança o seu cabelo no penteado que você quer."}
+{"id": "LocalText/drama_dialogue881305", "revision": "a7c6ace2ed097d09af83f0b15f072901d00d63cb0afa48fb1e0ae67475ef7bc5", "ptbr": "O chicote de osso prateado atrás de Jingtang gira rapidamente e trança o cabelo dessa pessoa no penteado novo."}
+{"id": "LocalText/drama_dialogue881306", "revision": "3dd2e7ea37d6dfdb1c71b608b51d63ae8042d285ade7b7b42ba717b2985d3b80", "ptbr": "Jingtang recolheu as borras da sua fornalha e as usou para fazer elixires de alta qualidade, para a sua surpresa."}
+{"id": "LocalText/drama_dialogue881307", "revision": "03713578b9be6154e6974bd4ee224a911450e8525b99754c4ca77ccdfd3443ce", "ptbr": "Jingtang recolheu as borras da sua fornalha e as usou para fazer elixires bons, para a sua surpresa."}
+{"id": "LocalText/drama_dialogue881308", "revision": "de4719e88a5f2b5009389e1956d07315af3195451e2229b79349f8dafa4a7bf1", "ptbr": "Jingtang recolheu as borras da sua fornalha e as preparou de novo, mas ele afirma ter usado uma técnica nova. Ele quer que você prove o elixir recém-preparado."}
+{"id": "LocalText/drama_dialogue881309", "revision": "4fe8e4a7a685ce469a8d198d13dadacc58faebb548be8b901070a37c7b7fb8ad", "ptbr": "Como você pensava, o seu estômago começa a doer pouco depois de tomar o elixir."}
+{"id": "LocalText/drama_dialogue881310", "revision": "fe7d8290f906bbf490fa31633b72add94a2355d1309bc0ca886bf9b91727e9b7", "ptbr": "Leng Jingtang colheu alguns cogumelos coloridos e parece feliz. Você acha que esses cogumelos devem ser venenosos o suficiente para matar quem os comer, mas Jingtang diz que pode fundir os venenos dentro dele para ficar ainda mais forte."}
+{"id": "LocalText/drama_dialogue881311", "revision": "ba53caaf8501091ae48513e34d6f6724a2a8d1641b21b759a331cc2381f40cf4", "ptbr": "Ele os come feliz, e você se sente tentado a provar um pedaço também. Você se surpreende bastante ao descobrir que eles têm um efeito extraordinário."}
+{"id": "LocalText/drama_dialogue881312", "revision": "ee5febb6843c2cf66bd7e52e900a34401e8926de576edcb375ba8f6400fbaf39", "ptbr": "Ele os come feliz, e você se sente tentado a provar um pedaço também. Você se surpreende bastante ao descobrir que eles têm um efeito extraordinário."}
+{"id": "LocalText/drama_dialogue881313", "revision": "a774a393e044044b6c4adedeeac8ad11eacbae2a3ee616e1911bcd59a1ac22f0", "ptbr": "Ele os come feliz, e você se sente tentado a provar um pedaço também. Você se surpreende bastante ao descobrir que eles têm um efeito extraordinário."}
+{"id": "LocalText/drama_dialogue881314", "revision": "3c6c195235cebaf338013589cd602cff054efa07090ff5026d53610c8c751408", "ptbr": "Ele os come feliz, e você se sente tentado a provar um pedaço também. Você se surpreende bastante ao descobrir que eles têm um efeito extraordinário."}
+{"id": "LocalText/drama_dialogue881315", "revision": "0322bb047944515634d4013cb0221f474c03f1a7bf9ba1f4f4b79a5738f1a22f", "ptbr": "Ele os come feliz, e você se sente tentado a provar um pedaço também. Você se surpreende bastante ao descobrir que eles têm um efeito extraordinário."}
+{"id": "LocalText/drama_dialogue881316", "revision": "92a6c3939f6dc10f1e8300dd319dc010804c6765d7c49814bdcf35889f7d16f9", "ptbr": "Ele os come feliz, e você se sente tentado a provar um pedaço também. Você se surpreende bastante ao descobrir que eles têm um efeito extraordinário."}
+{"id": "LocalText/drama_dialogue881317", "revision": "9f36797d0b3821f6985217242fe33ed7304ce290553311aa0da53819f18a74fd", "ptbr": "Ele os come feliz, e você se sente tentado a provar um pedaço também. Você se surpreende bastante ao descobrir que eles têm um efeito extraordinário."}
+{"id": "LocalText/drama_dialogue881318", "revision": "aa56469704aac14c6b7d1ebf723dffaec920659280b1ad44698c7539f5c93685", "ptbr": "Ele os come feliz, e você se sente tentado a provar um pedaço também. Você se surpreende bastante ao descobrir que eles têm um efeito extraordinário."}
+{"id": "LocalText/drama_dialogue881319", "revision": "a4a4f9591580432e0d7735675a1b338c7f8b5890bb93a5c52d5bd50f8c291bd8", "ptbr": "Ele os come feliz, e você se sente tentado a provar um pedaço também. Você se surpreende bastante ao descobrir que eles têm um efeito extraordinário."}
+{"id": "LocalText/drama_dialogue881321", "revision": "d857f1c42a41565c893af6e1266efdd322891f26c1fa93e68b657a3b66a61fe4", "ptbr": "Jingtang quer praticar caligrafia num impulso. Você o ajuda a preparar os utensílios de escrita, e ele aproveita muito, com o corpo quase dançando. Sem surpresa, ele acaba se enrolando."}
+{"id": "LocalText/drama_dialogue881332", "revision": "52d877ae14a6cf7197334dcec3a9fb980c51086d56f1933b2d28cc5dece443fe", "ptbr": "Depois de acordar de um cochilo, você encontra Jingtang imóvel e frio."}
+{"id": "LocalText/drama_dialogue881333", "revision": "d923c78cb415bcef76445f0fcdcb293dd7c6884e19d103de3256efc8ce788842", "ptbr": "Você começa a ficar triste quando Jingtang acorda devagar, dizendo que só estava hibernando."}
+{"id": "LocalText/drama_dialogue881334", "revision": "1c88b305b7ba545d0962b217edaa6a6f8ac9e2ce2198eb87cb5e19622dd4b941", "ptbr": "Agora que você sabe que ele deve estar hibernando de novo, vai até ele e tenta acordá-lo, mas ele continua dormindo profundamente. Você não tem escolha e dá um tapa nele."}
+{"id": "LocalText/drama_dialogue881335", "revision": "b4ec98c199f93ed35b18c5ad962eb7585ca42074d87d4bfb7f36ae326bf62800", "ptbr": "Conversando com Yaoyue, você menciona a grande quantidade de monstros por perto. Depois de pensar um pouco, ela conjura um feitiço em você."}
+{"id": "LocalText/drama_dialogue881337", "revision": "ffc2e1f7642a6589b10b7023518ff461d51c28dc28b5ef8c61ca218231a4d478", "ptbr": "“Você não é forte o suficiente para ativar por completo o Hálito de Dragão Flamejante”, diz Yaoyue arrependida."}
+{"id": "LocalText/drama_dialogue881347", "revision": "a57a103d26aed64b70828cad958b36aa7ab1fd1b2305dcc4c3f565d97add2d28", "ptbr": "Ainda não quero mudar o meu penteado."}
+{"id": "LocalText/drama_dialogue881348", "revision": "6b2ad2dd245e00f14807f0f1962cc65880d50211be849a981040c5acba1f2847", "ptbr": "Você tem razão. Quero tentar um penteado novo."}
+{"id": "LocalText/drama_dialogue910001", "revision": "c2992a1de4123003fcb850419ad7d07900792ba96962b4e9fbfa7de536e32b97", "ptbr": "Espere!"}
+{"id": "LocalText/drama_dialogue910011", "revision": "3d86e783f1914a59129b5d19a002154a6e215c1489589ebc5010bf17b2642d99", "ptbr": "Como posso ajudar?"}
+{"id": "LocalText/drama_dialogue910021", "revision": "f012ef03af01fe691f7da777ac235129fe8b2f9c5018641615005b9baece927e", "ptbr": "Já ouviu falar de artefatos?"}
+{"id": "LocalText/drama_dialogue910022", "revision": "70200e5f9a0737e1b4ffa4f8649771f1426dd9a9965db88eb06f062b57d7ec76", "ptbr": "O caminho do cultivador é perigoso, e só vai ficar mais difícil. Artefatos vão facilitar muito a sua jornada."}
+{"id": "LocalText/drama_dialogue910023", "revision": "628fee26dc1a4c9fac45699d2a0b6abc2b86044c5a8a694cc23f9f92ae4d0ab6", "ptbr": "Acontece que eu tenho um Diagrama de Forja do Chifre da Desolação, que é preciso para forjar o artefato. É até que raro..."}
+{"id": "LocalText/drama_dialogue910024", "revision": "2a6e5195ca5440778a5f0e915f18bb7f3b3e345610eb64de9c01fef5ffe95c92", "ptbr": "Se você se desfizer de 5.000 Pedras Espirituais, ele é seu. Eu ainda incluo o Diagrama de Forja dos Segredos do Vale dos Fantasmas."}
+{"id": "LocalText/drama_dialogue910031", "revision": "e7f937b6bf52a62889b98da801d14f39893ed475369a1b7c279c2f93871f89f4", "ptbr": "Fechado! Eles são seus. Aqui vai como forjar artefatos..."}
+{"id": "LocalText/drama_dialogue910032", "revision": "094b7b8cf836a714c0d30c8f73d5125219fce90c1983385ccf4192d38079b19a", "ptbr": "<b>Espíritos de cristal e máscaras concedem atributos; procure diagramas de forja nas oficinas da cidade. Mate feras míticas para materiais centrais; mate monstros e visite minas para achar materiais complementares. Ache os materiais raros em Hua Feng, Yun Mo, Gelo Eterno e Mu Xian, ou consiga-os da sua seita. Com tudo em mãos, você forjará um artefato.</b>"}
+{"id": "LocalText/drama_dialogue910033", "revision": "045718c0f76fd4e86556b337cbe8cde7637be08da655a9aaeb8bd92997d850aa", "ptbr": "É isto. Que você forje o seu artefato em breve!"}
+{"id": "LocalText/drama_dialogue910034", "revision": "9afcb071182e1becd28fca6798d57672fe6ef9d78628107324fcc389384fc6b7", "ptbr": "...O quê? Você quer saber o que “procure diagramas de forja nas oficinas” significa? Cof, está ficando tarde e eu preciso ir! Adeus."}
+{"id": "LocalText/drama_dialogue910041", "revision": "8777edbefcbbccf0c470291becd9c1ea10e69416cf04730b923771aaa9f1bf27", "ptbr": "Verdade, você não sabe o que está perdendo. Mas foi destino nos conhecermos, acho que deixo as instruções com você..."}
+{"id": "LocalText/drama_dialogue910042", "revision": "06701503da1e7d15527dddef171fba533538a701eeb459153c625e6f5556ae35", "ptbr": "<b>Espíritos de cristal e máscaras concedem atributos; procure diagramas de forja nas oficinas da cidade. Mate feras míticas para materiais centrais; mate monstros e visite minas para achar materiais complementares. Ache os materiais raros em Hua Feng, Yun Mo, Gelo Eterno e Mu Xian, ou consiga-os da sua seita. Com tudo em mãos, você forjará um artefato.</b>"}
+{"id": "LocalText/drama_dialogue910043", "revision": "e1ebc11220c8b65e64aa3a5d6968986726c5554cd5b5822aba9a3ced3a13a3f1", "ptbr": "Deixa quieto. Cuide-se. Adeus!"}
+{"id": "LocalText/drama_dialogue910051", "revision": "a2e2644c06f2e9baf0f723082d221e378293f3504cbb2b38c76926fc42ae268a", "ptbr": "Então é isto um artefato..."}
+{"id": "LocalText/drama_dialogue930010", "revision": "8fca0aebb4693195a56b40c361d524c36782214601e74ec66a96bb7d2c714076", "ptbr": "Vendo que você recusou, a fiel Muqing não resiste e faz carinho na sua cabeça. Você acha bem reconfortante."}
+{"id": "LocalText/drama_dialogue930020", "revision": "6e2e74721f33d44a037e38587f0da8d59ca773b462b207dfb97da21c47048942", "ptbr": "Vendo o seu pedido recusado, Mengyi gentilmente usa as habilidades de adivinhação dela para descobrir a identidade da sua futura esposa. Você acha as tentativas dela divertidas."}
+{"id": "LocalText/drama_dialogue930021", "revision": "cfc654940ba1f9b834083d4cc7fc4e1b15bce8e8fe24f64eb6fe123ea609ca45", "ptbr": "Mengyi também usa os poderes místicos dela para prever o rosto da sua futura esposa e desenhá-lo no papel. Porém, ela não tem jeito para retrato, e o resultado deixa a desejar. Pelo menos dá uma boa risada."}
+{"id": "LocalText/drama_dialogue930040", "revision": "c6c41805717b7a28c7231c9f283c3d26043ff606418aa643cdb7561612f25808", "ptbr": "A devota estudiosa Lingge, vendo que alguém se recusou a debater a arte do cultivo com você, animadamente inicia uma palestra sobre as descobertas mais recentes dela sobre as artes imortais."}
+{"id": "LocalText/drama_dialogue930041", "revision": "78c61ae5d2ae29e65370cf7c4fb33e44dc92bfe90b68d825d5483740f56ae2f3", "ptbr": "Segundo ela, todas as artes imortais complicadas têm falhas fundamentais. Ela chama as falhas de “bugs” e tem muito a dizer sobre elas."}
+{"id": "LocalText/drama_dialogue930042", "revision": "18e7def1c49c3ccb7d483c5fdd8dccf38fed3154f582d4ebed499d0eed3ca319", "ptbr": "Com a explicação de Lingge, você entende muito melhor as artes imortais e se sente bastante revigorado."}
+{"id": "LocalText/drama_dialogue930060", "revision": "74d776c4ae283c1565056c73f1ca375c304041d8fb3b7046ef97d9074210bc01", "ptbr": "Você está de boa um dia, dedilhando o seu instrumento favorito. É ótimo ter um dia livre, mas de repente você sente a necessidade de extravasar os sentimentos."}
+{"id": "LocalText/drama_dialogue930061", "revision": "f9bb18a912834db67b7c923d1e045d6dbea17c76511fa34f4c0305fc481eb820", "ptbr": "Muqing, entusiasta da música, sente as suas emoções transbordando e sugere que você toque uma música com ela. Seguindo as instruções dela, você toca uma música num estilo que nunca tentou antes. Exaltante!"}
+{"id": "LocalText/drama_dialogue930070", "revision": "9f9f37aaca902ebdb0bcf015e256cdee6706cdd3b1267eb38794ad3a52a05d67", "ptbr": "Você tira um amontoado de itens aleatórios da sua mochila velha frágil, querendo limpá-la. Porém, a doce Lingge recolhe todos os itens."}
+{"id": "LocalText/drama_dialogue930071", "revision": "3a71ce09d1b4882d07e531099cb9dbe494f622f3be39e1aa9b596a69dd5454e1", "ptbr": "Experiente em poções, Lingge prepara esses itens aleatórios numa pílula parecida com carvão, fumegante, e entrega para você. Ela a chamou de “pílula de enema purificadora suprema”."}
+{"id": "LocalText/drama_dialogue930072", "revision": "319f0c6c8847f3e22056ecd4a6c031ea740d42537db70577ebdb73fec1eb116b", "ptbr": "Por mais horrorizado que esteja, você não gosta de dizer não à Lingge, então ainda engole a pílula como um mártir. Milagrosamente, ela faz você se sentir incrivelmente leve, como se pudesse voar."}
+{"id": "LocalText/drama_dialogue940001", "revision": "d3c029524f0e2588337311925f54a5ee83dcc718e7cd555810e3e9592236ccc8", "ptbr": "Não o vejo há muitos dias. Espero que esteja bem. Encontrei algumas dúvidas durante o cultivo hoje, e gostaria de saber se você pode respondê-las."}
+{"id": "LocalText/drama_dialogue940011", "revision": "e96dcaeed09cc9fc8264ec3991a96a4e4e624786ff206bb21702cd467bf0a58b", "ptbr": "O que é o bem, e o que é o mal?"}
+{"id": "LocalText/drama_dialogue940021", "revision": "73623ce90d599589ab2f1daf17fef11c87c77f4f25accca438cbf11fe25c0449", "ptbr": "Você encontra por acaso uma mãe demônio e a filha dela. Você as mata, ou não?"}
+{"id": "LocalText/drama_dialogue940031", "revision": "8b38bf63b248b722f787d8f072109dcb893c641bf5b589f3d0e108a4f726ed95", "ptbr": "Por que matar?"}
+{"id": "LocalText/drama_dialogue940041", "revision": "062f8a6185090e7544bf699fd3d1192546a4388fbd3aa3b2f6202b7bde3a75b5", "ptbr": "Você é de fato um modelo de Retidão, Cultivador. Adeus!"}
+{"id": "LocalText/drama_dialogue940051", "revision": "c2a9495e3bb6a615795069922b704817ef4aeed00b512955eb631629ecc42ac6", "ptbr": "A mãe demônio e a filha só querem sobreviver, e não machucaram ninguém. Que mal elas cometeram?"}
+{"id": "LocalText/drama_dialogue940061", "revision": "1372e1b7820c496ebcaf63406902c634185b4a3cea27bb5460dbed493372e085", "ptbr": "Ah, que espírito reto! Na minha opinião, porém, você parece um daqueles que perseguem fama falsa. Perdoe-me, não posso concordar com isso. Adeus!"}
+{"id": "LocalText/drama_dialogue940071", "revision": "7ea8a0bed5085a74887683406c67afaf69de744449e6c29320800195d202932b", "ptbr": "A retribuição da rixa fica em segundo plano. Se você, Cultivador, tocar a mão em mãe e filho, e julgar o bem e o mal pela raça em que nasceram... não posso concordar com isso. Adeus!"}
+{"id": "LocalText/drama_dialogue940081", "revision": "ce0d7547ad29d0ab498bd1fb4750a381552162b0cfdba3f8913c72f4a7e7c8df", "ptbr": "Por que não matá-las?"}
+{"id": "LocalText/drama_dialogue940091", "revision": "f87a3d098429e597b92932790c57c5df7841f6113eb60f73c38713ae11f09ab9", "ptbr": "Hahaha, você tem sede de batalha, Cultivador. Você tem afinidade comigo, ao menos. Tome este item. Espero nos encontrarmos de novo."}
+{"id": "LocalText/drama_dialogue940101", "revision": "f617934bc0ab976a1f1340a6d20b0ada28c13f8b4d709d6538c9d40ca02862b2", "ptbr": "Admiro você por não matar os inocentes, mas o mundo do cultivo é perigoso. Você deve ter cautela, Cultivador... O caminho do cultivo é longo. Espero nos encontrarmos de novo."}
+{"id": "LocalText/drama_dialogue940111", "revision": "949d4845afea5041930372ad4d2fd8103d68702e3fa77b8e3ea71dc61893e141", "ptbr": "E se um dia, uma pessoa forte que você não pode nem esperar enfrentar matar os seus pais e levar as pessoas que você ama? Essa pessoa é boa ou má?"}
+{"id": "LocalText/drama_dialogue940121", "revision": "2d077787147c29beb8e4d64d05e47c69324dec2304524d3a5e61a6f96166bd99", "ptbr": "As suas palavras me chocam, Cultivador!"}
+{"id": "LocalText/drama_dialogue940131", "revision": "41552d944ae303db09080981eae9a486aed1f591aa39a4ddaa70dd41c1e20fa3", "ptbr": "Então, se eu puder matar você, estarei fazendo uma boa ação?"}
+{"id": "LocalText/drama_dialogue940141", "revision": "4214d6e24c9bcac0ac75d062f67a01e87895a2697191737149e01155bc4f50f0", "ptbr": "O Sábio Tianxuan agita uma palma, e uma marca de palma tênue flutua em direção a você. Na sua distração, você descobre que foi gravemente ferido."}
+{"id": "LocalText/drama_dialogue940161", "revision": "9b8da1999733b14e2753e43d18f53cb0ee75c884a1c20393e72796b6c12240cb", "ptbr": "Vire-se sozinho, Cultivador. Adeus."}
+{"id": "LocalText/drama_dialogue940171", "revision": "a62c5dfc2e83b19bab5650486b604410acfa9401d8595fb9b3e9b1c5e2e1bd38", "ptbr": "Você contradiz as suas próprias palavras e nem parece perceber. Adeus."}
+{"id": "LocalText/drama_dialogue940181", "revision": "d0cf1663e48c5bc8d8c976c0d6a7b0eea451b9248b941e2ed38ad78553aff737", "ptbr": "Parece que você e eu temos uma afinidade. Na verdade, sempre tive algo que me consome, e gostaria de ouvir a sua resposta."}
+{"id": "LocalText/drama_dialogue940191", "revision": "7941cd5cfce6b22465865330b23cfa625fa7e43995267a5d5ad3069d7e78fffb", "ptbr": "Encontrei uma ninfa numa jornada de treino e me apaixonei à primeira vista. Porém, ela não parece ter o menor interesse em mim. O que devo fazer?"}
+{"id": "LocalText/drama_dialogue940201", "revision": "e1915571d82996cac5ffa197daedb35a285445eb04f387c92a1db033df2ad275", "ptbr": "As suas palavras são racionais, Cultivador. Sou grato por você ter dissipado esta minha confusão. Aqui vai um presente de agradecimento. Adeus."}
+{"id": "LocalText/drama_dialogue940211", "revision": "62af9f0b36686904beecfd938ae369f9a7cd9254d38a2f01f8af07c61f0f91bc", "ptbr": "As suas palavras fazem sentido, Cultivador. Talvez o meu treino ainda seja raso demais. Não acredito que me deixei envolver pelo amor. Por favor, tome isto como um agradecimento."}
+{"id": "LocalText/drama_dialogue940221", "revision": "41de5a0408f7e3e5a9260534912317579feaaa04e3215b12297784aa7d8fdc03", "ptbr": "O que você faria se um dia desse à luz um filho com a pessoa amada e descobrisse que o filho é incrivelmente feio?"}
+{"id": "LocalText/drama_dialogue940231", "revision": "22210fc1de4fab6a6c1f94284f68428ec9bdc14d2e7a056628d1052557ea7a9d", "ptbr": "Você diz que bondade é beleza, Cultivador, mas desprezaria o seu filho feio. Está me enganando, talvez?"}
+{"id": "LocalText/drama_dialogue940241", "revision": "6ba9d80a6fb387810d58cdd820696398a3e211129b0f4241821058c9bcb631f3", "ptbr": "Depois de dizer isso, um feixe de luz dispara da mão do Sábio Tianxuan e entra no seu corpo, e então ele flutua para longe."}
+{"id": "LocalText/drama_dialogue940251", "revision": "fe511897a855b6cc876f11c4bfe4eb43ed85ce4edc1c10ec1ab94a771b57dd1f", "ptbr": "Bem, agora há duas pessoas. Uma é feia, mas só tem você nos pensamentos dela. A outra é bonita, mas é abusiva e infiel. Você precisa escolher uma para ser a sua parceira. Quem você escolhe?"}
+{"id": "LocalText/drama_dialogue940261", "revision": "2df6e9910c84699437af8dae0c495e2ec5144efd3c44b48eb21a582bdc9a9179", "ptbr": "Parece que você é um galanteador, Cultivador. Não tenho mais nada a dizer para você. Adeus."}
+{"id": "LocalText/drama_dialogue940271", "revision": "e012fd358e2dc73a1a5f7575fdd42bc16dec076d3d945bc1d20a66c4ad55952f", "ptbr": "Não consigo entender você, Cultivador. Você estaria disposto a jogar o seu filho fora, mas teria uma pessoa feia como parceira? Você deveria ponderar esse pensamento. Adeus."}
+{"id": "LocalText/drama_dialogue940281", "revision": "4786b50ecb7800272aaedb5a323caf9ecab94224db440248b6f48de62d77d814", "ptbr": "Você não está disposto a dar atenção a essa pessoa e sai em silêncio."}
+{"id": "LocalText/drama_dialogue950001", "revision": "0d2e5d17259812d16c24fc6993ed7a1006c3b1f50b71edfa039f5de12d892802", "ptbr": "No meio do caminho, você avista uma pessoa familiar adiante. Olhando melhor, vê que é o Sábio Tianbao. Você toca sem perceber a Pedra Espiritual no bolso. Ele se aproxima de repente."}
+{"id": "LocalText/drama_dialogue950002", "revision": "ac43c7d8d5894727c47b96a92365adbf55e99217559f549616cf2ef45b0c2e80", "ptbr": "“Espero que tenha estado bem desde a última vez, Cultivador.” O Sábio Tianbao aperta os olhos e lança um sorriso astucioso. “Não se preocupe, só faço uma adivinhação por dia. A oportunidade de hoje já passou, e você não tem chance de conseguir a adivinhação. Mas que coincidência! Este pobre taoísta tem a boa sorte de oferecer algo.”"}
+{"id": "LocalText/drama_dialogue950003", "revision": "9e018052bfaec3e932b68b958d0ec57164e252111b4ba1df357e577d1c6a3f30", "ptbr": "“Antes, este pobre taoísta teve a gentileza de ler a sorte de um cultivador de espada comum, na pior. Essa pessoa foi inesperadamente ingrata, ainda me xingou feio e mandou eu sumir deste mundo...” O Sábio Tianbao fala devagar, sem um traço de raiva na voz."}
+{"id": "LocalText/drama_dialogue950004", "revision": "2801155aa4a02ac6e770e640ae4dfc3498d8f2c632f1a4d49e24d1f3e09b8603", "ptbr": "“Ha! Eu, o Sábio Tianbao, posso só estalar os dedos e adivinhar os três locais onde essa pessoa escondeu tesouros. Se você for procurá-los com Geomancia, essa pessoa vai ter vergonha de escondê-los.” O Sábio Tianbao estala os dedos de modo exagerado."}
+{"id": "LocalText/drama_dialogue950005", "revision": "224d6e7704c088ea1fd8e53972466a4a4e0da113d3d6387348d7bff154c901b0", "ptbr": "“Guarde este bilhete. Escrevi os locais nele. Adeus!” O Sábio Tianbao sai rebolando."}
+{"id": "LocalText/drama_option60030051", "revision": "5708372f0cde61e7b292624542cee9d9f2f56860abc14c2f93f499d2ac051b49", "ptbr": "Dar 20.000 Pedras Espirituais a You Yuanzhi"}
+{"id": "LocalText/drama_option60030052", "revision": "6bdd2a8ba41a2bf1e5b80a2aa891801bdcf6c7e08ff3b48a4aa06a49357b834b", "ptbr": "Subsidiá-lo é prejudicá-lo"}
+{"id": "LocalText/drama_option60030181", "revision": "9feae6ece255b88233bf78d414f4d3d79382b24613f76469acdfd24b9f0248a5", "ptbr": "Resgatá-lo"}
+{"id": "LocalText/drama_option60030182", "revision": "17515b3d7f9ce6196c3d8d020acd936f34d5702dfa8e14d2310c13ab517fbd32", "ptbr": "Não resgatá-lo"}
+{"id": "LocalText/drama_option60030221", "revision": "08909e348d1a1e58c27fc9e4befdbe3de1e962717176a2243c54ae931f976ec6", "ptbr": "Tentar persuadir You Yuanzhi"}
+{"id": "LocalText/drama_option60030222", "revision": "80dfc4f7600edf5dc63b5266e016a600b8440dd86043f12ce676abaaed30dee9", "ptbr": "Incentivar You Yuanzhi"}
+{"id": "LocalText/drama_option60030291", "revision": "fa0539d0285d92009c9eba40bcd6320794d5b967545d730e0cacc39ccd85bba8", "ptbr": "Resgatá-lo"}
+{"id": "LocalText/drama_option60030292", "revision": "d05bcb168c5fc50d382794fcc1190e5ddbd49721157344153e58d052a42b6128", "ptbr": "Não resgatá-lo"}
+{"id": "LocalText/drama_option60030361", "revision": "8a0a45b8b98f453b37372c283ff5fa36e6f85ce25b94a14d34efb0c78bf59578", "ptbr": "Resgatá-lo"}
+{"id": "LocalText/drama_option60030362", "revision": "4292d6daba93904b8df26c60dc8e77134fd290ab112e1eb2a6d58a921c140f8b", "ptbr": "Não resgatá-lo"}
+{"id": "LocalText/drama_option8730111", "revision": "4be2c119942e30be6d264f7d66b2e62599066df4a7bd9bd7644ecf8e062efb09", "ptbr": "Provar um pedaço"}
+{"id": "LocalText/drama_option8730112", "revision": "21c8321f91fa1eab009b4a9860f17e5069615d4b9a1db0c9bec6c1ab87156fba", "ptbr": "Recusar"}
+{"id": "LocalText/drama_option8730411", "revision": "1c29f1961d823285b510b9ce3d20e42d283a4fdbcc859a2e8cf6183787633a40", "ptbr": "Provar um pedaço"}
+{"id": "LocalText/drama_option8730412", "revision": "06e9e6fd9bd5e2ebb45f15bc5871b22861abf460548c752602621734b01b2600", "ptbr": "Recusar"}
+{"id": "LocalText/drama_option8803231", "revision": "24b44f01253157046211298d734b35aea890a53ebb861c8794959a54b912fb56", "ptbr": "Compensar com Pedras Espirituais"}
+{"id": "LocalText/drama_option8803232", "revision": "b6a2e988d4bf0999a77d1f10fadce189d9993b88a9684a4f0096d661998d2db1", "ptbr": "Ignorar"}
+{"id": "LocalText/drama_option8812011", "revision": "53c3543e940ad65c4b58eea4649c9b646ff1d56b295a91cee91ece31f7f5686d", "ptbr": "Ensolarado"}
+{"id": "LocalText/drama_option8812012", "revision": "35a096da5a1185e928b8b08738de335e05bb2cc35bded77ff5ab70708ce25056", "ptbr": "Tempestade"}
+{"id": "LocalText/drama_option8812013", "revision": "0e0188255a3c0946d57b4ea467ce081bb0d7f7de2c39ef66a7ba2b7fd1f6e163", "ptbr": "Nublado"}
+{"id": "LocalText/drama_option8812014", "revision": "333ba331bef564ea60091d741933a8c3d49eced5aea5df2615080ade6cb39deb", "ptbr": "Chuvoso"}
+{"id": "LocalText/drama_option8812015", "revision": "dea216bb9c0522a900a2cec11874e2c5deed217d543ff44c60f0520f8436b011", "ptbr": "Nevado"}
+{"id": "LocalText/drama_option8813011", "revision": "97524bb5c929990008a6313f6f09b9a39c30438c93c2e695a1bbe999bbac8af3", "ptbr": "Estou pronto"}
+{"id": "LocalText/drama_option8813012", "revision": "d9abd25053987c0cd436b4f720ca4f4f287f6497d5b3b56743322cc8a667ed0f", "ptbr": "Deixe-me pensar a respeito"}
+{"id": "LocalText/drama_option8813031", "revision": "08a42d1297f19f65fa558062084fc39d3861072cb54534ebeeec999181232171", "ptbr": "Eu só quero mudar o meu penteado"}
+{"id": "LocalText/drama_option8813032", "revision": "ba2646013f1a86244f354d7cb47d80c1cd1bbdbe3136e2f30221be564a09fa8c", "ptbr": "Vou pedir o conselho deles"}
+{"id": "LocalText/drama_option8813081", "revision": "cb8c6264585c1e1e885bb17e76e470b255203f7d9d26c3cb80228185b18019f3", "ptbr": "Não posso recusar"}
+{"id": "LocalText/drama_option8813082", "revision": "9139cd6651eb30d14c39edd81c0ccafded7e71b0f5cfc5d3f57fe3fa4b2c346a", "ptbr": "Farei da próxima vez"}
+{"id": "LocalText/drama_option9005081", "revision": "8bcb9af2365ac68dc1391fc4157474739e6866b7d006a360304ff64d29804488", "ptbr": "Se pisarmos com cuidado, estaremos bem."}
+{"id": "LocalText/drama_option9005082", "revision": "cb1fe5134ad100e69dc341df4163a798e380b0d41adb538b75ac72a83a9e6698", "ptbr": "Pensei o mesmo."}
+{"id": "LocalText/drama_option9100241", "revision": "9e459ca4fe573cf9058b22a40353011bcf8560425dacb3106e625e66d3b56eed", "ptbr": "Fechado!"}
+{"id": "LocalText/drama_option9100242", "revision": "a88c99526a393cb699c4fad550c51e3522333b5b35d0879a0b4e2d14b588f85b", "ptbr": "Deixa quieto."}
+{"id": "LocalText/drama_option9200811", "revision": "8ce039f54bbe3ce3daee1870531e8a674acf4d6e93d1ac515ecb905799b3cbb3", "ptbr": "Bem, vamos aproveitar a oportunidade para chegar lá!"}
+{"id": "LocalText/drama_option9200812", "revision": "e734a91d53152a35559f50ae0acd5f100d45e68a834a0e4eaca0db4305b1bb6f", "ptbr": "Só mate o monstro!"}
+{"id": "LocalText/drama_option9400011", "revision": "99bd37df24a6936e558412bfe5d0c2b8ec57102c4e79a1d103dfbdae18425bb7", "ptbr": "Por favor, conte-me mais"}
+{"id": "LocalText/drama_option9400012", "revision": "18ba732120dca144484bb708975f302761e63436373d5c8577489bc7ef4458cc", "ptbr": "Dar meia-volta e partir"}
+{"id": "LocalText/drama_option9400111", "revision": "79f86b33d6062c862c5f455c0421ce1566135e8be3a7d0f0f00ddeeea0ffd55d", "ptbr": "Lutar contra monstros é bom; matar inocentes é errado."}
+{"id": "LocalText/drama_option9400112", "revision": "04d50ec4053bfbd081d6596c03f3c7fc3b73373a06acddada14bc95103bdc5d5", "ptbr": "Ser poderoso é bom; ser fraco é errado."}
+{"id": "LocalText/drama_option9400113", "revision": "fab5d59467eab604c32873858f756f914d4c2559316b321ae608a388d9fe4c96", "ptbr": "Seguir o coração é bom; ir contra ele é errado."}
+{"id": "LocalText/drama_option9400114", "revision": "7efb38b634e9df61701c17b0e387f9a64b4b140ea206bce6daf1310ff994bf5c", "ptbr": "Ser bonito é bom; ser feio é errado."}
+{"id": "LocalText/drama_option9400211", "revision": "c3424d6d1afc26cc437d348437683f7a96f31bf8c3ede02f9aee07b09bb7f3e3", "ptbr": "Matar"}
+{"id": "LocalText/drama_option9400212", "revision": "2d53e3370c0283d7169f5447b40958577ea080d9f8111f29feae9fa57bec448d", "ptbr": "Não matar"}
+{"id": "LocalText/drama_option9400311", "revision": "e443f03bc0b23b245fc998b8be7d88174efbf3a931decf899cd69cd967390631", "ptbr": "Matar demônios é dever de todos"}
+{"id": "LocalText/drama_option9400312", "revision": "24d887075c873d39e5321e2e1aaebd39aa41645b2929bf902be78ab4efd740b3", "ptbr": "Humano e demônio são irreconciliáveis"}
+{"id": "LocalText/drama_option9400511", "revision": "53788a40ba476c90fdb959e2267fd15d3ba6c68d9a4eb96de364f2c23389f34d", "ptbr": "Demônios fariam o mal mais cedo ou mais tarde"}
+{"id": "LocalText/drama_option9400512", "revision": "752e0afdcd12e40dca40d7388907217594df5acb5b92c62ed2e74a7907bc7f00", "ptbr": "Para vingar os mortos pelos demônios"}
+{"id": "LocalText/drama_option9400811", "revision": "13b9a41890eca6d656575b18c113abea928fa6abeba43c36ddb4712fcb62368f", "ptbr": "Nunca mato alguém desarmado"}
+{"id": "LocalText/drama_option9400812", "revision": "b26d88adef9d07b248a7afe8dd11c921240e6cc07ac12adf288f33e3afe8880a", "ptbr": "Nunca mato idosos ou crianças"}
+{"id": "LocalText/drama_option9401111", "revision": "c0b42b7d6c21c77a437bb2211033745040e189e7a747cd473d7ed668543d94a9", "ptbr": "É bom"}
+{"id": "LocalText/drama_option9401112", "revision": "9a90779258361eda9a0197dc3b664cea89409749bfc4d34c9ad16c233d99cc04", "ptbr": "É errado"}
+{"id": "LocalText/drama_option9401911", "revision": "9919b6c721268c2e67a96cc19e64ab31c255eaa5c222a5b63832a4458fc60158", "ptbr": "Conquistar pela força"}
+{"id": "LocalText/drama_option9401912", "revision": "90f2f1d7b2241fd8236defd2c37e9f6af5d908e6ad404321ce4569cc773dcf1d", "ptbr": "Largar esta e achar outra"}
+{"id": "LocalText/drama_option9402211", "revision": "0444f55af09b6b6b22668af45fb31cdf03377f33aa7542f07799a218732a1c38", "ptbr": "Não me importo"}
+{"id": "LocalText/drama_option9402212", "revision": "4cf252d6745f559e9b048ac9dde24d24e1c413f2f25997954a378d25f7aa7f3e", "ptbr": "Abandonar o filho"}
+{"id": "LocalText/drama_option9402511", "revision": "0b89bb7d7a95ba4b276e255dffcc7c2024c886b9095355e01c33754342d0a26e", "ptbr": "Bonita"}
+{"id": "LocalText/drama_option9402512", "revision": "161dff07e5220e327348a9c47806f2996bd17a0319ae0d7524f4a4458c080305", "ptbr": "Feia"}
+{"id": "LocalText/effect_desc51231", "revision": "34b6aacc5cf9dee22f6b1d7ca1246fd1154d1b0cc6c81663131df0764bf935c9", "ptbr": "Este tipo de veneno está intimamente ligado a Changju. O veneno existe enquanto Changju viver. Tenha cuidado!"}
+{"id": "LocalText/game_baocunbizhi", "revision": "39458164d441093eb82b8dbb8a77b01aa4d1624445c0cce42d0672fde86a21d3", "ptbr": "Salvar papel de parede"}
+{"id": "LocalText/game_bizhilujing", "revision": "e1febaadeda113df1f720141131261e2b9521b5f517bdf81d73905fad2d2d894", "ptbr": "Escolha um caminho para salvar o papel de parede"}
+{"id": "LocalText/game_jietuchenggong", "revision": "007bedaa844772da21262d478708a1814170ebe219976ff1301049cf6ffd5c43", "ptbr": "Papel de parede salvo com sucesso"}
+{"id": "LocalText/game_kexuanqiling", "revision": "8808f59e04289eb41c8176c09bb02e39d89e26edfdf7a51308115385092efe30", "ptbr": "Espírito de Artefato selecionável"}
+{"id": "LocalText/game_qiehuanzhuti", "revision": "3d5f866a878fe5cf517f573a667eb8929a0240ff4cb6228ee53c9a8f27a565c9", "ptbr": "Mudar tema"}
+{"id": "LocalText/game_shoujibizhi", "revision": "a7ad3c6ee6475c7b899fc11a2790d651d06ef087ddcc8eec6a3a699f4ed5a26b", "ptbr": "Criar papel de parede"}
+{"id": "LocalText/game_xuanzecundang", "revision": "c80c60d6fde876aa65f3e2739eabe36aa186ed770001a1fbfd67a86bbb583963", "ptbr": "Escolher um save"}
+{"id": "LocalText/game_xuanzecundang1", "revision": "5341a97c714512752374aaf25358a4d7af59d7de1d6d6a761993fc89a248fa7e", "ptbr": "Escolha um save e use os personagens e Espíritos de Artefato dele para criar um papel de parede para celular  "}
+{"id": "LocalText/ghostMountPillar_diff1", "revision": "63059c8cd8da99877ccae53f1b4c4d8dcd411ad8c08bb246ed61d3fea83f5be1", "ptbr": "Suanyu é imune a todos os efeitos de controle."}
+{"id": "LocalText/ghostMountPillar_diff2", "revision": "bb0b9e5193696a49680cae9dc6bdcf89802c80781def50006ef117df865d2599", "ptbr": "A Agilidade de Suanyu é muito aumentada."}
+{"id": "LocalText/ghostMountPillar_diff3", "revision": "4123b72a48fc951ed96edfeffbb57946c683a6dcf925b802098992716c9f515a", "ptbr": "A cada 30s, Suanyu fica invisível por 5s."}
+{"id": "LocalText/ghostMountPillar_diff4", "revision": "b6c0343784f9f19de43e20361be2af9d7e3edc631b63107ee8b8f9e650004b9d", "ptbr": "Suanyu não pode receber mais de 3000 de dano de um único ataque."}
+{"id": "LocalText/ghostMountPillar_notEnoughMats", "revision": "8d5cfb61fae88f9581352ca5f1054046e08786b0ede2d7a97b3aae789134df8e", "ptbr": "Materiais insuficientes!"}
+{"id": "LocalText/ghostMountPillar_propsNumber", "revision": "0992c55f844747c579ad334f2350512cdbae058422bcac2d283f2a7da303b2e0", "ptbr": "Possuído: {0}"}
+{"id": "LocalText/ghostMountPillar_selectInfo", "revision": "6224ce2fd1c4177a0a2c34356dd884104baf3165b933365c704c1c94b335a5dd", "ptbr": "{0}: {1}/{2}"}
+{"id": "LocalText/ghostMountPillar_textDesc", "revision": "5874e34a9e7f07d4755a1fb20a4052a7b7b85619e940fc517dc5762374a915b1", "ptbr": "Este aqui é uma matriz do tipo mais sinistro. Os dois pilares negros como betume exalam uma aura quase alucinante.\\nOs dois pulsos de luz vermelho-sangue cintilam estranhamente como olhos, como se seduzissem os que chegam a despejar todo o seu Hálito Sombrio no Olho Oculto..."}
+{"id": "LocalText/ghostMountPillar_textFirstBlood", "revision": "9cb90a52b519ecf69ee043e8bbb7aee3993fff35525adb76f2794b0909a91c6d", "ptbr": "Primeira morte"}
+{"id": "LocalText/ghostMountPillar_textTitle", "revision": "52b6732338fbbe77829796e1189e22e58ade4da1f0aad3c29be4704632a6070f", "ptbr": "Matriz do Olho Sangrento"}
+{"id": "LocalText/ghostMountPillar_tip", "revision": "a3c88183d7c101ae51fdf35757c523ab2324d8310688a7a5c0d48d9a70fbc3e3", "ptbr": "Quanto mais Hálitos Sombrios você usa, mais forte a Fera Mítica, e melhor a sua recompensa!"}
+{"id": "LocalText/ghostMountPillar_txtMatInfo1", "revision": "fbab41eeaf3f55eba54d1c49d91da472ac73e919385bc0c5fc76c9b02be6b2f9", "ptbr": "Votado: {0}/{1}"}
+{"id": "LocalText/ghostMountPillar_txtMatInfo2", "revision": "2be746df199e1bc562135a812fa1958ab711c6bc6254d724632ac01e49d9b12f", "ptbr": "Possuído:"}
+{"id": "LocalText/ghostMountPillar_txtMatInfo3", "revision": "c018d8e72871f50df98b04acfe4b564f6b971edbc3d35e6869415be7169a8986", "ptbr": "{0}）"}
+{"id": "LocalText/houkuohao", "revision": "8e9cf15a59a6630a46a5d9c01c643fe05c1eb6ce8a3eeee30e762157e51cad1e", "ptbr": ")"}
+{"id": "LocalText/item_book_desc_6091081", "revision": "4e172b11bf58c7e1e1cc034e2147d7433554b0ea3d3a039d076a6c99b1802606", "ptbr": "<b> Ao norte, Yong Ning faz fronteira com as Montanhas Sombrias \\n O noroeste de Hua Feng também faz fronteira com as Montanhas Sombrias\\n O nordeste de Yun Mo faz fronteira com o Gelo Eterno</b>\\n Na perspectiva da Geomancia..."}
+{"id": "LocalText/item_desc6091081", "revision": "7b5d7d4314fb070390e8302af5dfc1060e884cfcdf7ecb5d9177e49333845c8a", "ptbr": "Este bilhete registra os tesouros escondidos do Homem Misterioso Jo. Não sei se o Sábio Tianbao é um bom vidente... Os locais são bem distantes entre si... parece não ser muito confiável."}
+{"id": "LocalText/item_desc7000101", "revision": "07eb28ba9a65fa5d677acf4114dac9799ba5d5310389eb77396fc10fd75717f6", "ptbr": "A cauda anexada à carta do irmão Yuan Zhi parece ter um cheirinho. Talvez eu descubra algo se a estudar."}
+{"id": "LocalText/item_desc7000102", "revision": "49c3cd7c5bf23be2ae740e160b5bbdea8456b756d003bb60164f9a85d998bb8c", "ptbr": "A orbe anexada à carta do irmão Yuan Zhi só fede, mas o brilho cintilante nela parece bem incomum! Que tal examiná-la?"}
+{"id": "LocalText/item_desc7000103", "revision": "b6d9bc9e1148cf2ff53ea28889ea9ab491f788cef498e21f36bb5deec1f9e5d4", "ptbr": "Havia uma mancha vermelha e preta na borla de espada anexada à carta do irmão Yuan Zhi. Algo sinistro!"}
+{"id": "LocalText/item_desc7000104", "revision": "87e992b203548f660e6e830e95dcd55646ca1da12d7cbcc346c057fd8f292eda", "ptbr": "O tesouro secreto que You Yuanzhi encontrou na jornada. Ele não conseguiu pegá-lo, então anotou o lugar e guardou com você."}
+{"id": "LocalText/item_desc7000105", "revision": "8acacd003ba2586cf0699ee155067687b5eaeeba5293b2f41794ba558d14b4d9", "ptbr": "Embora tenha encontrado muitos perigos na jornada, You Yuanzhi anotou às pressas um lugar que parecia ter algo de valor nele."}
+{"id": "LocalText/item_name6091081", "revision": "0f2926c5898507d479a65a494a6c431aa5476c0e1f7da29673fdd4f4f750a71f", "ptbr": "Bilhete do Sábio Tianbao"}
+{"id": "LocalText/item_name7000101", "revision": "95e9e3bcf96acea727b9fb4c6048bf9b56517b16472eb9b93aa992d1e9cd2559", "ptbr": "Cauda Branca Fofa"}
+{"id": "LocalText/item_name7000102", "revision": "fd519df224e8534290b0963c5aa8ae84757b96926a649da262020d5fa62ae5e0", "ptbr": "Orbe Misteriosa"}
+{"id": "LocalText/item_name7000103", "revision": "923c17a8a75f50d393178ff83c428015481fdca518efd89f7c9732ab431ecf82", "ptbr": "Borla de Espada Vermelha"}
+{"id": "LocalText/item_name7000104", "revision": "18178155843401661f87ed9c0947fcf5b72d49e8c490f0bf77e071f7854f899a", "ptbr": "Mapa de Jornada de Yuanzhi"}
+{"id": "LocalText/item_name7000105", "revision": "c59d5527d8d024355a627ffa6759498eb0da6c4c8b461cca70a912289821b90c", "ptbr": "Fragmento do Mapa de Jornada de Yuanzhi"}
+{"id": "LocalText/lianqi_shuoming", "revision": "901f3ed2b089cd83a49b84c54060e62409bc773ae8545786b83fd906144973a1", "ptbr": "Clique nas Orbes de Impureza para remover as Impurezas. Guarde as Orbes de Pureza. Quanto maior a Pureza, maior a chance de forjar o artefato com sucesso."}
+{"id": "LocalText/lifeSkillCD", "revision": "6c8f9aa412ab4586259293dacf976463eed6537ac78f98358c28d10f89ac6037", "ptbr": "Esta técnica está em recarga. Use-a de novo em {0} mês(es)."}
+{"id": "LocalText/lifeSkillUnlock", "revision": "2fc27572bb90437ab0d2448b34010ef40bae6d9dac5e58e6d3d4d72f55eb3984", "ptbr": "Alcance {0} para desbloquear {1}"}
+{"id": "LocalText/log_advance", "revision": "fedf79994395609bd73adc678e9733537d6349ab3a0734c312834dc5f3717ea1", "ptbr": "Muito tempo"}
+{"id": "LocalText/log_after", "revision": "e96f7517a0b358c5862f24ce91627549d3095d3988ec48e5246c04ed19f1f1d1", "ptbr": "Não revelado"}
+{"id": "LocalText/log_lastmonth", "revision": "694d25ebbf76be907da2d75d81fbb88742d09d1c5ec15231ad43ada644cb9457", "ptbr": "Tempo total: {0} ano {1} mês(es)"}
+{"id": "LocalText/maohao", "revision": "7437f3ab754d1a9766b8409269cb145dbd2e83cebe4997087c668b01c8591d16", "ptbr": ": "}
+{"id": "LocalText/map_event", "revision": "ab9502611bb98cda88a4cb897cf21bc838f42cf3328ec77cc913dd0aa07cbde4", "ptbr": "História"}
+{"id": "LocalText/map_near", "revision": "61bf86062dd2a0d0dc60499eb64431f800ff8f0c03505f6ee3decfa28aff1290", "ptbr": "Perto"}
+{"id": "LocalText/mobilePaper_baocunbizhi", "revision": "5defe1f9639ec3b3578c90108a81dddbe989e20721c7f3844246934d8bf87390", "ptbr": "Salvar papel de parede"}
+{"id": "LocalText/mobilePaper_biaoqing", "revision": "5ec2b03bc3d4eff25139c2d1c8689062c9806e3d83cef0ceb3db7a036603f0e7", "ptbr": "Expressão"}
+{"id": "LocalText/mobilePaper_bizhibeijing", "revision": "6903ee01955ccd2cbba402f3092731794bbb0dc0af348da0534b7e2865a5d45d", "ptbr": "Fundo do papel de parede"}
+{"id": "LocalText/mobilePaper_bofangbiaoqing", "revision": "344f051e8e3da4951addde2b4ff7d73b4a4c1743cb565f073e32c13eb708cbb6", "ptbr": "Reproduzir"}
+{"id": "LocalText/mobilePaper_duquzhong", "revision": "5d2b660acd4d383c94cfd0706fef1c8f03b805110c5241a6ef02de2b22a559ca", "ptbr": "Lendo dados"}
+{"id": "LocalText/mobilePaper_fenbbianlv", "revision": "7499e472959ae64795a1c58b3418759c52b12922801df96a4da648945b7b2d74", "ptbr": "Resolução"}
+{"id": "LocalText/mobilePaper_gao", "revision": "93dd4d33d02db30246d3623401c2dbc6c23df0f6ce402938c77f7eb81031a935", "ptbr": "Altura"}
+{"id": "LocalText/mobilePaper_juese", "revision": "8ad045f7631e8d843c68d234acedc5248605d4f14f9aed9560305a93bc980315", "ptbr": "Personagem"}
+{"id": "LocalText/mobilePaper_juesechaoxiang", "revision": "0893a8405ab0fa599ed4669804eb5a26aba71fe76124c7ca26c0df72ec317eff", "ptbr": "Orientação do personagem"}
+{"id": "LocalText/mobilePaper_juesechaoxiang1", "revision": "bc0c97d3f10b218b1077b74b6f6b0ba6fdead36753720647c3dd04631584391e", "ptbr": "Normal"}
+{"id": "LocalText/mobilePaper_juesechaoxiang2", "revision": "5438d02249b0271f5cb62856701460a61cc818ac37c0c317b12597350880548a", "ptbr": "Invertida"}
+{"id": "LocalText/mobilePaper_juesedaxiao", "revision": "5b4a7382c6a7ba90f03242d591b0b132796aa4c9e8193fc4b77406862d7fe8de", "ptbr": "Tamanho do personagem"}
+{"id": "LocalText/mobilePaper_kuan", "revision": "f2979dc84be27377264692053e37b403e3859be6208febdcb6c37d54359403b9", "ptbr": "Largura"}
+{"id": "LocalText/mobilePaper_meiyouqiling", "revision": "3b527e55a7d95129007e944819c9b5967b6f33c89db4d688c95c11e0801867fd", "ptbr": "Nenhum Espírito de Artefato selecionado"}
+{"id": "LocalText/mobilePaper_qiling", "revision": "e4b4f2b12446248c2164c41801ac7bcfa1bd2a27173fa1ce53cc6006219ac503", "ptbr": "Espírito de Artefato"}
+{"id": "LocalText/mobilePaper_qilingbiaoqing", "revision": "b0499283cf98c1ccaf5b3615f555c1a54faada068fcefde9aa3cd2adc9cda2f1", "ptbr": "Expressão do Espírito de Artefato"}
+{"id": "LocalText/mobilePaper_qilingbiaoqing1", "revision": "3860fbaf65087c6ae4641c36d979d403cd4163e32abec6799f2bafd780cc8a56", "ptbr": "Expressão 1"}
+{"id": "LocalText/mobilePaper_qilingbiaoqing2", "revision": "a56471ab6289e9ca0093daa15d5a478e5617bc3c9695a74313ab073f4c71a4c4", "ptbr": "Expressão 2"}
+{"id": "LocalText/mobilePaper_qilingbiaoqing3", "revision": "9b9ecec2775a12e8aa491c45282f5a6470c6cd0eac4a64f56a9c4ace960de5c2", "ptbr": "Expressão 3"}
+{"id": "LocalText/mobilePaper_qilingbiaoqing4", "revision": "5ce31603eeeb58267c8c2d14d10fa2d04ee33441e450ce68ae1c1fbd2d66f970", "ptbr": "Expressão 4"}
+{"id": "LocalText/mobilePaper_qilingchaoxiang", "revision": "b23531223242aeb1d85a07c4fd13c32a4b2512258ba684bc7d534c3aa9fdc3b2", "ptbr": "Orientação do Espírito de Artefato"}
+{"id": "LocalText/mobilePaper_qilingchaoxiang1", "revision": "0772e24ddea78a11b49ef9bb1fd332bcea4862e4d0d20047ae0fc51582428bb8", "ptbr": "Normal"}
+{"id": "LocalText/mobilePaper_qilingchaoxiang2", "revision": "1207f10fc7da84211df8cf9256fcdaa72268ee4521a7f1307bc2f4484d1625ed", "ptbr": "Invertida"}
+{"id": "LocalText/mobilePaper_qilingdaxiao", "revision": "7811009c0d33499bf109b7bef89914cd88b293e45774bdaabf3d7497fe493061", "ptbr": "Tamanho do Espírito de Artefato"}
+{"id": "LocalText/mobilePaper_qilingyangshi", "revision": "c9d74d63f0e6f5872e53993cba506d07298e314a52970de5afdec83a18b13223", "ptbr": "Modelo do Espírito de Artefato"}
+{"id": "LocalText/mobilePaper_qilingyangshi1", "revision": "c75b90871408e578e55d93324dbc4fcbe557a3fd0fdb419adec0c90ac333a5f6", "ptbr": "Modelo 1"}
+{"id": "LocalText/mobilePaper_qilingyangshi2", "revision": "a90acb4a75114e39f2276eea436a448567805aed3532b8fb553dd5118e47f0ef", "ptbr": "Modelo 2"}
+{"id": "LocalText/mobilePaper_qilingyangshi3", "revision": "46a8fbfe2b74778f1aac285f2273a9559f019d3eb62fab6e17aea0cc89ab0862", "ptbr": "Modelo 3"}
+{"id": "LocalText/mobilePaper_qilingyangshi4", "revision": "50eb1eff8c4c96d606235913b31db7a23018c2108dd8fd4e42e8f8f172090280", "ptbr": "Modelo 4"}
+{"id": "LocalText/mobilePaper_qilingyangshi5", "revision": "1b821fd37cf4d75ffc921a6ccec78d36ebe6cb40e59cd329a8211d8d27ed618d", "ptbr": "Modelo 5"}
+{"id": "LocalText/mobilePaper_qilingyitianjia", "revision": "99fd23580f2ac685a7010dc87d90920325cde9358a86aa9f451cf76ff8679f22", "ptbr": "Adicionado"}
+{"id": "LocalText/mobilePaper_shurufenbianlv", "revision": "155e79c8ac67eb0c81e28de7de1f5af197aebe941cbd33914068f8d6cb77663a", "ptbr": "Clique para digitar o valor"}
+{"id": "LocalText/mobilePaper_tianjiaqiling", "revision": "5aea07dc6ee85533d4091432c203d8808df2770d90795478342611d2c2e302fc", "ptbr": "Adicionar Espírito de Artefato"}
+{"id": "LocalText/mobilePaper_tianjiawenzi", "revision": "56fa96c1e5e7a0121c82fdc1f396e39f9ad3b1b9801fbc5c1c94088e6980eb17", "ptbr": "Adicionar texto"}
+{"id": "LocalText/mobilePaper_tianjiawenzi1", "revision": "05894aa89f8c8edd5443b6a37234edf0e9f5f06c9ef65116919c7bf3cfb143e3", "ptbr": "Clique para digitar"}
+{"id": "LocalText/mobilePaper_tingzhibiaoqing", "revision": "807196c6f5d1f1fe975f1594efe37db7c47a38c5b6f924234597c7d843228292", "ptbr": "Parar"}
+{"id": "LocalText/mobilePaper_wenben", "revision": "417cc7a5258db9ca35a5c9810da85193ab15c463e3443284ae2fa7497f1a7c27", "ptbr": "Texto"}
+{"id": "LocalText/mobilePaper_wenbendaxiao", "revision": "333f77134cf87390b6b6f04520ff25c2e616e2f82f17400f7ee7a807f69fbb98", "ptbr": "Tamanho do texto"}
+{"id": "LocalText/mobilePaper_wenbenneirong", "revision": "f8b0102c2ec4302b4ba6b6c8555f4b8b3257079c3abe1b024ecc699fa94569f1", "ptbr": "Conteúdo do texto"}
+{"id": "LocalText/mobilePaper_wenbenyanse", "revision": "00de50b40171197aa754a2550e43d547f3181a30ad25d9f8aa690ae7bdc4a409", "ptbr": "Cor do texto"}
+{"id": "LocalText/mobilePaper_yichuqiling", "revision": "f052838983ff045a1d4c783b3a10b8f0b972fbf7023ee1b6286754b016af16c0", "ptbr": "Remover o Espírito de Artefato"}
+{"id": "LocalText/mobilePaper_yichuwenben", "revision": "8e2ba2e762ed91fee7c238d97fd92c84c857f0b0f91b56804598db148586b60f", "ptbr": "Remover o texto"}
+{"id": "LocalText/mobilePaper_yitianjiabujian", "revision": "d936f19c71483e38ff1b6a7200273c55dc8f9187fee86e73716ffb958e9099f0", "ptbr": "Componentes adicionados"}
+{"id": "LocalText/mobilePaper_zidingyi", "revision": "fb8f485ae11ab7cd5b60276f64f3994513cf09ccc994b2ae80c1cce73e1f3a7f", "ptbr": "Personalizar"}
+{"id": "LocalText/npcInfoToNear", "revision": "a6af40194e62d5a1a10136666a6b33dfa410e8d1e3db8eac2755793d956afa94", "ptbr": "Voltar a {0}"}
+{"id": "LocalText/npc_name6077", "revision": "57a8f252ae46b3ec459e29dcf9cfcfbc8a1c856a48b68a6349d7db129facfa0f", "ptbr": "Sábio Tianxuan"}
+{"id": "LocalText/npc_name6078", "revision": "33717570d6fe0068eb7deb50140b74613b7b36128852cbfe09c3cbdaa52421b8", "ptbr": "You Yuanzhi"}
+{"id": "LocalText/planTip", "revision": "a40cb32d41f0f9be3849af683be23cf4e8d75a0968492071b1ab56b5d618743f", "ptbr": "O Roadmap apresenta os nossos planos futuros para o jogo. Com base no feedback que recebemos depois de cada atualização, faremos os ajustes cabíveis. Por exemplo, podemos mudar a ordem de lançamento de certo conteúdo, mas a direção geral vai continuar a mesma."}
+{"id": "LocalText/playerInfo_fabaotuzhitishi", "revision": "656cabe3b743bdab420e2de2a4a95a222ad5a628399c8755badffb8c41b15d18", "ptbr": "Observação: os Diagramas de Forja podem ser comprados nas Oficinas."}
+{"id": "LocalText/propSell_clickLock", "revision": "d9966cf3c133671d00b149ada7c0db56fc81a9cc97f106065e94d1960d689d87", "ptbr": "Clique para travar"}
+{"id": "LocalText/propSell_clickUnlock", "revision": "7be796a4cf545a7ef48131786862a522561fd21c94fca3da1e350c6a01ecd3b6", "ptbr": "Clique para destravar"}
+{"id": "LocalText/propSell_select", "revision": "920f045b20dfc34093060eb8a3770287eb1f977d175fb47ebd8fb15bd5f96956", "ptbr": "Filtro"}
+{"id": "LocalText/propSell_selectAll", "revision": "6c771dbf567951f2a9e592575ee812253840801ba1a169392d61e18471d064de", "ptbr": "Revender todos"}
+{"id": "LocalText/propSell_selectChoose", "revision": "e76367eacfde6f109774bb6b46c2576de7889db2c5a22cb4fe387d81f5f89266", "ptbr": "Clique com o botão esquerdo para selecionar o item que quer vender"}
+{"id": "LocalText/propSell_selectTip", "revision": "8c27b62620b074dd30a2f169e2953f6023f571dab8102599be6b493b6be50797", "ptbr": "Clique no item indicado para travá-lo e evitar que seja vendido"}
+{"id": "LocalText/qiankuohao", "revision": "97258b1d87286e84231d4574e55bb302ce4744d429378730bbc3ded872c0ab50", "ptbr": "("}
+{"id": "LocalText/quality", "revision": "95847f30227ae4a463d14847ea6fe5821efb1109e9924ec228444b9add0a80b9", "ptbr": "Qualidade da imagem"}
+{"id": "LocalText/role_feature_postnatal_name20001", "revision": "8c550fba237a27cb0842040cd25cac569988dc4665e13d3806c3e6f2522d213b", "ptbr": "Decisivo"}
+{"id": "LocalText/role_feature_postnatal_name20002", "revision": "f8be35ddefd95ae5c0ae19b05c7d913d3292328fc0c47c893cc12451f68b6682", "ptbr": "Malfadado"}
+{"id": "LocalText/role_feature_postnatal_name8812021", "revision": "be9ee19c2149240b183a919b6cb78335f750dc6dde6b9057df6fa77e24d4df87", "ptbr": "Mestre do Clima"}
+{"id": "LocalText/role_feature_postnatal_name8812031", "revision": "b0362c4539bd259e19fa4fb31f87ef585d5c58b9c9506e543017e49ded363c81", "ptbr": "Mestre do Clima"}
+{"id": "LocalText/role_feature_postnatal_name8812041", "revision": "2724a37933fa9bf408e12b00d8e5be371339d30dda448bfb00498032c72b4ced", "ptbr": "Mestre do Clima"}
+{"id": "LocalText/role_feature_postnatal_name8812051", "revision": "df3d8aba4a463bd0b811a1cd32764257a1d1724d5ec2f6259ed70a9b2d6f3938", "ptbr": "Mestre do Clima"}
+{"id": "LocalText/role_feature_postnatal_name8812061", "revision": "f79fecfbc2cb3d1b7bf7178aed2a9507e494eadfa2a20ea69e27582e36873a65", "ptbr": "Mestre do Clima"}
+{"id": "LocalText/role_feature_postnatal_name8812071", "revision": "0bcaeda6b8b0b9f3f6d4b2008223c3126dfdc57cb81a9cb466fa1c7220fdf575", "ptbr": "Dominar Monstro"}
+{"id": "LocalText/role_feature_postnatal_name8812081", "revision": "08542f3c742ba4c62b77fe1579dbc036b09f26bcf566e526c86b12497f97dbea", "ptbr": "Dominar Monstro"}
+{"id": "LocalText/role_feature_postnatal_name8812091", "revision": "259c5675a3083d16cb3a0e7e09e8a34dc109797f5a7dd255e8556427576460e1", "ptbr": "Dominar Monstro"}
+{"id": "LocalText/role_feature_postnatal_name8812101", "revision": "4a38b922e8888b647aaef6830b8b870d1ed58eb65559dde445b72fdca644a1eb", "ptbr": "Dominar Monstro"}
+{"id": "LocalText/role_feature_postnatal_name8812111", "revision": "53ab6416fb3ef64f7e40e8020a0ef0b5fd2d8adc74f11852acfd039039dfdddc", "ptbr": "Mais Honra de Seita"}
+{"id": "LocalText/role_feature_postnatal_name8812121", "revision": "ed5d11befd82f7f281c0c946d4d82bb33928be4930fcc8581fb595238276ac75", "ptbr": "Artefato Indestrutível"}
+{"id": "LocalText/role_feature_postnatal_name8813021", "revision": "026426e74ac7c887e81d32b47f6c08b95e171854cce6853776f26c23ec2ea56f", "ptbr": "A Fornalha de Alquimia Nunca Explode"}
+{"id": "LocalText/role_feature_postnatal_name8813091", "revision": "eeb2b527567d3f427d72bbc6f3073545c05f7338732c47c0e50d906c906f86f9", "ptbr": "Elixir Venenoso"}
+{"id": "LocalText/role_feature_postnatal_name8813111", "revision": "8fe983fc56b46da89ddcdc95aa3390692c013bc518b42baf0fb34b62097ed23c", "ptbr": "Cogumelo Estranho"}
+{"id": "LocalText/role_feature_postnatal_name8813121", "revision": "8fdb5db7946095740d3cb1c9bc826cc3f752c78f197681cf5795de915739548a", "ptbr": "Cogumelo Estranho"}
+{"id": "LocalText/role_feature_postnatal_name8813131", "revision": "7b2af893cf41e7fb4d39a6cecb99128149b4fd8a004085675c9fb866d49d70f9", "ptbr": "Cogumelo Estranho"}
+{"id": "LocalText/role_feature_postnatal_name8813141", "revision": "5d7dd835ffce26852f929e700824328f4e43a199edb144adfd0695dae6d8b927", "ptbr": "Cogumelo Estranho"}
+{"id": "LocalText/role_feature_postnatal_name8813151", "revision": "019478bd714cbcee69c28150edeec7b9e30c9cd18fefd1803d5cd854b2ffe714", "ptbr": "Cogumelo Estranho"}
+{"id": "LocalText/role_feature_postnatal_name8813161", "revision": "a4c214f77a12049569874e3436827e051aea69462b40e92275f929b1bbbb86f1", "ptbr": "Cogumelo Estranho"}
+{"id": "LocalText/role_feature_postnatal_name8813171", "revision": "7db685d487f34f9a0b4416960f52122bd73364d8817522daea720ee8d9b12af0", "ptbr": "Cogumelo Estranho"}
+{"id": "LocalText/role_feature_postnatal_name8813181", "revision": "b67cb769b9e1010bab0a3e9e73b1f42230be2649433f261e1d3af8a78b32179d", "ptbr": "Cogumelo Estranho"}
+{"id": "LocalText/role_feature_postnatal_name8813191", "revision": "f88ba59663af84a510afcdbdfef6b14bad57e8476e2a18713211f255a5ead3d5", "ptbr": "Cogumelo Estranho"}
+{"id": "LocalText/role_feature_postnatal_tips20001", "revision": "4b930b73d7bf1185ca417a130a150697e9eaf06dc8b20248ff4f789489010b17", "ptbr": "Dano Crítico dobra, ATQ +10%"}
+{"id": "LocalText/role_feature_postnatal_tips20002", "revision": "b6f1fdeb83320383254e4e725981624de88123bf7751dc94eda179372c0f2267", "ptbr": "Sorte -10"}
+{"id": "LocalText/role_feature_postnatal_tips8812021", "revision": "14b3077559844bc381a6cb4831c7359492e5b4faada03c2f31d58cf4d6ef40a9", "ptbr": "Ensolarado"}
+{"id": "LocalText/role_feature_postnatal_tips8812031", "revision": "ce17e4f9787ae03d04965e2d34804cc93019ed375a1f18466a2df15f8fdba705", "ptbr": "Tempestade"}
+{"id": "LocalText/role_feature_postnatal_tips8812041", "revision": "6b20a4363a8b7b41d62f0de302457c46f99a483b9c3201b51a244af1c8a2327a", "ptbr": "Nublado"}
+{"id": "LocalText/role_feature_postnatal_tips8812051", "revision": "824ca4b84b1ddc907be417290207ff89e2f21d056c6d52568068971c9fe12d00", "ptbr": "Chuvoso"}
+{"id": "LocalText/role_feature_postnatal_tips8812061", "revision": "93b26b6551876fe3a0d131dd93d952f2a3a00b594132e6fb12eee3974859f41d", "ptbr": "Nevado"}
+{"id": "LocalText/role_feature_postnatal_tips8812071", "revision": "59ac61cfaf4c64a09c4edc8fb167d57d434e99797ba80c8fc00020f9756aeb58", "ptbr": "Pode dominar monstros no Lei Ze."}
+{"id": "LocalText/role_feature_postnatal_tips8812081", "revision": "11c1f015f1756516db5d9e154017590ad78094a9d36173b700cba28b525e5808", "ptbr": "Pode dominar monstros no Lei Ze e nas Cem Mil Colinas."}
+{"id": "LocalText/role_feature_postnatal_tips8812091", "revision": "0df53b19228bc788ec796985ad33f2fd404c99be0d5e750eca9897d997b220ed", "ptbr": "Pode dominar monstros no Lei Ze, nas Cem Mil Colinas e no Gelo Eterno."}
+{"id": "LocalText/role_feature_postnatal_tips8812101", "revision": "332c6377c1c09b5fa90380feaf241331b6d112d10d6398c7f26bf558fe2e0d13", "ptbr": "Pode dominar monstros em todas as regiões perigosas."}
+{"id": "LocalText/role_feature_postnatal_tips8812111", "revision": "7c5f3cfeb13c9609777dc3df040344645e19d568bbbb265d7fffde53e2055ae7", "ptbr": "0"}
+{"id": "LocalText/role_feature_postnatal_tips8812121", "revision": "1f12e7e8ebc2f5c931be721e69ab1b9d833be9de256c7804a0c6042a0b62772f", "ptbr": "0"}
+{"id": "LocalText/role_feature_postnatal_tips8813021", "revision": "074751a215cafb617a594471ce4360f15c2babc184e9ce02e7cfac10e7bd68cf", "ptbr": "0"}
+{"id": "LocalText/role_feature_postnatal_tips8813091", "revision": "3e70b7edd763784ed90c1ba9517c436d20689719dc4c7c899d4ef035df922846", "ptbr": "0"}
+{"id": "LocalText/role_feature_postnatal_tips8813111", "revision": "6779a02fefcf1e5cb465144872c9a2afa5e2d6c3609422a404574854b8e08397", "ptbr": "Vitalidade Máxima +15%, Energia Máxima -15%"}
+{"id": "LocalText/role_feature_postnatal_tips8813121", "revision": "4392881d563525f3430bd29e6b08c2467182fa240d788f2e7b4ebc40c28afb46", "ptbr": "Vitalidade Máxima -15%, Energia Máxima +15%"}
+{"id": "LocalText/role_feature_postnatal_tips8813131", "revision": "c62b5c605d8d52c53d951d961f0f67a03ddb4e90631e1f2d4f02c0dc630bfc63", "ptbr": "Taxa de Crítico +15%, Taxa de RES de Crítico -15%"}
+{"id": "LocalText/role_feature_postnatal_tips8813141", "revision": "d708d9eee5c2af30bf3d91646d362d843c19040b2c9dce0c8fd21d3b6d76461f", "ptbr": "Taxa de Crítico -15%, Taxa de RES de Crítico +15%"}
+{"id": "LocalText/role_feature_postnatal_tips8813151", "revision": "be9cc0fc8cb9c626456d880b88df073e7c0a33b15d96f8a3c175b8b0d479d756", "ptbr": "Carisma +15%, Vigor Máximo -15%"}
+{"id": "LocalText/role_feature_postnatal_tips8813161", "revision": "a1a855f1ad774049547deda2ecb5bcc2a6eb3387d2efe5106c589e401aa73a4d", "ptbr": "ATQ +15%, DEF -15%"}
+{"id": "LocalText/role_feature_postnatal_tips8813171", "revision": "f1bea2f4529a4defedf5bab97839027eb3ccea4231b93d196570188efd3f8c50", "ptbr": "Velocidade de Viagem +15%, Sorte -15%"}
+{"id": "LocalText/role_feature_postnatal_tips8813181", "revision": "9d88295f351de468b909c5b7a409c1ba5172f4878cbb44404fea223692512196", "ptbr": "Vida Máxima +15%, Humor Máximo -15%"}
+{"id": "LocalText/role_feature_postnatal_tips8813191", "revision": "79ef21bd54d006d69927e3068e2651beac1c29c3cb088b63c1fc24e4e364230c", "ptbr": "ATQ -15%, DEF +15%"}
+{"id": "LocalText/smooth", "revision": "1ac38f7953cbec09b6322c2f3f1bd97e32504773be4fb9569f117d6cd5332eb4", "ptbr": "Suave"}
+{"id": "LocalText/specialBattle58_skipAnim", "revision": "dca179c16da922aa3381ad2acd8a3826e88dbdf091e2694b5f1a453ff4096995", "ptbr": "Pular animação"}
+{"id": "LocalText/specialDungeonDropTips", "revision": "275248edbcafc175f6938ec2f020f27257a2cbbdb49329379f8b72417caf1931", "ptbr": "Possível espólio"}
+{"id": "LocalText/spriteArt100101", "revision": "d826fcb6c15eed7f04969f2026205fe99f121aa0b0ea5abe41a86e381dc6d5b7", "ptbr": "Sonho Lúcido"}
+{"id": "LocalText/spriteArt100102", "revision": "07f7c979259fab1f895c951fd2092868d50e9d481620143ff2cc1a9c530e2d4b", "ptbr": "Versatilidade Espiritual"}
+{"id": "LocalText/spriteArt100103", "revision": "c37a0fe90bf082e8a4e425bf5ac031fce7c26ce132fc8f9742ceb1ae66c3d309", "ptbr": "Divino"}
+{"id": "LocalText/spriteArt100201", "revision": "5acd3985ff6e17fb08b4e3beb6a0a33006f34c54fa667df8dffc220defca78c9", "ptbr": "Duela Amistoso"}
+{"id": "LocalText/spriteArt100202", "revision": "283730a0dbd69832d4b2d6c3f71be893d06538ef74f9fe7f17e50328530d3fba", "ptbr": "Mil Milhas por Dia"}
+{"id": "LocalText/spriteArt100203", "revision": "ea9819d81c3938d43912117df0f22b7cff2d52b31940bf40f00cd0b4c3c677ff", "ptbr": "Viagem de Longa Distância"}
+{"id": "LocalText/spriteArt100301", "revision": "880c7bbfeab93878843b4bc367fc074a7f6affbf852a12c6b830191129d56563", "ptbr": "Fornecedor de Minério"}
+{"id": "LocalText/spriteArt100302", "revision": "6a5589b69094f992081a5a1911bd6784a7844f15019eefc8ed85574b5dacdc12", "ptbr": "Amigo da Morte"}
+{"id": "LocalText/spriteArt100303", "revision": "d0e003ff649dc02b7258c828074a86b0c4d8f6d58155d12522ee6c4e6c018638", "ptbr": "Ferreiro"}
+{"id": "LocalText/spriteArt100401", "revision": "d9aaecf5f14050e8ec921a4f1128a184f74a75a6f23533d571b2ec9145cbd6b2", "ptbr": "Artista de Rua"}
+{"id": "LocalText/spriteArt100402", "revision": "3ac0f5d27e6dcdc9a8d33a4b63719d78cd3af15e6f9cca9c575595a59af2d3d4", "ptbr": "Melodia Reunidora de Qi"}
+{"id": "LocalText/spriteArt100403", "revision": "3e61e97798a44dd4b0095d9dcc1cb3311e078e46c7133df9fad994ed63f10a6c", "ptbr": "Cofre de Árvore Portátil"}
+{"id": "LocalText/spriteArt100501", "revision": "557b3774d25fcca5ed6480d3a2b4b263c0a139fad4bf30460af34a2ad81a7930", "ptbr": "Armadilha de Caça"}
+{"id": "LocalText/spriteArt100502", "revision": "ae0ad889c2d5a01a8a04f480b42eb1c5f5bf4f357d0eec07d9d812709d51290d", "ptbr": "Sombra de Sangue"}
+{"id": "LocalText/spriteArt100503", "revision": "dc515c1c88926dd7dc7b2e64a69f6364c1706f99f8db167e3315aa75e344a16a", "ptbr": "Olho Aguçado"}
+{"id": "LocalText/spriteArt100601", "revision": "130433924489d30f0cb5c1af114f9654713595949150714e627a7e839d133bf0", "ptbr": "Fornecedor de Elixires"}
+{"id": "LocalText/spriteArt100602", "revision": "06a8c6823a32e80c7e3ccb8f4bb5d2b795e15e271375049a31042f19feacf97a", "ptbr": "Coração de Taoísta"}
+{"id": "LocalText/spriteArt100603", "revision": "7569349a297fc9233f672a289cf5eedb3d7b85011329d0547278c4bed82c61f7", "ptbr": "Aprendiz Rápido"}
+{"id": "LocalText/spriteArt100701", "revision": "c9afa746c6f89d6b8ac1e52fbc43546f7df1ffe6268bdd88a59b63ae725750e8", "ptbr": "Mestre do Clima"}
+{"id": "LocalText/spriteArt100702", "revision": "e8f9f05e725406d7734e2f0918670eff4842181a37749c5258ca237b6e40a7ce", "ptbr": "Imortal"}
+{"id": "LocalText/spriteArt100703", "revision": "08e2e2ff4fabda72c520df6145ae631f470f86585381db9f6f3e253060e7b118", "ptbr": "Sol Escaldante"}
+{"id": "LocalText/spriteArt100801", "revision": "568674a9ffc62a7357eee3f31b8d1888074b8afc27f3674d84a5e8e433147685", "ptbr": "Agulha Solar"}
+{"id": "LocalText/spriteArt100802", "revision": "345f5217cf4c65734dc6ec5aa91101f54ff33c02c0d6e3db43156643514b715c", "ptbr": "Borra de Elixir"}
+{"id": "LocalText/spriteArt100803", "revision": "c9a15cf2d24ad54a3bb1e5c3d6b19f3ba552e9363c17d709a7270286c906b79a", "ptbr": "Espelho junto à Janela"}
+{"id": "LocalText/spriteArt200201", "revision": "d1d74c1d7dbc28130be7588c22654b8531acb11cd78acf6b8e9935ba6ddde351", "ptbr": "Social"}
+{"id": "LocalText/spriteArt200601", "revision": "d088705cabd0b464a2262cb03248a2b15550514007327af499afb45df780a712", "ptbr": "Visão Ampliada"}
+{"id": "LocalText/spriteArt200901", "revision": "c3f3690676fa417e680a08b37393ea277d0050f44f16825e764f2b341ce82d7a", "ptbr": "Explorador"}
+{"id": "LocalText/spriteArt201201", "revision": "5b8d4de2911390f2631248dcf5ec2fdaa45eba997fd8c7da0e92311434290e02", "ptbr": "Restauração"}
+{"id": "LocalText/spriteArt201401", "revision": "dfa34f0db0bb0c5dd6d223aaa7a353d82a3bd90be079c87758a08bda8aab30ee", "ptbr": "Destreza"}
+{"id": "LocalText/spriteArt201601", "revision": "49adc34413d1a3ee86557e89cef6c34976ee013b5a4e1ab3c52cbb609b215737", "ptbr": "Caçador de Vingança"}
+{"id": "LocalText/spriteArt201901", "revision": "7d7e4b059eafa93cae38f03b31665bd3d19041eea631326efed8861a84585412", "ptbr": "Percepção Completa"}
+{"id": "LocalText/spriteArt202201", "revision": "8c5d40a27260fa1867cc9831c835b7ddcd1d7b587e1fd93d341d5d35e2cdcf4d", "ptbr": "Muda de Serpente"}
+{"id": "LocalText/spriteArtDesc100101", "revision": "0ca0b3add02e2eebfd9232ef4a6137fc6302affe71d07cf41d6f43851d8b436b", "ptbr": "Mengyi vai conjurar a ilusão dela para prever o futuro."}
+{"id": "LocalText/spriteArtDesc100102", "revision": "659152a63995a15f9af7a34f4417b44e1b56afcac36574303e6b3d6e8ba51096", "ptbr": "Todas as suas Raízes Espirituais aumentam em &811104_zjlg& quando você está equipado com um Artefato combinado a este Espírito de Artefato."}
+{"id": "LocalText/spriteArtDesc100103", "revision": "c7a62374c7bc5276c84fa0797d3f4329db24b79c358a101c28f2e9a0a97671bc", "ptbr": "Pelos próximos &810103_cxsj& meses, o seu Carisma aumenta em &810103_mlzj&."}
+{"id": "LocalText/spriteArtDesc100201", "revision": "b1ccc108e4df8b30488702d3c10e3443fc7e149bcdaac18f2446888147d674d6", "ptbr": "Cangya e você terão um duelo amistoso em que Energia não pode ser usada."}
+{"id": "LocalText/spriteArtDesc100202", "revision": "43857105c58c9e29ae0624b7da23198a96d3f3012347936b3dcf7906ef7cbf8a", "ptbr": "A sua Velocidade de Viagem aumenta em &811103_zjjl& quando você está equipado com um Artefato combinado a este Espírito de Artefato."}
+{"id": "LocalText/spriteArtDesc100203", "revision": "22c6f9ca727f8d737a52ee7ed16bd7ec6d3247ee3b2d6e8220644b89c4a87c61", "ptbr": "Use para abrir na hora o minimapa para teleporte."}
+{"id": "LocalText/spriteArtDesc100301", "revision": "0c8f27d556f85be41875486afa9ee42f264d168ca16a83a3f6895bbf3b472c5c", "ptbr": "Jiuchen vai trazer alguns Minérios para você."}
+{"id": "LocalText/spriteArtDesc100302", "revision": "c7391a166d818648e0d190a234991b635b0d3e7ada788b9ca286466c5c4387b2", "ptbr": "Você tem &811110_wfgl&% de chance de não perder nenhuma Expectativa de Vida quando saqueia um túmulo."}
+{"id": "LocalText/spriteArtDesc100303", "revision": "94fe9270c3601cfbe7eec4caca624c4e73a700a11dffe07783490e54aed95b57", "ptbr": "Use para acessar na hora a função de Forja numa Oficina."}
+{"id": "LocalText/spriteArtDesc100401", "revision": "5edca750beaac079f9549067ac306d69f8a00eb5d0c7151f5a3692e86755f1e9", "ptbr": "Muqing vai tocar uma música."}
+{"id": "LocalText/spriteArtDesc100402", "revision": "a1178df99f51fdfd52e99747403c4736988305fea7e7d3cf2dca6ef2e996231a", "ptbr": "Quando você está equipado com um Artefato combinado a este Espírito de Artefato, você tem &811107_scgl&% de chance de gerar Qi ao seu redor todo mês (não pode ocorrer mais de uma vez a cada &811107_lqsj& meses)."}
+{"id": "LocalText/spriteArtDesc100403", "revision": "6857ad7d0fd2858abe3b9907a171d193e30b10f21ac9c33dfc7f6f66d7d37b6c", "ptbr": "Use para acessar na hora o Cofre de Árvore."}
+{"id": "LocalText/spriteArtDesc100501", "revision": "7522df8214c446fe271d57b16e16b86049cbd1aab06f4c05bfe4bc169d4728b9", "ptbr": "Ningshuang e você vão caçar juntos."}
+{"id": "LocalText/spriteArtDesc100502", "revision": "910ca04eaff708f13654615ad3ca317be60793f0915259027e82998ca989c27f", "ptbr": "Quando você está equipado com um Artefato combinado a este Espírito de Artefato, cada vez que você mata um Cultivador, você tem &811113_ymgl&% de chance de ninguém mais ficar sabendo."}
+{"id": "LocalText/spriteArtDesc100503", "revision": "5d95f178edf13e538c0a70908651aa6af68e9d3109af63eac207d7683e7b4186", "ptbr": "Quando você está equipado com um Artefato combinado a este Espírito de Artefato, cada vez que você examina a Bolsa de outro Cultivador, você pode ver &811115_cksl& itens a mais."}
+{"id": "LocalText/spriteArtDesc100601", "revision": "5ec1ffbf4c0c14ace246919e53c24210431860f595b4c79ff1dcd23f0bb52598", "ptbr": "Lingge vai trazer alguns Elixires para você."}
+{"id": "LocalText/spriteArtDesc100602", "revision": "f7adb49eea14023dfadb38f523c24d12c85474528406b0d383ef4276b51e69aa", "ptbr": "Você recupera &811112_dlhf& de Poder de Dao todo mês quando está equipado com um Artefato combinado a este Espírito de Artefato."}
+{"id": "LocalText/spriteArtDesc100603", "revision": "c3a8a46561e006619529548f1ff1100fa6e1f1645e8c92012c25fea5944d4415", "ptbr": "Use para aprender um Manual na hora."}
+{"id": "LocalText/spriteArtDesc100701", "revision": "65b64a748161fafee7d72b40d9b3e78c21b140ef0905771f00e6a91e85063ee0", "ptbr": "Deixe Yaoyue mudar o clima."}
+{"id": "LocalText/spriteArtDesc100702", "revision": "425d4921098d736458e647544138ccfbb23eaf7579b2c3741a1b53e8152b7f6e", "ptbr": "A Durabilidade do artefato com que este Espírito de Artefato está combinado está sempre cheia."}
+{"id": "LocalText/spriteArtDesc100703", "revision": "0013a9335d6d04e4b4ab7fd5d43a4f224a444ce47d14ba368e1cbd7c756e6784", "ptbr": "Use para dominar monstros em áreas perigosas."}
+{"id": "LocalText/spriteArtDesc100801", "revision": "8cffa16db520ecd9f6282b8e2abb18d25d5a5b552369fdb1d1468adf3226f054", "ptbr": "Peça a Jingtang para realizar a Reconstrução Corporal em uma pessoa"}
+{"id": "LocalText/spriteArtDesc100802", "revision": "ce5046c94cc83fe68d06e7056fa302f2e54653bac793807d54da3fbab1a25d58", "ptbr": "Quando equipado com este Espírito de Artefato, a Fornalha nunca explode."}
+{"id": "LocalText/spriteArtDesc100803", "revision": "c57df6b0e5d6d455615ae5410ce831b5890b052e6827fece8b1b098b077c0bf8", "ptbr": "Use para mudar parte da aparência sua ou de outra pessoa."}
+{"id": "LocalText/spriteArtDesc200201", "revision": "c8204d0e7ebdd7c2d1db443af3439aa47aaab0472566b2863a792e59e06da6f2", "ptbr": "No mesmo mês depois de conjurar esta técnica, na próxima vez que você tiver uma Conversa com outro Cultivador, ambos recebem Afinidade bônus."}
+{"id": "LocalText/spriteArtDesc200601", "revision": "8e88d044cc6fc284784c6498f31510c057300147317d1e9aec8fb6457e4296a2", "ptbr": "Use para expandir a sua visão no mapa-múndi em &810101_zjsy& por &810101_cxsj& meses."}
+{"id": "LocalText/spriteArtDesc200901", "revision": "87557ab46109d51da5fcf3133fd179aeed5393f3745abe1e41834c17bd1a5bc4", "ptbr": "Use para descobrir a localização de uma cidade em que você nunca esteve na sua área atual."}
+{"id": "LocalText/spriteArtDesc201201", "revision": "bf2e939dad7a9ba45f4f9e1d974df891e7a1a4b8ba62b0024ab0d11bab106432", "ptbr": "Use para restaurar o status."}
+{"id": "LocalText/spriteArtDesc201401", "revision": "5128717fcfd83a6518b163f4cf9b4d9145a2990e1c5bb1a74cd170767c0853ee", "ptbr": "No mesmo mês depois de conjurar esta técnica, você tem sucesso garantido na próxima vez que roubar um Cultivador com o mesmo Reino de cultivo ou menor."}
+{"id": "LocalText/spriteArtDesc201601", "revision": "712dc2b6fb195f85e626e459c2c7fa973ee55b21c93ef27a118cc638601cf6bc", "ptbr": "Use para receber as localizações de todos os seus inimigos. Este efeito dura &810104_cxsj& meses."}
+{"id": "LocalText/spriteArtDesc201901", "revision": "b8b6683400300de842b910546c8d6fcf36e624c21066d11028c2cf9e9dda0eca", "ptbr": "Dobre o Conhecimento que você ganhar no próximo Debate."}
+{"id": "LocalText/spriteArtDesc202201", "revision": "0a06d5aa7a5acb522a2d8cf06b2cedb38f9a6475ef33233cf105d1df5da0eeee", "ptbr": "Obtenha Material de Traje."}
+{"id": "LocalText/taskDesc1111021", "revision": "04d025b2057ef847870b4b64ac4406173dfc298b03db6e1d784d52a9ae3d2381", "ptbr": "Forje um artefato.\\n\\n\\nForjar Artefatos:\\nMate <r>Espírito de Cristal Sombrio</r> e <r>Máscara de Fogo Sombrio</r> para obter livros que aumentam os seus atributos de Minério e Forja.\\nCompre Diagramas de Forja nas <r>Oficinas</r> de várias cidades. Aprenda-os para forjar os artefatos correspondentes por meio do <r>artesanato</r>.\\nForjar um artefato consome um Material Central, além de Materiais Complementares, Materiais raros e o tipo correspondente de Chama Samadhi.\\nMate <r>Senhores das Feras Míticas</r> em várias áreas para obter Materiais Centrais.\\nMate monstros normais ou desafie o Vale do Caído para obter Materiais Complementares. Também podem ser minerados em várias áreas.\\nOs Materiais raros são obtidos das 6 áreas especiais em Hua Feng, da Terra do Começo (Yun Mo), das 5 criaturas seladas no Gelo Eterno, dos 6 Reinos Tao em Mu Xian etc.\\nGaste Contribuição de Seita para trocar Chamas Samadhi no <r>Pavilhão do Tesouro</r> da sua seita."}
+{"id": "LocalText/taskDesc2110501", "revision": "4eaedbbf22de7b31babd1c90c32f18c117eae1c8c74c0ece5963c152bd0665b8", "ptbr": "You Yuanzhi está preso no pântano das Cem Mil Colinas. Ele precisa de ajuda urgente."}
+{"id": "LocalText/taskDesc2110502", "revision": "6f69b4f114e497b04f000ea7d36c34d2395d8325365ced810c87232a6cfb4749", "ptbr": "You Yuanzhi foi atingido por um raio no Lei Ze e não consegue se mexer. Seja rápido para resgatá-lo."}
+{"id": "LocalText/taskDesc2110503", "revision": "41eb022dfcba85c6d50444a4516e43883bda642617977d1fd60c117626521486", "ptbr": "Vilões mantêm You Yuanzhi preso no fundo do poço. Ele precisa de ajuda o quanto antes."}
+{"id": "LocalText/taskDesc2110504", "revision": "05bf544a35dda77580f737991829c2c472198bf2422a945f43422adf4a53ee3f", "ptbr": "You Yuanzhi vai morrer congelado em breve no Gelo Eterno. Precisa ser salvo imediatamente."}
+{"id": "LocalText/taskDesc2110505", "revision": "6548ea03c67d76d281e35171b7bef1bb62e400a6d5c47fe12adc78b8966da608", "ptbr": "You Yuanzhi está intrigado com os seus encontros estranhos e sai para explorar em busca de pistas."}
+{"id": "LocalText/taskDesc2110506", "revision": "973b50c9438b6da099dbda4abcbe95a65ee02854e0ca842fa391d70896da9a21", "ptbr": "You Yuanzhi encontrou algo pelo caminho. Confira. Talvez você ache algo."}
+{"id": "LocalText/taskDesc2110507", "revision": "a310dfc0b34f2397ae8e815d5dff9a6b93ba8a578b8900c5aa73818e0e21f1d0", "ptbr": "Como ele fez um registro antes de morrer, You Yuanzhi deve ter encontrado algo. Confira. Talvez você ache algo."}
+{"id": "LocalText/taskName1111021", "revision": "80a5766470e2f5345f44380235f9e72a5ffeeeb385962e14da4ff3bd8c4821eb", "ptbr": "Forjar Artefato"}
+{"id": "LocalText/taskName2110501", "revision": "6e38d1a8620021d9b776755a76c3ca8ea463a6387a5c286d45c5b94e11b0f9d5", "ptbr": "Jornada de Yuanzhi · Pântano Sombrio"}
+{"id": "LocalText/taskName2110502", "revision": "154c162196b1a4e5861f970ec8e13874a5485c55d935b8c28d85c38838026e2e", "ptbr": "Jornada de You Yuanzhi · Lei Ze Perigoso"}
+{"id": "LocalText/taskName2110503", "revision": "952fc2eeaa8afd02fbf87bd68d80abae4a28c3c11055617056bc37d72ee6393e", "ptbr": "Jornada de You Yuanzhi · Preso no Fundo do Poço"}
+{"id": "LocalText/taskName2110504", "revision": "6b9c9b9431020c92bc5d1c0f93283fa6c427c06436295fdff784ca9039cef553", "ptbr": "Jornada de You Yuanzhi · Viajante Congelado"}
+{"id": "LocalText/taskName2110505", "revision": "67b546f5416c850d9cfa6143f4103dd593370589f7444a78fea78994f3a7ac67", "ptbr": "Jornada de You Yuanzhi · Noite na Casa do Demônio II"}
+{"id": "LocalText/taskName2110506", "revision": "56b909a72868e7ef1039aefe26a71b08255af9a089a0bea59ec96ed999e21803", "ptbr": "Jornada de You Yuanzhi · Reflexões"}
+{"id": "LocalText/taskName2110507", "revision": "99035464af9a9c98054f32a172bfd7cc4a716c03c3527beac52570cc75146c94", "ptbr": "Jornada de You Yuanzhi · Testamento"}
+{"id": "LocalText/tip_buzhu", "revision": "0856ba8bcc2389057f30532fbf8cf519a226b25bb0d71b027392c8b450db770b", "ptbr": "{0} insuficiente!"}
+{"id": "LocalText/tip_tianshubuzu", "revision": "0593ebc9e79ce3131bad63b54f86da9993173372e752a6b5b6912f6f3035a93e", "ptbr": "Não há dias suficientes."}
+{"id": "LocalText/townMadeShape_hexincailiao", "revision": "9a8a079d411a3d5c9e45424b4184d7ee320000ebe7bad300540bf818c4b6653f", "ptbr": "Material Central"}
+{"id": "LocalText/townMadeShape_lianqi", "revision": "b74e708ca1777515ca701db310976bede6f82c8dc150ed9d29932116dcc83bd0", "ptbr": "Forjar"}
+{"id": "LocalText/townMadeShape_lianzhi", "revision": "c04f4b05f51ea30c6ef11be48f027387d6267847ab1b024cf927b7a2785575b4", "ptbr": "Forjar"}
+{"id": "LocalText/townMadeShape_lianzhitishi", "revision": "b17e723c6603ece43891979a992ad0cff08d6e5feb4565784f7f0fe1a433203a", "ptbr": "Forjar {0}?"}
+{"id": "LocalText/townMadeShape_lianzhitishi1", "revision": "2f004735184993fe8872536d808d12345b5d55af14e0e6861d8b14224d0493be", "ptbr": "Materiais raros não podem ser usados ao forjar artefatos numa Oficina. Você pode adicionar Materiais raros quando forjar artefatos usando os Diagramas de Forja que aprendeu."}
+{"id": "LocalText/townMadeShape_tongyongcailiao", "revision": "54529ff00f1d0b2205bdf9998aca4857c5f949bed08bf42e80211a143b9e2bde", "ptbr": "Materiais Complementares Normais"}
+{"id": "LocalText/tuichu", "revision": "b39cadb9c5046dd629ec7d4adf8168283dd177a340e156bbbc4a19bd3caf0f3e", "ptbr": "Sair"}
+{"id": "LocalText/unit_lingli", "revision": "5390d1285cef5d2ffd4375f86a2b698123513e0c149e6fe14e55d1b35250c747", "ptbr": " Energia"}
+{"id": "LocalText/update_title", "revision": "43b0f9f01e35aa484d9c32194a3fbad7eae16913c426e56233b6f1471c98b9cd", "ptbr": "Atualização"}
+{"id": "LocalText/wallPaper_bizhi", "revision": "7962e7af80ba429d94c8da883dad534d9930713fd0f5bf7e297378aad22b97ed", "ptbr": "Tema"}
