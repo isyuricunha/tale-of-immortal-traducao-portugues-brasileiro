@@ -1932,3 +1932,38 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | crossfires | fogo cruzados | recorrente |
 | drama_option labels | verbos no infinitivo | UI de opções |
 | (me): | (eu): | narração em 1ª pessoa |
+
+### Lote 0129 (Arco do Yun Mo: Domados, Sempregele e a saga de Yu e Jagu)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| righteous ones / righteous sects | justos / seitas justas | facção |
+| Untamed | Domados | facção (ironia do EN mantida) |
+| Starnight | Noite Estrelada | lugar de caça |
+| Initiate | Iniciado | posto de seita |
+| hostage | refém | sequestro de Lixi |
+| camp | acampamento | dos Domados |
+| deathly aura | aura mortífera | Montanhas do Submundo |
+| Holy Flame / seed of the Holy Flame | Chama Divina / semente da Chama Divina | busca no Sempregele |
+| Everfrost | Sempregele | região (consistente) |
+| blessed with a second life | abençoados com uma segunda vida | recorrente |
+| piece of cake | mamão com açúcar | idiomática |
+| Wayward Desert | Deserto Caprichoso | região |
+| Mu Xian | Mu Xian | região (mantida) |
+| Drought Demon | Demônio da Seca | chefe |
+| Darkwind Grass | Erva Vento-Sombrio | item de acordo |
+| cave mansion | mansão de caverna | morada |
+| Tiangou | Tiangou | besta mítica |
+| iron ingot / bamboo chip | barra de ferro / lasco de bambu | itens-guia |
+| spiritual pet | bicho espiritual | consistente |
+| Sanguine Riverstar | Sanguine Riverstar | Senhor do Sangue (nome mantido) |
+| Divine Stone | Pedra Divina | consistente |
+| grand a wish | conceder um desejo | pedidos |
+| infused spirits | espíritos infundidos | recorrente |
+| Qi Deviated Cultivator | Cultivador Qi Desviado | recorrente |
+| Coatl / Bi Fang | Coatl / Bi Fang | bestas mantidas |
+| chivalrous knight | cavaleiro galante | apelo |
+| cat got your tongue | o gato comeu a língua | idiomática |
+| kowtow | reverenciar | gesto |
+| mailman | carteiro | humor |
+| (me): narration, *sobbing* | narração 1ª pessoa, *chorando* | convenções |
