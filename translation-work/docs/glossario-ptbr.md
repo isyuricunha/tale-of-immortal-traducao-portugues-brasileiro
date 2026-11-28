@@ -2316,3 +2316,33 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | beleaguered by thoughts | acossado por pensamentos | descrição |
 | keep an eye on the pot | dar uma olhada na panela | cena da sopa |
 | the way to cultivate is to occasionally stop to admire the scenery | o jeito de cultivar é parar ocasionalmente para admirar a paisagem | filosofia |
+
+### Lote 0142 (Lago, trajes disputados e a herança do moribundo)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| knocking some sense into | despertar o juízo de | reconciliação |
+| a type of release | um tipo de alívio | lago |
+| like a moth to a flame | como mariposa à chama | romance |
+| twang of an unknown emotion | pontada de emoção desconhecida | rejeição |
+| discerning eye | olho fino | disputa de traje |
+| master of deceit | mestre da enganação | brincadeira |
+| tear-filled eyes | olhos cheios de lágrimas | resgate |
+| evil clutches | garras vis | resgate |
+| beg for mercy | implorar misericórdia | extorsão |
+| beat you to a pulp | espaná-lo-ei até virar polpa | vingança |
+| two-on-one | dois contra um | emboscada |
+| forcing my hand | forçando a mão minha | extorsão |
+| who's boss | quem manda | extorsão |
+| runa | runa | sequestro conjugal |
+| smidgen of fortune | lasquinha de fortuna | adivinho |
+| Bound | Vínculo | relação |
+| immortal soul has been shattered | alma imortal se esfacelou | duelo de Formação de Alma |
+| heaven and earth | céu e terra | voto |
+| kowtow three times | Kowtow três vezes | funeral do mestre |
+| well lived | bem vivida | despedida |
+| game of chess | jogo de xadrez | metaforia do destino |
+| walk in the park | passeio no parque | fofoca (lote 133) |
+| spineless | sem espinha dorsal | fofoca |
+| {getUnitProp|A} tokens | tokens de item dinâmico mantidos | extorsão |
+| {appellationName|101|A} / {appellationLossVal|101|lossType_1|A} | tokens de título mantidos | desafios de appellation |
