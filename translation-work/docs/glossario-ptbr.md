@@ -863,3 +863,19 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Bingyi (unidade/unidad gélida) | Bingyi / Bingyi Gélida | — |
 | cenouras (Elixir/Wind/Earth/Vigor/Gangue/Glyph Carrot) | Cenoura de Elixir / do Vento / da Terra / de Vigor / de Gangue / de Glifos | presentes da Bingyi |
 | Flying Canoe | Canoa Voadora | realocação da seita |
+
+### Lote 0066 (Corações de Dao dos 16 caminhos, gerador de nomes de seita, Torneio de Seitas, drama dos discípulos)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Taoist Mind (Coração de Dao) variantes | Sem Nome, Inquietação, Vontade, Natureza, Obediência ao Céu, Bondade, Sem Obstrução, Brilho, Faísca, Atenção Plena, Irrepreensibilidade, Recolhimento, Temperança, Inconclusividade, Permanência, Fortuna, Alvorada, Sagrado, Único | 19 corações |
+| Taoist Seed | Semente de Dao | ‘Semente de Dao (…)' com o nome do caminho |
+| Tao of Holy / Tao of Unique | Dao Sagrado / Dao Único | Pavilhão do Coração de Dao; Templo da Mente Fulminante |
+| schoolNameFirst/Second (pinyin) | mantidos em pinyin | componentes de nome próprio |
+| schoolNameFirstFinal/SecondFinal | Supremo, Nove, Mil, Talho, Carmesim, Cinzento, Denso, Celeste, Afiado, Ascendente / Corrente, Oceano, Miragens, Mitos, Lua, Estrelas, Nuvem, Neve, Peso, Abismo, Horizonte | espaços à direita preservados nos prefixos |
+| Sect Points Race / Sect Tournament | Corrida de Pontos de Seita / Torneio de Seitas | UI zmdb* |
+| Greenscale Spring / Following Bug | Fonte de Escama Verde / Inseto Seguidor | lema 141-142 |
+| Resource Raid / Takeover | Incursão a Recursos / Tomada de Recursos | masmorras de recursos |
+| Sect Calling / Sect Rules / Sect Tactics | Chamado da Seita / Regras da Seita / Táticas da Seita | lobby da seita |
+| Martial Arts Library | Biblioteca de Artes Marciais | — |
+| Animated Portrait | Retrato Animado | — |
