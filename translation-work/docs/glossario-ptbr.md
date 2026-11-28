@@ -954,3 +954,17 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Sect Pass | Passe da Seita | item |
 | Always Someone Better | Sempre Há Alguém Melhor | efeito |
 | Sect of same origin | Seitas da mesma origem | — |
+
+### Lote 0072 (Títulos Taoístas por região, grupos de técnicas, estados do Coração de Dao, guerra de aniquilação)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Taoist Title | Título Taoísta | 97 títulos de appellation |
+| {Region} No. 1 {X} Cultivator | Cultivador de {X} N.º 1 de {Region} | Yong Ning/Hua Feng/Yun Mo/Mu Xian/World; Lâmina, Lança, Espada, Punho, Palma, Dedo, Fogo, Água, Raio, Vento, Terra, Madeira |
+| Qi Condensation / Origin Spirit / Soul Formation / Reborn Realm | Reino de Condensação de Qi / Reino do Espírito Original / Reino de Formação de Alma / Reino Renascido | nos títulos |
+| Charmer / Benefactor / Carefree / Elixir / Forge / Chicken ranks | Encantador / Benfeitor / Despreocupado / dos Elixires / da Forja / das Galinhas | rank: Discípulo, Sacerdote, Sábio, Soberano, Divindade |
+| SkillGroup (17) | Espada de Água, Punho de Fogo, Espada de Vento, Lâmina Pura, Espada Pura+, Lança Pura, Punho Atordoante, Palma Congelante, Dedo Triplo-Drenador, Fogo Puro, Cultivo de Água, Cultivo de Raio, Vento Puro, Madeira Pura, Fogo de Raio, Aumento de Dano da Chama Ardente, Terra Pura | — |
+| Celestial Seal / Thundercall / Murderous | Selo Celestial / Chamado do Trovão / Homicida | efeitos |
+| Taoist Mind estados | Nascimento, Essência, Perfeição, Abalo, Decadência, Desaparecido | — |
+| Shun the World / Dispirited / Setback in Belief | Fugir do Mundo / Sem Ânimo / Revesse na Crença | pós-humilhação |
+| Black-Robed Person Witnessed / Nether Demons / Netherworld Commander | Pessoa de Robes Pretos Testemunhada / Demônios Sombrios / Comandante do Submundo | logs mensais |
