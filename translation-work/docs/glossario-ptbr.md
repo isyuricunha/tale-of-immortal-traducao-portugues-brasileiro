@@ -2083,3 +2083,42 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | fellowship | comunhão | casamento de seita |
 | boxing-day scene names | Lingge, Mengyi, Muqing, Jiuchen, Ningshuang, Cangya mantidos | nomes próprios |
 | All Directions Death's Door... | Técnica Celestial Elberetheana Suprema de Ocultação aos Sentidos com Escudo Veloz de Vida às Portas da Morte em Todas as Direções | nome absurdo preservado |
+
+### Lote 0134 (Torneio de Seitas, guerra e Tradição)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Open Challenge Matches | Partidas de Desafio Aberto | torneio |
+| Points Race | Corrida de Pontos | consistente (lote 72) |
+| Sect Tryouts | Seletivas da Seita | duelo de entrada |
+| Initiate | Iniciado | cargo de entrada |
+| Last Disciple | Último Discípulo | promoção máxima de discípulo |
+| Sect Purposes | propósitos da Seita | recrutamento |
+| Sect Tradition | Tradição da Seita | consistente (lote 133) |
+| Sect Guardian | Guardião de Seita | consistente (lote 70) |
+| Sect Array / Array Core | Formação de Seita / Núcleo de Formação | guerra |
+| breach | brecha | guerra |
+| deputy | adjunto | cargo de ramo |
+| headquarters | sede | ramo |
+| Issue a pass | emitir um passe | ramo |
+| heart parasite | parasita cardíaco | trama heresial |
+| jade plaque | placa de jade | emblema do Pavilhão da Mente Taoísta |
+| accomplice | cúmplice | heresial |
+| send someone on their way | despachar | ameaça |
+| Eight Trigrams | Oito Trigramas | presságio |
+| scry | pressagiar | Geomancia |
+| evil-dispelling charms | talismãs de afastar o mal | vila |
+| Tiger Pass / Water of the Eight Ways | Passo do Tigre / Água das Oito Vias | Feng Shui |
+| Carpia Boss | Chefe Carpia | Fonte Sagrada |
+| Money Demon (typo) | Demônio Macaco | erro do EN normalizado |
+| Sketch of Life | Esboço da Vida | obra de arte |
+| Zhou | Zhou | era chinesa mantida |
+| milk-drinker | bebedor de leite | zombaria de ancião |
+| by the skin of my teeth | por um fio | idiomática |
+| over my dead body | só sobre o meu cadáver | idiomática |
+| walk in the park | passeio no parque | idiomática |
+| smell a rat | sentir cheiro de rato | idiomática |
+| put your finger on it | pôr o dedo no quê | idiomática |
+| helter-skelter | em debandada | idiomática |
+| thorn in my side | espinho no meu lado | idiomática |
+| looming masses: <#df1c1c> etc | tags de cor hex preservadas | logs do torneio |
