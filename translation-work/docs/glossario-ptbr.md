@@ -1391,3 +1391,22 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Mind Fetter | Grilhão da Mente | controle de Hengtian sobre Nuwa |
 | Nether Lord | Senhor do Submundo | voz do Demônio do Submundo |
 | Kuafu clan notes (Yuzun/Aoyang) | notas do Clã Kuafu | escritas nos murais |
+
+### Lote 0098 (Talismãs, o Deus do Rio e os destinos da Montanha Tian Yuan)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Phoenix Talisman (Chart) | Talismã da Fênix (Diagrama) | dispersa o Ar do Submundo |
+| Taotie's Horn / Skydevourer | Chifre do Taotie / Devorador de Céus | material de vermelhão |
+| Dragon Summoner | Invocador de Dragões | flauta de jade de treze furos |
+| Talismans: Thunder / Spiritual Shield / Necromancer's / Soul Cage | Talismã do Trovão / do Escudo Espiritual / do Necromante / da Jaula de Almas | batalha |
+| Talismans: Teleportation / Blockage / Manna / Divine Eye / Sky Prayer / Monster Lure | Talismã de Teletransporte / de Bloqueio / de Maná / do Olho Divino / de Oração ao Céu / de Isca de Monstros | mundo |
+| Talismans Chart | Diagramas de Talismãs | tipo de item 658 |
+| Vein-reversing Elixir | Elixir de Veias Revertidas | desativa Artes Marciais |
+| Manual Peak | Pico dos Manuais | masmorra 6400 |
+| River God test | prova do Deus do Rio | velho bandido do lago |
+| Exit Formula | Fórmula de Saída | fuga do bandido |
+| Sea of images / Altar of immortality / Path to emptiness | Mar de imagens / Altar da imortalidade / Trilha para o vazio | destinos da montanha |
+| Nether Lord | Senhor do Submundo | npc 6099 |
+| Evil Monster | Monstro Maligno | masmorra de monstro |
+| Double Pupils / Feathers of Flame | Pupilas Duplas / Penas de Chama | destinos congênitos 8805505-506 |
