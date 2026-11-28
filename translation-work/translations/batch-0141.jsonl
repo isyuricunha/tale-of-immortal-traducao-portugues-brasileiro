@@ -1,0 +1,500 @@
+{"id": "RoleLogLocal/8230901", "revision": "194acecf98f0f0aca2e47f37c99bcb9564cb1a52f4bb3ff3a05142864ae83e29", "ptbr": "{name|A}... Cuide-se..."}
+{"id": "RoleLogLocal/8230902", "revision": "d0def6283c75cb05b584baff9bcb82a577a356f6e0437244cbb6e410a334462d", "ptbr": "{call|B|A}, salve-me! {name|C} quer me matar por vingança."}
+{"id": "RoleLogLocal/8231001", "revision": "4164025507447c9a059fcb0ec3f7bd943aad6c7d1d12d714401b9ccefacec4a3", "ptbr": "Hmph. Matarei você hoje, e ninguém pode me impedir."}
+{"id": "RoleLogLocal/8231002", "revision": "47d50d026be258a1b5b34a645baa7216d398707eff875f1c115d293e1b64218a", "ptbr": "Ousa tocar um dos meus? Morra!"}
+{"id": "RoleLogLocal/8231101", "revision": "e1e946265a71211d8f6549a7f18ff03760943430b77a2ab8781fa1b400066ac7", "ptbr": "Quem sabe quem morre primeiro? Tome esta!"}
+{"id": "RoleLogLocal/8231102", "revision": "b431a70465bf0c22ef22a24e90f5ba67922c6035b11d24b6d8ce394936672f43", "ptbr": "{call|B|A} é de fato o meu amado, e fica tão encantador lutando."}
+{"id": "RoleLogLocal/8231201", "revision": "09edc6dfa385892a18832163c41a5bf597379e23bf7c3774bc0b1fbc720ff9e0", "ptbr": "(Você pensa nisto, e parte.)"}
+{"id": "RoleLogLocal/8231202", "revision": "7180ac79b09d6002ac26858360e5e811c63654c42ac6f0c28fb37b85ba283a7a", "ptbr": "{name|A}... Cuide-se..."}
+{"id": "RoleLogLocal/8231301", "revision": "5b35fe8ad73b16d3ed2fccabd37eef058e2362af13b3ac01121987688e93acd3", "ptbr": "Ouvi dizer que o meu {relation|C|B}{name|C} se meteu em perigo, e não posso deixar ficar. Cuide-se..."}
+{"id": "RoleLogLocal/8231302", "revision": "24de29db66fd2fdc97e9a6b283b49fa13ec27b8b0c8a5abc6e130120c45e802d", "ptbr": "{name|A}, o meu {relation|C|B} {name|C} está em perigo e eu preciso ir ao resgate. Se... se o destino permitir, nos veremos de novo..."}
+{"id": "RoleLogLocal/8231401", "revision": "747ba0d68ad285bf54cd706079fdcd8c875a3f119547903690a0079a46611734", "ptbr": "{call|B|A}, ouvi dizer que o meu {relation|C|B}{name|C} está em perigo. Preciso sair por um período. Cuide-se..."}
+{"id": "RoleLogLocal/8231402", "revision": "0b8a0742d465b7a398892e6fb570a68a762fcedd9dbb27676ccfcf4bd9128371", "ptbr": "{call|B|A}, as artes marciais agora não são adequadas. Procuro umas novas de propósito. Sparreemos em algum momento."}
+{"id": "RoleLogLocal/8231501", "revision": "7da2a761988a629c60af80be5dbfc6651735878a22b289978c1b780d3145f89d", "ptbr": "{call|B|A}, as artes marciais que estou cultivando são pobres, e preciso cultivar uma arte marcial melhor. Espero achar umas que te sirvam enquanto isso."}
+{"id": "RoleLogLocal/8231502", "revision": "bd3b685f00a76829df4f9ab05895074b98c6abeff1489e8c8f4be9e64982f3bd", "ptbr": "{call|B|A}, descobri recentemente que todas as artes marciais minhas deixaram de acompanhar o Reino. Se não puder aumentar a força minha, como seria digno de ficar ao seu lado?"}
+{"id": "RoleLogLocal/8231601", "revision": "15126710e29c0140dcf3a6f257e2e5b21e62e7a321388a5b205951dda7c063d7", "ptbr": "Quero fazer uma Ruptura para um Reino mais alto, mas o cultivo meu está gravemente carente. Deixe-me cultivar em silêncio por um tempo e dar umas rodadas com você."}
+{"id": "RoleLogLocal/8231602", "revision": "06848e75fa438663061ad0691dab69b5f574f1560f67efa665b2d4a879bd4851", "ptbr": "Senti uma lasca de chance de Ruptura recentemente, mas o cultivo meu é insuficiente. Deixe-me cultivar em silêncio por um tempo e dar umas rodadas com você."}
+{"id": "RoleLogLocal/8231701", "revision": "10326deb19dabd16a5c29e14a2e58bd51d8d73c3e4eac5b4ec1ffd2cb0f4f9df", "ptbr": "{call|B|A}, estive meio preguiçoso recentemente e o cultivo meu está subindo devagar. Vou treinar agora, e espero que não me ralhe..."}
+{"id": "RoleLogLocal/8231702", "revision": "bac407677ac426f851646b454cc0d2fb762dbfccc0a31c603bf8e8d24e94255e", "ptbr": "{call|B|A}, não te vejo há dias. Sinto a sua falta..."}
+{"id": "RoleLogLocal/8231801", "revision": "93815a6214b46b4a27a5005aca91d470f75919971ade264adf356f6a6a31b784", "ptbr": "Eu também..."}
+{"id": "RoleLogLocal/8231802", "revision": "a5fdde3cba05b700a3e09de32d6a7281933b192e29bb0d90d1912b1e2c849990", "ptbr": "Ouvi dizer que há uma Pedra da Reencarnação perto daqui. Se pessoas que se amam fazem uma promessa eterna diante da Pedra da Reencarnação, serão abençoadas por esta pedra. Você estaria disposto a me levar até lá...?"}
+{"id": "RoleLogLocal/8231901", "revision": "2c851819504862966d11e2ada00fcde65d031e511ccebb095b710105734de003", "ptbr": "Ugh..."}
+{"id": "RoleLogLocal/8231902", "revision": "392f0ff98880a24821a2b220101a002a6c7f656ee6c0ae1567e0e1c308e4f2c5", "ptbr": "Vocês ficam de mãos dadas diante da Pedra da Reencarnação, e prometem não desistir um do outro nesta vida nem na próxima. A Pedra da Reencarnação emite um brilho gentil que banha os dois."}
+{"id": "RoleLogLocal/8232001", "revision": "6b681291f4fb17f786cb7491380c6b5d10fcc8dd00c35e815117ed7d9cef2861", "ptbr": "Não estou disposta a ser o seu {0}. Esta não é a relação que quero..."}
+{"id": "RoleLogLocal/8232002", "revision": "c7b73140c790425d52ce889470735745fe177608950bf6d0060a8e9006f9fcbc", "ptbr": "Acabamos de nos conhecer. Seria irresponsabilidade minha dizer sim agora. Acho que precisamos nos conhecer um pouco melhor primeiro..."}
+{"id": "RoleLogLocal/8232101", "revision": "72cf73f351c9ceef8f2bcf494e4bc598fbf8fbca0f6f17b5cc1cc02ce8cfd086", "ptbr": "Me apaixonei por você no primeiro dia em que nos encontramos. Agora, você está disposta a se unir a mim e virar o meu Parceiro. Estou tão feliz..."}
+{"id": "RoleLogLocal/8232102", "revision": "c78e32e6a37c91acc6acb183589d4827a4e92586a7362ba5eca5007673d0d924", "ptbr": "Não sei quantas vezes sonhei em virar o seu marido, e agora finalmente está se tornando realidade..."}
+{"id": "RoleLogLocal/8232201", "revision": "1dcbf43d430e5e589a7a1aa11ed482e770180b80ffbe70a161f9c86964a16bb8", "ptbr": "{call|B|A}, fiz uma ruptura para {grade|B}. Posso alcançá-lo se me esforçar!"}
+{"id": "RoleLogLocal/8232202", "revision": "db4c22319e2dde8b99df40279867ba7fdf81ad80c049021b2b9c99d3b226e143", "ptbr": "{call|B|A}, fiz uma ruptura para {grade|B}. Finalmente te alcancei. Serei de ajuda no futuro..."}
+{"id": "RoleLogLocal/8232301", "revision": "0634603afe2adbb0634a82dff5080801d5ccd2efa4c9a5c436e272c269d45ce8", "ptbr": "{call|B|A}, fiz uma ruptura para {grade|B}. Embora lhe passe na frente, acho que você é o único que merece o título de pessoa número um do mundo."}
+{"id": "RoleLogLocal/8232302", "revision": "7262f0cb6a94710f1e59a6fb2c96ac8867e3b6c6783406606f9d8b8d41b465ab", "ptbr": "{call|B|A}, sei que a fera é dura, mas para você não é nada!"}
+{"id": "RoleLogLocal/8232401", "revision": "a6118bcad0020674f41f2790054e9ece7d507926cfb12b73caf73cdf48fec53b", "ptbr": "Tenho {0} aqui para você. Pode precisar dele agora. Não recuse."}
+{"id": "RoleLogLocal/8232402", "revision": "d669956e778c1746e02d88e7d5ab48785c7bbcba2120390df00d7286d538a07e", "ptbr": "{call|B|A}, sei que a fera é dura, mas para você não é nada!"}
+{"id": "RoleLogLocal/8232501", "revision": "53a420e64ebc7a675d77133cc6110cc5559450fe3617c1026bafbcd268b0dfc8", "ptbr": "Tenho {0} aqui para você. Pode precisar dele agora. Não recuse."}
+{"id": "RoleLogLocal/8232502", "revision": "84f3d62fede3fbc474d6e7ab030f48cd0720b9ba0a608d1981b80d9b3ff5a3af", "ptbr": "{call|B|A}, sei que a fera é dura, mas para você não é nada!"}
+{"id": "RoleLogLocal/8232601", "revision": "4535a634024fa2ed30a0184782f4614158e17096f5d59ef8e7fca08e39ee445b", "ptbr": "Tenho {0} aqui para você. Pode precisar dele agora. Não recuse."}
+{"id": "RoleLogLocal/8232602", "revision": "740b30be7862f8bb174e8ab8dacd25c2194b0bf82d1fce1e8d8da9a2ac574bce", "ptbr": "{call|B|A}, sei que a fera é dura, mas para você não é nada!"}
+{"id": "RoleLogLocal/8232701", "revision": "1b2a623e654c4cb03f60fb60f888389e9c4370a8a69a899b2d08cb4d5b4d1c37", "ptbr": "Tenho {0} aqui para você. Pode precisar dele agora. Não recuse."}
+{"id": "RoleLogLocal/8232702", "revision": "eb13248f54e1cdb049b9e84671450f5cd4d73a6a3f341d121905bf57c36b2675", "ptbr": "{call|B|A}, sei que a fera é dura, mas para você não é nada!"}
+{"id": "RoleLogLocal/8232801", "revision": "4f8353ed8a12a1f26d899e808a952338fd66afea64d342b438de4dbb1b1ffd97", "ptbr": "Tenho {0} aqui para você. Pode precisar dele agora. Não recuse."}
+{"id": "RoleLogLocal/8232802", "revision": "37a430d8a01ec75c67ffe86f8d3159ef1ccc39796b59535754f2536209fb4bf3", "ptbr": "{call|B|A}, sei que a fera é dura, mas para você não é nada!"}
+{"id": "RoleLogLocal/8232901", "revision": "cc152ef569716c526601aead4dd308d2c18c512dc21d2658ce34c96641ee5ebd", "ptbr": "Tenho {0} aqui para você. Pode precisar dele agora. Não recuse."}
+{"id": "RoleLogLocal/8232902", "revision": "711713de0258cb7fc443268e4590985b2c37706de05031b150a5772486831c4d", "ptbr": "{call|B|A}, sei que a fera é dura, mas para você não é nada!"}
+{"id": "RoleLogLocal/8233001", "revision": "207ee84cb7d0cc7f304684588bf7ce4d434c3a5218b3f9d2e67229a884e4acc2", "ptbr": "Tenho {0} aqui para você. Pode precisar dele agora. Não recuse."}
+{"id": "RoleLogLocal/8233002", "revision": "0519993b9ee6cfdc456ea6a48c3bd5fb74f4f84cc6e71d7b14f1fcc7ed1c8131", "ptbr": "{call|B|A}, sei que a fera é dura, mas para você não é nada!"}
+{"id": "RoleLogLocal/8233101", "revision": "fcba30f571d39e6d4f9ed928e9330c9d59e08074a3fe8849b04b454e9ed28822", "ptbr": "Tenho {0} aqui para você. Pode precisar dele agora. Não recuse."}
+{"id": "RoleLogLocal/8233102", "revision": "886712a5f6f825ed2dcea36fea5e031050bddab55fb34b89944341813846f4ec", "ptbr": "{call|B|A}, sei que a fera é dura, mas para você não é nada!"}
+{"id": "RoleLogLocal/8233201", "revision": "7be320e59146577034227b144e334e7e7780a7596a4ced83735e5f64b4684723", "ptbr": "Tenho {0} aqui para você. Pode precisar dele agora. Não recuse."}
+{"id": "RoleLogLocal/8233202", "revision": "6552f2492f908701a8f4377303e06bd0dcf725724f00f8f753857b34ccf6a944", "ptbr": "{call|B|A}, tome o Hálito de Formação de Alma e a Formação de Alma será mamão com açúcar para você. Aguarde o dia em que alcançar a Formação de Alma. Impressionará o mundo inteiro!"}
+{"id": "RoleLogLocal/8233301", "revision": "9cac4e4a9128a33c521a1c38ebdccc9f27e4bcef9aa08a8f5cfa3b5504bd49c7", "ptbr": "Ao agir diante de você, {name|C}, de posto {grade|C}, estaria atirando uma palha contra o vento."}
+{"id": "RoleLogLocal/8233302", "revision": "81e7464494212bc4e385f5062a82fcb87175f750a3c5295b9d1a21058f914be6", "ptbr": "{call|B|A}, será mamão com açúcar para você derrotar {name|C}, que está no mesmo reino que você!"}
+{"id": "RoleLogLocal/8233401", "revision": "b318ba3caa7d60fa51a51103a12c356bb837a2839270b7c84d65931c74e85a05", "ptbr": "Espetacular, {call|B|A}! Derrotou {name|C}, que está um reino acima."}
+{"id": "RoleLogLocal/8233402", "revision": "43005b1f3f3933d80160ec1a4e090b1ca0edce8272e5eeedb2bea0ed85f1734f", "ptbr": "Como ousa {name|C}, que é só {grade|C}, irritar você! Dei uma lição a {gender2|C}."}
+{"id": "RoleLogLocal/8233501", "revision": "46af1b7623fe218bccae96c1d338255589d339c915642d3f1788f37935f45f31", "ptbr": "{name|A}, para garantir que {name|C} não afete o cultivo seu, dei uma lição a {gender2|C}."}
+{"id": "RoleLogLocal/8233502", "revision": "0209aa446d89e61a230eef966ad44c406bd5a673e66cbeedfb54345379ab878e", "ptbr": "{call|B|A}, {name|C} o oprimiu em primeiro lugar. Embora o reino de {gender1|C} seja mais alto que o meu, não posso deixar você sofrer isto à toa. Vou dar-lhe uma lição."}
+{"id": "RoleLogLocal/8233601", "revision": "4fbeb76f40715cfa14f863c5f4a4987d88fbc2417264faa8da4e0e8b389fb920", "ptbr": "Num reino mais baixo que o meu, {name|C} parece tão folgado diante de mim. Daria uma boa lição a {gender2|C} para fazer {gender2|C} aprender."}
+{"id": "RoleLogLocal/8233602", "revision": "6aa29b29f337ffc70bb70442c71e95d0cdb86767847b93a99ac56f821c3e565a", "ptbr": "Tenho uma conta a ajustar com {name|C}. Hoje finalmente posso dar uma lição a {gender2|C}. Que deleite!"}
+{"id": "RoleLogLocal/8233701", "revision": "bd1d9c2ce5c2ed68b8385493cd2f9c375965d6586dcac6adbee83dfd03b0234d", "ptbr": "{call|B|A}, finalmente derrotei {name|C}. Embora o reino desta pessoa exceda o meu, e daí? Ninguém pode me impedir de alcançar alturas maiores."}
+{"id": "RoleLogLocal/8233702", "revision": "63fe56959f282646ea6d9c4365fa31998753e9b3e808ddbfb691caecc0727029", "ptbr": "Num reino mais baixo que o meu, {name|C} ousa tomar a iniciativa de me atacar, mas é espanado com força por mim."}
+{"id": "RoleLogLocal/8233801", "revision": "45728b7726bc0f0e9caeed82f9417ee967ef782c83a8913433a5ca4f9f7245c3", "ptbr": "Haha, no mesmo reino, {name|C} toma a iniciativa de me atacar, mas é derrotado por mim. Que deleite!"}
+{"id": "RoleLogLocal/8233802", "revision": "b9efd0e2ae5726b843f2aba87d8c726108dd35e747b01d6acc6fbce0e20ae050", "ptbr": "Num reino mais alto que o meu, {name|C} toma a iniciativa de me atacar, mas é derrotado por mim. Que deleite!"}
+{"id": "RoleLogLocal/8233901", "revision": "97d69be09e02e3733800e37d0934c54be1512a814408b34e6bc663a5499759be", "ptbr": "Fui derrotado por {name|C}, que é só {grade|C}? Sou um perdedor?"}
+{"id": "RoleLogLocal/8233902", "revision": "16e287e9d1fd32c9c919f143da9dc34cf0103fd8e65fcecef983cccf9bb1ec6f", "ptbr": "Fui derrotado por {name|C}, que está no mesmo reino que eu. Sou tão fraco assim?"}
+{"id": "RoleLogLocal/8234001", "revision": "6ab96dc0f223bff5972085df413a3705dfdf7590101fab0735b2026456419e0f", "ptbr": "Num reino mais alto que o meu, {name|C} toma a iniciativa de me atacar. Que desprezível!"}
+{"id": "RoleLogLocal/8234002", "revision": "c6f43dd238e8e21b08410e67a9ca3551aff2d3e120b5a7157aecd671c6da1145", "ptbr": "Foi por pouco. {name|C} aproveitou a falta de preparo meu para se esgueirar até mim. Embora não pudesse vencê-lo, consegui escapar para ver você."}
+{"id": "RoleLogLocal/8234101", "revision": "ca8fba590a3077443bb4729d631a2840da29d8f33319759a03e50e244d0df10c", "ptbr": "{name|A}, deve se esforçar para ficar mais forte, para que, ao contrário de mim, não precise correr diante do ataque de {name|C}."}
+{"id": "RoleLogLocal/8234102", "revision": "ffeffa5f3cc1a79927437e08be4c126346456b943747efc29cca874359594e44", "ptbr": "{call|B|A}, {name|C} tentou me matar. Se eu não fugisse desesperadamente, temo que você não me veria mais..."}
+{"id": "RoleLogLocal/8234201", "revision": "420b40158e82c7f035f1e1f7b3651b7e1a665c51bf4aa615642eb4e7553c7cbe", "ptbr": "Ahhh. Só depois que descobri que {name|C} era tão detestável de furtar de mim!"}
+{"id": "RoleLogLocal/8234202", "revision": "5893afae00073d0218baa28950a8b053bf45327229c3ddc8b189f1a6b8ec8589", "ptbr": "Aquele {name|C} furtou o item meu e ainda age todo justo sobre isso! Que irritante!"}
+{"id": "RoleLogLocal/8234301", "revision": "fdb7ae5d58e1e61b232c8660268610ad41840775923dc72aed4d7db3806a316c", "ptbr": "Quem dá coragem a {name|C} de furtar de mim? Imperdoável!"}
+{"id": "RoleLogLocal/8234302", "revision": "1e88124a66de4b783285ff8f10a247c45007bce85449d91d0fd009b0db2fc58b", "ptbr": "Estou apaixonada por você, mas também espero que me trate melhor. Não me dificulte as coisas..."}
+{"id": "RoleLogLocal/8234401", "revision": "d116ebce5a671461b9b7fccfd72540c3b9fa85d997ea0204d082fc64efadd870", "ptbr": "Não sou realmente importante para você de todo?"}
+{"id": "RoleLogLocal/8234402", "revision": "f9752f05ac23bc60f0b41f0233d95a43128c5c89648980279db8cbbd658eb7b3", "ptbr": "Se não se importa comigo, por que eu me rebaixaria de propósito? Vou varrer esta memória, e você e eu nos encontraremos de novo como estranhos."}
+{"id": "RoleLogLocal/8234501", "revision": "8d8d944bc6859571c73bb431ae77344e2714cf6fa152a17ed539764f73e35c78", "ptbr": "{name|A}, poder vencer o título de Campeão neste Torneio Imortal de participantes Escolhidos do Céu reunidos faz de você o verdadeiro Escolhido do Céu."}
+{"id": "RoleLogLocal/8234502", "revision": "fde387c70b0e8b22b098131289ae7119f00883ea03726844ec1b87cf519c7744", "ptbr": "{call|B|A}, estes Escolhidos do Céu não são nada de especial comparados a você! A futura pessoa número um do mundo com certeza será você."}
+{"id": "RoleLogLocal/8234601", "revision": "34bda4148ea5a01b4fb0f5482c04d0dffdfd37f2a14fbef93acee091fd90012b", "ptbr": "{name|A}, você virou o {post|A} da {school|A} numa idade tão tenra. É o mais poderoso entre os pares seus."}
+{"id": "RoleLogLocal/8234602", "revision": "8b77d0b477b62d2c0af144e7793727ab1b00444fbf063e0860ac318fe67468db", "ptbr": "Parabéns, {call|B|A}, por virar o {post|A} da {school|A}. Com certeza haverá um lugar para você no mundo no futuro."}
+{"id": "RoleLogLocal/8234701", "revision": "61a5188a09978b8dbf14681c56e90e7021865848c06b7da51d7631a7e5a80823", "ptbr": "{call|B|A}, o fato de você virar o {post|A} da {school|A} também me trouxe glória."}
+{"id": "RoleLogLocal/8234702", "revision": "96332768777987399fe70e9487504a671372baeb85ad1ffe2f0402dfa2874c14", "ptbr": "{name|A}, você é um líder de seita numa idade tão tenra. A {school|A} florescerá sob a liderança sua."}
+{"id": "RoleLogLocal/8234801", "revision": "e5c8aa96e82ba400cc1c0d128c93348131cf427db92d07caade56ccca920ff23", "ptbr": "Parabéns, {call|B|A}, por virar o {post|A} da {school|A}. A liderança sua com certeza levará a {school|A} a novas alturas no futuro!"}
+{"id": "RoleLogLocal/8234802", "revision": "2471248403a61449a3405a61794920b98eb23dce96bd199a6db71e8790509edd", "ptbr": "{call|B|A}, o fato de você virar o {post|A} da {school|A} significa que com certeza estará no topo do mundo um dia."}
+{"id": "RoleLogLocal/8234901", "revision": "e7a445331421fa0892a2a4164dc061010f4a6fcb9cf9368513e3483e613841c1", "ptbr": "{name|A}, não esperava que fosse tão hábil na Forja a ponto de produzir um Artefato desta qualidade."}
+{"id": "RoleLogLocal/8234902", "revision": "757e3dedfd20d67b56566d4dc1471935aca5524f5b9ce977cecc56fc315208aa", "ptbr": "{call|B|A}, é realmente impressionante que possa forjar um Artefato desta qualidade!"}
+{"id": "RoleLogLocal/8235001", "revision": "b5f5aa87a3b4689efdb33632bb9f7bde8763940e4e4341040c7d30e6af70c19e", "ptbr": "{call|B|A}, esta qualidade alta de Artefato é rara no mundo. Se combinar isto com o Espírito de Artefato, o poder dele será multiplicado."}
+{"id": "RoleLogLocal/8235002", "revision": "5f6f3a6c6d4c49fc6941a4d1c14b15f79d40532c28bc311a8592d2826e5f4a75", "ptbr": "Aquele {name|C} ousou falar mal de você diante de mim. Que irritante."}
+{"id": "RoleLogLocal/8235101", "revision": "9a9a98d01f6c73141e600237fa228ada0ea6c3db200cf9e029e108d64e714e1f", "ptbr": "{call|B|A}, não importa que coisas más {name|C} ou qualquer outra pessoa diga de você, não acreditarei. Você é para sempre o melhor para mim."}
+{"id": "RoleLogLocal/8235102", "revision": "daebb68233bdb6c0743143cc974fdc1c6f0cd81c063253851527cedb6ec4e2d8", "ptbr": "{call|B|A}, aquele {name|C} ousou falar mal de você diante de mim, mas, seja o que for, você ainda é a pessoa que mais amo."}
+{"id": "RoleLogLocal/8235201", "revision": "12a8eb43e255ccfbde340f3dd832f28cc868d928278a7b153e95a8f536f492da", "ptbr": "Aquele {name|C} falou mal de mim para você?! Que pessoa odiosa e irritante!"}
+{"id": "RoleLogLocal/8235202", "revision": "b15617cbdf1b08e32a953df361684139eefead345e894d859aa7856a43c47298", "ptbr": "{call|B|A}, aquele {name|C} me caluniou! Você... não pode acreditar em {gender2|C}!"}
+{"id": "RoleLogLocal/8235301", "revision": "1f1003aad29ffdf588b563298efc2c95744cd54813c1218fbc6736a8f36b3c24", "ptbr": "{call|B|A}, aquele {name|C} é realmente vil de me caluniar. Sei que não vai acreditar nisso, né...?"}
+{"id": "RoleLogLocal/8235302", "revision": "1f975433e2e88509ae9eea44c88a5b4f300a23ee2756ee33e996080848ff68a2", "ptbr": "Como esperado do {appellationNew|A}! Esta galhardia derruba qualquer um!"}
+{"id": "RoleLogLocal/8235401", "revision": "c2f4b4b1b355159470124e311ef8f4e72bb683580dfeed459370e75cc4d3f1d7", "ptbr": "{call|B|A}, parabéns por virar o {appellationNew|A}! O porte imortal seu é de se admirar."}
+{"id": "RoleLogLocal/8235402", "revision": "74df5afa11d8e1dc1d598fdec3fd354a6585f38bb3e0aa3863abc9bbbf09ba5f", "ptbr": "{call|B|A}, você realmente merece virar {appellationNew|A}."}
+{"id": "RoleLogLocal/8235501", "revision": "8b018848b27bbb5049cf22b8184b01cf6a09ddcb96cf1adbcfab8bde2132afda", "ptbr": "Você é tão poderoso, {name|A}! Fez uma ruptura para {grade|A} simplesmente assim. Parece que tenho de trabalhar duro no cultivo meu também."}
+{"id": "RoleLogLocal/8235502", "revision": "31e53c549629b74fef7784f98eb8b19c32280ef001ae9ecf9d6e97066e594225", "ptbr": "Você é tão espantoso, {name|A}! Fez uma ruptura para {grade|A} simplesmente assim."}
+{"id": "RoleLogLocal/8235601", "revision": "c0c2180599ce6ccbe1c8cdec04b8dcffa5d9aa0c2c56e52f8a236fd7addd8501", "ptbr": "Trouxe {0} para você. Espero que goste..."}
+{"id": "RoleLogLocal/8235602", "revision": "0e065206c75833c0ebf81359318ad306cad8de53b56a0716c6ce893d857df810", "ptbr": "{call|B|A}, fez uma Ruptura para {grade|A}. Também preciso trabalhar mais para continuar pelo mesmo caminho que você."}
+{"id": "RoleLogLocal/8235701", "revision": "eb73b78baded87342b8689fd6504117efc1d9c522c144d10d40c4089ca50d0bf", "ptbr": "Trouxe {0} para parabenizar você pela Ruptura para um Reino novo."}
+{"id": "RoleLogLocal/8235702", "revision": "27cd8479a1d585c4b23379bcbe06c127d44f6aee7196320e33099c625252a3e5", "ptbr": "{name|A}, como você anda?"}
+{"id": "RoleLogLocal/8235801", "revision": "e092a1df5fe0a97f7db6c4370f5371dfb829848a411a5d0b8b5b8287f2c52382", "ptbr": "Os monstros do mundo ficaram mais ativos recentemente. Cuidado."}
+{"id": "RoleLogLocal/8235802", "revision": "ce612336e3cc5c890ad7c645f49f03eca89d285be3abde9a550f0b9d2753c3f7", "ptbr": "Não se esqueça de descansar um pouco depois de cultivar."}
+{"id": "RoleLogLocal/8235901", "revision": "527eb2b149f6b39a224a1fb4517701daf88a9b3124c0d0cce856aa3b4dc6b284", "ptbr": "Brandura e rigor. O jeito de cultivar é parar ocasionalmente para admirar a paisagem. Às vezes se ganha discernimento disto."}
+{"id": "RoleLogLocal/8235902", "revision": "739f0c7a4aee672e288ca55b2e47923347f2866229f81b4715a6bcea86bb1fde", "ptbr": "{call|B|A}, aonde quer que vá, leve-me com você."}
+{"id": "RoleLogLocal/8236001", "revision": "d7d87a70e62afb2eea18b8064d6ea47f733cd85573e33e2fbc286e3b8e69056c", "ptbr": "{call|B|A}, o mundo é grande. Aonde quer que esteja, sempre pensarei em você."}
+{"id": "RoleLogLocal/8236002", "revision": "bc72162562c86243c0b2e57ed65964ffc1467d851dc90c1963ef3d090af0e298", "ptbr": "{call|B|A}, você é quem está destinado a estar comigo, e jamais esquecerei isto."}
+{"id": "RoleLogLocal/8236101", "revision": "ba8723fea2743c474ed085d22d339ab691d012d29d2207da032e110dabe53eef", "ptbr": "Cuidado, este monstro é muito poderoso. Vá! Eu segurarei este demônio vil!"}
+{"id": "RoleLogLocal/8236102", "revision": "f1789cb809d453552c0d2be390238cfd3d018de6821287ebec861e2d4b8fcaf4", "ptbr": "Como posso deixá-lo sozinho...?"}
+{"id": "RoleLogLocal/8236201", "revision": "e7bacb8e1cf0bb43a19917ab61d6b7c69db9ce978ab58a5d949cc7d8ca1283c3", "ptbr": "Se não for, terei tentado salvá-lo à toa!"}
+{"id": "RoleLogLocal/8236202", "revision": "9c723f4d4e9c6c373b9319ea3d9d79aca0b2b7450b0e5051116d9f4a88a8d166", "ptbr": "{name|B} imediatamente usa Vigor para mandar você embora e avança contra o monstro enorme sozinha."}
+{"id": "RoleLogLocal/8236301", "revision": "69d2c95e08444a78811ebc3feaa5e9789e6dd1980082dd88a3403cd5e5c6efd7", "ptbr": "P-Por que foi tão tolo..."}
+{"id": "RoleLogLocal/8236302", "revision": "af8829e8378fafe7dd46a43c5290c3ebfb2b5258f4e8f83faeee0ae8dc856ab7", "ptbr": "Você está gravemente ferido. Parece que este monstro é poderoso. Vá! Eu o segurarei."}
+{"id": "RoleLogLocal/8236401", "revision": "46c681c35f19fca987cf98ea07c890bcc741d4b93d9b60dfa6c7b03267e622fb", "ptbr": "Mas você..."}
+{"id": "RoleLogLocal/8236402", "revision": "8d20d7291872ceaa5205b071f2c5f0986460bf9636de945d467e48859bdf6da9", "ptbr": "Se eu não tivesse saído... Você teria se lembrado de mim...?"}
+{"id": "RoleLogLocal/8236501", "revision": "ad357c3015e71834d45c9d0fb7110bb618e764d8251351d3af715bd1e5bfa29d", "ptbr": "Assim que {name|B} termina de falar, magia é lançada para te teletransportar antes que possa protestar, e, ao partir, a última coisa que vê é o monstro avançando contra a forma frágil dela."}
+{"id": "RoleLogLocal/8236502", "revision": "243b835eeb05d1ee14d68b76576049b3c7b71d5f6fced2845b8ef781053a10dc", "ptbr": "P-Por que foi tão tolo..."}
+{"id": "RoleLogLocal/8236601", "revision": "b99744e5762900f81d287254a96e6d4ab42f885ccb231af86d4ec67d57fabd07", "ptbr": "{call|B|A}, não deixarei você morrer! Que sentido tem eu viver sozinha se você se for..."}
+{"id": "RoleLogLocal/8236602", "revision": "d81f2f8e6cc0f83dd7b3299149fa6c5e7a9b1648e08c58eb4289a67fecf48e69", "ptbr": "Você tem de...!"}
+{"id": "RoleLogLocal/8236701", "revision": "c3807639c430ca8d7ff53c92734405ed7b2ab9d43374b84718c929811908b6f9", "ptbr": "{name|B} lança magia para te teletransportar antes que possa protestar, e, ao partir, a última coisa que vê é o monstro avançando contra a forma frágil dela."}
+{"id": "RoleLogLocal/8236702", "revision": "fb9d9fb7b85194055ed52767f8fed92de7beec4adcef60cb0c89af3be5ec0c8e", "ptbr": "P-Por que foi tão tolo..."}
+{"id": "RoleLogLocal/8236801", "revision": "71a74592360d2d6ba5f8bed78bcb83753fe7c2c6e50cbeb258f45a33d85bd162", "ptbr": "Cuidado, este monstro é muito poderoso. Tenho um jeito de cegá-lo temporariamente, então corre e vem comigo."}
+{"id": "RoleLogLocal/8236802", "revision": "e0c4ad8990c195fcff961e64667fe3a0504c266d95a8e82973f1d55c1c044005", "ptbr": "Ufa, escapamos. Tenha mais cuidado da próxima vez que lutar contra um monstro."}
+{"id": "RoleLogLocal/8236901", "revision": "ed9082ff04dab750a883f22ce64df63747a557252166c9452d8c4135246dfa65", "ptbr": "Obrigada..."}
+{"id": "RoleLogLocal/8236902", "revision": "b01b21f8582fe80281f7ae3aa8c437e2f5b99a6b3292abbaba2ad6a000b92f72", "ptbr": "Não há necessidade de agradecer. Você também me ajudou no passado. Eu... vou indo."}
+{"id": "RoleLogLocal/8237001", "revision": "7eab01fbe13609ec55df2fa101fc28adb47d5d181f37f65dd1a2fd7ef2a1913a", "ptbr": "Você está gravemente ferido. Parece que este monstro é poderoso. Vá! Eu resolvo com ele."}
+{"id": "RoleLogLocal/8237002", "revision": "31aac478fa340fd7c0490900436b275a5709410179bfab8b43c23a8bf5badbe5", "ptbr": "É uma pena que ele escapou. Você terá de ter mais cuidado da próxima vez."}
+{"id": "RoleLogLocal/8237101", "revision": "7e731ea9fe3f4f9de19f2c511a68cb59a26c4a1122f813018e4102e32ad970b3", "ptbr": "Obrigada..."}
+{"id": "RoleLogLocal/8237102", "revision": "062b56eac227367d5afe0c62b7eb62c3ef27d560762fc842a6c63bffa687d23a", "ptbr": "Por que está sendo tão educado comigo? Ainda não entende o coração meu?"}
+{"id": "RoleLogLocal/8237201", "revision": "9c4b97419913270c87dfc9201a57e5c3a8b0d0b4eeb6a61499da8c186a9ba160", "ptbr": "{call|B|A}, não deixarei você morrer. Se morrer, a vida minha ficará sem sentido. Vá, saia primeiro. Eu o segurarei e virei te procurar."}
+{"id": "RoleLogLocal/8237202", "revision": "5bd0115fd82da8509b340540877acc2cc56d8f813ac347f61525acb9bf872a09", "ptbr": "Esta fera corre mesmo. Parece que não tenho escolha a não ser deixá-la ir."}
+{"id": "RoleLogLocal/8237301", "revision": "561b240e6bc149db358e9fa9c8ae7a61794ef2bc5e2123b78d3898c42c181ac0", "ptbr": "Obrigada..."}
+{"id": "RoleLogLocal/8237302", "revision": "17a768e60f8406cd404e0f59356bd90931fc965d61e83d115221caffcca90ada", "ptbr": "Você e eu somos um. Não há necessidade de agradecer. Se tiver tempo, venha me visitar mais vezes. Senti a sua falta..."}
+{"id": "RoleLogLocal/8237401", "revision": "98b31b88dfbe3e2ae86794e6f91223e98ff0b1b611cfb951568fa9bf4c9352ea", "ptbr": "Pare! Se ousar matar {name|A}, não conseguirá suportar as consequências."}
+{"id": "RoleLogLocal/8237402", "revision": "6c948f34241e2991bd9307256fc916381ba77e85077ce7f79fb98f08270431d8", "ptbr": "Oh? Gostaria de ver quais são estas consequências."}
+{"id": "RoleLogLocal/8237501", "revision": "d1f266e02be0f76bcfeeb225b65d22a19c439b7233e693d8b79b3079e61791a2", "ptbr": "{name|B} imediatamente usa Vigor para mandar você embora, e avança contra o inimigo sozinha. Ao partir, uma explosão enorme sobe direto até as nuvens."}
+{"id": "RoleLogLocal/8237502", "revision": "e1357898db74d92aadd195e6aca0615192292294721d51b90656d973a6288db4", "ptbr": "P-Por que foi tão tolo..."}
+{"id": "RoleLogLocal/8237601", "revision": "d3d3e69aa68fa2c2bdea5713c80e4c375a212a9a04abc0f0cd17c0a2e8cf9595", "ptbr": "Pare! Se ousar matar {name|A}, caçá-lo-ei até os confins da Terra."}
+{"id": "RoleLogLocal/8237602", "revision": "337494af1a9175c8f95980a4343b944bd8be23e1518396327d4a126757ade281", "ptbr": "Matá-lo-ei também."}
+{"id": "RoleLogLocal/8237701", "revision": "b333240df09b9a7196d346f2dbb69fee426594882c1f77e786edb92130558350", "ptbr": "{call|B|A}, há algumas coisas que guardei escondidas por muito tempo e queria contar em alguns dias, mas parece que não terei a chance..."}
+{"id": "RoleLogLocal/8237702", "revision": "575208eb1cdd31221149e55a2134d5f88ac0a8ac9a318d385deb6e361bd9db5d", "ptbr": "Não!"}
+{"id": "RoleLogLocal/8237801", "revision": "5723cd2870f80b04dfcec521154f38da64a37d1222f21a38b4bdb14b7599450b", "ptbr": "Você está gravemente ferido e não teve tempo de terminar a frase quando é transportado pelo Tao. Ao partir, vê {name|B} avançando contra o inimigo, seguida por uma explosão enorme que sobe alto no céu."}
+{"id": "RoleLogLocal/8237802", "revision": "3aea6a439c9d1c26f0a6f60b9a94cd7bded4cdd73d7ed5acc305409b839ff5a8", "ptbr": "P-Por que foi tão tolo..."}
+{"id": "RoleLogLocal/8237901", "revision": "7d0763d1724ee40f60861a9d0c88e04081f0b1e9b861c1d4f68ba285b3721496", "ptbr": "Pare! Se ousar matar {name|A}, jamais o deixarei em paz."}
+{"id": "RoleLogLocal/8237902", "revision": "cc04cf5ed1bfbc492fc434bf34418991016fccd880f22de4e131f564e96e5065", "ptbr": "Oh? Que assustador. Vejamos o que consegue, então!"}
+{"id": "RoleLogLocal/8238001", "revision": "9da4d9389c342ac7b7f6f13a331e103d6779e5e19c4ba1d014b29aa7fff2d2af", "ptbr": "{call|B|A}, não há necessidade de se preocupar comigo se eu morrer."}
+{"id": "RoleLogLocal/8238002", "revision": "e5c623124fb2244bd26e0f2e0dca6c3ad5ff126f68a15332c9f8f3b4d7f83613", "ptbr": "Não!"}
+{"id": "RoleLogLocal/8238101", "revision": "ee5319f6f0cbdb9bf0d8b258b7111ffc1933f9a07bf00770ebb06216e1fcd011", "ptbr": "Você está gravemente ferido e não teve tempo de terminar a frase quando é transportado pelo Tao. Ao partir, vê {name|B} avançando contra o inimigo, seguida por uma explosão enorme que sobe alto no céu."}
+{"id": "RoleLogLocal/8238102", "revision": "c7a4a8068d078de0c3264cbeb4379ba2f3bb20ec38b86b5c868d4e35ee8073b7", "ptbr": "P-Por que foi tão tolo..."}
+{"id": "RoleLogLocal/8238201", "revision": "43a929ce29a1a3408604e2343162c910fbf5b491abb77699f5b2a0aa351f7eb8", "ptbr": "Pare! Se ousar matar {name|A}, não conseguirá suportar as consequências."}
+{"id": "RoleLogLocal/8238202", "revision": "20aec7543f41965b31f3b27212f5a7526166f0bc67a6eb018e00f435250a36b4", "ptbr": "Tanto faz. Deixarei você ir por conta de {name|B}."}
+{"id": "RoleLogLocal/8238301", "revision": "f4ac650b87101bc1b6454fa7e8bcc440a6cc88cd07fc159ab0f350ee284583ea", "ptbr": "Obrigada..."}
+{"id": "RoleLogLocal/8238302", "revision": "1ef657ae53bb751e93966502dba73b1e228128890bbbc0aeca019eedbe20a6a9", "ptbr": "Não se desencoraje. Acredito que me superará um dia e virará o número um do mundo."}
+{"id": "RoleLogLocal/8238401", "revision": "768aa4c62e7b6cae4f04e0f891cd3f058fd0e3d91b3d33eb2076f13e5eaab7e5", "ptbr": "Hnn...."}
+{"id": "RoleLogLocal/8238402", "revision": "5b613ccdf07a7ed7b5feb72519df883f65a3e60863e1582d0af534ba218a1d48", "ptbr": "Pare! Se ousar matar {name|A}, caçá-lo-ei até os confins da Terra."}
+{"id": "RoleLogLocal/8238501", "revision": "3aeb112b1a2e5a9271995e1e977598b680b01f5e4b49d5f86f6ed3b74a107022", "ptbr": "Hmph. Se {name|B} não tivesse saído para te salvar hoje, você estaria morto. Some."}
+{"id": "RoleLogLocal/8238502", "revision": "f894934d5cd65c7833d3593004fd72cbe17274461d60eb44bf835e5cb64ec87e", "ptbr": "Obrigada..."}
+{"id": "RoleLogLocal/8238601", "revision": "f5b553b5e85c7eb65c77dcc63ef34ed79f421de58807226ca20c0caa1d53d78c", "ptbr": "Não se desencoraje. Vejo muito potencial em você. Com certeza será uma existência dominadora do mundo no futuro."}
+{"id": "RoleLogLocal/8238602", "revision": "9448351564c70fda539f72ded8409634b3c5ae2ac1ae378265cd3657edb5c271", "ptbr": "Hnn...."}
+{"id": "RoleLogLocal/8238701", "revision": "3b59212917bdd072f5714dc376defe7639616340831c9bf320f1c8039786d676", "ptbr": "Pare! Se ousar matar {name|A}, jamais o deixarei em paz."}
+{"id": "RoleLogLocal/8238702", "revision": "bd4693fbed559dd1b36f17b115b4d7fb06440308243a4523abd0421a7002220c", "ptbr": "Você...! Tanto faz, poupá-lo-ei a vida de {name|A} por sua conta."}
+{"id": "RoleLogLocal/8238801", "revision": "1d594ca807380c8c1d516cfc111947de9f18485e92e525c00c2927ac90dcaf2e", "ptbr": "Obrigada..."}
+{"id": "RoleLogLocal/8238802", "revision": "cb9886000788d02b2503018f4ca9992ca1d2d615c9c914373cc0428b577dac2f", "ptbr": "Não leve o fracasso momentâneo ao coração. A força real é levantar-se de novo quando caiu. Vejo grande potencial em você, e acredito que conseguirá subjugar grupos com a perícia sua no futuro para dominar o mundo."}
+{"id": "RoleLogLocal/8238901", "revision": "dcacfa2d6af3534d2b3bf24ce51a61d846acb43f6cc82cbeb6a2e79253b5d3af", "ptbr": "Hnn...."}
+{"id": "RoleLogLocal/8238902", "revision": "71c5e15c3b1a9a3d60dda605017545cafb48a88fa9208a65268b8524f2ba5751", "ptbr": "Dar uma mão"}
+{"id": "RoleLogLocal/8239001", "revision": "4a389dd205ec50f79308c294058f6dc9cc42cda34b8d794405f66b9157217068", "ptbr": "Não resgatar"}
+{"id": "RoleLogLocal/8239002", "revision": "adee74840d1c439470994b0e78b0ae9111752963b4217fd429ee5fcc8080d9e1", "ptbr": "Expressar gratidão pelo resgate"}
+{"id": "RoleLogLocal/8239101", "revision": "fc661b480d62842c6f055161923e0aeca7782b264d31f8961e26881ed33915a9", "ptbr": "Dar uma mão"}
+{"id": "RoleLogLocal/8239102", "revision": "8e80fcd1d8c4947a17a084e6e882ce981fad911183dcf8f68129a31f5e45e2e3", "ptbr": "Não resgatar"}
+{"id": "RoleLogLocal/8239201", "revision": "7698f0a07d05ab7d069d5676384749d9005a0f8a826feb70d14268431cb3dabe", "ptbr": "Intervir para barrá-lo"}
+{"id": "RoleLogLocal/8239202", "revision": "19b4d92f087f227fb61e20d34d1357fbf1fd5113ab6a3be4f62d08292e9dd8a2", "ptbr": "Não barrá-lo"}
+{"id": "RoleLogLocal/8239301", "revision": "9007afaf16c780c365fc916f2f9ed19c13f559185c57071ca321e0e597e554ea", "ptbr": "Levá-la"}
+{"id": "RoleLogLocal/8239302", "revision": "45f22f88f70cb3ce3aabb97ec495dd8d33e90e9afcdc7437109fc9a1c7f4f90c", "ptbr": "Dar uma mão"}
+{"id": "RoleLogLocal/8239401", "revision": "6240fe04f1b2e2ca1d21a658a6ff8b6ac92d6bb9bc220a2a742a1f1ff494e83e", "ptbr": "Não resgatar"}
+{"id": "RoleLogLocal/8239402", "revision": "8a236373561fa527cf4d8ae1997b566b7eff3a53526cde6c3db51a45ef798fad", "ptbr": "Dar uma mão"}
+{"id": "RoleLogLocal/8239501", "revision": "0992e2a21ef9d14f35773b26d4aa7b8d17b7bceb6b602b2390f55f9bf125a78e", "ptbr": "Não resgatar"}
+{"id": "RoleLogLocal/8239502", "revision": "5c642a27a9cec9b657e2a6d2e89fc6fc30d086162639ed133449a93d13c156c8", "ptbr": "Dar uma mão"}
+{"id": "RoleLogLocal/8239601", "revision": "e2b55f7712c40ca1099ecd0d8c95a22534ceca8a58db649b8e2ab183c6f572e6", "ptbr": "Não resgatar"}
+{"id": "RoleLogLocal/8239602", "revision": "d4a49f673ec8c2a986a777c283ae7110b72da4795f844984e684df7cacd358d6", "ptbr": "Expressar gratidão pelo resgate"}
+{"id": "RoleLogLocal/8239701", "revision": "5126f97070716ef1a3e45fdaae0f8d6578f88f1810e09d85a7dc93b0c1cefa4d", "ptbr": "Expressar gratidão pelo resgate"}
+{"id": "RoleLogLocal/8239702", "revision": "8518e82dbe5926eba410d561be338cd51a0ccbd5610a0a27982e7c9b8982d26d", "ptbr": "Expressar gratidão pelo resgate"}
+{"id": "RoleLogLocal/8239801", "revision": "8574e145a4e6bb7bf4ace774478402ba6c4a1ec3b79f02131fb90987a754176c", "ptbr": "Dei de cara com {0} pelo caminho e fui ameaçado."}
+{"id": "RoleLogLocal/8239802", "revision": "75cf944a3d9274720710ac8136c2e51d411d17d01b6f7f246efaa10189c38dbe", "ptbr": "Felizmente, fui salvo por {0}, então pude escapar daquelas mãos vis!"}
+{"id": "RoleLogLocal/8239901", "revision": "44847b3c4a49d4e93be45727d82802cec22b155202cc2ad49bc5f94805b1b5f7", "ptbr": "Queimei o sangue e a essência meus para escapar!"}
+{"id": "RoleLogLocal/8239902", "revision": "2819279a6b466bb9f7adea9ee36908c2eea7a9bc2dcbe319cb5b2c8b7861435e", "ptbr": "Estava descansando na Estalagem, mas fui humilhado por {0} em público."}
+{"id": "RoleLogLocal/8240001", "revision": "12a52b0b2f4ef796975313528fe41c733e03d76132e411af8e81950aeaacac96", "ptbr": "Felizmente, {0} me ajudou a sair disto e pude manter a minha liberdade."}
+{"id": "RoleLogLocal/8240002", "revision": "c2a22bfb444dd0645209bac23b98d0ba276e35150147413fc47ee2b6766ac666", "ptbr": "Queimei o sangue e a essência meus para sair daquelas mãos vis!"}
+{"id": "RoleLogLocal/8240101", "revision": "781123a05a1d4e77530423ce9e342f6744171d59abf3c5cfe2725edb415b26c7", "ptbr": "Estava comprando no mercado quando {0} furtou de mim."}
+{"id": "RoleLogLocal/8240102", "revision": "f0b45c5f2e0adbc0e026533de1d3c92a46a168080554aadf211ab19eafc5c6bc", "ptbr": "Felizmente, {0} veio em meu socorro e pude recuperar o item furtado!"}
+{"id": "RoleLogLocal/8240201", "revision": "ad61c54bfbb47e9ce54b262a205c4f217a687ff191f9f8091bff47b3d81b0c8a", "ptbr": "Tive de pagar o preço pesado de ferimento corporal para recuperar o item perdido!"}
+{"id": "RoleLogLocal/8240202", "revision": "8582635da5df9e755abb72562ee5dfd828001f0889d6d15c2a7e62593135a07d", "ptbr": "Estava preso na caverna de um monstro, e tive a sorte de ser salvo por {0}; escapei!"}
+{"id": "RoleLogLocal/8240301", "revision": "be497d4c4d68b5deaeb824d76376ed791dd7f86887ac860921178a0f43b95a7e", "ptbr": "Dei de cara com {0} sendo perseguido por {1}, que estava decidido a matar."}
+{"id": "RoleLogLocal/8240302", "revision": "b6978966d4bce1d201edb1f35920e2f7f1b6557b03054b8730a2d6fb8fe3b08d", "ptbr": "Escolhi ajudar e salvar {0} de ser morto."}
+{"id": "RoleLogLocal/8240401", "revision": "f4b7f18b8630cc794bda313c4211dc27527ac5f1fc3da49a03f057ebc4fb4a2a", "ptbr": "Fui cauteloso e não agi, escolhendo deixá-los passar."}
+{"id": "RoleLogLocal/8240402", "revision": "deffce588d401978d495fba1f02fa8cbcd540e243cdf92081d17fdcb12b51713", "ptbr": "Vi {0} sendo importunado por {1} na Estalagem."}
+{"id": "RoleLogLocal/8240501", "revision": "44d53d2ff7479bfac5f972011e678b866eac1bb4197722c7d66eef9edfd3c072", "ptbr": "Escolhi ajudar e salvar {0} de ser humilhado."}
+{"id": "RoleLogLocal/8240502", "revision": "5aefab4b32d93e8c80a743cfca68b97ee56615cdc9d0b3cc4386465cf6556658", "ptbr": "Fui cauteloso e não agi, escolhendo partir."}
+{"id": "RoleLogLocal/8240601", "revision": "ba12c619b8ad1e0d42a0d0b4a2af1e5806df58b0241f593da744b0f21f6e9586", "ptbr": "Vi {0} no mercado perseguindo {1}, o ladrão que furtou as posses dele."}
+{"id": "RoleLogLocal/8240602", "revision": "5d8231bb7e71e16cfd89cf6af17bc4068d77920781511547baf532a4f86a91a0", "ptbr": "Escolhi ajudar e salvar {0} de perder as posses dela."}
+{"id": "RoleLogLocal/8240701", "revision": "fb14885d0e0431c49ed0a134b4a532ecd07bb86cbb1faa08fe8782656798aed6", "ptbr": "Fui cauteloso e não agi, escolhendo deixá-los passar."}
+{"id": "RoleLogLocal/8240702", "revision": "513dfaffa5c99e3448e4e5ebbf2106913ee3dd2341b41f2f48eef1ccd3c658b5", "ptbr": "Enquanto derrotava o Monstro Dangkang, incidentalmente resgatei {0}."}
+{"id": "RoleLogLocal/8240801", "revision": "e47f0e9dc1ded6e350c7203fe0fc51807183e1d2c0c140be1fd6aa662a2c6b54", "ptbr": "Deixei a Seita atual minha para entrar na Seita em que {0} está."}
+{"id": "RoleLogLocal/8240802", "revision": "af7218b2d968db0e07921db1873e5538b1293fb8bfd51291ea2c54361f2c7660", "ptbr": "Depois de muito esforço, finalmente estou na mesma Seita que {0}."}
+{"id": "RoleLogLocal/8240901", "revision": "77e0db0322adcb3a97b5fe533ff44a294f084e9c684eead4150015dc76d738fc", "ptbr": "Falhei em entrar na Seita de {0} porque não atendi aos requisitos de entrada."}
+{"id": "RoleLogLocal/8240902", "revision": "58c6a262d62d8b3f8386eb97ddec61f42234c8b8aae5a9f77d3f8def5d07dd3f", "ptbr": "Quase morri em batalha com um monstro e fui salvo por {0}, que ficou gravemente ferido como resultado."}
+{"id": "RoleLogLocal/8241001", "revision": "d458613bcd76a970632c058062dccb6e3c8d2199ef73e1d69f3d4cca867b6ab5", "ptbr": "Descobri que {0} quase morreu na batalha com o monstro, e salvei esta pessoa, ficando gravemente ferido como resultado."}
+{"id": "RoleLogLocal/8241002", "revision": "8bce736c8b51f63b614dbf8a4ba06dad9cca2e4111345ebd7f43e725a47b1af1", "ptbr": "{0} e {1} escaparam por pouco da morte num duelo mortal. Resgatei {0}, mas fiquei gravemente ferido como resultado."}
+{"id": "RoleLogLocal/8241101", "revision": "b832fd9baf1ea9cfe38c07ab62e35d929bc28c88f0068d830bfcc2223f8477fc", "ptbr": "Quase morri no Reino Mítico dos monstros, e fui resgatado por {0} ao custo de carne esfacelada."}
+{"id": "RoleLogLocal/8241102", "revision": "ac6606d3288f38e76f951827e3a9b080231ede1d6f09859093a3520987353adb", "ptbr": "Descobri que {0} quase morreu na batalha com o monstro, e salvei esta pessoa, embora a carne minha tenha sido rasgada mal como resultado."}
+{"id": "RoleLogLocal/8241201", "revision": "e37f7e7a22a08d22232fdc61d473b1f8cc0e72f15a4bac01c6c8a48aea43e7dc", "ptbr": "Quase morri no Reino Mítico dos Monstros, mas fui resgatado por {0}."}
+{"id": "RoleLogLocal/8241202", "revision": "c2bfc168c8a7e85670f77544255413e9dd5b05fa33648a71f5d3b238eb1baa4d", "ptbr": "Descobri que {0} quase morreu na batalha com o monstro, e salvei esta pessoa."}
+{"id": "RoleLogLocal/8241301", "revision": "37b8ba3733f4e3f52edcb40a30d7d99298435e3186b73ea9ce34cc6fb6d6b282", "ptbr": "{0} e {1} escaparam por pouco da morte num duelo mortal. Resgatei {0}, mas a carne minha foi rasgada mal como resultado."}
+{"id": "RoleLogLocal/8241302", "revision": "8e2bb7f963e5122f02c9c209d426541e78233020851b45db86dfb49812858708", "ptbr": "{0} e {1} escaparam por pouco da morte num duelo mortal. Intervim e resgatei {0}."}
+{"id": "RoleLogLocal/8241401", "revision": "b444d28775289fa8905ad71ba563523429db83e0ac416e198ff430ee4468171a", "ptbr": "Gostaria de uma competição de briga de galinhas comigo?"}
+{"id": "RoleLogLocal/8241402", "revision": "23f4f75e9bd6ef4c143e2b327cfacb878cf46a5c8e1f41d33b31b22d4722ab86", "ptbr": "!! Escolheu branco, ou preto?"}
+{"id": "RoleLogLocal/8241501", "revision": "c95ea45b131a4c66078020674d87c478c7c68cfb7718e7941b2faa11ba82393c", "ptbr": "!! Modo de Duelo (O perdedor perde a Galinha Imortal)"}
+{"id": "RoleLogLocal/8241502", "revision": "d07b68b62c863891f3c31a69ecb7c35e507b0b053b3ac9512d40adb96f411a89", "ptbr": "Sparreo de Briga de Galinhas"}
+{"id": "RoleLogLocal/8241601", "revision": "51fcbae61a624f5f3c6e7ee61956874593e30be2e3febc6c6b9ac1b0a602008b", "ptbr": "Cancelar"}
+{"id": "RoleLogLocal/8241602", "revision": "611059b253cc0bd46b7d3b777765b89bde528417e498cb583e1cb2ea368114a5", "ptbr": "(Escolho branco)"}
+{"id": "RoleLogLocal/8241701", "revision": "132cd23f8cff6c3da36ac8529323a351ce0386f773e72057b484a7cdcd5acbc2", "ptbr": "(Escolho preto)"}
+{"id": "RoleLogLocal/8241702", "revision": "847a7abb1758feeb45155aa8d2e0e1a27917d566c552a6e3d30e1377e549199d", "ptbr": "(Briga de Galinhas: o modo Sparreo melhora a Afinidade)"}
+{"id": "RoleLogLocal/8241801", "revision": "bee284e0f1f6e27b8a6602cbf804f66edd6965c5e068df331a1cc0e24df0f4a9", "ptbr": "Partir"}
+{"id": "RoleLogLocal/8241802", "revision": "3eded669158f941abc356ed0c941e0b97b062ab992e3cb87cb4b081314cfd88d", "ptbr": "Hahaha! A galinha sua agora é minha!"}
+{"id": "RoleLogLocal/8241803", "revision": "950bf0c664b846cf7c490f111d5c9e53c6e2c93abd8db16202642fd043ab4472", "ptbr": "Tá, vamos ter uma competição então!"}
+{"id": "RoleLogLocal/8241804", "revision": "52a8a01d8b474ad2c2e347fcaee934a42af1e08bef48893796247da96351ec6b", "ptbr": "Manda ver! A minha Galinha Imortal é forte!"}
+{"id": "RoleLogLocal/8241805", "revision": "169c82542e0cb6de0141ff68d7c1375b4cb82c62626f30f5f35c99cde46ff46f", "ptbr": "Vamos ter uma rodada! Também gosto muito de briga de galinhas."}
+{"id": "RoleLogLocal/8241806", "revision": "4d9b691c1232fed2ed52edae818c70df8b658d94aa7a6a51ce10a77d3fb7dd68", "ptbr": "Desculpa, tenho outra coisa a fazer."}
+{"id": "RoleLogLocal/8241807", "revision": "9bba80204409f49488ea84d6140667e814b80ab7ea915de0403964fc668b763a", "ptbr": "Desculpa, não preciso ter uma partida de briga de galinhas agora."}
+{"id": "RoleLogLocal/8241808", "revision": "f61505abd5899f8938383aa1a0fa3b24017dffa091ec4e7994ae0dc515a575ed", "ptbr": "Não estou a fim. Outro dia?"}
+{"id": "RoleLogLocal/8241809", "revision": "ed6b6cce8ba380c1da5cc5f74002edeeb79af53b4315a44101bf48099b51a199", "ptbr": "Você me salvou naquela época, e sempre me lembrei disso..."}
+{"id": "RoleLogLocal/8241810", "revision": "3f05413d66b2a126157873e9befc7a809b790af1c799051699ce1b5e5e9ebd14", "ptbr": "Achei que nos conhecíamos bem, mas percebo que você não parece se importar muito com a relação nossa..."}
+{"id": "RoleLogLocal/8241811", "revision": "26a7a71e927a8bb9ea0d9ccb258f8050c00eac9b1dbb77eb3b52c428abe1d765", "ptbr": "Você parece não gostar de mim. Deveria parar de te incomodar..."}
+{"id": "RoleLogLocal/8241812", "revision": "580d57fac43c55aec976b2f7b509961ae07a8cce5fa60d45ac0f4df3710a5e09", "ptbr": "Fui tocada quando me salvou naquela época. Se não gosta de mim, também não quero trazer apuros a você..."}
+{"id": "RoleLogLocal/8241813", "revision": "a38165f67ae257b086bd4d1b9fed667a111e78e6cf20ce9629f89c4d195e9980", "ptbr": "Não o incomodarei de novo, {call|B|A}. Espero que alcance XII em breve."}
+{"id": "RoleLogLocal/8241814", "revision": "df7be952285ee5785592e96b8905b277f08306bf5b0f8df4d7c757aaebc2d9fa", "ptbr": "Não o incomodarei de novo, {call|B|A}. Espero que alcance XII em breve."}
+{"id": "RoleLogLocal/8241815", "revision": "58423df2f6fae499385af07ea6a23b7036281018c811d02a408a9eb9aaf7ad2d", "ptbr": "Você me salvou naquela época, e sempre me lembrei disso..."}
+{"id": "RoleLogLocal/8241816", "revision": "d1adbced49ceaef96286eb331d46d65a5c054134a6049d2a9816b726fb912cc7", "ptbr": "Achei que nos conhecíamos bem, mas percebo que você não parece se importar muito com a relação nossa..."}
+{"id": "RoleLogLocal/8241817", "revision": "2651cc743528f6adb356ea3ec031a5caacc01e91c049f7a5c5179993f0142caa", "ptbr": "Você parece não gostar de mim. Deveria parar de te incomodar..."}
+{"id": "RoleLogLocal/8241818", "revision": "3098e24336a47a268c6f95e31109e5e556d0120b7080a2f2fed55346d78b9390", "ptbr": "Fui tocada quando me salvou naquela época. Se não gosta de mim, também não quero trazer apuros a você..."}
+{"id": "RoleLogLocal/8241819", "revision": "a66f0257dcaf9a9f1cd6028c89e38cb520e2071da76e91bc77ff834f38b18f6a", "ptbr": "Não o incomodarei de novo, {call|B|A}. Espero que alcance XII em breve."}
+{"id": "RoleLogLocal/8241820", "revision": "5c81e51fb59d306d6dcbfed71f831e84691a2d00f50bddbeb0128d6b6200ae28", "ptbr": "Não o incomodarei de novo, {call|B|A}. Espero que alcance XII em breve."}
+{"id": "RoleLogLocal/8241821", "revision": "680f7ae824a41789a286bee432dbf3a9c5773a107dba778576f61b1fb0c5ede4", "ptbr": "Neste momento, você se move de uma vez e de repente sente um Hálito extremamente poderoso surgir em algum lugar de Chi You. Este Hálito parece familiar, como se já o tivesse encontrado antes..."}
+{"id": "RoleLogLocal/8241822", "revision": "dbc8a8bbaf858d27401e137a0d8435373a7fecd09bd72a19d9dfb16b02333e20", "ptbr": "Posso perguntar se o senhor é a lendária Deusa da Água da Obscuridade do Submundo?"}
+{"id": "RoleLogLocal/8241823", "revision": "1f13c4c67c44150f3438a4603d7fb2ad58dfee1869589dff3434283b7dc71169", "ptbr": "(Tosses)"}
+{"id": "RoleLogLocal/8241824", "revision": "5a83986bc45ccd2b596a3b1278943ab13a2046be95f78fb69765e657e5583a2e", "ptbr": "Nem aqui. É óbvio que está perto... Mas onde será que aquela garota foi...?"}
+{"id": "RoleLogLocal/8241825", "revision": "c93a95a951a76db934f3c0cae4c6db4af66a8b88943f23bdfcf8fbffe249691e", "ptbr": "Ah, não deveria ter ensinado a elas a perícia suprema de ocultação, que agora é usada contra mim..."}
+{"id": "RoleLogLocal/8241826", "revision": "9363d9ebd0a181113e5b00325e9ea3882d424aca68797a754faba5baa7621524", "ptbr": "Com licença..."}
+{"id": "RoleLogLocal/8241827", "revision": "27bba2764d2e4e65d9c026e3cc0dd727b15b7390622965593706032d8223426b", "ptbr": "Hã? Alguém está aqui... Você... Viu a minha filha?"}
+{"id": "RoleLogLocal/8241828", "revision": "bd58c198e09f40d4a8406058a2679c7b51d9061221c57946310e3b0b48a400da", "ptbr": "...?"}
+{"id": "RoleLogLocal/8241829", "revision": "e6a456d0d968da8c803b87e48b34c27667442b00b232c78542f350bff3058c7f", "ptbr": "O nome dela é Ruochuan. É uma garota adorável que parece pequena e delicada, de cabelos brancos e aura fria."}
+{"id": "RoleLogLocal/8241830", "revision": "ff6f3f2f5c95ccc8baa845dd2ddc0d5c6f20c36eee4a5a97932dc3dbd7da77b8", "ptbr": "Hm? Viu-a? De verdade?"}
+{"id": "RoleLogLocal/8241831", "revision": "f9c159d346f3128253e71e64891ca2d1f95d86c1534572efbe64dc01246c731e", "ptbr": "Isto é... Se me lembro direito, deimei com uma garota de cabelos brancos enquanto cultivava em Yong Ning. Naquela época..."}
+{"id": "RoleLogLocal/8241832", "revision": "5d406be71cdbebfb061b023ceee858eb14ceb169fb95fb2d9796d568617a8bcc", "ptbr": "Sim, sim, é ela! Ah, não fale disso. Finalmente senti o Hálito da filha minha naquele dia e a trouxe para casa por menos de dois dias antes de ela se esgueirar de novo."}
+{"id": "RoleLogLocal/8241833", "revision": "bf23d4d4204089bcece1964461ffc9b5a636f10c3340d4f8e0f3241620974c24", "ptbr": "..."}
+{"id": "RoleLogLocal/8241834", "revision": "9dc2077589c8d52fb3cb685febb83f47019c01863b3faf88de7e9a6b6ee33e02", "ptbr": "Ahem... Veio desta vez pedir que ajude a condensar Poder Celestial, suponho."}
+{"id": "RoleLogLocal/8241835", "revision": "c03b7e739059a1186568754c4afe069e8be92e7c81f6dd8243a728756750209b", "ptbr": "Essa mesma."}
+{"id": "RoleLogLocal/8241836", "revision": "d6611962e28aa80a74e9526e93f55175ebf7efdd3cea979014c923bb7ad76b77", "ptbr": "Nesse caso, agirei relutantemente se puder achar a filha minha."}
+{"id": "RoleLogLocal/8241837", "revision": "71667000b2440e71e0d32c127ee68e3f7df1157b02c096d1b4df350b67327b1f", "ptbr": "Esta é a pulseira dela. Pode ser que consiga achar o paradeiro da filha minha com ela. Ela cultivou a Perícia Suprema para evitar a detecção minha, então, se for um Cultivador do nível seu, talvez consiga dar conta..."}
+{"id": "RoleLogLocal/8241838", "revision": "200f6fd523b8e1dc44ee76b7a459714885613e0a0e1484b2c15074cd2e071017", "ptbr": "Oh, quer dizer a minha filha mais velha? Tudo bem... Ahem, ela já está toda crescida, e não preciso mais me preocupar com ela..."}
+{"id": "RoleLogLocal/8241839", "revision": "eebc52ca934f805af016d25c96ff601a1b734c17bbbc2407c1f84bec5bc2863f", "ptbr": "Argh, procuro a minha filha mais nova, não ela!"}
+{"id": "RoleLogLocal/8241840", "revision": "dc2d0993e8e62e9472686b0390215135af57e42b1f95914aef0f51804c7b11ea", "ptbr": "Finalmente senti o Hálito da filha minha naquele dia e a trouxe para casa por menos de dois dias antes de ela se esgueirar de novo."}
+{"id": "RoleLogLocal/8241841", "revision": "5fc47acf64be0db0ddf29621e20d4e833b570ae37f83b190cb725287d8d4a77d", "ptbr": "O que farei se acontecer algo com ela...?"}
+{"id": "RoleLogLocal/8241842", "revision": "d04c4ae194a7cd73f9af6d19b6804b69ee1a6b9cf2720d235e1cdc587d59d11c", "ptbr": "..."}
+{"id": "RoleLogLocal/8241843", "revision": "e1b962d6b340b814e2e71bba06652602b86a9129dce644c0d590deb0c87a94d4", "ptbr": "Ahem... Veio desta vez pedir que ajude a condensar Poder Celestial, suponho."}
+{"id": "RoleLogLocal/8241844", "revision": "bce988db1406e7beeb825d0b73158ead9afeea3b10170739050e33a523fc5dac", "ptbr": "Essa mesma."}
+{"id": "RoleLogLocal/8241845", "revision": "f6771466dd9e9fb138adc792dab7080b8f51ccca4d3ae830dc6f0bde8848ab73", "ptbr": "Nesse caso, agirei relutantemente se puder achar a filha minha."}
+{"id": "RoleLogLocal/8241846", "revision": "c25d21d223c6c2d95b1b158c44853186e0ed399c76057ad1984a41081cf2578c", "ptbr": "Esta é a pulseira dela. Pode ser que consiga achar o paradeiro da filha minha com ela. Ela cultivou a Perícia Suprema para evitar a detecção minha, então, se for um Cultivador do nível seu, talvez consiga dar conta..."}
+{"id": "RoleLogLocal/8241847", "revision": "2f5ec77703d2d161ded9b077128af941e990c40a7088707e209671b5d53d8e7f", "ptbr": "Ah, eu sabia. Aquela garota deve estar se escondendo nalgum recesso de novo..."}
+{"id": "RoleLogLocal/8241848", "revision": "b17d48d28c4834b8b1e64e1f43a7b1b47bf3150b81a7e458ee223304994c4a98", "ptbr": "Para evitar a mim, o pai dela, não aprendeu perícia nenhuma além de uma Perícia Suprema que oculta o Hálito."}
+{"id": "RoleLogLocal/8241849", "revision": "d77c6ce2d6c3dc27e408db2c3077b9833c79cb713af702d29976133d23dee203", "ptbr": "O que farei se acontecer algo com ela...?"}
+{"id": "RoleLogLocal/8241850", "revision": "69f9ad3828e721e8dedbaaabd69df4d3962eaf5adbe848a9db6341391db3758c", "ptbr": "..."}
+{"id": "RoleLogLocal/8241851", "revision": "385a9b326c16f278eb0561e76477f1806748a823de78d89dbb410a38f2e2d299", "ptbr": "Ahem... Veio desta vez pedir que ajude a condensar Poder Celestial, suponho."}
+{"id": "RoleLogLocal/8241852", "revision": "5c5eeb338f547c9194327875c9cf18da25147b35049e8c37216b1d0458580f1d", "ptbr": "Essa mesma."}
+{"id": "RoleLogLocal/8241853", "revision": "60ac63b12c99d33ddc0ddc9e6487f66df2e9c164d5cc21767604a712656900a2", "ptbr": "Nesse caso, agirei relutantemente se puder achar a filha minha."}
+{"id": "RoleLogLocal/8241854", "revision": "60d8dc8eb869d129a84b34c456f57e28314af80f5b440cd46d2fa0eadec9aff0", "ptbr": "Esta é a pulseira dela. Pode ser que consiga achar o paradeiro da filha minha com ela. Ela cultivou a Perícia Suprema para evitar a detecção minha, então, se for um Cultivador do nível seu, talvez consiga dar conta..."}
+{"id": "RoleLogLocal/8241855", "revision": "943213789e9c4a5fc20723c9ba0a46d3a00d2f7d37017e5718c6d2f0122a6787", "ptbr": "Achou a minha filha mais nova?"}
+{"id": "RoleLogLocal/8241856", "revision": "53c17d2c55e4485c600873f65d176e37906fc0821b0b36ccd570c5edd16f5026", "ptbr": "Como está, demônio! Retira-te!"}
+{"id": "RoleLogLocal/8241857", "revision": "600fb54314ecf749bd7f388535499bcae310a47db25c4eaeb2582b60091739d5", "ptbr": "(O Zhujian moribundo solta um brado trágico e manca fracamente para dentro da caverna de gelo.)"}
+{"id": "RoleLogLocal/8241858", "revision": "3e34d194044223f919c6bf72a560933116e243ac0256f01862ad14d5a0482d06", "ptbr": "Este mauzão adoece com tanta facilidade! Você ainda não aprendeu a lição depois de levar meia surra mortal. Se o pai meu for atraído para cá, terá de encarar as consequências!"}
+{"id": "RoleLogLocal/8241859", "revision": "fa6db214f8492eb21dd931eb840c8f1ae906c5030f1dd19dcd116c47833b053e", "ptbr": "..."}
+{"id": "RoleLogLocal/8241860", "revision": "86c7dfb377651d7d32ac7f37a7ef153de3a8bab615d1b8cc88ab25b5b16ac26d", "ptbr": "Não sou muito boa em disciplina. Espero não ter ferido você!"}
+{"id": "RoleLogLocal/8241861", "revision": "8300020a201fa6d9c40c3b79ceea6db4acb76df669c9ecf32ca065e01894db65", "ptbr": "Hã? É você!"}
+{"id": "RoleLogLocal/8241862", "revision": "413a0f1576bc56cee7553bab205afca2bc75ece002f871d582b4dce0d28a6bff", "ptbr": "Quanto tempo! Como você cresceu!"}
+{"id": "RoleLogLocal/8241863", "revision": "f6d91db79b8f37aa4ed7618be9cc272858f061a7193abefaae51b061c8ed3f59", "ptbr": "Heheh, obrigada por cuidar de mim em Yong Ning."}
+{"id": "RoleLogLocal/8241864", "revision": "f2f752ba574af535b8a4c04200a2d33f363f9eeff8563f2913b6209e014c2512", "ptbr": "Lembro que você ainda foi pega e trazida de volta pelo pai seu."}
+{"id": "RoleLogLocal/8241865", "revision": "cc67a9fcf20a8fab77ade9f8cacfd0d77b0772547759b5d6ee10a44ebe566e19", "ptbr": "Sim, mas está tudo bem. Ainda consigo me esgueirar se seguir a irmã mais velha Bingyi! Hihi!"}
+{"id": "RoleLogLocal/8241866", "revision": "3442f563f6f8c5288d8affcd373d46ead25e71ca0217f5b0afc422d8cf0510b1", "ptbr": "Mm."}
+{"id": "RoleLogLocal/8241867", "revision": "44b0dbf1068bf06fec4abf555f076a3a67ed484295212ae3fc7e2f4024b64fde", "ptbr": "Hã? É você!"}
+{"id": "RoleLogLocal/8241868", "revision": "5313937da5310e7a079bf101db0b0388466464a5b3cf47519344ed11cdbe1248", "ptbr": "Quanto tempo! Como você cresceu!"}
+{"id": "RoleLogLocal/8241869", "revision": "0ce97f2e4ca810dd40db2b58db9d22c7ad59dfdc30de305a37f3eacbffb87241", "ptbr": "Hmph. Não finja intimidade comigo. Você me fez voltar sozinha da última vez, e não esqueci disso."}
+{"id": "RoleLogLocal/8241870", "revision": "a0827768f4b496e390333145ea0dd628dc29f64b6e163a0070796fd1a49d6077", "ptbr": "..."}
+{"id": "RoleLogLocal/8241871", "revision": "491cdf805b4d9a18a34fcd6769d5bb1fb45b5d440c2ab3e26624187e2adbacd8", "ptbr": "Ainda fui pega pelo Pai no fim, mas consigo me esgueirar se seguir a irmã mais velha Bingyi! Hmph!"}
+{"id": "RoleLogLocal/8241872", "revision": "a8b3f7e2c5edd17d5489c0967684b889ff7d3f692efe51150a45d8cb09b8f3ab", "ptbr": "Mm."}
+{"id": "RoleLogLocal/8241873", "revision": "cf88578d30f50374e555daa5ded697aec59afb00ecfde5a0ed1a6b5f187bdf3e", "ptbr": "Este lugar é muito frio. É melhor você abrir caminho para fora em breve."}
+{"id": "RoleLogLocal/8241874", "revision": "fa309202fc06e010d3d90ddeef285e5f655c19f4e37d5771d3f698c447be2e67", "ptbr": "Mm."}
+{"id": "RoleLogLocal/8241875", "revision": "85d5b5ab0fa39390314a865084c833a897e0da8e88fe55c83b30b0ec87d3a68c", "ptbr": "Hã? Oh... entendo. Deve ter usado a pulseira que o pai meu te deu para conseguir achar este lugar..."}
+{"id": "RoleLogLocal/8241876", "revision": "046cd624d56c729f48cda127eede6f1ab989ed4785abe5f776db0333e833d092", "ptbr": "Ah, na verdade, a irmã mais velha Bingyi e eu somos espíritos de água do Rio Sombrio, e ali por acaso agraciadas com essência de alma pelo velho. Foi assim que ultrapassamos os limites de sermos demônios."}
+{"id": "RoleLogLocal/8241877", "revision": "01767627531d104fd003ada7c503eae9a6a519a322fce2d86056398c8da6f969", "ptbr": "Mas o velho está preocupado com os assuntos dele, resmungando coisas sobre a fusão do Ar do Submundo com o Qi, as leis do céu e da terra, e o destino da extinção. Ele jamais cuidou de nós, irmãs..."}
+{"id": "RoleLogLocal/8241878", "revision": "2790c6fe568d32e7124314eebe30974a984ea7672b7b0c96ca4a371d3cca0851", "ptbr": "Desde criança, foi a minha irmã Bingyi que brincou comigo, leu histórias para mim, e dividiu a cama comigo."}
+{"id": "RoleLogLocal/8241879", "revision": "5b0fa123a856e24d52b6096c58b841811a9fd36cab030a734aa3ac42bb9730a6", "ptbr": "A minha irmã mais velha disse que o Pai só se preocupará conosco se fugirmos de casa, então ela me levou para o mundo..."}
+{"id": "RoleLogLocal/8241880", "revision": "21f5ddd677d765522a56761bc1649e377dc82a23d7a33a395a616f43f134d03a", "ptbr": "Então vai realmente me levar de volta...?"}
+{"id": "RoleLogLocal/8241881", "revision": "c64745adccfbb171e5d1ecfa0770d50eae0f2818dffb8064f42f70de40aa1d58", "ptbr": "..."}
+{"id": "RoleLogLocal/8241882", "revision": "a9883aca208bdf22298099a02981ff0a5d80fe55aa99b96ebd1de55a5978b047", "ptbr": "..."}
+{"id": "RoleLogLocal/8241883", "revision": "94b0ab9fa05649188ea56ee0a1fd0ab71dd6dd46172e535781ce418af71dd37a", "ptbr": "Parece ser mais ou menos isso. Vamos!"}
+{"id": "RoleLogLocal/8241884", "revision": "d168ba08687fda47bafb38ef5513e8ccbc0f69b712449d51ba48dd66e0c92a23", "ptbr": "..."}
+{"id": "RoleLogLocal/8241885", "revision": "27e1bca489ea5250300211df390e024bea33b69cbcf96fcd1aa16b03571b92e5", "ptbr": "Não pense demais! Só estou ajudando você desta vez porque o meu bichinho Zhujian feriu alguém por acidente!"}
+{"id": "RoleLogLocal/8241886", "revision": "7920ba03b3f88517eee5eba3a65cea0a21e64ca02af64152a57e3742ad240ef4", "ptbr": "Estou voltando para a casa do pai meu. Você deveria se apressar também."}
+{"id": "RoleLogLocal/8241887", "revision": "e7fe5732244bbb6258c5c296d4cd6242e26b9452ca9ec6dd871a396162f12866", "ptbr": "Estou com medo!"}
+{"id": "RoleLogLocal/8241888", "revision": "c0d85e286c2be4682bc745f59bdf4bfd707a35ba8d632d850c77fb74c95b3641", "ptbr": "Tá bom, irei com você. Hmph!"}
+{"id": "RoleLogLocal/8241889", "revision": "766138592f89bd8308bc6a88b492ce60357a3602f809ecfcfcf469b39d4a0672", "ptbr": "..."}
+{"id": "RoleLogLocal/8241890", "revision": "22e467237e9905377982ae505fd8c3757fa184c1b4de7af44f289516e10ab06e", "ptbr": "Não pense demais! Só estou ajudando você desta vez porque o meu bichinho Zhujian feriu alguém por acidente!"}
+{"id": "RoleLogLocal/8241891", "revision": "c0cad1eab6cb79bdcac3a540ca39886828a1e8654af2650bac5403bd6bb69743", "ptbr": "Estou voltando para a casa do pai meu. Você deveria se apressar também."}
+{"id": "RoleLogLocal/8241892", "revision": "44df1fc87c18891ac2994a50782718162e97e6962b9e7bc11352b6862955e81f", "ptbr": "Tá bom, irei com você. Hmph!"}
+{"id": "RoleLogLocal/8241893", "revision": "f81422cd0b0c829899ff00d1ec7a5878f11e013504c97f2d2225f65ba6b8e7ee", "ptbr": "..."}
+{"id": "RoleLogLocal/8241894", "revision": "596189a9537702c6d5fbff83629bd018f57be8dac3df5dfb2a16b793ee558fb9", "ptbr": "Não pense demais! Só estou ajudando você desta vez porque o meu bichinho Zhujian feriu alguém por acidente!"}
+{"id": "RoleLogLocal/8241895", "revision": "09a5d768e6351a2b76ea5eb0cc510f1226401107411b83456a80781023304dfa", "ptbr": "Estou voltando para a casa do pai meu. Você deveria se apressar também."}
+{"id": "RoleLogLocal/8241896", "revision": "2a4f066b435ef545cfabcf9609de9c736802e66644dacbaba8797af69b85788f", "ptbr": "Minhas filhas, quando entenderão as boas intenções deste velho? *Suspiro*"}
+{"id": "RoleLogLocal/8241897", "revision": "a3102acc516905db13227d8221995b6d77bcfe5a4a94e04631a384b668a50b87", "ptbr": "Hmph, não me importo. Só obedeço à irmã mais velha Bingyi."}
+{"id": "RoleLogLocal/8241898", "revision": "de8b68fa8095a9d291a3eb5eee51b6953b45f58619968f4be2b657dc6aa41603", "ptbr": "Pai, desde crianças, você nunca se importou se nós, irmãs, estávamos de barriga cheia. A minha pobre irmãzinha tinha o que comer numa refeição, mas nada na seguinte. Ela ficou desnutrida, e o desenvolvimento dela atrofiado..."}
+{"id": "RoleLogLocal/8241899", "revision": "405203c8b48166bcc33f71a2ce46091842a4fd8445e55c1d081c3332dedbd315", "ptbr": "Isso!"}
+{"id": "RoleLogLocal/8241900", "revision": "e175d75c452565a5e34f99ab58770fedc5af4fe0146c7dd5fa83a80d9e758cca", "ptbr": "Isso é porque você comia demais. Até comeu a comida da irmãzinha sua! Não tínhamos excesso de coisas boas para você destruir..."}
+{"id": "RoleLogLocal/8241901", "revision": "ddf4730222d5ecc6747c3dca67c11a875f57d96ac756ac596117982a56e2a1ec", "ptbr": "E você não ensinou a nós, irmãs, técnicas poderosas nenhuma. Fomos oprimidas pelos monstros-peixe..."}
+{"id": "RoleLogLocal/8241902", "revision": "0c63f1a86a4bb2828eed198196e20edbe8f112243eb8147214867f90c809f878", "ptbr": "Isso!"}
+{"id": "RoleLogLocal/8241903", "revision": "86ba33162b010e229e300c1d147a59ce56d57b2f413ed4f8a6db507162386acc", "ptbr": "Você tem a pachorra de dizer isso? Você deixou a irmãzinha sua se fazer de coitada, então furtou todos os alevinos do Rei Caranguejo!"}
+{"id": "RoleLogLocal/8241904", "revision": "34fcc00c92707c57a9d25bd4791b918c8d764d4fb1c89ea9b381b4d82410a9fc", "ptbr": "Oh, aquilo são só coisas do passado. Podemos simplesmente não falar delas... Saí para o mundo buscar algo. Este item tem a forma de um peixe, mas não tem cheiro de peixe, e é doce como calda. Será que vocês se interessam, filhas."}
+{"id": "RoleLogLocal/8241905", "revision": "0169d7e0c12bc4f4c6aa9f6ad630248899296e6ea5c1819db836bc917827bca0", "ptbr": "Uau, não sabia que havia peixes assim... É tão doce! Obrigada, Pai!"}
+{"id": "RoleLogLocal/8241906", "revision": "c0ccef874eb7774fd598f8854a0b1a1684da5485aa3c1b34a06b57fa2795bad6", "ptbr": "Hmph. São só bolos de feijão-vermelho feitos em forma de peixe. Está tentando enganar uma criança? *resmungo* (Ah, é realmente doce.)"}
+{"id": "RoleLogLocal/8241907", "revision": "d426d21bd5ef8103f25d7a4e7981036d624606720090980c04b6f9e8c66afd25", "ptbr": "..."}
+{"id": "RoleLogLocal/8241908", "revision": "234e21870c7084176e51473cd6ce678eb4cb6d24457a6ddb9be1d7a428d6f231", "ptbr": "Oh, você chegou!"}
+{"id": "RoleLogLocal/8241909", "revision": "af61b7159f10fb7b3a35885af87336cd27a90d02f72d81dd7e5498df4b4e9ec8", "ptbr": "Peixe... Não fale do meu peixe..."}
+{"id": "RoleLogLocal/8241910", "revision": "b61a288e917a975dd393e15f9df18a60e1b2281591ae3ebaaa4e44b9178074de", "ptbr": "Obrigado por achar a minha filha! Não tornarei isto difícil para você. Contanto que passe a provação minha, o <r>Ar Primordial: Água</r> é seu."}
+{"id": "RoleLogLocal/8241911", "revision": "18a41111ac5944b778e462c6d16584bb011f6d95ba8475e9afb4a78a8042fd73", "ptbr": "Sim, este é o <r>Ar Primordial: Água</r>. Precisa fundi-lo internamente com o Qi seu, então condensar um pouco de Poder Imortal."}
+{"id": "RoleLogLocal/8241912", "revision": "4660d3b8ecf498952b2a9fe93daeeba445ae2062e29c122d146534da7701b3b1", "ptbr": "As filhas minhas cresceram, então podem ir aonde bem entenderem. O destino desolado do mundo... Como pode ser quebrado...?"}
+{"id": "RoleLogLocal/8241913", "revision": "e88367cbb86dafa2b25ccf8424d436a2cb31905b6a83c55b476c03e77c47720c", "ptbr": "..."}
+{"id": "RoleLogLocal/8241914", "revision": "452a728b84a88462d68b37f9d1c3dc762f5cf52a781b91f8490600e476f468e4", "ptbr": "Oh? Quer trocar uns golpes com este velho, amiguinho?"}
+{"id": "RoleLogLocal/8241915", "revision": "12d7aca85faa648eefb9b7dc2fc639ba4f3e9a8f5d816e5ce0c5c50ae06dd631", "ptbr": "Guarde isto. Lembre-se de não me incomodar tanto no futuro..."}
+{"id": "RoleLogLocal/8241916", "revision": "10a2362d208a3fba72bf02fc10082cddfdbc934eba3d3897d51d8007a96f6d2b", "ptbr": "Você está prestes a partir quando de repente sente uma vila por perto que apareceu do nada. A vila está coberta de névoa, escondida da vista, e parece esconder algum segredo... Teria surgido o <r>Ar Primordial</r>?"}
+{"id": "RoleLogLocal/8241917", "revision": "b361f49011a1bac0ec9ced945fa8f5845fff6dd1472f5a8474070abe3dc04094", "ptbr": "Que névoa espessa..."}
+{"id": "RoleLogLocal/8241918", "revision": "e030031c156fd5ceda9d507dcc3babeb8fee70a7cc912fea8c419dd4ed33ff73", "ptbr": "O Ar do Submundo em Chi You está correndo solto. Como há uma vila aqui? Este lugar é muito estranho..."}
+{"id": "RoleLogLocal/8241919", "revision": "bb8ea07db86a6c7dd3446e224ae276f42d562a138564c836a9e382d091e126a0", "ptbr": "Ei! Olhem, pessoal! Alguém está vindo!"}
+{"id": "RoleLogLocal/8241920", "revision": "c013a7cb1e23c667da5bfb013b0d433a7f1a7fd7301e9c837938cff9ab5f5034", "ptbr": "Parece um estudioso pelo jeito como está vestido."}
+{"id": "RoleLogLocal/8241921", "revision": "54b57bce56b0715f57ef13c68e396d209a0d2a06253e2da1d0e1191bb48f8948", "ptbr": "Bobagem! Claramente é um filho de família rica da cidade. Teremos de recebê-lo bem."}
+{"id": "RoleLogLocal/8241922", "revision": "58df951693a682b2fd29cd3fd761137e8bbf79a2b34e099a5e73e135fb3e9216", "ptbr": "Se ao menos eu também tivesse a boa sorte de passear pela cidade... Ah..."}
+{"id": "RoleLogLocal/8241923", "revision": "e80bc6261a8ccd8a93368ece8dc9deaff40f221d333caaa4f3ae9003193a8846", "ptbr": "Shiu. Venha comigo receber os convidados."}
+{"id": "RoleLogLocal/8241924", "revision": "5cca76839d75419be0eb9e4d40a57e88ec74dcbdc4a3d749af811d4590811d06", "ptbr": "..."}
+{"id": "RoleLogLocal/8241925", "revision": "6612a1b51e73bee6eea085704399d975936c9d53ea24b27abccd2a0eacf76b24", "ptbr": "O senhor veio de longe, senhor. Por favor descanse na nossa vila pequena, e fique à vontade para me avisar se precisar de algo."}
+{"id": "RoleLogLocal/8241926", "revision": "ac9ff585771c678af2357a45a1d13b6afd567691a22ed6dc2a7cf2378d9c7bb6", "ptbr": "Esta é uma vila sem nome, que não é tão importante quanto as cidades e vilas conhecidas por onde passa. Espero que não se importe com os serviços humildes nossos."}
+{"id": "RoleLogLocal/8241927", "revision": "6af0a668255a2e2a2fbde9d1b943e5078ce3cda7ea74ddd8b8ea6fa0f9627ef6", "ptbr": "Sou só uma mulher simples. É graças às pessoas da vila que virei alguém que administra um estabelecimento. Por favor me perdoe se alguma ofensa for tomada."}
+{"id": "RoleLogLocal/8241928", "revision": "6b0bf158d692e1637e02268dcdfac8773c44fff1ea7ef47ae7c735553d4d9bfd", "ptbr": "Parece ter viajado longe, caro hóspede. Você parece cansado e acossado por pensamentos. Por favor fique e descanse no meu estabelecimento por uma noite, e pode partir pela manhã..."}
+{"id": "RoleLogLocal/8241929", "revision": "b35cfb2b407d41e8c4b1cbaba63b5123b0dd2722627c1996c94237c7d0406d80", "ptbr": "..."}
+{"id": "RoleLogLocal/8241930", "revision": "b04917f9a1dcd75f7d118e1a3a59b3e6117b2352836848c766af74681c9084f8", "ptbr": "Ei, você! Sim, você. Venha ajudar-me a rachar este feixe de lenha."}
+{"id": "RoleLogLocal/8241931", "revision": "859ca96a128d35408f4244426a8467003d626be24f0b56ffa191da402c3a5459", "ptbr": "As duas bacias de roupa no quintal ainda não foram lavadas. É melhor lavá-las e secá-las."}
+{"id": "RoleLogLocal/8241932", "revision": "a291b804ef223e840d3c91137ba41e916e1ed403ef299f76e3c4ca847b0b505f", "ptbr": "Ei, sabe como fazer, ou não? Ensinei você tantas vezes, não ensinei? Precisa apertar o cabo do machado com as duas mãos para aplicar força!"}
+{"id": "RoleLogLocal/8241933", "revision": "24b5c04644e8ac23546e3854973f7079894363a1f9f49270a7e01ed7d8568660", "ptbr": "Aaahh! Cuidado, não me rache!"}
+{"id": "RoleLogLocal/8241934", "revision": "94491b24ab34b2a304fb5247a677d1764706ad36acd6b0fc183cad3560f5b10d", "ptbr": "Observe as mãos minhas. Assim, depois assim, e então espalhe um pouco de cinza de lenha, depois enxágue umas vezes com água. Entendeu?"}
+{"id": "RoleLogLocal/8241935", "revision": "4e46119341f8e9d0414ec22ca0d5b10901314d4daf06b857e07cf35d9f6eed4d", "ptbr": "Ei, que se passa com você? Não me respingue!"}
+{"id": "RoleLogLocal/8241936", "revision": "2e774378819b3f0317c5dd56cc3c74c012020bb4a464b074fafc3fcb62472573", "ptbr": "Foi um dia duro de trabalho. Bom serviço."}
+{"id": "RoleLogLocal/8241937", "revision": "2a3072369aa0d7a9d8596cef7c827f7fb67d9282edbf4d0f811b2d807535aec0", "ptbr": "..."}
+{"id": "RoleLogLocal/8241938", "revision": "cb1b38e6f08b832050c9960fe12c48c116b6e1a8a0e25b67d52a8fb419cdfe5b", "ptbr": "É inesperado. Você parece descendente de um nobre, mas morou aqui por dez anos... A vida de vila é de trabalho duro e frugalidade. Você sofreu."}
+{"id": "RoleLogLocal/8241939", "revision": "d564af608f70daed1070c12f5c6114dd431a5d05ebee9d84ee292c375458cfe2", "ptbr": "(Dez anos passaram num piscar de olhos... Sinto a mente minha embaçada, e não consigo lembrar de muitas coisas...)"}
+{"id": "RoleLogLocal/8241940", "revision": "e0ab06deb12282bff094578a01bb70a54bb4757188d73ee0e7c654476594f660", "ptbr": "...Deixa disso."}
+{"id": "RoleLogLocal/8241941", "revision": "bd38ab1911ce501cee59a4483f8ebcd068f7de95ee74d81a69d63020236a63b6", "ptbr": "Durma cedo, ouviu? Pode ainda haver trabalho para você amanhã."}
+{"id": "RoleLogLocal/8241942", "revision": "49f553f586b17206edadf2e02830ec48b6bfdc02fa6b72b44d42c96382beb21c", "ptbr": "Hã? Está partindo? Tá, por favor volte para visitar sempre que tiver tempo."}
+{"id": "RoleLogLocal/8241943", "revision": "4258bb26db2c8d5c358c8d72ff0887be0aeb6cb42b6c32da94e8c766d3f4a2ce", "ptbr": "É uma honra tê-lo de volta aqui. Gostaria de ficar por um tempo?"}
+{"id": "RoleLogLocal/8241944", "revision": "385e77ae9abc87a1bba35f6b56c6af7a5e087dce4b5e7716ad12ffb8668c0817", "ptbr": "Dormiu bem, {name|A}? As frutas no quintal provavelmente estão maduras. Por favor apanhe umas para mim se tiver tempo."}
+{"id": "RoleLogLocal/8241945", "revision": "ec35d404bee9154acb02c57a5036b7d98e5b75202f1f3dd8b9cd6a2d5e7891b7", "ptbr": "As frutas no chão provavelmente vieram do vento derrubando-as."}
+{"id": "RoleLogLocal/8241946", "revision": "891b9e897d8378ea1bc1c593a3f58e4e4d89a0ddec0ebdbc2640cdaf8f339190", "ptbr": "Hah!"}
+{"id": "RoleLogLocal/8241947", "revision": "b764a2f0f88981b1b3f5cd110d33d035cf5c3d7602ccaeb68294dbba9340fced", "ptbr": "Hrrgh"}
+{"id": "RoleLogLocal/8241948", "revision": "fc01f9b1d20399e77e5fab80296969b4b2cb59374e99fc051816273a51453243", "ptbr": "É justo eu comer uma primeiro, né?"}
+{"id": "RoleLogLocal/8241949", "revision": "a2fb6ca74bec22e07894ed034b9496528ca32d17747dc658f9270ed8c28fe4b1", "ptbr": "Isto não parece bastante. Melhor apanhar mais."}
+{"id": "RoleLogLocal/8241950", "revision": "f4e0c3b9cb8e6f1d969c97592ac4b32cae74189268a33cb64256e7f5349ae20a", "ptbr": "As frutas no chão provavelmente vieram do vento derrubando-as."}
+{"id": "RoleLogLocal/8241951", "revision": "dfd179ed099f7d1b2728f995648534df00660bdaae61316836c766cabeedd567", "ptbr": "Hah!"}
+{"id": "RoleLogLocal/8241952", "revision": "35110a51b628d5fcef9da62bdfb084ea5081604e3e9a164a0ba9de6cc7de2bb8", "ptbr": "Hrrgh"}
+{"id": "RoleLogLocal/8241953", "revision": "06b9884d1b8dab85a0306b6a38c0d6d172743888d5b2eb5198fec37b8b9594f5", "ptbr": "É justo eu comer uma primeiro, né?"}
+{"id": "RoleLogLocal/8241954", "revision": "5fc54ee1cbc9aaf451ad5492c665fd4e7942a8185fe585432da5d8c669d90812", "ptbr": "Há tantas pessoas na vila. Melhor apanhar mais umas..."}
+{"id": "RoleLogLocal/8241955", "revision": "e9659a24e082411cc58023702842b9205b643232a8bfc44d7a338a940e3a0085", "ptbr": "As frutas no chão provavelmente vieram do vento derrubando-as."}
+{"id": "RoleLogLocal/8241956", "revision": "7d04659b716ef65643f19a4f961fa4217ba3b8718124bbbafdb54ac70cdb57c0", "ptbr": "Hah!"}
+{"id": "RoleLogLocal/8241957", "revision": "1b23b5a4aa9eeab7dac270a975e56d320d9d4675d62eb9487bc0dd4c8a7d5bf5", "ptbr": "Hrrgh"}
+{"id": "RoleLogLocal/8241958", "revision": "ecf20786102cfacf7ee1dcdd0239613cf681d2272d5b0876fbd78909d7da39a0", "ptbr": "É justo eu comer uma primeiro, né?"}
+{"id": "RoleLogLocal/8241959", "revision": "52b3ab031b2b71a3d9fd2e6d2f5396c51f939ed3844684db3fff105567f87daa", "ptbr": "Hm... Isto deve bastar."}
+{"id": "RoleLogLocal/8241960", "revision": "981e3192f79ee84e38d2f53624e846b0726532d0114e1e151ce03c9e5ff65838", "ptbr": "Uma boa colheita. Venham, pessoal! Provemos as frutas que {name|A} acabou de apanhar."}
+{"id": "RoleLogLocal/8241961", "revision": "20dc48c281a67cdc33b45a47c0a6f32d44a7f34beeeb060511cb5102af19d66a", "ptbr": "Mm... Frescas e suculentas, delicadas e refrescantes. Isto é a melhor coisa da terra."}
+{"id": "RoleLogLocal/8241962", "revision": "60ae69a619c74c16bb8a76a8701af06863f22f30e7e057c384414ed1f2fa5a0a", "ptbr": "Heh. Veja essa maturidade."}
+{"id": "RoleLogLocal/8241963", "revision": "6a60b613ffd71af2de5c27d18f282d93df9802d8520d3a08b15b6277221f8efe", "ptbr": "Hoje faz o vigésimo ano desde que {name|A} veio à nossa vila. Parece que foi ontem. O tempo passa tão rápido..."}
+{"id": "RoleLogLocal/8241964", "revision": "f3ce7179631c6c0be38a0f41ed82389e615f389e5507dd453e51529cce1ab26d", "ptbr": "..."}
+{"id": "RoleLogLocal/8241965", "revision": "4d61501f5634f319b0891321837adbdc91255b76c827f02b9af8b23ce0787fdd", "ptbr": "Por favor vá dormir cedo se não tem mais nada a tratar."}
+{"id": "RoleLogLocal/8241966", "revision": "644d1032b27344d544b4fe2b7e07c231289ad7fcb7ddf97407ae77e197e5f7a1", "ptbr": "Hã? Está partindo? Tá, por favor volte para visitar sempre que tiver tempo."}
+{"id": "RoleLogLocal/8241967", "revision": "09f9ba608141ab615aaa350f175f37e5e961a72a296c61908b3a68785d2c2151", "ptbr": "É uma honra tê-lo de volta aqui. Gostaria de ficar por um tempo?"}
+{"id": "RoleLogLocal/8241968", "revision": "6a53dd9496c08ca93a310610ff17a94375e12700d339ea414176f0f102031dd6", "ptbr": "Bom dia, {name|A}. Fiz sopa para todos hoje, mas tenho de viajar para fora da vila depois, então ajude-me a dar uma olhada na panela enquanto estou fora."}
+{"id": "RoleLogLocal/8241969", "revision": "e547c7571445dc92126ad77aeea903a60fe08a09664c3b0b13d497f541fc38da", "ptbr": "Claro!"}
+{"id": "RoleLogLocal/8241970", "revision": "9fa48e481c21b8fb7331f066826adf4ae162f88eda5655b9455b200d67db57fd", "ptbr": "Tantos anos passaram, mas os gostos de todos não mudaram um bit... O Irmão Li gosta de comida picante, a Irmã Sun gosta de coisas doces, a Senhorita Nangong gosta de coisas azedas..."}
+{"id": "RoleLogLocal/8241971", "revision": "9ac090b34f29645502646d1411b7eed7cad3c10c8321a4f429b33eaced17a9aa", "ptbr": "Não sei quando ela voltará. Não posso deixar a sopa ferver até secar."}
+{"id": "RoleLogLocal/8241972", "revision": "a2b76f8cace9eadf85ebe06fc63c6c9b2068c26ab83337f1e029f0a281343cb2", "ptbr": "Esta sopa tem um cheiro muito bom. Quero prová-la..."}
+{"id": "RoleLogLocal/8241973", "revision": "be19a2085a4a16f0efeebbbdaaf378331beff5abf7751718ba71028a16aeeb97", "ptbr": "Ferva mais!"}
+{"id": "RoleLogLocal/8241974", "revision": "46e0c0f7673a84a90f94c8b01b16b1952fd9668ac1eaaf2aa5b2f8914e286339", "ptbr": "..."}
+{"id": "RoleLogLocal/8241975", "revision": "b1f30900ded00e92415501a612d1bb22213f92faa3af5e282c850b0ae6ab3a85", "ptbr": "A sopa ficou mais espessa, mas ainda parece que preciso fervê-la por mais tempo."}
+{"id": "RoleLogLocal/8241976", "revision": "905d0619b3b5c752593cb06c0b0feef1cbf6d053621abe54c14334a006177165", "ptbr": "Tantos anos passaram, mas os gostos de todos não mudaram um bit... O Irmão Li gosta de comida picante, a Irmã Sun gosta de coisas doces, a Senhorita Nangong gosta de coisas azedas..."}
+{"id": "RoleLogLocal/8241977", "revision": "55a70f462a0868b3a585874533f7791b42add98f2cdb4c319fa43afc4eff85a4", "ptbr": "Não sei quando ela voltará. Não posso deixar a sopa ferver até secar."}
+{"id": "RoleLogLocal/8241978", "revision": "a809b13da4c86b75dbe2577000e9d9a0b23a6b611e94326176f7df617ba4c7ae", "ptbr": "Esta sopa tem um cheiro muito bom. Quero prová-la..."}
+{"id": "RoleLogLocal/8241979", "revision": "8c204a139ddffdd0a07f9df63f7ee914675910bad242a426a3c6de3d5d2b4475", "ptbr": "Ferva mais!"}
+{"id": "RoleLogLocal/8241980", "revision": "fee6eea5362018d53fc41055be11f91050d7ce4698d7ff00047deb019d358f15", "ptbr": "..."}
+{"id": "RoleLogLocal/8241981", "revision": "a26ec632fdcca4b35e8fbfc3bfe7ba717936e729df498f3982147f2a85e14dac", "ptbr": "A sopa parece estar pronta, mas os outros ainda não chegaram. Terei de dar uma olhada nela."}
+{"id": "RoleLogLocal/8241982", "revision": "0db7d18e9f96dad95dcac91f6210ebff016bdcf3c7a5492a26ae0ef0cf5fa955", "ptbr": "Tantos anos passaram, mas os gostos de todos não mudaram um bit... O Irmão Li gosta de comida picante, a Irmã Sun gosta de coisas doces, a Senhorita Nangong gosta de coisas azedas..."}
+{"id": "RoleLogLocal/8241983", "revision": "d2d453fceb84cc1dd693bee4e28abb0edd7199c03077e978138c52d10c877ccd", "ptbr": "Não sei quando ela voltará. Não posso deixar a sopa ferver até secar."}
+{"id": "RoleLogLocal/8241984", "revision": "1a9f44914f1648f78068ef1f5dc499a01f30eadb5e5daa79aaf82c5d55eb8ef6", "ptbr": "Esta sopa tem um cheiro muito bom. Quero prová-la..."}
+{"id": "RoleLogLocal/8241985", "revision": "479cd2649dec800e86958c744e12903c9771cc553db0570fe11d23758a483926", "ptbr": "Ferva mais!"}
+{"id": "RoleLogLocal/8241986", "revision": "b1b5130e59c069f2f2598204eae8639ba3b678f7aa81b60ce795640d927aae7a", "ptbr": "..."}
+{"id": "RoleLogLocal/8241987", "revision": "b7aea6a4c297f13721f1669370070433aed07a2bf26569ee9cda129e8c9a3d83", "ptbr": "Podemos começar a comer agora, {name|A}, pessoal."}
+{"id": "RoleLogLocal/8241988", "revision": "a3b7b4f6db4d664de9f94cabcd092cf31e0cab4e21abfddcdcfb1fb7920a530c", "ptbr": "Estou sentindo este aroma desde cedinho. Tem sido realmente difícil me conter!"}
+{"id": "RoleLogLocal/8241989", "revision": "16b7cc13cfae8abfa59f62b12cc26b1c50f792cb3429717578cb9cb0a806b16d", "ptbr": "Não teríamos este sabor de alegria se não fosse pelas mãos hábeis da chefe da vila, hahaha."}
+{"id": "RoleLogLocal/8241990", "revision": "5f7711a8972b1247e05448482316405e82fe6fd17b41705f1842485132ce85e3", "ptbr": "É tudo graças ao cuidado atento de {name|A}, senão a sopa teria queimado. Trinta anos passaram num átimo. Todos ficamos velhos..."}
+{"id": "RoleLogLocal/8241991", "revision": "106a964b99f697b536cef632e0870797b6eec66b580c49f7d2d11da35e13c89b", "ptbr": "..."}
+{"id": "RoleLogLocal/8241992", "revision": "f204221476d705522e6830163d1ccc0893a24bc091e8acb547e409b272e563f4", "ptbr": "..."}
+{"id": "RoleLogLocal/8241993", "revision": "4e63276cd802b8b50ae347ea41cceed930ba96d469c835f095a1582e321d1c67", "ptbr": "Você acordou."}
+{"id": "RoleLogLocal/8241994", "revision": "e50f6fb4ca5c73f42239906b607b24edc03c7b83513aaa32fe1ec0b97252df46", "ptbr": "Onde é este lugar?"}
+{"id": "RoleLogLocal/8241995", "revision": "d8aed9ebe844c7eed1a30b7efb0cfac55c5e443c63c1397c0c831b3e1319b9ce", "ptbr": "Isto é Chi You, um lugar onde o mundo está transbordando de Ar do Submundo. Se não tem negócio importante aqui, saia rápido, ou a vida sua será perdida."}
+{"id": "RoleLogLocal/8241996", "revision": "0fb47351c0c4898decaedb1c13f04daa4523895b268ea56537589c0a4f0130b6", "ptbr": "Você..."}
+{"id": "RoleLogLocal/8241997", "revision": "661e7416aa42a84861f1cfa0fc86c1cddf6e51974b68983557573b9f42ca4fd8", "ptbr": "Sou a Deusa da Terra, Houtu. O que mais tem a dizer?"}
+{"id": "RoleLogLocal/8241998", "revision": "df99d302cd06eeb58c4522e60716de7324ffd4752f9ed974e364bb6dda6d43b0", "ptbr": "Que persistência. Suponho que passou esta têmpera."}
+{"id": "RoleLogLocal/8241999", "revision": "a9f2985ae0cae0928247e6f92eb3aa55282791384cf9e5bca3b1532bba364ddc", "ptbr": "Darei este item a você."}
+{"id": "RoleLogLocal/8242000", "revision": "14a6d9ae667c0ce6568f2fe65172e13d7124c5a7896dfed5c56eb47e8690b48e", "ptbr": "Você de repente sente tontura, e o espaço diante de você parece começar a colapsar."}
+{"id": "RoleLogLocal/8242001", "revision": "87fbc8645ceba1a1191418b37770a13e74ff7575f60d10136e59c0006e86de74", "ptbr": "Não!"}
+{"id": "RoleLogLocal/8242002", "revision": "4a8038255258e8dd90f313e515fba972ead669950c4d7eccc7e9f1d825968272", "ptbr": "Você sabe quando soltar. O caráter nobre seu é de se admirar."}
+{"id": "RoleLogLocal/8242003", "revision": "bac0a8b9460e702d48d29d315362fea81a4ce36ecc46281440f8335b138fa1ab", "ptbr": "Darei este item a você."}
+{"id": "RoleLogLocal/8242004", "revision": "14ea9c04b960e979db5d6834fa6089bc13c1fb2fc3e90f0e02e1c2c34a047a3d", "ptbr": "Você de repente sente tontura, e o espaço diante de você parece começar a colapsar."}
+{"id": "RoleLogLocal/8242005", "revision": "4328f39af06ca5de3a736d8741ebcd1621f368a37dcd416d9d9396368fef0290", "ptbr": "Não!"}
+{"id": "RoleLogLocal/8242006", "revision": "a96e5913262b5db5e13d23327a04a4d0661bef14896afe1d39d607235d5c2b2a", "ptbr": "Não!"}
+{"id": "RoleLogLocal/8242007", "revision": "de613eee5006c687d839f643199a03972b602b85c299b9a9fba4e9b0a4b17786", "ptbr": "Se não houver chance, será difícil fazer nem um dedo de progresso nesta vida."}
+{"id": "RoleLogLocal/8242008", "revision": "bcc515c9d9e543a488865e00dda3a97287e9c9ade57df902c329a451481a2b33", "ptbr": "..."}
+{"id": "RoleLogLocal/8242009", "revision": "a9061be41cc8b0a80cb7f988365a4992e99c5edb333757b62f8ded823c342d2c", "ptbr": "Nossa! O sol das lendas é tão capaz assim? Comporte-se e fique parado! Transformá-lo-ei numa escultura de gelo!"}
+{"id": "RoleLogLocal/8242010", "revision": "da3f1f002a4400f846ed2b80b83f307e407874510aae9659df761b00b2fdfab7", "ptbr": "Hmph. Basta de asneira. O meu Fogo de Recarga Yang está carente, mas basta para transformá-la em vapor!"}
+{"id": "RoleLogLocal/8242011", "revision": "60abfe8e1e7c45486d59e2b055864aae3d299dd6d0337b59b22ee6f5a0bfdbfa", "ptbr": "O jeito de falar seu é grandioso, Senhorita. Mas ouvi dizer que um certo Corvo de Três Pernas foi quase morto a tiro por mortais, e fugiu aflito por muito tempo."}
+{"id": "RoleLogLocal/8242012", "revision": "fd68eb9cb69f8210854e21f4ccaf13328aa07a1c5a1b31d381c856460c7cec46", "ptbr": "..."}
+{"id": "RoleLogLocal/8242013", "revision": "6cf5128508e137f030f4e30f93fb1d389f7bf9c63a7a4c45a67d0ffd4fa19299", "ptbr": "Também ouvi dizer que um certo espírito de água é ganancioso, e enganou a irmãzinha dela tirando as rações dela o tempo todo. O pior é que ainda convenceu a irmãzinha de que não era ela, causando muita tristeza ao coração do pobre pai delas."}
+{"id": "RoleLogLocal/8242014", "revision": "02aab292e10c8e73b5df66ea56bc8e33416874dc280f387ff1b41ee31bd975a1", "ptbr": "Você...!"}
+{"id": "RoleLogLocal/8242015", "revision": "6bc9bf7baf78dcd47f58b26a243ab90d69cda1f7595225dbb5caf3a3571c4d7e", "ptbr": "(Estas duas não podem escolher um lugar para lutar...? Tanto faz, só assistirei ao espetáculo. Se as duas sofrerem ferimentos graves, posso entrar e matá-las ambas. Heheh!)"}
+{"id": "RoleLogLocal/8242016", "revision": "3f5465914e5f1a78c6e5817556946e42c2b26137585f57b5ea6ccc2b318e83bd", "ptbr": "..."}
+{"id": "RoleLogLocal/8242017", "revision": "648df16e8513712df2d235ccb7c1308f19450133edc58859bb6e8d2d29753aca", "ptbr": "..."}
+{"id": "RoleLogLocal/8242018", "revision": "4f3071237c9a71b68317b2c649531d0ccf7a2414b7737fc0556f9495d930753e", "ptbr": "..."}
+{"id": "RoleLogLocal/8242019", "revision": "577d607db0d09a2509e23fb105e5875a6a011556825a54edd1bb108df00343f5", "ptbr": "(Droga, é este cara. Se for descoberto, não poderei sair numa matança hoje...)"}
+{"id": "RoleLogLocal/8242020", "revision": "2c161bb02c2c8df9affde9c18d48719c62c6b7502639613ab3b8eebb1fa9cc7d", "ptbr": "Juro lutar contra esta mulher hoje! Não precisa desperdiçar palavra nenhuma para me convencer do contrário!"}
+{"id": "RoleLogLocal/8242021", "revision": "5743c0020c12bb7c9c4abce41a8fad4c64108a0de1d0c9d01ba440436019f0b6", "ptbr": "Sim, temos de lutar até o fim. Não adiantaria nem que o Pai viesse aqui."}
+{"id": "RoleLogLocal/8242022", "revision": "d162e4d43d9534557d86354ac0756d2c00043825ceb7202590fe671ff5da5e94", "ptbr": "..."}
+{"id": "RoleLogLocal/8242023", "revision": "68126086ce7ea5e618d37bf29126c3e46e29228ebc10d8c405b60982497f2201", "ptbr": "Você sente o ar terrível de ódio entre as duas e se acha só um novato diante delas..."}
+{"id": "RoleLogLocal/8242024", "revision": "846a08876314ce819385936e2caad9c1ab32afa68576bc040cd8432ce3781e4b", "ptbr": "Ei, Galinha de Três Pernas! Que tal eliminarmos primeiro o transeunte que está no caminho?"}
+{"id": "RoleLogLocal/8242025", "revision": "2d16413d682c3bbc759ba937b59a3f0c0262408b06330e52494f703fb5eddb3b", "ptbr": "Fechado, é um trato, Velha do Picolé de Gelo."}
+{"id": "RoleLogLocal/8242026", "revision": "ced16da86792ac524e3262854ddd9c36c9264d80e9c4f28a6171cb4f40eedd1d", "ptbr": "!!!"}
+{"id": "RoleLogLocal/8242027", "revision": "cb15f0e018dd47147365ddd70157a3f22a63ea9939ca3b3513775da76744500f", "ptbr": "..."}
+{"id": "RoleLogLocal/8242028", "revision": "9cf80603b2c6d22fd8f3b1e01e1663e1d37e9ee81710780d5a349bb5ef48e70f", "ptbr": "..."}
+{"id": "RoleLogLocal/8242029", "revision": "66352d5091141d668c78a2c873ee3ca0763073c6b4ade2cbaed5627ff983820d", "ptbr": "..."}
+{"id": "RoleLogLocal/8242030", "revision": "e52a1be4d42b22afaa7905837b75e196212692917b73c82ca539ba50ea688de1", "ptbr": "Elas voltam os rostos para você, observando-o com olhos estreitos. Talvez ambas estejam tramando algo."}
+{"id": "RoleLogLocal/8242031", "revision": "baebf73e4b1ef9a8dbe23772789104516e6769db6fb9c697d3d01250a723e6f3", "ptbr": "(Muito dito! Bata forte! Mais forte!)"}
+{"id": "RoleLogLocal/8242032", "revision": "bb6064758cb748738794b60f69261bcdada169088298a04a0f668056390a1837", "ptbr": "Ei, Galinha de Três Pernas! Que tal eliminarmos primeiro o transeunte que está assistindo?"}
+{"id": "RoleLogLocal/8242033", "revision": "9ab1f79184efffc47eadec5741a6664c87afff7df24d5772e2d001f243cecbe2", "ptbr": "Fechado, é um trato, Velha do Picolé de Gelo."}
+{"id": "RoleLogLocal/8242034", "revision": "c7594f8b1e399528c1fa0d325c4619cae825278b93ae58258929014eb759a5e1", "ptbr": "!!!"}
+{"id": "RoleLogLocal/8242035", "revision": "7726a1445eeb50e418ece41e849afe6b7e39281798703ced0eb7f2d37cfb7ae2", "ptbr": "(Hm... Não é um bom momento agora para matar estas duas. Devo agir...?)"}
+{"id": "RoleLogLocal/8242036", "revision": "50c04873674cea241ac881ccb4222ee877fd93a43ae4c798147a2b185e599799", "ptbr": "(Não é seguro aqui. Devo partir quanto antes!)"}
+{"id": "RoleLogLocal/8242037", "revision": "a6f1b84581cbf7f4f3dac2c6b74ac7534270ae0b51e7238be36bf2f39c60f96a", "ptbr": "Ei, Galinha de Três Pernas! Que tal eliminarmos primeiro o transeunte que está no caminho?"}
+{"id": "RoleLogLocal/8242038", "revision": "f281b75a7e520cb44e3e93d6ceaa9a2d66e94c90df8f84ebd626678d62420d40", "ptbr": "Ei, Galinha de Três Pernas! Que tal eliminarmos primeiro o transeunte que está assistindo?"}
+{"id": "RoleLogLocal/8242039", "revision": "7745e049779e44bbadbb86db1c9c61684d5cca9a12cb099c19f5d7592157cfc0", "ptbr": "Você acaba de se sentar na Taverna quando ouve um casal discutindo na mesa vizinha."}
+{"id": "RoleLogLocal/8242040", "revision": "29e72cc0312dc44041ca36c1bc3b0eaca9842c743d90e0db21a455d822611419", "ptbr": "Esposa, só cheguei um pouco tarde. Por que precisa ficar tão brava?"}
+{"id": "RoleLogLocal/8242041", "revision": "ab251d05354e4f2c045fd96d9b215c68917b2b8d9a153d4ae4f79c812443d483", "ptbr": "Sabe que dia é hoje! Como pôde me fazer esperar tanto?!"}
+{"id": "RoleLogLocal/8242042", "revision": "c3d9875126c86d644e6fbc94e4c362ba1be2d951df417a1ba54335fb736334ee", "ptbr": "Como poderia esquecer? Mas um quarto de hora não é muito tempo. Esperei você três horas inteiras sob o sol quente da última vez."}
+{"id": "RoleLogLocal/8242043", "revision": "f52b217af5558cb9c0feeaf25b7567daaa8dd380aeb99b2e8654ddf5266b8c2f", "ptbr": "Isto foi há tanto tempo! Você ainda se agarra àquilo? Que mesquinharia!"}
+{"id": "RoleLogLocal/8242044", "revision": "fea81a6ef190250e0079eaed3782b7da9dac16e2a6f4e9b1e354cac13a309edd", "ptbr": "Quê? Eu, mesquinha?! Se eu fosse mesquinha, teria feito um escândalo como o que você está fazendo agora. Só sinto que, como esperei tanto tempo por você no passado, você esperar este pouco por mim não é nada..."}
+{"id": "RoleLogLocal/8242045", "revision": "cd7bcc7471633ee802e33f103a3e7c0d91b4217dc5f6fa6b4a47190e137ce1d4", "ptbr": "Então quer dizer que EU sou mesquinha?! Então não deveria estar aqui discutindo por miúdos com você, né?"}
+{"id": "RoleLogLocal/8242046", "revision": "92d59fc9219285e8b9d02dd4394245824ab56710802b6464379ecbca2b87e155", "ptbr": "Não... quero dizer que podemos simplesmente deixar isto passar e celebrarmos o aniversário seu felizmente."}
+{"id": "RoleLogLocal/8242047", "revision": "2a3790dedd9a800c3987106b679617a0bc7f9de008b5247becd2ec414434a7ce", "ptbr": "{name|B}, então é tudo o que significo para você? Estou tão decepcionada."}
+{"id": "RoleLogLocal/8242048", "revision": "a28dc6fac7f2331a800b46370853c8d9f6f044ee73a86c5446ca95aec524de38", "ptbr": "Não! Só quero perguntar o que será preciso para você não ficar brava comigo mais!"}
+{"id": "RoleLogLocal/8242049", "revision": "8c54e14eb34927fbb2b842635d338639d8e0ff7eb9cf7a8b244eac5cf331edc9", "ptbr": "Quê, está cansado de mim agora? Mal pode esperar para dissolver a relação conjugal nossa para procurar outra pessoa?"}
+{"id": "RoleLogLocal/8242050", "revision": "631569ba90923c051c9b7f7ba4c5cfa78ad31ccadf511412763ec5955e1e31f8", "ptbr": "Que asneira está profirindo, {name|C}? Não sou desse tipo de pessoa!"}
+{"id": "RoleLogLocal/8242051", "revision": "c70665ca1849fd45920551d69081b866f56c68bb952ec0b693cada41a8578389", "ptbr": "V-Você está sendo cruel comigo?! Oh, minha vida pobre e miserável!"}
+{"id": "RoleLogLocal/8242052", "revision": "e3fa36e6296635ba86f2d77ba5ebc10e0a6d64dd82d106970274f89c1b50d70b", "ptbr": "A mulher sai correndo da Taverna assim que as palavras partem os lábios dela, deixando o homem por conta dele."}
+{"id": "RoleLogLocal/8242053", "revision": "c21da180a0409f686164a1e5b5aa8811dbb971a98af06cfe6b01d7784b85d32a", "ptbr": "O homem ergue a taça de vinho e anda na direção sua."}
+{"id": "RoleLogLocal/8242054", "revision": "c2d6bda6e8482ad5b32d907ecddc6ff53073593cbee11f6857541ee60685d95a", "ptbr": "Cultivador, gostaria de um drink?"}
+{"id": "RoleLogLocal/8242055", "revision": "f7a45fac4887c18fc3b8373f4ac532c5e3c1a36974a1bd42c8bc9f8a2c6d6156", "ptbr": "Até um encontro casual é um dos destinos. Por favor sente-se."}
+{"id": "RoleLogLocal/8242056", "revision": "6286456662e8f95a621cab0856995013c0b671c070006c39e61f72a08adb491f", "ptbr": "Ah, a comunicação entre homens é a mais fácil afinal. Jamais sondei o coração de uma mulher."}
+{"id": "RoleLogLocal/8242057", "revision": "dc00a8e05739ff834b67805813ad142bedeb2dfa2cec4637c5eb10f0faf33d36", "ptbr": "Cultivador, posso perguntar por que a minha esposa ficou tão brava? Não entendo o que ela está pensando."}
+{"id": "RoleLogLocal/8242058", "revision": "a42023cedb1903a586041bb8ffe2a242c02ad4a7263e81966be16364ec6002e6", "ptbr": "Se entende ou não, na verdade, está em quanta atenção você põe nisso."}
+{"id": "RoleLogLocal/8242059", "revision": "80dc9225c67c5fb075ffd9a5983b947791af798b9fccb1aaf30d9bf4ee81b673", "ptbr": "O que diz é profundo, Cultivador."}
+{"id": "RoleLogLocal/8242060", "revision": "5fe20898ac38452ff923680c4231e92da764cf819d11209938248d2a037d7c76", "ptbr": "Não pude deixar de ouvir a discussão de vocês agora há pouco. Acho que entendo o problema. Posso perguntar se você também chegou tarde no passado?"}
+{"id": "RoleLogLocal/8242061", "revision": "fffca7d76f9a6a6dcc8b03a1cdde9bf1328477b0c2cbfed31b67a73ed0dfd66b", "ptbr": "Em alguns momentos, sim."}
+{"id": "RoleLogLocal/8242062", "revision": "8dc40ee54ec9aafc438df09c696f095eac6b5447564200fe5cab0859112b93f1", "ptbr": "Então a sua esposa ficou tão brava naquelas vezes como ficou hoje?"}
+{"id": "RoleLogLocal/8242063", "revision": "f2d082f4f6f4b4303f960e011595d2812847d4d8777f89790a9a01ce96eba651", "ptbr": "Não. Ela só me disse para não chegar tarde da próxima vez."}
+{"id": "RoleLogLocal/8242064", "revision": "350e16dc7b4ef9267fba6fa0e5fcf02d572ddc44d36b1d39a30c98dd5e3f744a", "ptbr": "Então por que acha que ela ficou tão brava desta vez?"}
+{"id": "RoleLogLocal/8242065", "revision": "a73c95fa82c53526833b74f203eb5ba4ca0c3adec2babb00b1ab13415d2c3f26", "ptbr": "Quer dizer o aniversário dela, Cultivador? Não há necessidade de ficar tão brava. Nem cheguei tão tarde, então não sinto que isso seja um fator."}
+{"id": "RoleLogLocal/8242066", "revision": "373da3454eefa3210b05b3093a9cacbc047798d205e5da946a9a476787806e16", "ptbr": "É aqui que você se enganou. A sua esposa não se importa só com o fato de você chegar tarde, mas com a questão subjacente da sua pontualidade."}
+{"id": "RoleLogLocal/8242067", "revision": "a1de8f883a6557bc81ee619ab5ea8f506afb5d33c93c536986e35af0aa035bbb", "ptbr": "Poderia me esclarecer melhor, Cultivador..."}
+{"id": "RoleLogLocal/8242068", "revision": "e518b9d1a0ba9cc8212433ab0151712b7dff137065be5d3e8376758397416f59", "ptbr": "Posso perguntar se você chegava tarde nos encontros seus com a esposa quando começaram a sair juntos?"}
+{"id": "RoleLogLocal/8242069", "revision": "06e20c593483ee9e2d902b88623c6c3e5a48c538595e656ef1115978629e80c6", "ptbr": "Oh, eu não ousaria. Deixaria uma impressão má nela se chegasse tarde."}
+{"id": "RoleLogLocal/8242070", "revision": "83dd9b4d6682dfd4f17c5586d7953527a054b667ec95b558cba771c8b8617dee", "ptbr": "Então por que ousa chegar tarde agora?"}
+{"id": "RoleLogLocal/8242071", "revision": "1bd3e4385e819db91021a54b8ec6b5d49da435d138b12396b5e35a6d17dfb3b4", "ptbr": "Eu..."}
+{"id": "RoleLogLocal/8242072", "revision": "ea9439367baae6e92175ead0ac1d49c29e6e10b87f3ae7660bbac3c9d1b74435", "ptbr": "Você deveria entender agora. A sua esposa falou bastante sobre o assunto afinal, e a raiz do problema é que ela sente que você não é tão atencioso com ela como antes."}
+{"id": "RoleLogLocal/8242073", "revision": "b6ca35f171fb7ab4bb634222dadb91295fe163c179f8953f666f70fd4663acd0", "ptbr": "Você tem razão. Pensando bem, antes de virarmos marido e mulher, eu fazia os preparativos para o aniversário dela com muita antecedência, e nunca chegava tarde..."}
+{"id": "RoleLogLocal/8242074", "revision": "caa459a6b6c7cdaf5a120a55c3caddb92a92d21e7126d7681d4c0d393b8f903e", "ptbr": "Isso mesmo. Tenho umas palavras para você lembrar, para lembrar-se delas ocasionalmente."}
+{"id": "RoleLogLocal/8900001", "revision": "20e1b7a8a85ed45580d8c6ce3b7d1bcc38129117a3a6da66622daa7d80c85b46", "ptbr": "O alvo está conferindo a Galinha Imortal dele..."}
+{"id": "RoleLogLocal/8900002", "revision": "fc201cb3b13d9e894eba2a70023ceb14e0873ad9a2283da6e7dccec1d597f42e", "ptbr": "O alvo está avaliando a relação entre vocês dois..."}
+{"id": "RoleLogLocal/8900003", "revision": "5552fde345dc1917b2ccc0e800cc252f171a2f35f100f5cef7c526b992b136ed", "ptbr": "O alvo está avaliando a Galinha Imortal sua..."}
+{"id": "RoleLogLocal/8900004", "revision": "43d81893a7aed28915191231a51fb74029220f5bad2acbc4049dc314b2ef99f3", "ptbr": "O alvo aceita o pedido de Briga de Galinhas seu!"}
+{"id": "RoleLogLocal/8900005", "revision": "1dd8c295fafc300db9f67f27e9e687890afe4b32a9d2c481d85f8c49e1d3f812", "ptbr": "O alvo recusa o pedido de Briga de Galinhas seu!"}
+{"id": "RoleLogLocal/8900006", "revision": "ffb6b68b5a514aa985ece4560d685b3bb2e4091b95b7ba78188e84eb9ef96a17", "ptbr": "Desafiou {0} {1} para uma briga de galinhas, e derrotou o oponente seu."}
+{"id": "RoleLogLocal/8900007", "revision": "14bebda6d4ef0cde14158264b97725b59bf8a3db8ddcbe37c95f888724f2b06c", "ptbr": "Desafiou {0} {1}, mas foi derrotado pela fraqueza própria."}
+{"id": "RoleLogLocal/9202000", "revision": "7b2938f5bbb2ca1fd56da788b7a25403c8a2158dc7c57d87e032ca85ec28dc56", "ptbr": "Parabéns pela vitória. Aqui está a recompensa."}

@@ -2290,3 +2290,29 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | frail form | forma frágil | fêmea |
 | steady form | forma firme | macho |
 | Spirit (address) | Espírito | vocativo do espírito de artefato |
+
+### Lote 0141 (Deusa da Água, vila na névoa e aconselhamento conjugal)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Water Deity of Nether Obscurity | Deusa da Água da Obscuridade do Submundo | Ruochuan e Bingyi |
+| Primordial Air - Water | Ar Primordial: Água | recompensa da provação |
+| water spirits of the Dark River | espíritos de água do Rio Sombrio | lore das irmãs |
+| Zhujian | Zhujian | pet mantido |
+| Ultimate Skill that hides Breath | Perícia Suprema que oculta o Hálito | fuga |
+| bracelet | pulseira | item de busca |
+| Crab King fry | alevinos do Rei Caranguejo | zombaria entre irmãs |
+| red bean cakes | bolos de feijão-vermelho | presente do pai |
+| Earth Deity, Houtu | Deusa da Terra, Houtu | provação da vila |
+| tempering | têmpera | provação |
+| Yang Recharge Fire | Fogo de Recarga Yang | poder da irmã |
+| Three-legged Chicken | Galinha de Três Pernas | apelido zombeteiro |
+| Ice Stick Hag | Velha do Picolé de Gelo | apelido zombeteiro |
+| killing spree | matança | ameaça |
+| Immortal Chicken | Galinha Imortal | consistente (lote 78) |
+| cockfighting | briga de galinhas | consistente (lote 80) |
+| harping on about | se agarrar àquilo | idiomática |
+| splitting hairs | discutindo por miúdos | idiomática |
+| beleaguered by thoughts | acossado por pensamentos | descrição |
+| keep an eye on the pot | dar uma olhada na panela | cena da sopa |
+| the way to cultivate is to occasionally stop to admire the scenery | o jeito de cultivar é parar ocasionalmente para admirar a paisagem | filosofia |
