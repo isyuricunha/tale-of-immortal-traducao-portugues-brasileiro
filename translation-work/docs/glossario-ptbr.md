@@ -908,3 +908,20 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Inspect Village / Explore Mystic Realm / Joint Attack / Clear Demon Nest / Draw Into Spirit Vein | Inspecionar Vila / Explorar Reino Místico / Ataque Conjunto / Limpar Ninho de Demônios / Atrair para a Veia Espiritual | tarefas externas |
 | Warehouse Expansion / Portal Repair / Spirit Pavilion Repair / Landscape Repair / Rebuild Outer Wall | Expansão do Armazém / Reparo do Portal / Reparo do Pavilhão Espiritual / Reparo da Paisagem / Reconstruir o Muro Externo | tarefas de construção |
 | Sect Gathering / Sect ruins / Feng Shui Geomancy | Encontro da Seita / ruínas de seita / Geomancia de Feng Shui | — |
+
+### Lote 0069 (Tarefas de dever da seita, masmorras Médias/Grandes/Enormes, Cofre de Tesouros, tutoriais da seita)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Lotus Throne / Treasure Vault | Trono de Lótus / Cofre de Tesouros | Torneio de Seitas |
+| Extract / Commission | Extrair / Comissionar | tesouros de torneio |
+| Medium/Large/Huge Dragon Vein etc. | Veia do Dragão Média/Grande/Enorme etc. | incursões e tomadas |
+| Pick Ingredients / Harvest Spiritual Fruit / Make Soup | Apanhar Ingredientes / Colher Frutos Espirituais / Fazer Sopa | tarefas de cozinha |
+| Heaven-chosen | Escolhido dos Céus | consolidado |
+| Wayborne Seed / Illustrious One | Semente Nascida do Caminho / Ilustre | corrente Semente → Coração de Dao |
+| Realm Bottleneck | Gargalo de Reino | — |
+| Holy Rice / Spirit Bran / Holy Spring | Arroz Espiritual / Farelo Espiritual / Fonte Sagrada | altares do Guardião (EN varia Holy/Spirit; PT unifica) |
+| Mountain chickens / Mountain pigs / Bambuki | galinhas da montanha / porcos da montanha / Bambuki | animais da manjedoura |
+| Steamed Chicken With Mushrooms / Spicy Bamboo Soup / Sweet Soup / sour plum soup | Frango no Vapor com Cogumelos / Sopa Picante de Bambu / Sopa Doce / sopa de ameixa azeda | pratos do drama 1600 |
+| Sect Arena | Arena de Seitas | consolidado do lote 63 |
+| Charge | Investida | batalha 61 |
