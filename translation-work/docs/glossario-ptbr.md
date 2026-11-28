@@ -1575,3 +1575,21 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Ravine of Minds / Fiery Landscape / Mirage of Clouds / Skies Beyond | Desfiladeiro das Mentes / Paisagem Flamejante / Miragem de Nuvens / Céus Além | cenas de masmorra da DLC |
 | Violet Cosmos / Verdant Field / Connected Soul / Sunset Bolts / Lethal Charm / Fuse Dash | Cosmos Violeta / Campo Viçoso / Alma Conectada / Raios do Pôr do Sol / Feitiço Letal / Investida de Fusão | técnicas supremas dos personagens |
 | Difficulty: Normal/Hard/Nightmare/Hell | Dificuldade: Normal/Difícil/Pesadelo/Inferno | níveis da DLC |
+
+### Lote 0108 (Semente de Lótus, Ceifadora de Almas e lançamento oficial)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Radiant Lotus | Lótus Radiante | artefato das sementes |
+| Lotus Seed (cores) | Semente de Lótus (cores) | Vermelha a Púrpura e Cromática |
+| Soul Reaver | Ceifadora de Almas | espada demoníaca do destino |
+| Sword Soul / Tri-ultimate Sword Qi / Netherworld Radiance | Alma da Espada / Qi de Espada Tri-ultimo / Refulgência do Submundo | efeitos da Ceifadora |
+| Spectral Armor | Armadura Espectral | efeito da Formação |
+| Illusion Root (Golden/Green/Pale) | Raiz da Ilusão (Dourada/Verde/Pálida) | planta da trama |
+| Blossom Jade / Floral Jade | Jade Florido / Jade Floral | tesouros do Pavilhão e do Templo |
+| Pavilion / Temple fighters | Pelejadores do Pavilhão / do Templo | unidades de batalha |
+| Broken Soul / ... Soul | Alma Partida / Alma ... | almas do Olho da Providência (20 tipos) |
+| Eye of Providence | Olho da Providência | artefato, consistente com o lote 43 |
+| Insight / Beast Skills | Percepção / Técnicas de Fera | mecânica do Olho |
+| Demonic Points | Pontos de Dao | alinhado ao glossário (道点) |
+| Unlearn | Desaprender | loja da DLC (lote 107) |
