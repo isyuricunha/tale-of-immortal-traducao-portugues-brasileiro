@@ -1623,3 +1623,22 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Tribulation builds (Thunderflash etc.) | Constituição do Relâmpago Fulminante etc. | 6 constituições de provação |
 | Reaving Wind / True Dragon Possession | Vento Saqueador / Possessão do Dragão Verdadeiro | técnicas específicas |
 | Origin Box | Caixa de Origem | item de cura (归元木匣) |
+
+### Lote 0111 (Registros de eventos, relações e promoções de seita)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Taoist Title duel | duelo de Título Taoísta | perda e conquista de títulos regionais |
+| No.1 X Cultivator (região) | Cultivador de X Nº 1 de (região) | 12 atributos x 4 regiões + Mundo |
+| Affinity / Hatred | Afeição / Ódio | valores de relação |
+| Cover-up | Encobrimento | furto |
+| Adoptive Father/Mother/Son/Daughter | Pai/Mãe/Filho/Filha Adotivo(a) | relações |
+| Sworn Brother/Sister | Irmão/Irmã de Juramento | relações |
+| Promotion Duel (Disciple) | Duelo de Promoção (Discípulo) | seita |
+| True Disciple | Discípulo Verdadeiro | posto da seita |
+| Elder / Grand Elder / Sect Leader | Ancião / Grande Ancião / Líder da Seita | postos |
+| Challenge (posto) | Desafio | disputa de posto |
+| Charmer / Benefactor / Carefree / Elixir / Forge / Chicken ranks | Encantador / Benfeitor / Despreocupado / de Elixires / da Forja / das Galinhas | séries de títulos por reino |
+| Bounty Board | Quadro de Recompensas | missões de seita |
+| Caravan | Caravana | escolta |
+| Immortal Remains | Restos Imortais | eventos de cultivo |
