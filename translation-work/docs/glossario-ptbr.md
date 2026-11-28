@@ -2236,3 +2236,27 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | disregarding the Sect's friendship | desprezando a amizade da Seita | emboscada |
 | {garde} token | typo do EN mantido verbatim | 21502 |
 | {gradeV|1|B} token | token de reino seguinte mantido | pedidos |
+
+### Lote 0139 (Rupturas, sparreos e concordâncias de terceiros)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Breakthrough | Ruptura | reino, consistente |
+| on guard | em guarda | sparreo |
+| picking up your teeth | apanhando os dentes do chão | ameaça |
+| consolation prize | prêmio de consolação | misericórdia |
+| for old times' sake | pelos velhos tempos | misericórdia |
+| trouble spot | ponto de confusão | recusa de seita |
+| Heaven rewards action | o Céu recompensa a ação | provérbio |
+| a talented person chooses a patron of integrity | uma pessoa talentosa escolhe um patrono de integridade | recrutamento |
+| the pupil surpasses the master | o pupilo supera o mestre | provérbio |
+| fluke | acaso | duelo |
+| trade blows | trocar golpes | duelo |
+| put in a good word | falar bem de alguém | recrutamento |
+| re-center your Taoist Mind | recentrar a Mente Taoísta | Coração Taoísta |
+| anecdote | anedota | debate de sábio |
+| persist in my own views | persisto nas visões minhas | debate |
+| accepting | receptivo | caráter |
+| sunny | solar | caráter |
+| average in humor | mediano em humor | caráter |
+| {garde|A} token | typo do EN mantido verbatim | recrutamento |
