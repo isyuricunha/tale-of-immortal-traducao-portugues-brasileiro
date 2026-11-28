@@ -1642,3 +1642,14 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Bounty Board | Quadro de Recompensas | missões de seita |
 | Caravan | Caravana | escolta |
 | Immortal Remains | Restos Imortais | eventos de cultivo |
+
+### Lote 0112 (Diálogos de chat entre NPCs e perda de títulos)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Sworn Elder/Younger Brother/Sister | Irmão/Irmã de Juramento mais velho(a)/mais novo(a) | variantes de idade |
+| Adoptive relations | relações adotivas | consistente com o lote 111 |
+| Rogue Cultivator | Cultivador Errante | consistente com o corpus |
+| {call|B|A} / {relation|C|A} / {gender|C} / {post|A} / {school|A} / {grade|A} | tokens intactos | templates de chat |
+| Cut from the same cloth | feitos da mesma faz | expressão |
+| Chicken Leader / Commander / Marshal / Deity | Líder / Comandante / Marechal / Divindade das Galinhas | títulos de galinha |
