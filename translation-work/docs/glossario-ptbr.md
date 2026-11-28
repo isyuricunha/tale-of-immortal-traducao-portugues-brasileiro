@@ -1708,3 +1708,12 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | my intended | a minha noiva | referente feminino no corpus |
 | my favorite mentor | a minha mentora favorita | referente feminino no corpus |
 | Apprentice | Aprendiz | cargo do interlocutor |
+
+### Lote 0117 (Vinganças de favoritos e continuação de mortes)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| my favorite {relation|X|B} | o meu {relation|X|B} favorito | favorito depois do substantivo |
+| get ready to meet your maker | prepare-se para encontrar o seu criador | ameaça |
+| go back a long way | temos uma longa história | recorrente |
+| You don't know me | Você não me conhece | vingança de desconhecido |
