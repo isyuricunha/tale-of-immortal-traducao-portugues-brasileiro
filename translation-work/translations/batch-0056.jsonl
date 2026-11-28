@@ -1,0 +1,500 @@
+{"id": "LocalText/ghostMontGame_upgMaterials", "revision": "d923013d757cf24ad028c50f0d8c177c2e70a6a4b9f6411d91882b21db284d3f", "ptbr": "Isca de Almas"}
+{"id": "LocalText/skill_desc91011", "revision": "58d93030c345c99572f91e5a8f4db4c25b65eefa3398e34e1e05ea3c8485f5ae", "ptbr": "Cada ataque tem &91011_mhgl&% de chance de enfeitiçar o alvo por &91011_mhcs&s."}
+{"id": "LocalText/skill_desc91012", "revision": "fe89b3adb725e888ba06e7c4596d3edd628013cdf06448352c6dfe41cdcd83af", "ptbr": "0"}
+{"id": "LocalText/skill_desc91013", "revision": "d0eeab81436833361899e05306ff4841b30efdc84cc2140be3d405c27c036620", "ptbr": "0"}
+{"id": "LocalText/skill_desc91014", "revision": "d42f07beb865d8f81798b0e737b2e4eac851172f0ae03581727277258aa7535b", "ptbr": "Mengyi invoca 1 Raposa Espiritual a cada &91011_lhcd&s. Cada Raposa Espiritual se anexa automaticamente a um inimigo próximo. Este inimigo fica confuso, atacando tanto aliados quanto inimigos. Ele também recebe &91011_mhsh&% a mais de dano por &91011_mhsj&s."}
+{"id": "LocalText/skill_desc91015", "revision": "414553d6a9c9084501c4b99af7e5f4569217cee627ec868ea039a6b6e498a692", "ptbr": "Disponível quando &91011_mjcs& Raposas Espirituais tiverem se anexado a inimigos na batalha atual. Mengyi transforma o campo de batalha num sonho que dura &91011_mjsj&s. Nenhum inimigo pode agir durante o sonho e recebe &91011_mjsh&% a mais de dano. Um inimigo acorda do sonho depois de receber mais de (&91011_sqtl&% da Vitalidade Máxima) de dano. Ao acordar, ele recebe instantaneamente (&91011_qxsh&% da Vitalidade Máxima) de dano."}
+{"id": "LocalText/skill_desc91021", "revision": "6ab2bccb1df6c7bcccb9b57ce19424d2f8371c8a38f6bca62eb20ba310cae5ad", "ptbr": "Taxa de Crítico +&91021_zjbj&%"}
+{"id": "LocalText/skill_desc910211", "revision": "598566d826059f82ee8998316af9b12abd672139c03a18ea263f8e259af01dde", "ptbr": "Disponível quando {#skill_name_middle91021} tiver sido conjurada &91021_mhcs& vezes. Jiuchen aciona o Encantamento. Como resultado, {#skill_name_middle91021} causa dano em área e aumenta a Taxa de Crítico em &91021_mhbj&% adicional."}
+{"id": "LocalText/skill_desc91022", "revision": "3814895b933f39a09a5c1dea5dec18dce4b1b2c263908442f8e40b9d76dda6df", "ptbr": "0"}
+{"id": "LocalText/skill_desc91023", "revision": "35c1b66066e7758b4bf88625b067d4e8f92cc2921de3eae4de1705f2dae5e7aa", "ptbr": "Disponível quando &91021_bmxq& críticos forem atingidos na batalha atual. Jiuchen gera uma Tempestade Brutal que dura &91021_bmsj&s, causando &91021_fbwl& de dano a cada inimigo que atinge e impondo Lentidão (Agilidade &91021_fbjs&%). Os aliados atingidos por esta tempestade têm a Taxa de Crítico aumentada em &91021_fbbj&% por &91021_bjsj&s."}
+{"id": "LocalText/skill_desc91031", "revision": "ce08b1b24fbd4aca9a57c7eb0470f5bb2a4d332f6433c571cfe1e5ce3549d73f", "ptbr": "Cada ataque tem &91031_jsgl&% de chance de fazer o alvo causar &91031_jdsh&% de dano por &91031_jdsj&s."}
+{"id": "LocalText/skill_desc91032", "revision": "c29c92923baaa52c99f33e14948a49df3ea34de5ac40bb461cf75fe8c0835e84", "ptbr": "Disponível quando a sua Vitalidade cai abaixo de 50%. Muqing toca uma música, restaurando &91031_hftl&/s de Vitalidade a todos os aliados dentro de &91031_hffw& por &91031_hfsj&s."}
+{"id": "LocalText/skill_desc91033", "revision": "d204ba7b4afeb676f0d0241b6f1f0d443d30d15d9e306a5498359a58a41e4d64", "ptbr": "Disponível depois de receber um total de (&91031_tlzz&% da Vitalidade Máxima) de dano na batalha atual e a Vitalidade de Muqing cair abaixo de &91031_zstl&% (ou a sua HP cair abaixo de &91031_zhtl&%). Muqing fica vermelha, recuperando o seu estado e o dela e causando &91031_bmzs&% a mais de dano. Cada vez que ela ou você recebem dano, ambos recuperam &91031_shtl&% de Vitalidade (não pode ocorrer mais de 1 vez a cada &91031_bmjg&s)."}
+{"id": "LocalText/skill_desc91041", "revision": "3d45db6c90c9bf10d4de50a904076dae617bfb55db16a16cee8f6c34514fd92b", "ptbr": "Cada ataque tem &91041_ctgl&% de chance de expor as fraquezas do alvo, ignorando &91041_ctfy&% da DEF dele."}
+{"id": "LocalText/skill_desc91042", "revision": "20977d3007e4b9c50b26bb55c24c032c1138046368c99e72d92c4e4669e772f5", "ptbr": "Ningshuang enlouquece a cada &91041_pgcs& usos de Ferrão Perfurante. Ela desfere &91041_khpg& ataques normais em sequência, e cada ataque causa adicionalmente &91041_ewsh& de dano fixo."}
+{"id": "LocalText/skill_desc91043", "revision": "fad6d959ff391a262669a5c4ba7848f0f1c75c7124856e3db1685ed2146be2d1", "ptbr": "Disponível depois de expor as fraquezas dos inimigos &91041_ctcs& vezes na batalha atual. Ningshuang e você desaparecem temporariamente, e ela desfere ataques de garra que cobrem o campo de batalha inteiro, causando &91041_bmwl& de dano a cada inimigo atingido. Depois que esta técnica é conjurada, pelos próximos &91041_bmsj&s, cada um dos seus ataques tem &91041_bmgl&% de chance de ignorar &91041_bmct&% da DEF do alvo."}
+{"id": "LocalText/skill_desc91051", "revision": "f68ab770159002e1b26da538f5a422bd7d7cc1a68a1a43e9c393c3a2494685d1", "ptbr": "Cada ataque transfere &91051_jqzz& pontos de Todos os Atributos de técnica do alvo para você. Este efeito dura &91051_jqsj&s."}
+{"id": "LocalText/skill_desc91052", "revision": "0087f130e6886c80ae166a19b8b274923b228071f70a3641cf851184fc3b11fe", "ptbr": "Disponível quando Transferência Divina tiver sido conjurada &91051_sxcs& vezes. Lingge desata uma Explosão Imortal que dura &91051_sxsj&s e atravessa inimigos. O dano que a Explosão Imortal causa a um alvo é determinado pela diferença de atributos entre o alvo e você."}
+{"id": "LocalText/skill_desc91053", "revision": "18739567c977406d37574ce7338b6d92e0c71450c3aa3752eb63548e05dbd1db", "ptbr": "Disponível quando as Explosões Imortais tiverem causado dano &91051_bmcs& vezes na batalha atual. Lingge ataca inimigos aleatórios &91051_hzsl& vezes. O dano que ela causa a um alvo é determinado pela diferença de atributos entre o alvo e você. &91051_hztl&% do dano que ela causa é convertido na sua Vitalidade Máxima. Este efeito dura &91051_tlsj&s."}
+{"id": "LocalText/skill_desc91061", "revision": "7d78a753b9b2552b457956e5315fde5e83d4bebfaa8f54306ccd252996702c28", "ptbr": "Cada ataque converte &91061_shbl&% do dano causado na Vitalidade do seu escudo."}
+{"id": "LocalText/skill_desc91062", "revision": "015ee54534972a66a4e342789a0c3a5710abf5df488cda110628ae0c36d1890b", "ptbr": "&91061_cfgl&% de chance de ser acionado quando o seu escudo desaparece: todos os projéteis inimigos são limpos. Este efeito não pode ocorrer mais de uma vez a cada &91061_xscd&s."}
+{"id": "LocalText/skill_desc91063", "revision": "1fa6800ca6a8603e9c5e57d48af3680bba8609a7754188571307825f264617d4", "ptbr": "Disponível quando a Vitalidade de escudo acumulada alcança &91061_hdbl&% da Vitalidade de Cangya. Cangya cria uma zona de proteção, arremessando para fora todos os inimigos e causando dano a eles. A zona de proteção continua se expandindo, arremessando todos os inimigos ao contato e causando &91061_hzwl& de dano. Duração: &91061_hzsj&s. Os aliados dentro da zona de proteção refletem &91061_ftbl&% do dano recebido de volta ao atacante."}
+{"id": "LocalText/skill_desc92011", "revision": "f7ce92808bf9c47d10f3696980a31d2df3576d0a0aa5a0d32f77bcb00a9b1291", "ptbr": "Cada ataque recupera a sua Energia em &92011_hfll&."}
+{"id": "LocalText/skill_desc92012", "revision": "f784b57f9e7be8983073cf78ac24c593414fc30df5dd30670d8725f757d3e833", "ptbr": "Disponível quando Maré Violenta tiver sido conjurada &92011_pgcs& vezes. Yunling concede a você Explosão de Energia, que dura &92011_cxsj&s. Para cada &92011_llbl&% de Energia que você tem, o seu dano aumenta &92011_tssh&%s."}
+{"id": "LocalText/skill_desc92021", "revision": "f1becd894c88da7099297189b2089dce513e05216f1ce2ac52db002ea6dee50d", "ptbr": "Cada ataque tem &92021_mhgl&% de chance de enfeitiçar o alvo por &92021_mhsj&s."}
+{"id": "LocalText/skill_desc92022", "revision": "f73f23bb076949b247ca31195ecd4e8a8a382470fd9653fe6f1bdaf0cdb9d45d", "ptbr": "Disponível depois de enfeitiçar inimigos &92021_mhcs& vezes. Huofa dispara uma Orbe Fantasma. Este orbe causa dano ao inimigo que atinge e então se transforma em &92021_lhsl& Raposas Espirituais que duram &92021_lhsj&s."}
+{"id": "LocalText/skill_desc92023", "revision": "a5323e31426f36d721746114b459da1c4c5327fc8e25c62b3f9d570fc8ccc8a6", "ptbr": "0"}
+{"id": "LocalText/skill_desc92031", "revision": "8c0d0f99354fcefca9f2cc51703d5f61a76db9acb9943224428777b4d1124845", "ptbr": "Cada ataque tem &92031_jsgl& de chance de deixar o alvo lento (Agilidade &92031_jdsd&%) por &92031_jssj&s."}
+{"id": "LocalText/skill_desc92032", "revision": "0c7ddfceefdba11ff19334f326b71bb491a257b9309d392c0ff8ed32fea744dc", "ptbr": "Disponível quando Flecha de Céu Partido tiver sido conjurada &92031_pgcs& vezes. O número de projéteis de Flecha de Céu Partido aumenta para &92031_jssl&."}
+{"id": "LocalText/skill_desc92041", "revision": "42bdc3c24bbbd82a713eddcf4565e43c007e335fbdf99378cbab7460c915cc99", "ptbr": "Cada ataque aumenta o dano em &92041_pgzs&%."}
+{"id": "LocalText/skill_desc92042", "revision": "1246902aaf82198232d0c1c66da964d01d9cdf5313e4da3e9d0964d35d1344ba", "ptbr": "Disponível quando Percussão tiver sido conjurada &92041_pgcs& vezes. Zhenxin bate no tambor para aumentar o dano dos aliados próximos na mesma quantia do aumento de dano do próprio Zhenxin."}
+{"id": "LocalText/skill_desc92051", "revision": "53b9049ca42b125655ac9bf4c922813fb03df5a200cc0b7917ee9ebc12537420", "ptbr": "Fio Afiado deixa a arma dele no campo de batalha depois de cada ataque."}
+{"id": "LocalText/skill_desc92052", "revision": "31c30b5f8ac16ddec9148bd977ea375bfe3f681538ff17ac431b3ee97a94bb82", "ptbr": "Disponível quando &92051_pgcs& armas tiverem sido deixadas no campo de batalha. Fio Afiado recolhe todas as armas e as desata de uma vez. As armas causam dano a cada inimigo que atingem quando são recolhidas e desatadas."}
+{"id": "LocalText/skill_desc92053", "revision": "71da814386db601ad07702823e025a12bc2a3b6244590d65917b0468639c8d46", "ptbr": "0"}
+{"id": "LocalText/skill_desc92061", "revision": "bc7c5e23e745a37f8554c83f05de59af4cbc36d40884dc70cd772e3023d3514c", "ptbr": "Caronte invoca um Javali Selvagem a cada &92061_pgjg&s."}
+{"id": "LocalText/skill_desc92062", "revision": "49591d407e1127a9c17785ae868e179c7a5a6a59018cf205a21bf8de365a28e9", "ptbr": "Os Javalis Selvagens mortos ficam no campo de batalha. Quando houver &92061_stsl& Javalis Selvagens mortos, conjure esta técnica para revivê-los todos enquanto aumenta a Agilidade deles."}
+{"id": "LocalText/skill_desc92071", "revision": "a08b4469a0336db4a319d2b0f0bc24df0cf6b7c8de1735c269bc526771fd336f", "ptbr": "&92071_fjgl&% de chance de lançar um contra-ataque ao receber dano. Este efeito não pode ocorrer mais de 1 vez a cada &92071_fjcd&s."}
+{"id": "LocalText/skill_desc92072", "revision": "e6ad51e4ba8426c42ca0b218bb71304e0121fd3f1a7610d1cf6650d959087072", "ptbr": "Disponível quando o número total de ataques e contra-ataques alcança &92071_fjcs&. Xuanti pisa no chão, causando dano a todos os inimigos e atordoando-os por &92071_jtxy&s."}
+{"id": "LocalText/skill_desc92081", "revision": "64572b902844fda65116bd817d37d91abbdbc9378bc42f992dac2a006cdf01e0", "ptbr": "Cada ataque acumula &92081_pghd& de Vitalidade de escudo."}
+{"id": "LocalText/skill_desc92082", "revision": "c71f0f9126017e613d51d0a17fc08b4da6322307dea4c4ce5e6efdf8271ddf89", "ptbr": "Disponível quando &92081_sxhd& de Vitalidade de escudo tiver sido acumulada. Toda a Vitalidade de escudo é detonada para liberar uma explosão que dura &92081_sxsj&s, causando dano a cada inimigo que ela atinge."}
+{"id": "LocalText/skill_desc92091", "revision": "2cea53ba407663c47f5537f00d13ecc66a66054ec83444e88e72009ca8dbb7cf", "ptbr": "Jiuzhu dispara uma onda de energia a um aliado aleatório. A DEF de Jiuzhu e a deste aliado aumentam ambas em &92091_pgfy& por &92091_fysj&s."}
+{"id": "LocalText/skill_desc92092", "revision": "8ccb47221f702e7db8d33b014737c2116086f4213d532430294b3cf8a305168a", "ptbr": "Quando você perde o escudo, Jiuzhu converte &92091_hdtl& de Vitalidade na Vitalidade do seu escudo. Este efeito não pode ocorrer mais de 1 vez a cada &92091_hdcd&s."}
+{"id": "LocalText/skill_desc92101", "revision": "77e42305a7db1c8d8f957d22e417acc236f6ae9c0f2e4b95699c5b2c59caedca", "ptbr": "Depois de atingir o alvo, cada ataque tem &92101_xfgl&% de chance de liberar uma Explosão Imortal para causar dano."}
+{"id": "LocalText/skill_desc921011", "revision": "69f774b1307a6047ca3522ad8e4cc6876f156ee625fc3bbfd25207e986f36bac", "ptbr": "0"}
+{"id": "LocalText/skill_desc92102", "revision": "ae6a822cc7f3050c58d8dd40f218b4ec2a05e3110d23c85130bf6faabee5a691", "ptbr": "Disponível quando &92101_xfcs& Explosões Imortais tiverem sido acionadas. Golpe Duplo passa a ter 100% de chance de liberar uma Explosão Imortal, que também deixa o alvo lento (Agilidade &92101_bsjs&%) por &92101_jssj&s."}
+{"id": "LocalText/skill_desc92103", "revision": "0cfada29248ca291a12bb168183e342265c7db900e6d1b348ce7475beb26801e", "ptbr": "0"}
+{"id": "LocalText/skill_desc921031", "revision": "07b0e4e2dc630c86cb31e949e61809b1e2656c4160f700f08c1d281ddc18aa42", "ptbr": "0"}
+{"id": "LocalText/skill_desc92111", "revision": "84ef486ace708d3e63eaa6c3d3e8fad37fbdb4735582fc319ef66db05c3385f5", "ptbr": "Depois de atingir o alvo, cada ataque tem &92111_jtgl&% de chance de empurrar o alvo para trás e deixá-lo lento (Agilidade &92111_jtjs&%) por &92111_jssj&s."}
+{"id": "LocalText/skill_desc92112", "revision": "fe7344ab27c532f65f963acba8b658f3e85a96555a0d33a433740c88fdbb1e0b", "ptbr": "Disponível quando Impulso tiver sido conjurada &92111_pgcs& vezes. A Vitalidade Máxima de todos os aliados aumenta em &92111_tlsx& por &92111_tlsj&s."}
+{"id": "LocalText/skill_desc92121", "revision": "964aa723be06783da004aca9bedc5dbc1378bd77a19c31dd6690be2fdc9f5597", "ptbr": "Depois de atingir o alvo, cada ataque tem &92121_qqgl&% de chance de roubar &92121_qqlg& pontos de Todas as Raízes Espirituais do alvo. Este efeito dura &92121_qqsj&s."}
+{"id": "LocalText/skill_desc92122", "revision": "63f6e84ce0f15a7691a485ee4f742e5c397c6354bc06d04057356e28f0166ec2", "ptbr": "Disponível quando Absorção Divina tiver sido conjurada &92121_pgcs& vezes. Fazedor de Chuva libera de uma vez todos os pontos de Raízes Espirituais roubados. Para cada 10 pontos de Raízes Espirituais liberados, uma Explosão Espiritual é acionada num inimigo aleatório, causando dano a todos os inimigos no alcance e reduzindo a Energia deles."}
+{"id": "LocalText/skill_desc92131", "revision": "3d695f0368b65b6db992f5453700824633a340297f557f930a24ad36d6d34c34", "ptbr": "Depois de atingir o alvo, cada ataque gera uma chama que dura &92131_hysj&s na localização do alvo, causando dano ao longo do tempo."}
+{"id": "LocalText/skill_desc921311", "revision": "ee7996bb1aacb730f4d59f1a0237d1d7a3f2218ceff90c7c083d856551c6c4eb", "ptbr": "Cada chama deixa uma faísca quando se apaga. Quando houver &92131_hzsl& faíscas, conjure esta técnica para detonar todas as faíscas, causando dano aos inimigos no alcance."}
+{"id": "LocalText/skill_desc92132", "revision": "0850ecaff042a43a701b8ec06237dcb649893a974bd243fd8c9b203fa76a8d73", "ptbr": "Cada chama deixa uma faísca quando se apaga. Quando houver &92131_hzsl& faíscas, conjure esta técnica para detonar todas as faíscas, causando dano aos inimigos no alcance."}
+{"id": "LocalText/skill_desc92141", "revision": "83dc7b504d07fb334a3506a1e8cdd03d0e9a2e75c7478cca7064c23ecef12e6b", "ptbr": "Cada ataque tem &92141_zjgl&% de chance de liberar adicionalmente &92141_zjpg& auras de lâmina."}
+{"id": "LocalText/skill_desc92142", "revision": "f4446afc67b3da4653a1c68223f925cd505c58306cc59a2e1f2752c43bbb3419", "ptbr": "Disponível quando Golpe Rugidor tiver sido conjurada &92141_pgcs& vezes. Feiming arremessa uma alabarda que dura &92141_zjsj&s na sua localização atual. Os aliados dentro da área da alabarda causam &92141_zjsh&% a mais de dano."}
+{"id": "LocalText/skill_desc92151", "revision": "d467cc7088a7e81ebf5aa57c191d0d009e0501556ae95d48fc1f2399e16df515", "ptbr": "Youling libera um Pássaro Espiritual. Este pássaro causa dano a um inimigo e então voa para um aliado aleatório, recuperando a Vitalidade dele em &92151_rntl&."}
+{"id": "LocalText/skill_desc92152", "revision": "331dda2d88a566f7d3723c86d5163110922566af60eb6e40d0aa427fb3772c92", "ptbr": "Disponível quando a sua Vitalidade cai abaixo de 50%. Youling libera um Pássaro Espiritual para cercá-lo, recuperando a sua Vitalidade em &92151_zntl& por segundo por &92151_znsj&s."}
+{"id": "LocalText/skill_desc92161", "revision": "b9c53dee5f30f78ff5e92b5820000161c8e13435eb2b5c0ae11126751b4182b4", "ptbr": "Cada ataque reduz a DEF do alvo (&92161_pgfy&) por &92161_fysj&s."}
+{"id": "LocalText/skill_desc92162", "revision": "817784b58432afb4f8a30093bba645ef6f4c79487e7178d55ab512438424aca2", "ptbr": "Disponível quando Corte no Tendão tiver sido conjurada &92161_lxcs& vezes. Garra Afiada desfere &92161_pgsl& ataques normais em sequência a um inimigo aleatório."}
+{"id": "LocalText/skill_desc92171", "revision": "2c9f8b167d1c3e511c2fe89522b579252a73f3dfd4198d9a32c63d3de2e890e4", "ptbr": "Cada ataque tem &92171_zsgl&% de chance de matar instantaneamente um monstro normal."}
+{"id": "LocalText/skill_desc92172", "revision": "ca680a07970d45fec1cc658432af60c321b73bfdb89efc0bfff034bb63f51456", "ptbr": "Quando Presa Sombria desaparece, ela desfere 5 ataques de garra que cobrem o campo de batalha inteiro. Cada ataque de garra causa adicionalmente &92171_zjsh& de dano fixo. Este efeito não pode ocorrer mais de uma vez a cada &92171_zjcd&s."}
+{"id": "LocalText/skill_desc92181", "revision": "b8f79e8cc34788ca241edc2266031bc99ae29220c9261563c873d1f89b1e05b3", "ptbr": "Voodoo concede a você um buff que permite aos seus projéteis ignorarem &92181_csfy&% da DEF do alvo por &92181_ctsj&s."}
+{"id": "LocalText/skill_desc92182", "revision": "9799cc24ce226780d8d48d4f0e97f09c935d17427818d4781ee7de726147f460", "ptbr": "Quando Voodoo desaparece, ele deixa uma poça tóxica que dura &92181_dysj&s. A poça tóxica causa dano ao longo do tempo aos inimigos no alcance e aumenta o dano recebido deles em &92181_dysh&%. Este efeito não pode ocorrer mais de uma vez a cada &92181_dycd&s."}
+{"id": "LocalText/skill_desc92201", "revision": "54ac9cb44ee0bda640ed10496c35e2938ba1dc4176c1e803eb6f787b3a5e0e4e", "ptbr": "Invoca &92201_zhcs& Serpentes que existem por &92201_zhcj&s a cada &92201_pgjg&s."}
+{"id": "LocalText/skill_desc92212", "revision": "1e41289520137cd48f38cae5dd58fd4ed037bbe9155244c648c5b298649f1b4b", "ptbr": "Para cada &92212_dwcs& serpentes invocadas, desata uma névoa venenosa de &92212_dwfw& que envenena os inimigos na área por &92212_dwcj&s."}
+{"id": "LocalText/skill_desc92301", "revision": "410473d48335e68d102f8bdb05d0e58a9f3b731bb2c393f9afc6f27888fcfc48", "ptbr": "Cada ataque aumenta a DEF de quem invoca em &92301_jzfy& por &92301_zfcj&s. Efeito não empilhável."}
+{"id": "LocalText/skill_desc92311", "revision": "ddb2cb15756d9d7e42950ee43bf05c5b65deffe43bc2f3a4dbdde29d7a34c96f", "ptbr": "Depois de aumentar a DEF &92311_hfcs& vezes, ataca cinco vezes consecutivas e restaura &92311_hftl& para quem invoca."}
+{"id": "LocalText/skill_desc92321", "revision": "e237d59def354e7c059be9d7dfc9b522566e327b87ce6b54ca79c792e19309be", "ptbr": "Cada ataque tem &92321_jsgl&% de chance de reduzir em &92321_jscd&% a Agilidade do alvo atingido por &92321_jssj&s."}
+{"id": "LocalText/skill_desc92331", "revision": "c36d6fe3b7f5f65ffee0ca881ea0b985bbc3a7b2615b0d4097e3b68e8ed79632", "ptbr": "Depois de deixar lento &92321_dwcs& vezes, recupera &92321_jstl& de Vitalidade para no máximo &92321_xqsl& inimigos no alcance de &92321_xqfw& por segundo por &92321_yxsj&s."}
+{"id": "LocalText/skill_desc92341", "revision": "db5a7662166a2acb6bf556e6926cf108a66d1e41e9ec247a8407bf313c7c38fd", "ptbr": "Cada ataque tem &92341_mhgl&% de chance de enfeitiçar o alvo atingido por &92341_mhcj&s."}
+{"id": "LocalText/skill_desc92351", "revision": "6e83229af46f34ae5a2c2f20e949256fecfc0030c421c62da8f839f88a1a3727", "ptbr": "Depois de enfeitiçar &92341_hdcs& vezes, aplica ao jogador um escudo de 10% da Vitalidade Máxima própria que reduz &92341_hdms&% do dano."}
+{"id": "LocalText/skill_desc92361", "revision": "4ca9b75663f6ca212968b7fe6490812d77d6574e016cd7c370a886fc5a20b619", "ptbr": "Dispara uma bola de veneno contra o inimigo, causando &92361_shwl& de dano aos inimigos dentro do alcance de &92361_ghdx&."}
+{"id": "LocalText/skill_desc92371", "revision": "f86851885682f98ea6d9157ef3e0c2d93c415d53e7782c00c83b45b91a32ff00", "ptbr": "Disponível depois de disparar &92361_cfcsxq& bolas de veneno. Dispara uma bola de veneno especial, reduzindo adicionalmente em &92361_jdbjblbl& a Taxa de Crítico dos inimigos atingidos por &92361_cmcj&s."}
+{"id": "LocalText/skill_desc92381", "revision": "818ca0047d8abf30c9533f6f4d888ef6e62314dde138b9a0377d78535b023803", "ptbr": "Cada ataque tem &92381_yxgl&% de chance de reduzir em 20% o dano causado pelo inimigo atingido por &92381_yxcj&s."}
+{"id": "LocalText/skill_desc92391", "revision": "aa505972ecc82b0d3d0387dab699246693ed3797a9700ff0201344e3550b3a6b", "ptbr": "Depois de reduzir o dano dos inimigos &92381_lzcs& vezes, invoca uma matriz de raio de alcance &92381_lzdx& por &92381_lzcj&s, causando &92381_lzwl|x3|f0& de dano por segundo."}
+{"id": "LocalText/skill_name_middle91011", "revision": "e9b64baea120a61126d9a14737c914146f22321fa1913ca2f49629a0885936e6", "ptbr": "Maldição Enfeitiçante"}
+{"id": "LocalText/skill_name_middle91012", "revision": "f0a85c047cc1889c8cd3c9fe2bbe647c0b357d2bb552d343b5d9653e530b054e", "ptbr": "Espírito da Confusão"}
+{"id": "LocalText/skill_name_middle91013", "revision": "5dd3a875180b672a96ee8014142a89bd63b242dfa0373d5eedf99425da35092f", "ptbr": "Hipnose"}
+{"id": "LocalText/skill_name_middle91014", "revision": "77080cdc60448dc8689a10bce217454a54ec7ada92b2cb91f9b1ff16cc801a75", "ptbr": "Espírito da Confusão"}
+{"id": "LocalText/skill_name_middle91015", "revision": "39dc6cf679660c5a519f9558f595e08a415e4c55a4ebda01f25c9ac28891c4e2", "ptbr": "Hipnose"}
+{"id": "LocalText/skill_name_middle91021", "revision": "1f7c445ec92c29afd60287331df564f8acb721af03348157d70a183133a57a0a", "ptbr": "Frio de Osso"}
+{"id": "LocalText/skill_name_middle910211", "revision": "8ee66ab3de9a80db128f662a88967daa16e3a4d8d457c3a5b4eba25d3b8eb5e7", "ptbr": "Frio de Osso Enfeitiçado"}
+{"id": "LocalText/skill_name_middle91022", "revision": "c3586decda66d804d0cd3e7a566b845591e0c3dddb1049e93e6215efc164b3c2", "ptbr": "Frio de Osso Enfeitiçado"}
+{"id": "LocalText/skill_name_middle91023", "revision": "4626a51f55577fdffafa39144082846fbca5f23357bab1ad1edfa0fc024c5c25", "ptbr": "Tempestade de Céu Partido"}
+{"id": "LocalText/skill_name_middle91031", "revision": "ac5d0857cd3de2037f3da6df5be646cf7d0400232d522e324e20aaf91f167e5e", "ptbr": "Som da Serenidade"}
+{"id": "LocalText/skill_name_middle91032", "revision": "58cdcac9646713a0e457a0d3f82b381046d409c4ddbb0820f6ab642ca842ae79", "ptbr": "Melodia da Lua Caída"}
+{"id": "LocalText/skill_name_middle91033", "revision": "c5c964eda9bcbf0edb57302d8009f56b62204129ecefa84d8e73313084054284", "ptbr": "Luz da Noite Escura"}
+{"id": "LocalText/skill_name_middle91041", "revision": "41a8612d06edbaf5a69ae85228132cc5aefb39e72cb6357609cc9b2c8206891b", "ptbr": "Ferrão Perfurante"}
+{"id": "LocalText/skill_name_middle91042", "revision": "d5b93f1ca36b676504f4b41a15d6e22f794191f4d1e40f90499e67de20d1662b", "ptbr": "Garras de Fogo Espectral"}
+{"id": "LocalText/skill_name_middle91043", "revision": "0c619fb7a7a34813fd953371e546c0233165d259ded6a432dcc69815f523cafd", "ptbr": "Sombra do Submundo"}
+{"id": "LocalText/skill_name_middle91051", "revision": "328bf1741957977f1f1fb53232de4e91139fd93961594785d1fbc5dabd898ee9", "ptbr": "Transferência Divina"}
+{"id": "LocalText/skill_name_middle91052", "revision": "e2faac22221cfe95e4b3f457c2ee80eaacff97ad00f88ad5fd3efbff9687f553", "ptbr": "Aniquilação Imortal"}
+{"id": "LocalText/skill_name_middle91053", "revision": "130e012396cee9d1ba78e624e846fef4bfc47f52355132a932d72b76c040698a", "ptbr": "Julgamento das Estrelas"}
+{"id": "LocalText/skill_name_middle91061", "revision": "c983752e71631f2cc9eceba1123372c792f189dc208a59bf61a7f96cd006a293", "ptbr": "Qi Sólido"}
+{"id": "LocalText/skill_name_middle91062", "revision": "2b26fc38ee2509d192f72ea637e43247575c3d81502f38891e939ab0d6ee24d3", "ptbr": "Explosão de Qi"}
+{"id": "LocalText/skill_name_middle91063", "revision": "b8e0c255f17f1ba1919276a832fe1fa2569e6ccc7c381e44e0db9bb6d1e33a3b", "ptbr": "Barreira do Guardião"}
+{"id": "LocalText/skill_name_middle92011", "revision": "b71c44111e090af8aad4cb3bb17c9b54f73eba78dd2c9a205f644eb2eedeb05e", "ptbr": "Maré Violenta"}
+{"id": "LocalText/skill_name_middle92012", "revision": "4a31542140ee50e0e32eef3dd9b9883fdc5dfb4e18e3a45cb4bd5a708d66d877", "ptbr": "Onda Feroz"}
+{"id": "LocalText/skill_name_middle92021", "revision": "6a4fa247231117f0a28d078c77961aa6c073b3157e861a768d60d8b7d80c0976", "ptbr": "Maldição Enfeitiçante"}
+{"id": "LocalText/skill_name_middle92022", "revision": "7c8e53d114a0b0fc9aec2c7e746e3c5b980947bede593c31415d2d1f1875e50d", "ptbr": "Chamado de Espíritos"}
+{"id": "LocalText/skill_name_middle92023", "revision": "9c9ed995a726103db5a3079bd0793d2cfb1739d686ce3c35eafc469c6a69586d", "ptbr": "Chamado de Espíritos"}
+{"id": "LocalText/skill_name_middle92031", "revision": "c27b93893a2b72573b960e709479356caeeb5bce4e88381792bea8c1226677a1", "ptbr": "Flecha de Céu Partido"}
+{"id": "LocalText/skill_name_middle92032", "revision": "138d948b27bfb0c076214419c48af1fc20488f1e33d70d168c48f1087032fc3c", "ptbr": "Salva"}
+{"id": "LocalText/skill_name_middle92041", "revision": "b90f8571eec237e0fc65161ea7c5f7c4b5bfecf5e1ff61043e49f2294e97a949", "ptbr": "Percussão"}
+{"id": "LocalText/skill_name_middle92042", "revision": "c112f39f8d37df63595b707cee731037ec50b2e59287e53f727db59609ad01f0", "ptbr": "Reavivar"}
+{"id": "LocalText/skill_name_middle92051", "revision": "db0912f5a583073831d337ceafc67062b419a1055c23047b13ae67777853b1fb", "ptbr": "Fio Cortante"}
+{"id": "LocalText/skill_name_middle92052", "revision": "7ea958dba159028838d419750ef799ef3ac1421cbbf29e9dfee6f9ff5b2893a1", "ptbr": "Dança de Lâminas"}
+{"id": "LocalText/skill_name_middle92053", "revision": "11856f41ad514f331aad163fd677fcc1e60e000f0ed762e7c359e0291c40bd80", "ptbr": "Dança de Lâminas"}
+{"id": "LocalText/skill_name_middle92061", "revision": "9390f949212c6d2e848847874e94deb5d4465245329299a561437357ef008bc8", "ptbr": "Chamado de Javalis"}
+{"id": "LocalText/skill_name_middle92062", "revision": "b429f78e9efe362aae148b98fce76edf962b80882f265ec9aeaec1161cb31843", "ptbr": "Retorno à Vida"}
+{"id": "LocalText/skill_name_middle92071", "revision": "a398bf3395f12f75f3663493668010c160fd0b749c4968c2691b70d59fa19b3a", "ptbr": "Força Acumulada"}
+{"id": "LocalText/skill_name_middle92072", "revision": "329895d50867e8658a5ffc405fc665974264f72b39da7e10503619425b77dceb", "ptbr": "Pisada de Céu e Terra"}
+{"id": "LocalText/skill_name_middle92081", "revision": "d4237fd2139a6b54685976a47a0018b64d136889b0a2ca517560f4fa28d1864a", "ptbr": "Desenvolvimento Sólido"}
+{"id": "LocalText/skill_name_middle92082", "revision": "b27f9034de78774872b3406458f4b16e3747d04acb38b8fa3fcf39c3bfca37d6", "ptbr": "Explosão de Escudo"}
+{"id": "LocalText/skill_name_middle92091", "revision": "cbdd0e9294d8ef27b562bb295c28a14d3da8f51a749b12e8b4657f39915a56de", "ptbr": "Meridianos Nutridos"}
+{"id": "LocalText/skill_name_middle92092", "revision": "a35b878d65ce8d8a51e1dd52a5819f1024530c6150fe30149249d6e4e9d54f3c", "ptbr": "Bem-aventurança"}
+{"id": "LocalText/skill_name_middle92101", "revision": "5b3ee769274a7caa56a4037472a6766a7fe85cdc9f2662096ae5a6cf6b3f3ee0", "ptbr": "Golpe Duplo"}
+{"id": "LocalText/skill_name_middle921011", "revision": "38522d75de35fd1c4a607d2148f5f9f8e38df90d114a39db1efc93dbd17c8aaf", "ptbr": "Véu das Montanhas"}
+{"id": "LocalText/skill_name_middle92102", "revision": "4f09eb612c5d2fde3d7ae84b0c23fc6d2af0ab775f1632df46a159e45e80c9f6", "ptbr": "Véu das Montanhas"}
+{"id": "LocalText/skill_name_middle92103", "revision": "7a94215a4a3c4c9f9fbd0975df4f6c2ff1d2db32b00e38676aa12efc5b7e77f7", "ptbr": "Véu das Montanhas"}
+{"id": "LocalText/skill_name_middle921031", "revision": "0bece246c282089e8e8e41fe60daf9b745e8417d3cf87e31c198da561961190d", "ptbr": "Véu das Montanhas"}
+{"id": "LocalText/skill_name_middle92111", "revision": "4da550482e704c76be8224f7799972bf51d2db368d2129216d7d2e5254808f08", "ptbr": "Impulso"}
+{"id": "LocalText/skill_name_middle92112", "revision": "610ad76577bf3858d03896b97cee32d2ffa7cac21495fe4818c23a7621dc1666", "ptbr": "Vitalidade Crescente"}
+{"id": "LocalText/skill_name_middle92121", "revision": "20c2cfd66bb5b651d4b4dd3534a3f1f0961c215eca16286d8980bd32de218fdd", "ptbr": "Absorção Divina"}
+{"id": "LocalText/skill_name_middle92122", "revision": "369ee3e024be0430ffb15e35066e17a3cd42b96e3b8670c61a8b5f27bb115d63", "ptbr": "Bombardeio Espiritual"}
+{"id": "LocalText/skill_name_middle92131", "revision": "6b079e1711d9df42576d6a9556fa5f1c17c73366906346fea223c4132fa981d6", "ptbr": "Chama Cerúlea"}
+{"id": "LocalText/skill_name_middle921311", "revision": "c071b2c883b0af61dc5db98027d48aef354bf47da192be0edf9ac08a2a90cf5c", "ptbr": "Chama Estalante"}
+{"id": "LocalText/skill_name_middle92132", "revision": "7f11ab8774f300b542803de293f5de6adc2b2da143c34abc46b60023a1f2ef06", "ptbr": "Chama Estalante"}
+{"id": "LocalText/skill_name_middle92141", "revision": "15ff4e48964cf0ff8d45cd5a413b000726ad5495bf1f05eeec246102352a5887", "ptbr": "Golpe Rugidor"}
+{"id": "LocalText/skill_name_middle92142", "revision": "20ef1e002444a20ceb21446d8c10ea7d812269c42f3c7bfcd1c78552f8eba234", "ptbr": "Vontade de Batalha"}
+{"id": "LocalText/skill_name_middle92151", "revision": "674c2c461002af4b66e58059f872fd2b4b019015fce7158849da040c8ec9d4c9", "ptbr": "Revitalização"}
+{"id": "LocalText/skill_name_middle92152", "revision": "7e3f86079970f37f37cdce693d6f98ed54266968e6ad8ec729ba06813787f280", "ptbr": "Retribuição"}
+{"id": "LocalText/skill_name_middle92161", "revision": "5e091dea07fbcbdb5d7e50898dcd7a4af9575ce6195ec38fda2d1bb4fd5cccd8", "ptbr": "Corte no Tendão"}
+{"id": "LocalText/skill_name_middle92162", "revision": "b928660efc7b86cd3429d7ac2ceb28dd6b2a10d467edb8b1a70b163445454b75", "ptbr": "Rompe-Ventania"}
+{"id": "LocalText/skill_name_middle92171", "revision": "6cb0dd4968207f05fa4c25321f8d64c42edbf27756faab3425ff96942fdf48ea", "ptbr": "Irir à Garganta"}
+{"id": "LocalText/skill_name_middle92172", "revision": "c0e335ef59c055da87a716b530d54e4e89147427ebd2b7ea06e7d12bcc25b7d3", "ptbr": "Sombra Devastadora"}
+{"id": "LocalText/skill_name_middle92181", "revision": "328e0d4ec20d36fb378eaae0b36c204a12697c1d2bcfd180fca750ac04f01b5c", "ptbr": "Miríade"}
+{"id": "LocalText/skill_name_middle92182", "revision": "193dd69e432beb393d0ce4cda74e0645d1e6c966e047bf99c8e1b52857fe1106", "ptbr": "Destruição Tóxica"}
+{"id": "LocalText/skill_name_middle92201", "revision": "4968a2457c6f317bcb44f98eba5409fdc2050488a23e3c64c7f10d490a4e3768", "ptbr": "Quebra de Ferro"}
+{"id": "LocalText/skill_name_middle92212", "revision": "3f979b3055adad09577a6ab9879dd433a345fb1cd7dfcbb8b29ba8827b3c52aa", "ptbr": "Caçador de Almas"}
+{"id": "LocalText/skill_name_middle92301", "revision": "521e55cb66a30ba082177857d9ecefec7eb51708b69451dedfdaaaa9e8f490d2", "ptbr": "Invocação Verde"}
+{"id": "LocalText/skill_name_middle92311", "revision": "519a4ca9938e865fc18f5393c6ef5bfdd654178a823bf53473287ad43f355561", "ptbr": "Armadilha Venenosa"}
+{"id": "LocalText/skill_name_middle92321", "revision": "b8956657fcf23bbdefed92e194b36ef87b5fe3ab21bfe0778944cb900e6f42d7", "ptbr": "Esvoaçar"}
+{"id": "LocalText/skill_name_middle92331", "revision": "09720e71853c68ae2029d5490ec7f47743126939526e50bd6c9160d927d972ae", "ptbr": "Rasar"}
+{"id": "LocalText/skill_name_middle92341", "revision": "a1b4da141543599c7a180e134f2b9bb05296db7e1fc1ccb6e9139c6c4ce851be", "ptbr": "Atração Arcana"}
+{"id": "LocalText/skill_name_middle92351", "revision": "3f8b6e15dcdf470571667a756b3e4931a2bd6fd749851cafa0b8614be3d6a240", "ptbr": "Silêncio"}
+{"id": "LocalText/skill_name_middle92361", "revision": "6eb7264291ad9f9c1c442c293059fb796ac6772ff2a7c58c2beed6d78131200b", "ptbr": "Salto do Abismo"}
+{"id": "LocalText/skill_name_middle92371", "revision": "3d0b88cd1ba30713fd7a0bbf55bce37c73be19962f3c8236ad4659944ac4d8f7", "ptbr": "Tonitrus"}
+{"id": "LocalText/skill_name_middle92381", "revision": "9f1aeabec8d033a6c7f8cd01163a440df726e373e14b1fd302d8483b950b46cc", "ptbr": "Alma Cindida"}
+{"id": "LocalText/skill_name_middle92391", "revision": "9668104cb551998a447b76ca89e6cbf025b46bb77978941e11deaa9e17b186e8", "ptbr": "Sonho da Partida"}
+{"id": "LocalText/spriteSub_1006201", "revision": "f978e20d64041f4b4409f91c63523c199a9b00092859cc4bd159884831f2422f", "ptbr": "A jornada é longa, e você tem tempo de sobra. Não há pressa."}
+{"id": "LocalText/spriteSub_1006221", "revision": "c18ab81a67d5c568fd1391188a0eff48f0e8f941126d692baaab848e017fe785", "ptbr": "Por que está relaxando em vez de cultivar?"}
+{"id": "LocalText/spriteSub_1006241", "revision": "c5a66baeae73a4a03bfff86142e969553ed775ad83d82ce2fd377ef7f86c0ce8", "ptbr": "Você está ficando mais forte. Muito bom!"}
+{"id": "LocalText/spriteSub_1006242", "revision": "edf0a310277e352fc5716ecdc9e7b03dae4109ba04e7f2da5048c51d5ba921d8", "ptbr": "A este ritmo, acho que os meus poderes voltarão em breve."}
+{"id": "LocalText/spriteSub_1006261", "revision": "dc9437640a270434054863c5f7be79812e5531b562282dbe38f9cf2b3ff6d89c", "ptbr": "Você não devia se esforçar mais agora que viu o meu rompimento?"}
+{"id": "LocalText/spriteSub_1006262", "revision": "bd2a48a39bff942306daa1f37d2c22713525fd69f2a5acff9219f3e79efcf44b", "ptbr": "Quer ser o meu saco de pancadas? Quero experimentar algo novo."}
+{"id": "LocalText/spriteSub_1006281", "revision": "4c7394885880b9867d1c4dfaed9fc0b2c0cf53f49614623b24cfce841a036c45", "ptbr": "Eu sei que os meus rompimentos estão acontecendo mais rápido que os seus, mas não fique muito para trás, tá?"}
+{"id": "LocalText/spriteSub_1006282", "revision": "6eb4f48e7a58ad6dc77e38243a1d70f977cb0dffb8a21e1bca1a2faaf1c7db42", "ptbr": "Isto é maravilhoso!"}
+{"id": "LocalText/spriteSub_1006283", "revision": "0f30ea22e702d7d1375ed2d59e05fbb465e100911e71af2004748d9cb409588e", "ptbr": "Se você finalmente me alcançar e os nossos poderes ficarem iguais... acho que posso explorar o reino celestial."}
+{"id": "LocalText/spriteSub_1006301", "revision": "95d8d3698bf0934c28101ae825ae0c30b36c1901ba8cdb46b9097450e7969262", "ptbr": "Se você quer ficar mais forte, veio à pessoa certa."}
+{"id": "LocalText/spriteSub_1006321", "revision": "95fc7529d09e0a08308d5d62285339e6288ed6a35dceb2514ea53c2cda227c4f", "ptbr": "Até nos virmos de novo."}
+{"id": "LocalText/spriteSub_1006341", "revision": "2e0b62c59aa1c6ad169b815a2f7d21b9c4c5b0788e6f0f43678fcac43692dd96", "ptbr": "Parece haver um poder imenso contido nestinha. Interessante."}
+{"id": "LocalText/spriteSub_1007001", "revision": "e0f527351abd6fc7d7c1d3a4f129575f2a329e08855cb28cbce53ddf664c6c5c", "ptbr": "Há algo importante que queira nos contar?"}
+{"id": "LocalText/spriteSub_1007002", "revision": "9502e98650c887df1f7ef198516b1ed54ab1fb4ed2d97e965ef6734475a8beb1", "ptbr": "Tudo é importante, seja sobre a família ou sobre o Estado."}
+{"id": "LocalText/spriteSub_1007003", "revision": "51f1554fa0e1c081fa6ef28e6db844ad456d38274ef511bb41eac75d329ff94e", "ptbr": "Se não tem nada importante a dizer, por favor nos deixe em paz."}
+{"id": "LocalText/spriteSub_1007004", "revision": "2a9723a9ef91a53ee0cc830fd42d452e7dfa8a45efcb4cac6af1e9ebbd6e633c", "ptbr": "Oh? Você cuidou de tudo?"}
+{"id": "LocalText/spriteSub_1007005", "revision": "559e43c85360adf2a1308d67ee4d6edf0770df55e5d31c9422fea023c6379b63", "ptbr": "Nos sentimos aliviados com o fardo pesado erguido. É feliz e triste ao mesmo tempo..."}
+{"id": "LocalText/spriteSub_1007006", "revision": "29a017ea1deeafacfcd123ef4b5dd863a88cfde0ea6b190bc0bfce68f0759ff3", "ptbr": "Algumas raças podem parecer fofas, mas dão muito trabalho quando saem do controle."}
+{"id": "LocalText/spriteSub_1007007", "revision": "a65cd4f203e4a4e750562d9e0889b164e845bb43d20e7b5ff04324eb8ead6158", "ptbr": "Hoje estamos... bem, de bom humor. Pode ficar com a gente um pouco mais."}
+{"id": "LocalText/spriteSub_1007008", "revision": "65e78875067be6d7442f8452c68a9e08a19ec273273f94bd4758447b7e2f49f6", "ptbr": "Quando era jovem, ouvi as histórias daqueles que abandonaram status e riqueza em busca de uma vida tranquila. Não acreditava nelas naquela época, mas agora consigo entendê-las."}
+{"id": "LocalText/spriteSub_1007009", "revision": "664b27eae91667dfdadf86d541a0b9907a4e351adfaf16a0355ae9c6bb207362", "ptbr": "Nós Dragões Flamejantes somos uma raça de alta autoestima e orgulho pelos nossos talentos superiores, e vivemos uma vida desenfreada no céu, criando inimigos sem conta. É tarde demais para mudar isso, e a nossa dominância não vai durar muito."}
+{"id": "LocalText/spriteSub_1007010", "revision": "8a97e100c64b33ed255592cd88951241c874acde1faf3f9075518c8e45961223", "ptbr": "Só depois de conhecer você comecei a sentir a beleza da natureza, as flores perfumadas, as paisagens deliciosas."}
+{"id": "LocalText/spriteSub_1007011", "revision": "fb86b1dee6b0533737172f671fa2de3a893791463cd2deccb4f531810b46883c", "ptbr": "Como imperador, precisei viver uma vida cautelosa e deliberada. Só comecei a relaxar depois de conhecer você."}
+{"id": "LocalText/spriteSub_1007012", "revision": "2c38c0ec7b7eff8acb37d36b862057fca111425a5b09517b1d7776a7bb70c959", "ptbr": "Morri pela minha raça na vida passada, e nesta quero vivê-la por mim mesmo... É um grande prazer conhecer você!"}
+{"id": "LocalText/spriteSub_1007013", "revision": "c34e78854d32d83bce6dd161d78c644f79cfe451e67ec0fc793dace5c3ab29e4", "ptbr": "Se algum dia tiver a chance de voltar ao céu, desejo voltar como um viajante ao seu lado, longe dos conflitos entre raças... É só isso que desejo."}
+{"id": "LocalText/spriteSub_1007014", "revision": "3fa44bb76ea91760fbc5eb629f057e57ad18e20875861917f13540f09ba92d25", "ptbr": "Vamos aceitar, já que você fez uma oferta tão sincera."}
+{"id": "LocalText/spriteSub_1007015", "revision": "2ac0ea87ba93e679b3dee73a13087edf047687c098f964cef6683b09f79ebc39", "ptbr": "Pode ser útil para nós. Vamos ficar com isto."}
+{"id": "LocalText/spriteSub_1007016", "revision": "68b547c07d01f375e9221682c407e9821ca55a895e5f66428166fef44ab0d24e", "ptbr": "Parece divertido. Vamos ficar com isto. Pode ir agora."}
+{"id": "LocalText/spriteSub_1007017", "revision": "e2161e599250de371aabcd5c54f5bbf5a8c34034517127d5e7fec29577d31418", "ptbr": "Sim, é uma coisinha bem agradável. Guarde para nós, caso se depare com ela de novo."}
+{"id": "LocalText/spriteSub_1007018", "revision": "26050b43a8ece85fc4722f209bc7f4d0ac8cfedb2682eae9e863a5425749d55e", "ptbr": "Ficamos um pouco embaraçados depois de receber tantos presentes seus..."}
+{"id": "LocalText/spriteSub_1007019", "revision": "1543639562ce060af090b08129ab78fcc497e920a9edb80af202b141ef81bf1f", "ptbr": "Bom então, não ficaria bonito para nós continuar recusando."}
+{"id": "LocalText/spriteSub_1007020", "revision": "1b62f33167c501aec9c8aa06a8cfbcb4748bcbda7bfbe25f173323418c165b40", "ptbr": "Você não precisa ser tão cortês na nossa frente..."}
+{"id": "LocalText/spriteSub_1007021", "revision": "3a3e2fc7c278b4a40e4828181f9aee346b1a398eff97d1af08e37e60adf9597e", "ptbr": "Hahaha, e olha, nós somos a personificação da justiça. Não tente nos subornar! Quê? Entrega já!"}
+{"id": "LocalText/spriteSub_1007022", "revision": "f5baec0cc8bff0df48ad2271d18201a95094f85def4b04e7a22aaf1fd332bcd6", "ptbr": "Nunca me senti cuidado nos meus anos lutando no céu..."}
+{"id": "LocalText/spriteSub_1007023", "revision": "90481dfb2bbe01049b958552cfdc38a6097d95c7f0323b7a0325a1fed6f9ee9f", "ptbr": "É uma honra conhecê-lo nesta vida... Pensando bem, cada uma das minhas escolhas foi justificada."}
+{"id": "LocalText/spriteSub_1007024", "revision": "cf2aba3b7f06f33d15832346e6c37097f582baf9658c4b778ae502dfe1fb2286", "ptbr": "Não se preocupe. Nós... eu não deixarei a sua oferta sem recompensa. Se pudermos voltar ao céu, deixarei você pegar o que quiser no meu palácio."}
+{"id": "LocalText/spriteSub_1007025", "revision": "7d5d253973972faa13b93ea093cb19ad927359a7f33432d5e2f6777dabce28f3", "ptbr": "Não serve para nós. Guarde para você."}
+{"id": "LocalText/spriteSub_1007026", "revision": "df3e75da12782d11ca945b108d8545142a7a5d24cb6b050069440c28ea79f7e0", "ptbr": "Não se preocupe. Só fala."}
+{"id": "LocalText/spriteSub_1007027", "revision": "a6240bb8a44dd9fade85dc71e3c92948b39621656b3bb93cb172a6ecfbb7d792", "ptbr": "Agradecemos, mas não vai ser de utilidade nenhuma para nós."}
+{"id": "LocalText/spriteSub_1007028", "revision": "6ff23d716b3b01f21747b60a95de62e8eb85bd5f1094c76d93895acabaaa5e77", "ptbr": "Temos os nossos favoritos. Suponho que você deva saber disso."}
+{"id": "LocalText/spriteSub_1007029", "revision": "209c151b54e6f6bb2e58a451d8352fc9f602e5993eb0b0269adb23f26501d21c", "ptbr": "Ok. Chega disso. Estamos satisfeitos agora."}
+{"id": "LocalText/spriteSub_1007030", "revision": "84343de48f0085ef24204ee4f65500cd0766f77b0a58ebe1bccf96a227acb457", "ptbr": "Obrigado. Gostamos, mas não precisa de mais."}
+{"id": "LocalText/spriteSub_1007031", "revision": "65643a45b68863c2867219c1756ff945d5aee44617584545a95e6de540f37c07", "ptbr": "Você! Pare de ficar rondando a gente o dia inteiro! Se relaxar no treino, vamos providenciar que você seja devidamente punido! Heheh."}
+{"id": "LocalText/spriteSub_1007032", "revision": "c139583636a5b75933ee02a82c9314c31801297e8cecef613a8e44f655c8bd9f", "ptbr": "Parece tão familiar, Poder Celestial pelo corpo todo... Será um rompimento?"}
+{"id": "LocalText/spriteSub_1007033", "revision": "2e4b620c6ee640b82216649942179ad65593d29e6bb21f77a5cba7f4e8c781fa", "ptbr": "Não é nada estranho um Dragão Flamejante talentoso romper durante o sono!"}
+{"id": "LocalText/spriteSub_1007034", "revision": "419532b28d2f2daa1bcd2981de9152ccd8c2a73b20bb2bdb30d005defa72520d", "ptbr": "A arte de governar pode ser toda sobre liderança, estratégia e gestão de gente, mas nós ainda apreciamos um rompimento de Reino de vez em quando pelo conforto e vigor que traz."}
+{"id": "LocalText/spriteSub_1007035", "revision": "bdb7f69df2557c08bcb6cd78a6d1f70b74280d190479208eaefaad9022c71f97", "ptbr": "É questão de tempo para recuperarmos o nosso poder de antigamente."}
+{"id": "LocalText/spriteSub_1007036", "revision": "c87b71a32981dcd8d0d8cc3278525052417609a6d0cddb93d5fd2ec7b2f55154", "ptbr": "Graças a você, cresci muito. Obrigado... Hum? Um monarca também sabe ser grato. Por que tanto espanto?"}
+{"id": "LocalText/spriteSub_1007037", "revision": "cb0aeb3bfdc60ae8803c2c80ce822426a4ded224d6369c4f14b1db3df4ed9182", "ptbr": "O tempo passado com você me ensinou muita coisa. Fiz a escolha certa ao vir para o seu mundo mortal."}
+{"id": "LocalText/spriteSub_1007038", "revision": "92cf4f581cdbd3cc74d350df980b5b998484a41d958102f35c28dce5e709ca3b", "ptbr": "O Poder Celestial que corre em mim me lembra dos meus súditos. Será que estão bem...?"}
+{"id": "LocalText/spriteSub_1007039", "revision": "f886550ab8356f433c18e2fbffd1cb405ee46b02ea53716a51a5a075352ddc9f", "ptbr": "Sempre valorizei a lealdade e as promessas acima de tudo. Se for formar um pacto comigo, terá de ficar ao meu lado enquanto viver!"}
+{"id": "LocalText/spriteSub_1007040", "revision": "31fcb1f6382d90c59fabd9c0ba569b73491e7b51adfff996a506a4bd20279cea", "ptbr": "Você... Deixa quieto. Não tenho nada a dizer se está decidido a fazer isso. Só me sinto um pouco triste."}
+{"id": "LocalText/spriteSub_1007041", "revision": "a02b4190c1ea043e5b06973fe777451fc72d7f2bf52c29906bcd5aaa134f30d0", "ptbr": "Este é o lendário ritual de combinação? Nunca o experimentei. É realmente mágico."}
+{"id": "LocalText/spriteSub_1008001", "revision": "a56c3dcb7b6aaa087d2c7b100ff747fb790f4c6459c3f1dba30c3b050f8e2f8d", "ptbr": "Ei! O que você está fazendo?!"}
+{"id": "LocalText/spriteSub_1008002", "revision": "c74db1f7d47619e10d66146e34582e9b7d0485f3b9b6e89e03447e1079a6ff47", "ptbr": "Tira a mão de mim!"}
+{"id": "LocalText/spriteSub_1008003", "revision": "9b23268b53e0e95901801547a4ded6879a09f56605317d6c54a917a2aec43e11", "ptbr": "Se continuar levando liberdades, não me culpe se se ferir!"}
+{"id": "LocalText/spriteSub_1008004", "revision": "6128f48bba581d1c0f00152cafc9731fa188fd40041454333aa50280f5270d5c", "ptbr": "Se... você não tem nada importante a dizer, vou descansar um pouco."}
+{"id": "LocalText/spriteSub_1008005", "revision": "250c5e6c9a565b8ee53aa2ec6f1efb7d7e9189044f7a821bb57263ad9c2f2366", "ptbr": "Tem algo que queira me contar?"}
+{"id": "LocalText/spriteSub_1008006", "revision": "e343d2b73553b066ccaabbd3e20bbb68df6343684ffdac58ff7476581061c4be", "ptbr": "Ainda sou novo por aqui. Por favor, me perdoe se fiz algo indevido."}
+{"id": "LocalText/spriteSub_1008007", "revision": "6d553d529a13d44532c3a8569b8c9a5c5309fcb515f1968faaff4f68f70d296c", "ptbr": "É um bom dia para um passeio."}
+{"id": "LocalText/spriteSub_1008008", "revision": "ffa0347b6e548ee641b2858a801faf78f5e8bbeba51d61814ea02f8deb6eee07", "ptbr": "Embora nós serpentes voodoo sejamos todos mestres do veneno, na verdade somos um povo gentil e não queremos conflitos com outras raças."}
+{"id": "LocalText/spriteSub_1008009", "revision": "13f852a62c593d87aa9f70dfb3fa452363e47bcdd3f52e7be3af17a9f452f0cf", "ptbr": "Se não fôssemos caçados pelo Clã do Javali Selvagem, eu poderia ter vivido uma vida pacífica."}
+{"id": "LocalText/spriteSub_1008010", "revision": "5fcef3920a518bff3b0d99d637a186b02fdce7e81a7d7af53fd9ad8b008ac0bd", "ptbr": "Se houver algo em que eu possa ser útil, só me diga. Farei custe o que custar."}
+{"id": "LocalText/spriteSub_1008011", "revision": "56a6bba3155d3d942d4db51fb7a82ef2159848ceea3e2d94fbb0b0b7b2e32520", "ptbr": "Sinto uma ligação profunda com você. Como você vê a relação entre nós?"}
+{"id": "LocalText/spriteSub_1008012", "revision": "8cd2f5f62d7db3e270e96e86409fbd44801e61b7b68e2a9026dc6c9f30699192", "ptbr": "A nossa capacidade de trocar de pele é como criar um clone nosso a partir da pele original. Parece que há uma arte marcial parecida neste mundo."}
+{"id": "LocalText/spriteSub_1008013", "revision": "716f9fa8d237af299375ea2d498ee55d0c1e48d251dff50a47c9483b1fc4a4f4", "ptbr": "Não sou bom com palavras, então guardo muitos dos meus pensamentos para mim."}
+{"id": "LocalText/spriteSub_1008014", "revision": "f139cac78c6410ec28a36a24037d4a369c3b5682094b2e2c67e8687b2c715feb", "ptbr": "Cura e veneno são as duas faces da mesma moeda, como o Qi e o Ar Sombrio neste mundo..."}
+{"id": "LocalText/spriteSub_1008015", "revision": "e9e31e0c4ebd95db235db0712a9be6706a8531224fa98e64ad672eb295e337f0", "ptbr": "Todos dizem que serpentes são animais de sangue frio... Mas sinto calor no peito, e me pergunto por quê."}
+{"id": "LocalText/spriteSub_1008016", "revision": "ad5a31455ecbce7d8514a85bb3c97c8cf2828d44a00cb25ed866c05755b21aa1", "ptbr": "Obrigado pelo presente precioso. Vou lembrar da sua gentileza."}
+{"id": "LocalText/spriteSub_1008017", "revision": "5bc0dacff537151b1ec95e0748581fe538aaeabcf4bf1bd7b9eb3779c5d9530b", "ptbr": "Vou ficar com ele se você insistir."}
+{"id": "LocalText/spriteSub_1008018", "revision": "8760ba8a4d9abb8261072bac66127f60140cb86ce305b1a0ecf290305ed8a4af", "ptbr": "Obrigada."}
+{"id": "LocalText/spriteSub_1008019", "revision": "91a9890230c5470119112b974321145699d878699acb73d97ddd330bd2de572a", "ptbr": "Você é tão gentil comigo, e com certeza retribuirei a sua gentileza no futuro."}
+{"id": "LocalText/spriteSub_1008020", "revision": "9c9b5d020a45b3678abd798f64249cf597e080b53886d7760dd599b143f57e37", "ptbr": "Embora me sinta desconfortável em aceitar, eu gosto muito disso. Obrigado."}
+{"id": "LocalText/spriteSub_1008021", "revision": "41ffbfc49cfc8f1d256ac10db89ebf35a9385f6d7b381453fe58113d0a60f0c3", "ptbr": "Se esse é o seu desejo, com certeza não vou te recusar."}
+{"id": "LocalText/spriteSub_1008022", "revision": "2b97e855eaeb0e355da60e2bcc02894ca5aa4c7b74505ef497740d989bb59e74", "ptbr": "Acho que está tudo bem eu aceitar isto agora que estamos próximos, haha."}
+{"id": "LocalText/spriteSub_1008023", "revision": "a7ae65ba525e75274395d0a66a02c2c2ef196228eaffe04cd193f9e5d45d0e01", "ptbr": "Não consigo te agradecer o suficiente por cuidar tão bem de mim."}
+{"id": "LocalText/spriteSub_1008024", "revision": "fc54291cd15ba7068c1d922ca5c209b48a0e3794a6776e62874819d7a7b927a5", "ptbr": "Devo demais a você... Tanto que quero retribuir pelo resto da vida."}
+{"id": "LocalText/spriteSub_1008025", "revision": "1477d0119340b8ebee3ee4e0194c50a61d0d30237bcb16528f45285d748c421c", "ptbr": "Se eu não puder ser útil a você, nunca terei paz."}
+{"id": "LocalText/spriteSub_1008026", "revision": "698b7cb43fa64527fdc310b94a464f2722d1ba0bf5bfda40f78cba090f7c92fa", "ptbr": "Agradeço muito, mas não consigo usar isto. Desculpe."}
+{"id": "LocalText/spriteSub_1008027", "revision": "1ad4309aa3f521d1b85f17fe5b2f5ed6c6c3f9ab47896cdf35467b16ead60925", "ptbr": "Isto não é adequado para mim. É melhor você ficar com ele."}
+{"id": "LocalText/spriteSub_1008028", "revision": "5f128fe26442f7646fd510805f94f59a547860b355381eec1e4ed40f8987cb76", "ptbr": "Haha, não precisa ser tão formal comigo."}
+{"id": "LocalText/spriteSub_1008029", "revision": "2f22cc39f45e1c6429e8cda322c5b91c4b7c1968b9e3cc2365cf3eab2fc087a6", "ptbr": "O que importam estes itens mundanos, desde que tenhamos um ao outro? Estou bem desde que você esteja aqui."}
+{"id": "LocalText/spriteSub_1008030", "revision": "e640bfad14e365a9fe0c792d956a177312ba78f30947884fc55d5392209b337f", "ptbr": "Você deveria ir agora. Estou um pouco cansado. Talvez precise de uma pequena hibernação."}
+{"id": "LocalText/spriteSub_1008031", "revision": "ceacb682c5c523cf53fd93f2a2071ab8c5dc89a2e0131720ab86c03de0686f3b", "ptbr": "Bem... Talvez você tenha assuntos importantes para tratar. Não desperdice o seu tempo rondando por aqui."}
+{"id": "LocalText/spriteSub_1008032", "revision": "c69b1496387f05fd4ad7c4eb66887a07a39574c5e1eb181622daae7a0d4d1f8e", "ptbr": "Em vez de matar o tempo por aqui, prefiro viajar com você para apreciar a beleza deste mundo."}
+{"id": "LocalText/spriteSub_1008033", "revision": "ac1b04c9fc31855eaed190ddc61ac0a36e5e59ce84a0b3b22e0ea9c4f13bea51", "ptbr": "Este poder... me lembra da época em que percorri o céu inteiro coletando o sangue de outras raças."}
+{"id": "LocalText/spriteSub_1008034", "revision": "476206f334b0bb33088429ad2ef525030e9ba651b05f3bfa49b155742edced93", "ptbr": "Fiz um rompimento. Estou ficando mais forte e, com sorte, mais útil."}
+{"id": "LocalText/spriteSub_1008035", "revision": "b520a30b2d6ab2d2f19cee452b3f71104340dd14f39828403ddee0f3f51880f7", "ptbr": "Estou ficando cada vez mais venenoso... digo, o meu veneno. Não precisa se preocupar com isso."}
+{"id": "LocalText/spriteSub_1008036", "revision": "ed020e234711e4fa8f21afee567b547fca4220b1fcdb5d369b00e20c35861b1d", "ptbr": "Um rompimento sem passar pela hibernação. Temo que vou trocar de pele de novo em breve. Haha."}
+{"id": "LocalText/spriteSub_1008037", "revision": "4a595dd64c9a48b96e298dcc610570e83bc433517d29b1d008d0c7e80403747d", "ptbr": "Sempre que faço um rompimento, a sua gentileza me atinge com mais força que antes."}
+{"id": "LocalText/spriteSub_1008038", "revision": "cb4a5257efa94eb746613b982724e86721216cd507e6a455097dc1e98f87818e", "ptbr": "Você é o significado da minha existência e da minha vida."}
+{"id": "LocalText/spriteSub_1008039", "revision": "d14f05f9ab77164fd615cc83f8c99177cafecab8ba9f4ce0f6c165cad69004ab", "ptbr": "Sinto-me abençoado por ter o seu reconhecimento, e isso me deixa humilde."}
+{"id": "LocalText/spriteSub_1008040", "revision": "7fb7fed75a20b9c0526c83caa9c4ca822bf149ff998de89c4d7fa2edd9deadf0", "ptbr": "Não sou forte o bastante para bem servi-lo. Sinto muito."}
+{"id": "LocalText/spriteSub_1008041", "revision": "bda392e7c4cf5a24bbc04cb3cc0bdcebec432001f01e44e4ba7b619d3bd07594", "ptbr": "É aqui que vou morar? Parece bonito."}
+{"id": "LocalText/spriteSub_2001001", "revision": "99f2d1746974a30b408d2fab0254cf092c00fe03530248a53f99f8deff7b494a", "ptbr": "Não sou muito bom com palavras."}
+{"id": "LocalText/spriteSub_2001002", "revision": "ff0ecb593e54859a0783a723197e6e84e420db6da75402449ce0347d2d98d1f4", "ptbr": "Obrigada."}
+{"id": "LocalText/spriteSub_2001003", "revision": "6c3b4dbcc40b3bb3e06bce3f154eaee69f5f3143b4acb1bb678a90388d535204", "ptbr": "Está tudo bem."}
+{"id": "LocalText/spriteSub_2001004", "revision": "b2d7d5b67c7a20b4be78e80431b153252e77b787d20fcd637f15b122533160ae", "ptbr": "Por favor, pegue de volta."}
+{"id": "LocalText/spriteSub_2001005", "revision": "e37f8cad24819ce92dab6a40e1163e84e580161912f0375f65955291c6afd127", "ptbr": "Mais um rompimento."}
+{"id": "LocalText/spriteSub_2001006", "revision": "3e166b2b968619b0554c59cfae09bc887b44bf07137eff1cd285c3ae9affcfc4", "ptbr": "Entendi."}
+{"id": "LocalText/spriteSub_2002001", "revision": "f476fdcc1bda5935e8a5d66cf0280b7714e0192e0a8abf1ebb9bf5c2f2a3529a", "ptbr": "Olha só isso!"}
+{"id": "LocalText/spriteSub_2002002", "revision": "47d6db1b6298e8ba733bd1c47d0008fa34a3ffb609f0173cd0ce5a3364533c8e", "ptbr": "Um sorriso pelo seu presente."}
+{"id": "LocalText/spriteSub_2002003", "revision": "8510c94c9f181dbf62ff6dddedc24b548195274b520723bc27f6c9a3fab3b359", "ptbr": "Não, obrigada!"}
+{"id": "LocalText/spriteSub_2002004", "revision": "fba847570e394bdda4b0f978bcdb04b7cf92533377680957a8a76e62619b7a67", "ptbr": "Por que você não aceita um não?"}
+{"id": "LocalText/spriteSub_2002005", "revision": "f751476e9f4ef4947b3788a5f088ede2b65aa29c60c8d8e53d4891de55ccb243", "ptbr": "Acha que sou bonita?"}
+{"id": "LocalText/spriteSub_2002006", "revision": "8ce2fba4f6f8d6022bd9389c143a7dc0b9d9b53a43d0d6541665d14a47ad86e1", "ptbr": "Estou derretendo!"}
+{"id": "LocalText/spriteSub_2003001", "revision": "e57e78d1218eb94161d6e42cb50c6af7ec6c34c337786f585796ab88a4cdf1dc", "ptbr": "O caminho dos céus é como disparar uma flecha de um arco."}
+{"id": "LocalText/spriteSub_2003002", "revision": "3750453e72a100f7f63a5520a4b66c37049259eb1449276c18ddbf237041bdeb", "ptbr": "Obrigada."}
+{"id": "LocalText/spriteSub_2003003", "revision": "0f5275b91350ac9abd30e9c35763dd8718be8df4f96180f2db4ef75c068f15f1", "ptbr": "Deixa passar."}
+{"id": "LocalText/spriteSub_2003004", "revision": "11e40cd02f62a607e11faa99fdd4f6d2b57d56acce6298c07d3ccb0b9dae7d6f", "ptbr": "Sem problemas."}
+{"id": "LocalText/spriteSub_2003005", "revision": "db9c56dfded37a060bc5d26cd94c079321bfa128993b4963ecfeaeb96e129b9a", "ptbr": "Eu sabia."}
+{"id": "LocalText/spriteSub_2003006", "revision": "c7bf67922752c5d5ec6dfc57c65d45acea3dcff3577b216840f2c355ac44654a", "ptbr": "A combinação é necessária se aumentar a minha precisão."}
+{"id": "LocalText/spriteSub_2004001", "revision": "d6cddcdd70e8d4d2810b12d20407d5cf4f5365e0ff2aa989e1a12a33ef790f3c", "ptbr": "Eu levanto mil libras!"}
+{"id": "LocalText/spriteSub_2004002", "revision": "96205cbf37769053311689cfb8d5b6e1c0c6e2998977b0389e675d9870b439f5", "ptbr": "Pode me dar mais. Eu dou conta."}
+{"id": "LocalText/spriteSub_2004003", "revision": "cea11039a9cbd8574ae7451e9e9d5a2514bbc39c572afdf039375013843fc0b0", "ptbr": "O que é isto?"}
+{"id": "LocalText/spriteSub_2004004", "revision": "8ff2b824fd898de3b726132a79909a0c9b46392470b8887fc859838e04c41d6f", "ptbr": "Beleza. Pode ir."}
+{"id": "LocalText/spriteSub_2004005", "revision": "7af3657077af1e152bd549466ccc41fa1564fc8a462346ed77c29e155ac0cfc3", "ptbr": "Da última vez movi uma colina quando saí do treino. Será que desta vez vai ser pior?"}
+{"id": "LocalText/spriteSub_2004006", "revision": "bccc4bacd988a73a15e8d0da7b93fdc1b323b21f1e683b0a7cc01970c3569c62", "ptbr": "Por que parece que estou sendo cozido com esta coisa o tempo todo?"}
+{"id": "LocalText/spriteSub_2005001", "revision": "252239bdd04bfe673f2ff20668ef02e34f7aa9798702475e5d622970a3e11448", "ptbr": "Esteja preparado antes de o meu chifre soar três vezes."}
+{"id": "LocalText/spriteSub_2005002", "revision": "f1e4e63e411e420b61c26ad0928155c00f398a07a216c30cb5863290f97e29d5", "ptbr": "Aceito as suas ofertas com prazer!"}
+{"id": "LocalText/spriteSub_2005003", "revision": "4e168717b56e8f868fbf9343256d84bc0a3f7b67f4a38007106fbdbef6947fbb", "ptbr": "Não posso aceitar isto."}
+{"id": "LocalText/spriteSub_2005004", "revision": "921a4d8c01b6b9d1688cbc200f41675654a986b7733558a640ec0b14b3c72289", "ptbr": "Você é gentil demais."}
+{"id": "LocalText/spriteSub_2005005", "revision": "da8307d0735dd4ace3e26ba9f35624439a94c8f1c04c70b4e25fd001f95de24e", "ptbr": "Senti algo se abrir no meu peito quando toquei o chifre. Será um rompimento?"}
+{"id": "LocalText/spriteSub_2005006", "revision": "686d61fcf36de3945ae63cfdd03011cbe63fda63ebd11e5ebac1fd2fce9744af", "ptbr": "Se for necessário para a batalha, então eu me fundirei com você."}
+{"id": "LocalText/spriteSub_2006001", "revision": "82594ff32487697f6abe114b47feeba7918d1eb42bcd49706ebcdcb015daf1a0", "ptbr": "Beba o álcool para cuspir o carma das suas três vidas passadas e três vidas futuras."}
+{"id": "LocalText/spriteSub_2006002", "revision": "aae0c6788120b15655d9fe0f31048ee3d0faf241d65bf49b077e8602cc1b9362", "ptbr": "Eu costumava beber de um chifre de rinoceronte, igual a este."}
+{"id": "LocalText/spriteSub_2006003", "revision": "c8f9fca82ce1366fb68d227c9421ed83bbc2cb8111bd1f9c2f304ca9bb296502", "ptbr": "No momento, só quero o melhor álcool que houver."}
+{"id": "LocalText/spriteSub_2006004", "revision": "b6a19031178bee0166c6795c0eeec77207ce75749bcb84fac06f9e7978ed2e3c", "ptbr": "Vou tomar um drink, e ninguém pode me impedir."}
+{"id": "LocalText/spriteSub_2006005", "revision": "4d1c5f04e06d387b50ae7cfe07a59e5fd7b163481884759854474839b5df5013", "ptbr": "Sempre achei que as runas em mim eram proféticas, mas acho que são mais tipo... conquistas."}
+{"id": "LocalText/spriteSub_2006006", "revision": "47ec9e0c7b84ecabb0f4dc57b0b89eb9a86d6dd6b48554e3ed809e931f98c103", "ptbr": "Se eu for forjada junto com isto, talvez alcance um novo patamar."}
+{"id": "LocalText/spriteSub_2007001", "revision": "c4b6955b57403b84c5a725aa9cdc6f6de498cdfbb4e207822f4fd5881267d3ff", "ptbr": "Sabe o que é ba-dom, ba-dom-dom-dom?"}
+{"id": "LocalText/spriteSub_2007002", "revision": "984f532b1d968d0e966ac1d1f9bd9956d73ccc2440972df569e51dbabd8baf41", "ptbr": "Posso bater num tambor com isto?"}
+{"id": "LocalText/spriteSub_2007003", "revision": "7dd80124252647e4255ae569c92fb3e6990121d97dcd1eff60e618aeaa083a49", "ptbr": "Não posso aceitar isto."}
+{"id": "LocalText/spriteSub_2007004", "revision": "18183bb5dff36132aad754cba8a05d624288e941c24b177d98aa67dfeb8635b9", "ptbr": "Você é gentil demais."}
+{"id": "LocalText/spriteSub_2007005", "revision": "00fc647b25b63741dff1978bc2827665e377fe1cab13d70d0491a98318042661", "ptbr": "Senti algo se agitar no meu corpo, e soube que o rompimento estava perto."}
+{"id": "LocalText/spriteSub_2007006", "revision": "a7f4527d9eab06b99f541b5bdfd9c886267383e32caac7d5b2ed4973105c00f8", "ptbr": "Trabalhar... trabalhar com esta coisa?"}
+{"id": "LocalText/spriteSub_2008001", "revision": "13896b04b95acdf27326e7a7876fa60691563019e15211b64af479117d770e60", "ptbr": "A-A faca!"}
+{"id": "LocalText/spriteSub_2008002", "revision": "59e00fe6522a778b981c144c3f7ce32fbc79f76803f63e80747dd207cbfe5865", "ptbr": "Vou usar isto para dar uma lição naqueles tolos!"}
+{"id": "LocalText/spriteSub_2008003", "revision": "70b313d1aaeb0d4e3f486ea67be13945ebf6e03b7720d0494276437b3e2b9416", "ptbr": "Eu pareço alguém que gostaria disto?"}
+{"id": "LocalText/spriteSub_2008004", "revision": "0fe33b012eb4aca1e51d9cc126cb20b6d1df167fb196fcec2eb99e28c2348cf5", "ptbr": "Por favor, pegue de volta."}
+{"id": "LocalText/spriteSub_2008005", "revision": "65e6b084b0c6de881e52882f4dcd8fcd57d973013659f00586ca1618d211d62a", "ptbr": "Quero experimentar uma arma diferente quando ficar mais forte."}
+{"id": "LocalText/spriteSub_2008006", "revision": "5db4d3e5f47c54c353c74bd6acd39039c1dd9b8d3a1b43041936cd3feee6edbc", "ptbr": "Vou conseguir cortar as coisas depois da fusão?"}
+{"id": "LocalText/spriteSub_2009001", "revision": "6743384ef981f9bca53dc68290ad9dd8c05cb0d3089a620d3f901dc59d8cacaa", "ptbr": "Há significado em tudo."}
+{"id": "LocalText/spriteSub_2009002", "revision": "493cac28509a837c33b2c103e48b3e9c3712a670ff77b2323bdc6ba8903bc7ce", "ptbr": "Você será punido por não aceitar o que os céus oferecem."}
+{"id": "LocalText/spriteSub_2009003", "revision": "ea5d533cdf08cb39e01e913683001fbbf74cabb19913e592119c2af7cedddfda", "ptbr": "Não é ruim, mas não senti nada."}
+{"id": "LocalText/spriteSub_2009004", "revision": "9f521398fbb9fd39ca0d7710efed89a59e0e2ff08f906d2f4ca83716c0bd19df", "ptbr": "Não é necessário."}
+{"id": "LocalText/spriteSub_2009005", "revision": "474c232dac4f91e74ef4c0a41384ab39c4077425da2fff153d4a3e9403fc6ff8", "ptbr": "Consigo sentir as mudanças do mundo com mais intimidade depois deste rompimento."}
+{"id": "LocalText/spriteSub_2009006", "revision": "a71c3f7090377747f77a2ece35f1778d9a894e98da44f133520b9736e3b8f3ca", "ptbr": "Se é para eu ser combinada com isto, então aceito."}
+{"id": "LocalText/spriteSub_2010001", "revision": "86d48e536149f761f196650e731aeb7ae36e2350e6d32604f44302c8fc19aa2d", "ptbr": "As chamas parecem roupas feitas de nuvens?"}
+{"id": "LocalText/spriteSub_2010002", "revision": "3648a7ebac4d9fe925c643ee74161368bf785d17c3b4d85f56429e37af0a2cd1", "ptbr": "Beleza, aceito."}
+{"id": "LocalText/spriteSub_2010003", "revision": "dba376a5a97574452c589d94dbba6ccff3432ee10c6eb24e291b1a561d50171a", "ptbr": "Desculpe, acho que isto não é para mim."}
+{"id": "LocalText/spriteSub_2010004", "revision": "135879eceb42fe6b135c0d686c91aa3b03459bc39474995f15e49c9aab202225", "ptbr": "Você é gentil demais."}
+{"id": "LocalText/spriteSub_2010005", "revision": "eb9efc65d05d14bd9a9f3a3e69e4d0705ff15ef33a8bfa4765e5c5b02a204d9d", "ptbr": "Ouvi dizer que as penas de um pássaro de jade brilham em cores esplêndidas quando ele atinge a iluminação."}
+{"id": "LocalText/spriteSub_2010006", "revision": "c6607c2f926dab7c053ede4083c58348aca7caa1eb13fc68f2dfdc15fd27b71a", "ptbr": "Esta fusão é um nirvana, e acho que o rompimento vai finalmente acontecer."}
+{"id": "LocalText/spriteSub_2011001", "revision": "059dbb801c13e478bcf19c28dece1109d2d1793e94bdbfdaaa37a4e90f423a82", "ptbr": "Por que esse rosto tão surpreso?"}
+{"id": "LocalText/spriteSub_2011002", "revision": "db1b0be3a3b096964532a3063372f82b620a386129f4d5798e696f262557597b", "ptbr": "Excelente, adorei."}
+{"id": "LocalText/spriteSub_2011003", "revision": "1a5e2c85eee786e1f54b96ff39db9100ebb2412829cb784a99d02c45b48366c8", "ptbr": "Não posso aceitar isto."}
+{"id": "LocalText/spriteSub_2011004", "revision": "4ad34e5686a29f7ba620d999abc88397849d64ddf4691718f8238fc8ffe227db", "ptbr": "Você é gentil demais."}
+{"id": "LocalText/spriteSub_2011005", "revision": "ccecec3b1ba636275e1b5037abd0eb3fb81459c33187a3ea1299b870e3f43343", "ptbr": "Acho que agora posso revelar de verdade o potencial desta lança."}
+{"id": "LocalText/spriteSub_2011006", "revision": "b6847f27a51d52c4ea4cc1514c1caf24bbac909b06c80a21b4ce5337bfb6b530", "ptbr": "Vou desaparecer depois da fusão?"}
+{"id": "LocalText/spriteSub_2012001", "revision": "4709be4d0fcdc8c782377a4c3fb4228bc6e8aabe40f8a6e0c8676966a84439d7", "ptbr": "A dor passa depois que eu agito o meu lótus de jade."}
+{"id": "LocalText/spriteSub_2012002", "revision": "cf0a1b1624b76526b96a08524b2b864b075cb3a119a6c45b86c3a7eb9bf1bf0c", "ptbr": "Este item é muito útil. Obrigada pela gentileza."}
+{"id": "LocalText/spriteSub_2012003", "revision": "1c4c239e6b1f8ff34e4ef7e68e5dfb89c5178a53bbbbe4eb06b8c4e13dbcd442", "ptbr": "Sou muito grata."}
+{"id": "LocalText/spriteSub_2012004", "revision": "41540012bdc15bc08705f9a5a1d4fcba6b1ded2807df50a75dee47d618e2016d", "ptbr": "Você é gentil demais."}
+{"id": "LocalText/spriteSub_2012005", "revision": "bc3ad40741dac9f03d61c952f6d01986c2a806badae7918714369d17bc59bd4a", "ptbr": "Parece que consigo ver através do caminho celestial e salvar mais vidas."}
+{"id": "LocalText/spriteSub_2012006", "revision": "b83da14ab70ac3c9aa5c8d0c2c20f34ce5b613ce8affa5c04dd950be25716e9c", "ptbr": "Se eu puder ajudar a Youling a salvar mais vidas, então me fundirei ao artefato."}
+{"id": "LocalText/spriteSub_2013001", "revision": "8785bcd713ba902fa3b1cf459b677dba2280034ffb00f3c8117b0d128a55957a", "ptbr": "Corridas curtas não são problema. Vai correr comigo, então?"}
+{"id": "LocalText/spriteSub_2013002", "revision": "b8ab057d09f9b6e758ac49c41492bd480b5e8f2c72bad59f281d6c178ca3a816", "ptbr": "Obrigada, meu amigo."}
+{"id": "LocalText/spriteSub_2013003", "revision": "7382ce8bdf26e859dad0ea6815915f5534738e7ec84cb9dc82f02d0ede6d9241", "ptbr": "Não preciso disto."}
+{"id": "LocalText/spriteSub_2013004", "revision": "bdc277fac615e2fe0feb2808d75fc5dc21c51a3d45504dc67a9cffbc8d304ffa", "ptbr": "Você é gentil demais."}
+{"id": "LocalText/spriteSub_2013005", "revision": "6677d671bcacd61a6c45c6b55ee98b9d5cbc2e7859340bb08839038575432b29", "ptbr": "Quê? Você consegue ver a aura roxa ao meu redor?"}
+{"id": "LocalText/spriteSub_2013006", "revision": "978f15caa162196297bed3b23811572f87e41f5eb0979497ccff930e71586645", "ptbr": "Nada..."}
+{"id": "LocalText/spriteSub_2014001", "revision": "a47b35f926691663efcd5d7aa593839797f52a1929d128786efa7d51b742162c", "ptbr": "Por que fica olhando nos meus olhos?"}
+{"id": "LocalText/spriteSub_2014002", "revision": "195f2a0230fd5a6d219193d09070a8f976cb180a84b6a25a0c22a36c78f8fd27", "ptbr": "Sou muito grata por isto."}
+{"id": "LocalText/spriteSub_2014003", "revision": "a9e7b64877737d4dbd320123ebbb42a3f6cb484ec92a77dbd8c83aabbe7c6204", "ptbr": "Deixa quieto."}
+{"id": "LocalText/spriteSub_2014004", "revision": "c6f49cfac5c6fb00fadaf1dc3b1c50d187ba9ceb168a747f4d64908245dfc253", "ptbr": "Você é gentil demais."}
+{"id": "LocalText/spriteSub_2014005", "revision": "6e855fee61be20557f83098e6031a00ff5e47b74831cb19d5562ec70ae69ef85", "ptbr": "Quero experimentar algo novo depois que escurecer."}
+{"id": "LocalText/spriteSub_2014006", "revision": "7e30db9b68a9df71292fe8618456c0fad24d1c57df7d4e5b78e6bb05c880c863", "ptbr": "Vou sumir depois da fusão?"}
+{"id": "LocalText/spriteSub_2015001", "revision": "190cf2341b8a150212f515559942bc3596b48f4224199feadea155a760d8317e", "ptbr": "Esta sopa vai te enfeitiçar. Tem certeza de que quer experimentar?"}
+{"id": "LocalText/spriteSub_2015002", "revision": "d6c7a2bc4e1cd970a29395499e1efba1b3b6393eec35bdeee72603632aee168d", "ptbr": "O que é isto? Um sapo? Uma centopeia? Ou ossos de uma fera rara?"}
+{"id": "LocalText/spriteSub_2015003", "revision": "a8909a3b3afeedfc2cab1b211573ece0f3e04db7c2ce1ec36ca2b8e9dd21ba44", "ptbr": "Você achou mesmo que eu iria gostar disto?"}
+{"id": "LocalText/spriteSub_2015004", "revision": "ddc6bb7e728e151a94709bfff97d6ae05b20452d86d1c5ea5a3fe223889f7d20", "ptbr": "Você é gentil demais."}
+{"id": "LocalText/spriteSub_2015005", "revision": "1e5d4a45d84e8c72231778ea26816575297fd2bb64d23353170e191202c949b2", "ptbr": "Tive mais algumas ideias. Devíamos capturar uns monstros pelo caminho e cozinhá-los."}
+{"id": "LocalText/spriteSub_2015006", "revision": "ef93d0886a0aa4140e8bccfe3e64a4c385aa1887ea466d55c4de7d9f600a72e2", "ptbr": "Deixa eu cozinhar uma sopa que alivia a dor antes de me fundir."}
+{"id": "LocalText/spriteSub_2016001", "revision": "1ff35db6e9fb9f1275d4ebdeaab2bc43907c89550f4bd0e2a5a5f041688be331", "ptbr": "O meu traje significa o meu posto."}
+{"id": "LocalText/spriteSub_2016002", "revision": "f0bd2e6ec15b22a114579a735748b3685e9a9ef1793e76efb17b18fd39a04fdd", "ptbr": "Obrigada. Mas tem algo que você queira de mim?"}
+{"id": "LocalText/spriteSub_2016003", "revision": "ce24729aea355b45ceef46f5b4fd2d229b64d4b3f0e9b9ef888522ca37ce4728", "ptbr": "Você devia guardar isto para você."}
+{"id": "LocalText/spriteSub_2016004", "revision": "ba402d418dffc14f7f692aa92d0701ac1873d8d5b1a92d2918d4dbe2a530071b", "ptbr": "Você é gentil demais."}
+{"id": "LocalText/spriteSub_2016005", "revision": "2d07734051196fec71965e3a7992f6f04f6583d721b55e3c99ffd9784a276827", "ptbr": "Agora acho que consigo realizar qualquer coisa neste mundo."}
+{"id": "LocalText/spriteSub_2016006", "revision": "1c814533825e6c6939acd3c09dce557bc1e983eee07721b7297e332dce7f8281", "ptbr": "O meu posto ficará ainda mais alto depois da fusão."}
+{"id": "LocalText/spriteSub_2017001", "revision": "f272d8c60c7d6ea140efa6bc54428d5b1a782236b86c67c81c672b09329c2acf", "ptbr": "O meu corpo é uma régua. Eu já sei se vou acertar um alvo antes de socar."}
+{"id": "LocalText/spriteSub_2017002", "revision": "71a81a73219ee55928d3c15903c9bc81f391a9801de11bff3021be1a9cda1143", "ptbr": "Vou aceitar este presente e te ensinar umas técnicas em troca."}
+{"id": "LocalText/spriteSub_2017003", "revision": "09a595934c14d0829e3e7b8f430b46cb01078215d9359f1e675807aa147dc018", "ptbr": "Não posso aceitar isto."}
+{"id": "LocalText/spriteSub_2017004", "revision": "03959aa1a114ff06cd799c7b3e860e100e475d90dc596c92123864f896ae3eed", "ptbr": "Você é gentil demais."}
+{"id": "LocalText/spriteSub_2017005", "revision": "271b4cf3ed88a9a80c8becf980784dffef5bcc60be605710257b57eacf7680cd", "ptbr": "Sinto que algo acabou de romper e chegou ao topo da minha cabeça. Será que finalmente abri os meus meridianos?"}
+{"id": "LocalText/spriteSub_2017006", "revision": "8727fbb99c2c588578191fa0a9d19d7879e95cf59d66d8c03b43af94d8d02043", "ptbr": "Vou realizar o meu sonho de aperfeiçoar as artes marciais se me fundir com esta coisa?"}
+{"id": "LocalText/spriteSub_2018001", "revision": "b8053ad434aa3ab91bc965aa24930a1f6153792fee3a7c3dbc81147d6c3a3941", "ptbr": "Use o meu artefato para invocar água."}
+{"id": "LocalText/spriteSub_2018002", "revision": "2f6dd11aede27876467130149c5a7ba198073ad120e85c780134d571e0fcb247", "ptbr": "Você leu a minha mente."}
+{"id": "LocalText/spriteSub_2018003", "revision": "4c4777fb4899fb9d7a400fed0306de991fd2bee0918ea9cb68e10f57584e014c", "ptbr": "Não posso aceitar isto."}
+{"id": "LocalText/spriteSub_2018004", "revision": "2d9a4d94d84d00a7371b59647ac994b669dbd5ba4ab7ac07bf31b512d45c7014", "ptbr": "Você é gentil demais."}
+{"id": "LocalText/spriteSub_2018005", "revision": "8f951029b4c56ef7071b2c5ef68f8607eb78a919de3f69cd11ad98e0be4bd5d1", "ptbr": "Consigo sentir o hálito da água depois desta iluminação."}
+{"id": "LocalText/spriteSub_2018006", "revision": "9ff04ee843dba693d141a25931a4ebffd1daca80387bd6bbf89d3961b5c90a3f", "ptbr": "Vou virar água depois da fusão?"}
+{"id": "LocalText/spriteSub_2019001", "revision": "34af9bbdb908c0b0f93d7afc77cadab13965b67d39c6b8edfdf8ca86619aad0c", "ptbr": "Sou bonita aos seus olhos?"}
+{"id": "LocalText/spriteSub_2019002", "revision": "2d2129dc3e7d8aa2a986ff61d7f7acc3e3e1ff538c2ae70ed2fa5976daf8f898", "ptbr": "Você sabe mesmo o que eu espero."}
+{"id": "LocalText/spriteSub_2019003", "revision": "e0d77352e803018a48a7e15b1e237dc88f9e1ea96f237a1c694056348d24e9d0", "ptbr": "Bom, talvez outros achem isto uma delícia."}
+{"id": "LocalText/spriteSub_2019004", "revision": "7845e9b652dca42d0b8b45abac47877bd7fc63a3aa16fddf5a0b7137f6005fdc", "ptbr": "Você é gentil demais."}
+{"id": "LocalText/spriteSub_2019005", "revision": "dcde4afbb273f6a1d90287e440061c90a5b919e042de7db8be4fbe4e70f99be3", "ptbr": "Pude sentir algo especial depois desta iluminação."}
+{"id": "LocalText/spriteSub_2019006", "revision": "e8bc0d05094209fb2255bdf89da21e6cb791a6c480962a2d0d8b4c5680125917", "ptbr": "Vou ficar mais bonita depois da fusão?"}
+{"id": "LocalText/spriteSub_2020001", "revision": "86f68886921a18f6a8c185ab9031e2a6669c59dfa7e74a9b890889557cc005b2", "ptbr": "O meu machado de batalha é muito confiável."}
+{"id": "LocalText/spriteSub_2020002", "revision": "2e4d7aa9b73e34c02f2b10444efa7ae332d6dac6560190d0faccbfc7a4494fd8", "ptbr": "Obrigada."}
+{"id": "LocalText/spriteSub_2020003", "revision": "08165bc7431e7d710a8f14e9ea8cc51b464fe629c2f07b3e69a0e47d7198110e", "ptbr": "Bom, talvez outros achem isto útil."}
+{"id": "LocalText/spriteSub_2020004", "revision": "3ba91e923d74c9249b6095418fabc90e4ba11f96a867ab2aed4c684db4e679c0", "ptbr": "Você é gentil demais."}
+{"id": "LocalText/spriteSub_2020005", "revision": "3e459524af0aa5299017b308ed5bca7f634223982fc3b2fcc51b35e4a76bd8cc", "ptbr": "Sinto-me um pouco mais corajoso que antes."}
+{"id": "LocalText/spriteSub_2020006", "revision": "e29894ad1bf724ebb0320a4b11b90cad02f26fed9db6bd2c86370d590dea0394", "ptbr": "Sinto-me um pouco mais poderoso depois da fusão."}
+{"id": "LocalText/spriteSub_2021001", "revision": "1dfa369ae529c39709f951b8956bcad0881a5fb6add63126e0bd765e539aca46", "ptbr": "Não precisa ter medo. A minha lâmina não vai te ferir."}
+{"id": "LocalText/spriteSub_2021002", "revision": "67a4578eda17fa71bfd1f1675ca796bcdbc764b1e9db86d8077070dd3a7e0ee7", "ptbr": "Obrigado pelo presente."}
+{"id": "LocalText/spriteSub_2021003", "revision": "c026acf927bb825046d5375b3755ece42bcc08095fc92f31b8c6bd57a3c63f9c", "ptbr": "Obrigado, mas guarde o presente para os outros."}
+{"id": "LocalText/spriteSub_2021004", "revision": "a4a454335aac4af8f8dd4c2b602546aca38fb58d09f46dde11b58769375af5ef", "ptbr": "Você é gentil demais."}
+{"id": "LocalText/spriteSub_2021005", "revision": "2d7bda9a45a5b7d2879940b1edcb990b8a30f5f8ad95478fe654a7ed9326f06b", "ptbr": "Oh? O que está fazendo?"}
+{"id": "LocalText/spriteSub_2021006", "revision": "e931652d6162bc5cc86ee9e9331ccf9b893d0bbab880613b6210dc8723719947", "ptbr": "Parece haver uma sensação especial depois da fusão."}
+{"id": "LocalText/spriteSub_2022001", "revision": "116f804fded8abe03c55ca2ac47ada6d75cb5a1e82b6df54e4aa4e8ecf8993c9", "ptbr": "Tenha cuidado e lembre-se de acordar das minhas ilusões. Embora só haja coisas boas nelas."}
+{"id": "LocalText/spriteSub_2022002", "revision": "1485f3ffd7586ef1346dd67fcab65f8d26fd0e4844bb9f0da439fa6183a0895c", "ptbr": "Que delícia, obrigada."}
+{"id": "LocalText/spriteSub_2022003", "revision": "1955a33aea9de354f0e714dea49715f97c003bdad3afa818b9110b619c78e73d", "ptbr": "Talvez isto não seja útil, pelo menos para mim."}
+{"id": "LocalText/spriteSub_2022004", "revision": "32a1c791dedfd80268b4216c418ef29ab87a9805b882b17e9882b7b3b37394cc", "ptbr": "Você é gentil demais."}
+{"id": "LocalText/spriteSub_2022005", "revision": "85061e5f7366486b6e296eaad2df198d876f00e1fda92db4edbfc003c935f732", "ptbr": "Esta sensação é tão sonhadora quanto as minhas ilusões."}
+{"id": "LocalText/spriteSub_2022006", "revision": "a8342a8c0c3484f9b91d7a96fc9c06b3cc5f34e020cdf9046925082fd674d5f1", "ptbr": "Se ao menos a minha manipulação de sonhos pudesse ser tão impecável quanto esta fusão."}
+{"id": "LocalText/spriteSub_2023001", "revision": "554f7f1d1b7a4ec7323159b99622bb263eb86e19d3f900e29e7be32174b21c10", "ptbr": "Costumam dizer que eu tenho um bom nome. Qual é a sua opinião?"}
+{"id": "LocalText/spriteSub_2023002", "revision": "f35b2e471825b7168b3d9f7d05db4e1c23453f08ff5abeb849356f31daaa006a", "ptbr": "Muito obrigada."}
+{"id": "LocalText/spriteSub_2023003", "revision": "ca700fbea574838caa55e41cd2167466ab168e65442167cc50a6252ca3f16726", "ptbr": "Bom, por favor guarde isto para você."}
+{"id": "LocalText/spriteSub_2023004", "revision": "dd9c599558dbadbafa7ee5965a527c3f36b94d92cdccbbbcb8102b4ee7175582", "ptbr": "Você é gentil demais."}
+{"id": "LocalText/spriteSub_2023005", "revision": "00a96ad3e43e58e7ba1bebaa35757865764645754dadc9567c83beba7d682606", "ptbr": "Sinto que voltei ao passado depois desta iluminação."}
+{"id": "LocalText/spriteSub_2023006", "revision": "101a455e71d05d3815143c30f993d4e62d55b3e4ad1c4b68426d9f2372710bf3", "ptbr": "Vai haver alguma mudança depois da fusão?"}
+{"id": "LocalText/spriteSub_2024001", "revision": "19ab076ff53c5e4c7a8190d5132c1cc8ab6910249c42e76e9d39e36e657ba77e", "ptbr": "O poder do trovão. Você também o acha belo, certo?"}
+{"id": "LocalText/spriteSub_2024002", "revision": "e2dd08d320d1f0864c612b8d26e0b35cda1482e15bafcc858cdc3cb2b16287db", "ptbr": "Parece que você sabe mesmo no que estou pensando."}
+{"id": "LocalText/spriteSub_2024003", "revision": "6cf718d84c445efd221d6ce3559374365a9a416f022c5926e048756af79d1ea7", "ptbr": "Muito obrigada, mas talvez outros achem isto útil."}
+{"id": "LocalText/spriteSub_2024004", "revision": "0bd445b5f2473fa0a7a938b6e2e0171b74bee3290ba8d413b4287be70e645866", "ptbr": "Você é gentil demais."}
+{"id": "LocalText/spriteSub_2024005", "revision": "bc0c82adfcd8bd8617dbafc197d23c330431065fa9b89533bf645302a188f3d4", "ptbr": "Sinto-me um pouco mais poderoso depois desta iluminação."}
+{"id": "LocalText/spriteSub_2024006", "revision": "1b41ba1a8c113b0a8f7a692ede4501498b668cf36cf2172c877580532b38e1b2", "ptbr": "Sinto-me bem depois da fusão."}
+{"id": "LocalText/spriteTalent_unlockDesc100101", "revision": "33332b749aba920316589cb6854963cd2daea4b62c6e91ba97ac5c200a2946c0", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc100102", "revision": "acc4418ca53a126553807e7f4ddf5cd28471b43cb6941040047ab79230e5f8cc", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc100103", "revision": "de5befc58e06dd18b3b89f1853f3ba02709a4d25f80a0d75bec560c1c4b2ebd0", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc100104", "revision": "c40c5fa21caa6aa2001e90884795cac318b8429166dc3a0d02b85c992c940536", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100105", "revision": "3099b99546958690277897a551d0470cf4e1bcfa211acbda528f0ae8fccda94b", "ptbr": "Acione a Aventura: Macaco Ladrão de Frutos {0}/1 vez ou entregue {0}/1 Legendary Martial/Spiritual Skill or above para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc100106", "revision": "13b56eb6d83a6fe7b645b2cc8a5c9fd27f6addb60d456528a2f9d7834f800934", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc100107", "revision": "652568cd87a71f05fa9c8e8682a8ea7ed08758f9ba1f0d7881583962a996a8f6", "ptbr": "Complete Varrer Monstros (Missão de Seita) ou Reparar o Muro (Missão da Aliança) {0}/3 vezes para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc100108", "revision": "cc7bd12be864158e73cb648827d24fcf327afb9f32e7b2fa4b0a5db941cd6367", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc100109", "revision": "a599445cb6829968c56205f8c526077f715847d30bf6c722ebec1ea330c14862", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc100110", "revision": "ef27a8c7bc8787f24f7ab7c3aa73ef4622f64b9cbeef73a44905202612a5282c", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100111", "revision": "52c8ff7fa487dd394ea3cbe4e2c78c3eec5d71394d3454886b6cf0a0ed2e6db7", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100112", "revision": "c7e8b11a5b12d3fd24b8fd2e592ad02068ce6f6d9f78e94b2a1486fc922f95a8", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100113", "revision": "270a1401f9d76c8d61f30c7662d36564ce40ae529a0b9392702f27184c500f64", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100114", "revision": "cc2609a4bb29e9174fff8b40e22a2d84a972193d4dfbe9f5d7b3b263907a6f4a", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100115", "revision": "69e272522db75e3e71a0e980396c247a74a98adc39cc71f02c9f3b371c7cc641", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc100116", "revision": "d400787594b9e7027432d5faf8dd1310c4cf257b11ff89250b652bf2c0ea12a0", "ptbr": "Complete Coletar Itens (Missão da Cidade) ou Reparar o Muro (Missão da Aliança) {0}/3 vezes ou entregue {0}/1 Legendary Motion Skill or above para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc100117", "revision": "d5c894715e7181b95621df116958709c013f73d12fd4781506cd0162358b4b6c", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc100118", "revision": "d7778a477a014f41a0ef1aac4d7f61dbeb8619ac607fac2dda5093c282d09f27", "ptbr": "Requer Body Reconstruction Elixir I x{0}/1."}
+{"id": "LocalText/spriteTalent_unlockDesc100119", "revision": "d1eb373fdfbd075192971532655ead185243f862327145dfaa313f2af6015c96", "ptbr": "Acione a Aventura: Peixe Ranyi {0}/1 vez ou entregue {0}/1 Legendary Special Skill or above para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc100120", "revision": "310066ce5cdb98b5181cd0dc7e4de0a8937021319b022fe8d075796765618afd", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc100121", "revision": "9f6b5139c0c78e5701f05930e2cef82ea8e79a742648ab833cfab41c87fde805", "ptbr": "0"}
+{"id": "LocalText/spriteTalent_unlockDesc100122", "revision": "e73a06b01ee72f636eb5bb4f1b4c6705e13b07ae6d50ae0ac011c3f256989379", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100123", "revision": "7b853ef33e7a7495c79873537c169cb7c261acca1c223e5975be9a03bc755a56", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100124", "revision": "4e8674cee7f6131e48f00f97bd37a2cf08266884a220337d8ca9016a3289c103", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100125", "revision": "f20dcfb807c65283eb2e57d00e8dfd48511d3a74d32365cd4ebfaa8ed03545e3", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100126", "revision": "36ba45f6e900200dd53ad6dbd1bf02cca40706e8946721d222edf179b0676198", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100127", "revision": "5bdd86c8377a02b956763dc14197bd1d87d8830f8591491c9015b3a7f2494b4a", "ptbr": "0"}
+{"id": "LocalText/sprite_1001_skill_name_1", "revision": "ddfcce21083bdd173cebcbf153ea39b3babc73541bf07e7a80f57e6f2fc5aa84", "ptbr": "Maldição Enfeitiçante"}
+{"id": "LocalText/sprite_1001_skill_name_2", "revision": "a823f500ca6dbb7c07f0f7617326966dcf3126874a72c57d4df4fe97495a525c", "ptbr": "Espírito da Confusão"}
+{"id": "LocalText/sprite_1001_skill_name_3", "revision": "4aac97af6f902df8fa25da625175dd3f8cfb2469f4f243dd114e4dc1233b8956", "ptbr": "Hipnose"}
+{"id": "LocalText/sprite_1002_skill_name_1", "revision": "21d64ca12e358042889bc2ac3ba714a3c29fb829a7acf814bcf776ae9f80eaba", "ptbr": "Qi Sólido"}
+{"id": "LocalText/sprite_1002_skill_name_2", "revision": "e5fd04a9388f98242b4f944b63e8a9d6a0921e7156ae2e2b70a86f5d46bd9be7", "ptbr": "Explosão de Qi"}
+{"id": "LocalText/sprite_1002_skill_name_3", "revision": "a3723e71b3fa89f302b7ec6e11bff0ab44d77d432115ae39af8ab30aeb02bf2d", "ptbr": "Barreira do Guardião"}
+{"id": "LocalText/sprite_1003_skill_name_1", "revision": "bc948d8906df07791a87d11e384204e88d265589536472360acdc36e96b9014c", "ptbr": "Frio de Osso"}
+{"id": "LocalText/sprite_1003_skill_name_2", "revision": "c215266b7d0888fd3b828b3d7970035d73b67399268dc5211639b637a10fca30", "ptbr": "Frio de Osso Enfeitiçado"}
+{"id": "LocalText/sprite_1003_skill_name_3", "revision": "3c872711b0751bf675083321d2ba7ab4a5ef0b13f96312cc31ab9a89272173fc", "ptbr": "Tempestade de Céu Partido"}
+{"id": "LocalText/sprite_1004_skill_name_1", "revision": "b35cdc494f35b9f550f4ce9a247c03b1714a43c6b3dc38a4a7a0f45a0225d793", "ptbr": "Som da Serenidade"}
+{"id": "LocalText/sprite_1004_skill_name_2", "revision": "174d0ccf1831a6337f150fd43d573cefa79fe7ca5af9fabb1d0d3a134a147451", "ptbr": "Melodia da Lua Caída"}
+{"id": "LocalText/sprite_1004_skill_name_3", "revision": "1c8f3c4a0c6763bfd05158b9d9fc6c760818bef4581dfb9c92f9c36568ce0f17", "ptbr": "Luz da Noite Escura"}
+{"id": "LocalText/sprite_1005_skill_name_1", "revision": "06e9205291ebd8671404e6b64fc09482211b3addfba36e1aa57d9458332354a1", "ptbr": "Ferrão Perfurante"}
+{"id": "LocalText/sprite_1005_skill_name_2", "revision": "8d45cd51c11bd34784046ec4a79aa26ae0c3ddc730228426a002e015e720cd66", "ptbr": "Garras de Fogo Espectral"}
+{"id": "LocalText/sprite_1005_skill_name_3", "revision": "02316c5e9a8d2881a964a56c8f10d3db4cc2f2876b000c472466ab209e2276a2", "ptbr": "Sombra do Submundo"}
+{"id": "LocalText/sprite_1006_skill_name_1", "revision": "b858556daf92ba6a2c3bca9c81ee80d4ae5501c9ad4226589a0a0068fb88beed", "ptbr": "Transferência Divina"}
+{"id": "LocalText/sprite_1006_skill_name_2", "revision": "7836b78f6269733eac5769a9152b6db781cac81b4a1e65ee33d105cd8aebe17c", "ptbr": "Aniquilação Imortal"}
+{"id": "LocalText/sprite_1006_skill_name_3", "revision": "288de77e4a319c04608e855efae2a634ebc480fc799d73705100197747473ad0", "ptbr": "Julgamento das Estrelas"}
+{"id": "LocalText/sprite_2001_skill_name_1", "revision": "095bf2b49a1f8e6743890318aa3628e203109f09b821ca901c5c9fe7b0e46170", "ptbr": "Maré Violenta"}
+{"id": "LocalText/sprite_2001_skill_name_2", "revision": "41e35334c9a1c3bc433727555edbaeb287348d6670bd1551bec436e2dc9f70e8", "ptbr": "Onda Feroz"}
+{"id": "LocalText/sprite_2001_skill_name_3", "revision": "a554542d51f8ed939ec8ffa85ee12e7a269d18a44692cde69e11c16632f5062e", "ptbr": "0"}
+{"id": "LocalText/sprite_2002_skill_name_1", "revision": "0c95dacaf91bdb0a085c021065d50d1e098938d3086aef0b76c764a43437a88d", "ptbr": "Maldição Enfeitiçante"}
+{"id": "LocalText/sprite_2002_skill_name_2", "revision": "6bf6e3031f63f919fd1d3db9f405de25b2af10a82bbfd005ab66c411b988ae3f", "ptbr": "Chamado de Espíritos"}
+{"id": "LocalText/sprite_2002_skill_name_3", "revision": "445ccd170ddd62a37a669db0f632b053d93135845b9abbccb7e5a3a5b6fb1b93", "ptbr": "0"}
+{"id": "LocalText/sprite_2003_skill_name_1", "revision": "6350550adb585c8c14d058463333b9175b9fa3c1ab33e425f8257408c8235d07", "ptbr": "Flecha de Céu Partido"}
+{"id": "LocalText/sprite_2003_skill_name_2", "revision": "036921ebc12e491fbe5bccf3421af8409ec877468b22bb683a47bc86cc734db5", "ptbr": "Salva"}
+{"id": "LocalText/sprite_2003_skill_name_3", "revision": "14d59d2646164a4ebfd6509e361d7593225ae96481430ea31e2fdfd723c78287", "ptbr": "0"}
+{"id": "LocalText/sprite_2004_skill_name_1", "revision": "98d484187a7337ea55f774ccfa4995e31dbd4689e8814787bc2d9e70c4f1ac43", "ptbr": "Força Acumulada"}
+{"id": "LocalText/sprite_2004_skill_name_2", "revision": "5701fb353bc54be7b713e7cfcd0bd010c8fdcc7484f461b122bf17af39c59561", "ptbr": "Pisada de Céu e Terra"}
+{"id": "LocalText/sprite_2004_skill_name_3", "revision": "0e5081fc22207a785f2cd4a010292708b3305053aadb2b4ca8032825477edf72", "ptbr": "0"}
+{"id": "LocalText/sprite_2005_skill_name_1", "revision": "19368b6969119f6e2bf4bc224eeae33256367fa9a6f5340f0e6043ac8248cb41", "ptbr": "Desenvolvimento Sólido"}
+{"id": "LocalText/sprite_2005_skill_name_2", "revision": "438f2cb1b798d9725b6b7baee6a683ad4cffff02efe813ba9fd2fe19cbbda555", "ptbr": "Explosão de Escudo"}
+{"id": "LocalText/sprite_2005_skill_name_3", "revision": "21375e162c60d08f76448f46c56869d4e92f61c2701bd025e4030cabef4e1fbf", "ptbr": "0"}
+{"id": "LocalText/sprite_2006_skill_name_1", "revision": "0215c42d4277989a5494f24ef83b00e29df750d5f95000ee78b0d8cce374c53f", "ptbr": "Meridianos Nutridos"}
+{"id": "LocalText/sprite_2006_skill_name_2", "revision": "5ae5ad2734bbe413bdc3e75b924460a67abeb1de543b5caa83a3a1e198c50f4d", "ptbr": "Bem-aventurança"}
+{"id": "LocalText/sprite_2006_skill_name_3", "revision": "bce0109bb547e01b559ca56b5a83c40ca7f22e517f687df0d8e8ee521f0a6f87", "ptbr": "0"}
+{"id": "LocalText/sprite_2007_skill_name_1", "revision": "f37178c42503613866bd7b0b25c21d7e23aad2bb7be05608247ed8b6a7319136", "ptbr": "Percussão"}
+{"id": "LocalText/sprite_2007_skill_name_2", "revision": "689fc7161dc6736a06c2c76de87ed73efdf6306a550b32d272d89cc3b0801e62", "ptbr": "Reavivar"}
+{"id": "LocalText/sprite_2007_skill_name_3", "revision": "aca25031cbccc972415f2b5081d012f9b4487373e01392a37818202bfa79231a", "ptbr": "0"}
+{"id": "LocalText/sprite_2008_skill_name_1", "revision": "364acd10cec9bf5f3e47ad962c98b6100f51bb4517b65483a048a94e6bfee33e", "ptbr": "Fio Cortante"}
+{"id": "LocalText/sprite_2008_skill_name_2", "revision": "97da1c0df69819e8f8f5d373797cec71792cb11a6c4ec8c1b182e592df0fa724", "ptbr": "Dança de Lâminas"}
+{"id": "LocalText/sprite_2008_skill_name_3", "revision": "ddeb1c59a8326ad380f5f275d86a31774bde2b788a3c81c96f59f03893ae5d09", "ptbr": "0"}
+{"id": "LocalText/sprite_2009_skill_name_1", "revision": "152861e7663154dcfd1b9bc55c34849ce7bc3c434570bca32747b54d682186d6", "ptbr": "Chamado de Javalis"}
+{"id": "LocalText/sprite_2009_skill_name_2", "revision": "a1c491d4c51d814f1c172f205571a53ebf9284e07cf6a496268dc9ffda8cc75d", "ptbr": "Retorno à Vida"}
+{"id": "LocalText/sprite_2009_skill_name_3", "revision": "0fb3fa1e9d7d23e55a6b6dd9c6f2d8e11c27deb2f5ca6e1cc579a3b33e53bbcd", "ptbr": "0"}
+{"id": "LocalText/sprite_2010_skill_name_1", "revision": "0294f47e714918586f3ca0e9a97ecdc021a8259a6ee78b2bb6c3885032910201", "ptbr": "Chama Cerúlea"}
+{"id": "LocalText/sprite_2010_skill_name_2", "revision": "6f8ff65f57180d2ced9e16afbc6a77391fdf7f8b8371c31f30127e3dc008ca8e", "ptbr": "Chama Estalante"}
+{"id": "LocalText/sprite_2010_skill_name_3", "revision": "c11236a59202ffee021ef8395e6390d2fff2e8a14c47c64e1c65b16478573cfa", "ptbr": "0"}
+{"id": "LocalText/sprite_2011_skill_name_1", "revision": "177e226fbe4beaa75bf82c1af33a1a3c843436c7cfd1350ce3491337aeb6416d", "ptbr": "Golpe Rugidor"}
+{"id": "LocalText/sprite_2011_skill_name_2", "revision": "f891a9a7fd3953bc269655ce1425d16588949009e5e05d6449684bfe673b4ec1", "ptbr": "Vontade de Batalha"}
+{"id": "LocalText/sprite_2011_skill_name_3", "revision": "2e8c425349ca6aa536c87fb57d44843d47f4718ac0d88eb3cf1f4ca1519635ba", "ptbr": "0"}
+{"id": "LocalText/sprite_2012_skill_name_1", "revision": "1193615592d352895ae8888ae5854dee9f4dfe1d359254db8be9fa23438d2617", "ptbr": "Revitalização"}
+{"id": "LocalText/sprite_2012_skill_name_2", "revision": "85de5e1a265821deac5c8c910d2af86ba809851aa406644e57230cf88b585e11", "ptbr": "Retribuição"}
+{"id": "LocalText/sprite_2012_skill_name_3", "revision": "48b265332b823b1fb756122cc21de48779dc2258614e0597014d4839396dc972", "ptbr": "0"}
+{"id": "LocalText/sprite_2013_skill_name_1", "revision": "11994dd27d139a3c853df5c33732fd1472f40ef03e47f7b22d78fe1dafb53062", "ptbr": "Corte no Tendão"}
+{"id": "LocalText/sprite_2013_skill_name_2", "revision": "d4ebf4cd208f1f2a0772dce5528de75250c9a4943a37f60866c1ae6e06e92d85", "ptbr": "Rompe-Ventania"}
+{"id": "LocalText/sprite_2013_skill_name_3", "revision": "5b5dc258a15f9d340f18a3789d1cb715375ea675505f2127f8f7c50d7d02a6d3", "ptbr": "0"}
+{"id": "LocalText/sprite_2014_skill_name_1", "revision": "1aa8a231f3dbb7d2e61ca704d3d2b6e466a5d048db5fd02971705a7f1be022d7", "ptbr": "Irir à Garganta"}
+{"id": "LocalText/sprite_2014_skill_name_2", "revision": "bf85726bd93bbc3c1a09200e5758db0d800035c2c7646e4ce3628f22fd8aa6e7", "ptbr": "Sombra Devastadora"}
+{"id": "LocalText/sprite_2014_skill_name_3", "revision": "4440bb14614473d29119de6d4468b173a258a616fa6ae5c10640b084c9e42db6", "ptbr": "0"}
+{"id": "LocalText/sprite_2015_skill_name_1", "revision": "ea5a009e133a70f2774019ecf1c73b13326d9d8802cdd75f4c73331b8c34ad70", "ptbr": "Miríade"}
+{"id": "LocalText/sprite_2015_skill_name_2", "revision": "a2ccd7ce165cea1ca991d2e30f61b53e7904515eda08161d5971a499465290f5", "ptbr": "Destruição Tóxica"}
+{"id": "LocalText/sprite_2015_skill_name_3", "revision": "5b10cce6310f8d9a81ac6b443910c9ef2bc2e9b8839ad6b740ac6048d8db834d", "ptbr": "0"}
+{"id": "LocalText/sprite_2016_skill_name_1", "revision": "7219704bf7326f2be5e1f4d58c8a5b3b60244cb79b1a801cd38ea4a9443fd76e", "ptbr": "Golpe Duplo"}
+{"id": "LocalText/sprite_2016_skill_name_2", "revision": "ac3b46a7b48cc59231016efee9e396d797d9405e454d17ce8d12af993f71be10", "ptbr": "Véu das Montanhas"}
+{"id": "LocalText/sprite_2016_skill_name_3", "revision": "1986fcef8dcbd9450ee93a55a6fd9dc3be1b85f37b99417e991d8c4a3cdd0969", "ptbr": "0"}
+{"id": "LocalText/sprite_2017_skill_name_1", "revision": "ec02174917d73a3845409c4a80273e725c8460add059878a54dd96e8e3c1a51d", "ptbr": "Impulso"}
+{"id": "LocalText/sprite_2017_skill_name_2", "revision": "46506a881d1e63d1f4c151366a3df1859ce941f4057a7b1bdeac49d3b6a5dcc1", "ptbr": "Vitalidade Crescente"}
+{"id": "LocalText/sprite_2017_skill_name_3", "revision": "b6ee4f603280519703d83c2046723a1fb4b3625021d58f5643986ef6200eb86c", "ptbr": "0"}
+{"id": "LocalText/sprite_2018_skill_name_1", "revision": "3a0a0db2de47938ad16001153706d3a014a38939fc541ee63692a0fc683455f6", "ptbr": "Absorção Divina"}
+{"id": "LocalText/sprite_2018_skill_name_2", "revision": "9d24a2e8f8c86878d5b8bd9eb3490232a5d94c55b0a940c2109866010d9c55ce", "ptbr": "Bombardeio Espiritual"}
+{"id": "LocalText/sprite_2018_skill_name_3", "revision": "a0f492f5f6bfb13e4f5f61bd528e19e42adaa18e06feb03f7503e10da4fa342d", "ptbr": "0"}
+{"id": "LocalText/sprite_race_1_passive_1", "revision": "55515626de8afbcc9e00862b60567ae740fb89f929cd9c447685a6418454f89f", "ptbr": "Vitalidade Energizada"}
+{"id": "LocalText/sprite_race_1_passive_2", "revision": "15bcc3cbebf0834b7428cf82b231748642ea86b804ca48bb9bacf8e9863d7419", "ptbr": "Rainha do Gelo"}
+{"id": "LocalText/sprite_race_2_passive_1", "revision": "3210402a487989c02d36db514ac3a75d15e1b5edf950586b2ee176921e1c0a8d", "ptbr": "Vitalização"}
+{"id": "LocalText/sprite_race_2_passive_2", "revision": "7ec3c0d19b3600391d1f864d3b5ac0a1a1a210257dbbf1597a758e631740cb4c", "ptbr": "Som de Clareza"}
+{"id": "LocalText/sprite_race_3_passive_1", "revision": "be1fc3ec56e593754e80c65d20a020566070d1d7ace3f60d7316a87cb42c483c", "ptbr": "Perseguidor das Sombras"}
+{"id": "LocalText/sprite_race_3_passive_2", "revision": "a5c7e5fe54292f47d7e5150eec4f19193808d18d3919b9e39618435c4fdb8d04", "ptbr": "Poder Bestial"}
+{"id": "LocalText/sprite_race_4_passive_1", "revision": "5ce6ec3c8233ed91f4d24c86ee929a0411eb9755f6906147baf0e0f98c4a50b6", "ptbr": "Ira Selvagem"}
+{"id": "LocalText/sprite_race_4_passive_2", "revision": "f1a507a79edf73939cf51ac8e9c53bcd221eaf82c80a3008feb633857a7856d4", "ptbr": "Lutador Motivado"}
+{"id": "LocalText/sprite_race_5_passive_1", "revision": "a469872a1f90f43702aa7be0883a11b00359e37ca5c91fc8dba63733f3248fb8", "ptbr": "Vontade de Pedra"}
+{"id": "LocalText/sprite_race_5_passive_2", "revision": "4e4b7b48d22954df7a8b17820ad93d83b983a792e23d8dbb8027c9188f952e6b", "ptbr": "Chifre por Chifre"}
+{"id": "LocalText/sprite_race_6_passive_1", "revision": "d36ae55f946f9d18ee413387948a85362bd9c09ce32baab8f87986f1eac05aa0", "ptbr": "Sede de Sangue"}
+{"id": "LocalText/sprite_race_6_passive_2", "revision": "0e78b3a57173c92396847d175e553268c7ee7468db3ed4ae8632be93f0554a72", "ptbr": "Arte da Defesa"}

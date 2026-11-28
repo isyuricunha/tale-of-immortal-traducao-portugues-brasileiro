@@ -699,3 +699,28 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Survey (jianyi) | Pesquisa | — |
 | wenjuan25 santuários imortais (fonte CH) | pinyin + “Santuário Imortal” | Qingcang, Shenmu, Fenglan, Zhishui, Douhun, Fuming, Tianhuan, Qiongfang |
 | wenjuan26-32 (enquete de celular, fonte CH) | traduzidas por completo | — |
+
+### Lote 0056 (Técnicas de combate dos Espíritos de Artefato e monstros)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Charming Curse / Spirit of Confusion / Hypnosis | Maldição Enfeitiçante / Espírito da Confusão / Hipnose | Mengyi |
+| Bonechill / Enchanted Bonechill / Skybreak Storm | Frio de Osso / Frio de Osso Enfeitiçado / Tempestade de Céu Partido | Jiuchen |
+| Sound of Calmness / Moonfall Melody / Light in the Dark Night | Som da Serenidade / Melodia da Lua Caída / Luz da Noite Escura | Muqing |
+| Piercing Sting / Ghostly Fireclaw / Underworld Shadow | Ferrão Perfurante / Garras de Fogo Espectral / Sombra do Submundo | Ningshuang (idêntico ao lote 46) |
+| Divine Transfer / Immortal Annihilation / Judgment of the Stars | Transferência Divina / Aniquilação Imortal / Julgamento das Estrelas | Lingge |
+| Solid Qi / Qi Blast / Guardian's Barrier | Qi Sólido / Explosão de Qi / Barreira do Guardião | Cangya |
+| Tidal Surge / Raging Wave | Maré Violenta / Onda Feroz | Yunling |
+| Spiritcall / Sundering Arrow / Volley / Percussion / Invigoration | Chamado de Espíritos / Flecha de Céu Partido / Salva / Percussão / Reavivar | Huofa, Feiming, Zhenxin |
+| Cutting Edge / Blade Dance / Boarcall / Return to Life | Fio Cortante / Dança de Lâminas / Chamado de Javalis / Retorno à Vida | Fio Afiado, Caronte |
+| Accumulated Force / Earthshaking Stomp / Solid Development / Shield Explosion | Força Acumulada / Pisada de Céu e Terra / Desenvolvimento Sólido / Explosão de Escudo | Xuanti |
+| Nourished Meridians / Bliss / Double Strike / Shroud of Mountains | Meridianos Nutridos / Bem-aventurança / Golpe Duplo / Véu das Montanhas | Jiuzhu, Muke |
+| Momentum / Rising Vitality / Divine Absorption / Spirit Bombardment | Impulso / Vitalidade Crescente / Absorção Divina / Bombardeio Espiritual | Brigão, Fazedor de Chuva |
+| Cyan Flame / Crackling Flame / Roaring Slash / Will to Battle | Chama Cerúlea / Chama Estalante / Golpe Rugidor / Vontade de Batalha | Pena Ardente, Feiming |
+| Revitalization / Requite / Hamstring / Galebreak | Revitalização / Retribuição / Corte no Tendão / Rompe-Ventania | Youling, Garra Afiada |
+| Go for the Throat / Devastating Shadow / Myriad / Toxic Destruction | Irir à Garganta / Sombra Devastadora / Miríade / Destruição Tóxica | Presa Sombria, Voodoo |
+| Iron Breaker / Soul Chaser / Green Summon / Poisonous Trap | Quebra de Ferro / Caçador de Almas / Invocação Verde / Armadilha Venenosa | monstros |
+| Flit / Skim / Arcane Attraction / Silence / Abyss Leap / Tonitrus / Parted Soul / Dream of Departure | Esvoaçar / Rasar / Atração Arcana / Silêncio / Salto do Abismo / Tonitrus / Alma Cindida / Sonho da Partida | monstros |
+| Spiritual Fox / Phantom Orb / Immortal Blast / Brutal Storm / Ball of Lightning | Raposa Espiritual / Orbe Fantasma / Explosão Imortal / Tempestade Brutal / Bola de Raio | invocações |
+| sprite_race passives: Energized Vitality / Ice Queen / Vitalization / Sound of Clarity / Shadow Stalker / Bestial Power / Savage Wrath / Motivated Fighter / Will of Stone / A Horn for a Horn / Thirst of Blood | Vitalidade Energizada / Rainha do Gelo / Vitalização / Som de Clareza / Perseguidor das Sombras / Poder Bestial / Ira Selvagem / Lutador Motivado / Vontade de Pedra / Chifre por Chifre / Sede de Sangue | passivas de raça |
+| Diálogos dos espíritos 1006-1008 (Leng Jingtang, Dragão Flamejante Caronte, Voodoo) | traduzidos por completo | — |
