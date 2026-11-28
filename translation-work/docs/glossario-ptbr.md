@@ -1255,3 +1255,17 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Battle Skills / Adventure Skills | Técnicas de Batalha / Técnicas de Aventura | — |
 | Dying / Wounded | Moribundo / Ferido | estados de vida do Imp |
 | Chaos mode | Modo Caos | cabaça irreparável |
+
+### Lote 0090 (Descrições de ataque dos monstros e técnicas de chefe)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| skill_attack_desc (382) | descrições de ataque dos 38 monstros e técnicos de chefe | estilos: Salta sobre, Libera, Invoca, Condensa |
+| Battle Form | Forma de Batalha | Lizhu 819x |
+| Spiritlock Array / Sword Sage | Formação Trava-Espírito / Sábio da Espada | Jianyi 846x-850x |
+| Dragon Pond / Swords Reunited / Blasting Thunder | Lago do Dragão / Espadas Reunidas / Trovão Explosivo | vontade de espada |
+| Heavenly Art / Ultimate Skill | Arte Celestial / Técnica Suprema | padrão do corpus |
+| Firefly / Candlelight / Arcane Bird | Vagalume / Vela / Pássaro Arcano | 816x-824x |
+| Mother Earth / Mountain's Weight / Spirit of Mountains | Mãe Terra / Peso da Montanha / Espírito das Montanhas | Houtu 815x |
+| instakilled by the Sword Sage | morto instantaneamente pelo Sábio da Espada | 8460/8470/8480/8490/8500 |
+| Battle Skills (from lote 89) | Técnicas de Batalha | — |
