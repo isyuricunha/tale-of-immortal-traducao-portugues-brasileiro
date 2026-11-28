@@ -1,0 +1,500 @@
+{"id": "LocalText/fateDesc100001", "revision": "769064c85de0f6c625740bb22cb12ab11edc990290586b6143a5f14d923b4f0f", "ptbr": "A sua Agilidade durante a batalha &700006_tsys&, com uma chance de liberar uma chama contra o seu atacante."}
+{"id": "LocalText/fateDesc100002", "revision": "9f84d7ebbd8e2d880a370a43c13693fc86704202d0b91c7f37f8979fa43ebfd0", "ptbr": "Você recebeu um Bicho Seguidor. Ele vai atacar automaticamente os inimigos ao seu redor."}
+{"id": "LocalText/fateDesc100004", "revision": "2fe4243c58f767d9e5cd5e668b6ee25037b29cdb0df52c8d907f089bd7b53d04", "ptbr": "O seu Qi se forma numa espada voadora, que ataca automaticamente o inimigo mais próximo seu em batalha."}
+{"id": "LocalText/fateDesc100005", "revision": "571cd02cf88dac836d82f1d6b63bb97b3742d131ad5c503e5363bfe24d862587", "ptbr": "A sua espada voadora vai se transformar numa barragem de &700015_fjsl& espadas depois de um certo tempo, causando dano aos inimigos dentro de &700015_fjjd& graus e infligindo efeitos aleatórios neles."}
+{"id": "LocalText/fateDesc100006", "revision": "5dd501bb34503252d9c2748cd9fd450030cf61944fff720a20c9817ca1519a77", "ptbr": "0"}
+{"id": "LocalText/fateDesc100007", "revision": "9d67006930f54d9142b0acd7a2c177cab66b1d1f8637108194a8f6acf63fa41b", "ptbr": "O seu Qi se forma num escudo que gira ao seu redor e bloqueia parte dos ataques dos inimigos."}
+{"id": "LocalText/fateDesc100008", "revision": "3a05fba07d1cae08f2ee3087c0862ae4409b1a37096987c1aef2ac2fde4d4f35", "ptbr": "Depois de cada 10 bloqueios, o seu escudo vai liberar uma onda de choque que causa dano aos inimigos no campo de batalha, reduzindo o Dano deles em &700012_jdsh&% e a Agilidade deles em &700011_jdys&% por &700012_jdsj&s. Pode ser disparado uma vez a cada &700012_shockCD&s."}
+{"id": "LocalText/fateDesc100009", "revision": "7feebcb8551ba4d84b0609b47df206af062ea9b65181776767033eb3686e39b8", "ptbr": "Para cada &700033_ljsh&% de dano que você recebe na batalha, o dano causado seu vai &700033_tssh&%, até 100%."}
+{"id": "LocalText/fateDesc100010", "revision": "3a4728f90a762e4917d9b86268f1038669fbf4a3d5eae2dab63023e2c5c6c878", "ptbr": "Punho, Palma e Dedo &100010_basUp&."}
+{"id": "LocalText/fateDesc100011", "revision": "05335821b2e453688d3633c2bce5573867a745a4e95f0adb02170ad5144c4ffe", "ptbr": "Lâmina, Lança e Espada &100011_basUp&."}
+{"id": "LocalText/fateDesc100012", "revision": "4c59e88e27a827c14188c77afd63347e4db0aa7f769a16ce306e59e99541f04b", "ptbr": "Raízes de Vento e Relâmpago &100012_basUp&."}
+{"id": "LocalText/fateDesc100013", "revision": "10956329423e8a5c9f59ee9ff6d024fae63297f39797e306d3578c751b648136", "ptbr": "Raízes de Terra e Fogo &100013_basUp&."}
+{"id": "LocalText/fateDesc100014", "revision": "b296583fa6a4896a710663b8867a5a76d7ac244fc00e2f5b169ddddce8eaf554", "ptbr": "Raízes de Água e Madeira &100014_basUp&."}
+{"id": "LocalText/fateDesc100015", "revision": "b9dae57cfa27a4b36ede122676ae535eff0866d8280bd60b7252aa123ea5894c", "ptbr": "Um escudo vai se gerar depois de sofrer dano &100015_hitNum& vezes, &100015_damagedReduce&% do dano sofrido seu por &100015_lastTime&s. Eficaz só uma vez em cada batalha."}
+{"id": "LocalText/fateDesc100016", "revision": "c794cec6575fcd73a3c5cb5b39095ae06c07e4d273b5a295e9bebf238e1f3535", "ptbr": "Dano &700050_powerDown&%. Cada vez que você conjura uma técnica, você tem uma chance de &700050_sfgl&% de conjurá-la um tempo adicional."}
+{"id": "LocalText/fateDesc100017", "revision": "d2ea84d37a09c32d80e9c89cb0be2dfea2451e7e9bc675067d23c9e6356c9ec4", "ptbr": "Quando a sua Vitalidade cai abaixo de &700117_ljtl&% em batalha, você tem uma chance de receber ajuda de um Homem Misterioso."}
+{"id": "LocalText/fateDesc100018", "revision": "7c6bac18d9f81c253a8f73bcf3eb90b36b7fa1e6aa0e45c2994f91c719196c94", "ptbr": "Quando a sua Vitalidade cai abaixo de &700118_ljtl&% em batalha, você tem uma chance de receber ajuda de um Rei das Galinhas."}
+{"id": "LocalText/fateDesc20101", "revision": "7225c0bf1246df4339b664965c53fe0e15b40cd082122ee14f9291debc332b88", "ptbr": "Lâmina &20101_bladeUp&"}
+{"id": "LocalText/fateDesc20102", "revision": "f7bf504548002d6a6a03b42fabac444c6a9d889bcfa94069f31d1e5bb6c279f6", "ptbr": "Restauração de Vitalidade &20102_hpRestoreDown&. Vitalidade Máxima &20102_hpMaxUp& depois de entrar em batalha (não afeta a Vitalidade Atual), tamanho do personagem &20102_modelSizeUp&%"}
+{"id": "LocalText/fateDesc20103", "revision": "1e773d5de7b835df64ec79c6546cda44843b5473f47cd1ab9e0e7ecd6936fd5e", "ptbr": "O limiar de Vitalidade dos inimigos para disparar a Execução &103_killHp%88&%. Depois de cada execução, a sua Velocidade de Ataque &700313_gsts&% por &700313_cxsj&s, em até &700313_djcs& camadas. Aplicável só a técnicas com efeito de Execução."}
+{"id": "LocalText/fateDesc20201", "revision": "f204eeac808219dd732348c55ae686d5caaaa3cb706dd0884a4fbc9f175aa753", "ptbr": "Lança &20201_spearUp&"}
+{"id": "LocalText/fateDesc20202", "revision": "6430c2f4c210ec00d7a24a18629f5928ab5ac25c75a53f0f817d15e916285cc2", "ptbr": "Ganha 1 Ponto de Recarga a cada &20202_chargePointCD&s, Lança &20202_mgBasDown&"}
+{"id": "LocalText/fateDesc20301", "revision": "e24925536195abca8d95d1c64d0dad54481724cbb261e15fedf33949cd4bb343", "ptbr": "Espada &20301_swordUp&"}
+{"id": "LocalText/fateDesc20302", "revision": "802f7dc22cf49bafd880a2e61e416684d2ba49a502453f6c0f858348d9b708f0", "ptbr": "Libera &20302_bonusSword& Espadas Sem Sombra extras toda vez que você usa uma técnica de Espada"}
+{"id": "LocalText/fateDesc20303", "revision": "b7aa954f107412b6eace51746fd14f9d3f936ba4918d6c4cdb893ce37c49f9c1", "ptbr": "Cada &7003321_lxcs& vezes de infligir Sangramento vai restaurar &7003321_hpRecover& de Vitalidade para você."}
+{"id": "LocalText/fateDesc20401", "revision": "66e1891c844d29698f325f68cb3e95b540516863212e8a67ae3180cea7fcd54e", "ptbr": "Punho &20401_fistUp&"}
+{"id": "LocalText/fateDesc20402", "revision": "bcc0fab9e97a279c4de3ad9ea8cb6a278943f9c20d0a602eb57e55c36daef123", "ptbr": "Depois de entrar em batalha, você vai manter só &20402_hpLeft& de Vitalidade. A Vitalidade restante vai ser convertida num escudo."}
+{"id": "LocalText/fateDesc20501", "revision": "7bfbc9e0864c3d06b82d6b7c6112cea31bb049ec54e3a1c6a773aab20faa9860", "ptbr": "Palma &20501_palmUp&"}
+{"id": "LocalText/fateDesc20502", "revision": "6bc3835857dac33ca5564d053a8ee6eb78c7be665a745bee3fad340c750303bd", "ptbr": "A Recarga de todas as técnicas de Investida &20502_skillCDDown&s"}
+{"id": "LocalText/fateDesc20601", "revision": "931c1a65e80a0480cafacf05d1605433562b333dceac405c892c624d8b1b547b", "ptbr": "Dedo &20601_fistUp&"}
+{"id": "LocalText/fateDesc20602", "revision": "59fedd2911f771f5dcb0b6e642afe9aeaae1a48c74a501e209c3a594a4daa568", "ptbr": "Para técnicas com Explosão, chance de &20602_blastProb&% de disparar a Explosão de novo na localização dela depois de um atraso de &20602_blastLag&s. (Não se aplica a Explosões disparadas por este efeito)"}
+{"id": "LocalText/fateDesc21101", "revision": "547ab12f73f568146dcd74ace1b2d7ba08b4352a5490ad4de9844ac83e4a0391", "ptbr": "Raiz de Fogo &21101_fire&"}
+{"id": "LocalText/fateDesc21102", "revision": "6187952fe4df82b1710efdd574a553806dd55f903f487aeee8e8ca6bc51f6fe8", "ptbr": "Invoca uma fênix para abrasar os inimigos seus com Chamas Ferozes depois de cada &21102_hpCostSum& vezes de consumo ativo de Vitalidade."}
+{"id": "LocalText/fateDesc21201", "revision": "316daa9cbaa5c458c97f5f4608edb1c54668be88c55b2c140c4c82912313b33b", "ptbr": "Raiz de Água &21201_water&"}
+{"id": "LocalText/fateDesc21202", "revision": "49beeb7975146bba9d3d13a0e7ff9e0475067af92e770f773b3ce2de6a62db9a", "ptbr": "Limita o dano sofrido seu a &21202_hurtMax&% da sua Vitalidade Máxima e inflige Gelo em todos os inimigos quando o dano iminente está acima de &21202_hurtHpMax&% da sua Vitalidade Máxima. Recarga: &21202_cd&s"}
+{"id": "LocalText/fateDesc21301", "revision": "0c51b3b6e2ece502e02c9091382297c842d36cd88d0f52ff03cce97945e352b3", "ptbr": "Raiz de Relâmpago &21301_lighting&"}
+{"id": "LocalText/fateDesc21302", "revision": "2b69d42da7b46f12d624765a74d27ee7af3f70d071ab071cbb2389ec03f4f914", "ptbr": "Chance de &21302_lightingProb&% de invocar um raio ao causar dano de Lança, causando dano de Relâmpago aos inimigos. Pode ser disparado &21302_cd& vezes por segundo"}
+{"id": "LocalText/fateDesc21401", "revision": "639ffefff8096f71b5c06e29972ebea87136c41da3f6be405c564c85dc28ed52", "ptbr": "Raiz de Vento &21401_wind&"}
+{"id": "LocalText/fateDesc21402", "revision": "5f0f14cf0c07df79aecdddd8e586d8103fd3b37150fef7b6bc2226f8618a7bd0", "ptbr": "Inflige Dano Verdadeiro nos inimigos quando eles são arremessados para trás. Cada &21402_move& de Distância de recuo vai &21402_realHurt& o dano do efeito"}
+{"id": "LocalText/fateDesc21501", "revision": "21accb9c35a6546aee6f1d1f987fd5475782fe7779c4ff50050ab38950f7978a", "ptbr": "Raiz de Terra &21501_stone&"}
+{"id": "LocalText/fateDesc21502", "revision": "9ac70de55577040d674651b5574cc880f520f422c837e180fe9b4ba6fd6cb7a1", "ptbr": "Funde &21502_stoneSum& Golems de Terra existentes num Gigante Espiritual com um alcance de ataque bônus e um efeito de Lentidão de 15% nos inimigos atingidos por &15021_lifeTime&s"}
+{"id": "LocalText/fateDesc21601", "revision": "e576e1f9e0245e3b87ebaed919cbd4fa2ce5cc8e81c84d7a9246f0ac18f76e49", "ptbr": "Raiz de Madeira &21601_wood&"}
+{"id": "LocalText/fateDesc21602", "revision": "ed5ea71222c814bd3ecbc299060986d5eaf5eb8b7fd02828ab3aec42b6ed7c99", "ptbr": "Eficaz só uma vez. Quando há &21602_unitSum& unidades invocadas, invoca uma Rainha Fada Flor com projéteis perfurantes e efeito de Espinho Venenoso no centro do campo de batalha."}
+{"id": "LocalText/fateName100001", "revision": "49d4db5e1459def45f4c0ffac7c3cd7d454397634fa526de4648ddadf4c49d69", "ptbr": "Pressa sem Desperdício"}
+{"id": "LocalText/fateName100002", "revision": "e086e0ad9558b3c4bdc1eaf473a6208acbbfbaea2649a957ca5343a491e6c42c", "ptbr": "Bicho Seguidor"}
+{"id": "LocalText/fateName100004", "revision": "b8a39c7c645710ef961c529fe5a697e90aa4bd618379bfa2f9153405f1262f18", "ptbr": "Espada Voadora de Jo I"}
+{"id": "LocalText/fateName100005", "revision": "3202d00915b183594e52a4e9c6e31a1be532c59c88262590e7264116a8dceefc", "ptbr": "Espada Voadora de Jo III"}
+{"id": "LocalText/fateName100006", "revision": "61e64da18ffa6a698dfb3fd2b43e490c050bdadd2e8ad5c600602f3cb9a252e2", "ptbr": "0"}
+{"id": "LocalText/fateName100007", "revision": "23b6ab9f1e3c794d36737194da451c76a404680f55624de81c6f6f77e021285e", "ptbr": "Escudo Misterioso I"}
+{"id": "LocalText/fateName100008", "revision": "50a7971a6d2100cc02a38fa560ee0371234043631f98575738aa88fe995a193e", "ptbr": "Escudo Misterioso III"}
+{"id": "LocalText/fateName100009", "revision": "048e2b973310e1327941359bdbf1ad11dd2e789ea7a805b6e78a98510a53badf", "ptbr": "Contragolpe"}
+{"id": "LocalText/fateName100010", "revision": "2ed4605ea384f84a536b23d9789974c0425b5954cbec0e9fda942736db108272", "ptbr": "Perícia de Combate (Mão Nua)"}
+{"id": "LocalText/fateName100011", "revision": "acdc59ceb6a2458aab5a9557e32bd35ac210be4d346782d78cc6b58a4104478b", "ptbr": "Perícia de Combate (Arma)"}
+{"id": "LocalText/fateName100012", "revision": "b043bf4835389b7fee2cb863fcde09bdc295eab01ad45f71390a3d87d07b329f", "ptbr": "Perícia de Combate (Vento/Relâmpago)"}
+{"id": "LocalText/fateName100013", "revision": "150240dcfb6f1c4aa333f4b1eceed551f88c9c4215790c47837da851d6a3d04e", "ptbr": "Perícia de Combate (Terra/Fogo)"}
+{"id": "LocalText/fateName100014", "revision": "8476aa2b1e206e367cde281e2712cc04b34873f36c0198263cf94e5b161c5506", "ptbr": "Perícia de Combate (Água/Madeira)"}
+{"id": "LocalText/fateName100015", "revision": "48ca6276ea7ec1043f1b5383dc161d3d109c630a9497448e800217a9bc4a950d", "ptbr": "Postura de Escudo"}
+{"id": "LocalText/fateName100016", "revision": "c8ca38c03ad15393770a46da32f065570ca93338929a467a902114a6bce3295c", "ptbr": "Fusão de Espírito I"}
+{"id": "LocalText/fateName100017", "revision": "5fbbda9e1d685b424407bb5b76cf9ca5ed849c53f54847125e5c001b352ed802", "ptbr": "Jo Chegou!"}
+{"id": "LocalText/fateName100018", "revision": "ac9eee94fe494b32eee6fbec7256d84220b3ceee4fe4fc67e84abea847493c21", "ptbr": "O Rei das Galinhas Chegou!"}
+{"id": "LocalText/fateName100019", "revision": "150ec7700d304c4e47da2397188e9b150c87378a4c75d25adea8f5c076641e77", "ptbr": "Terra Próspera"}
+{"id": "LocalText/fateName100020", "revision": "78be077e4a903b24f7f6bcb9d75f5455a182b26a95a6058324b87cdc410be2c0", "ptbr": "Atacante de Relâmpago"}
+{"id": "LocalText/fateName100021", "revision": "9a4de21661be63dda7b3c5c0f754820a463cdfbbe473f619e0c5f7d45cace3ff", "ptbr": "Guerreiro Abençoado"}
+{"id": "LocalText/fateName100022", "revision": "f5ec6c9fd7dbab8a82413c66e6ec3fb51803a90ab5fac4b55cca425309410f1b", "ptbr": "Leve como uma Pena"}
+{"id": "LocalText/fateName100024", "revision": "9a3433e1b8da51216447a7c3eff4254b848f0f9622d2a22b95260d754065459d", "ptbr": "Defensor Furioso"}
+{"id": "LocalText/fateName100025", "revision": "e977331467f62ca6db88100a7f5dca2c9d210b0a16d2a9ad592eff170aef3eeb", "ptbr": "Dragão na Multidão"}
+{"id": "LocalText/fateName100026", "revision": "ce4c1e9e66f42a6d20acab69772719bab6e5fc01ef306d5d20637e2af6267615", "ptbr": "Gume Aguçado"}
+{"id": "LocalText/fateName100030", "revision": "6f5bd6b33dfcaefa6f5836b9fbbbff21795562e767c3d35e4d786992eedc2bb5", "ptbr": "Espada na Mente"}
+{"id": "LocalText/fateName100031", "revision": "2f8c403d26fdf45310638b6610c5ac3521d99cc67e3d5100dce022cb20b3663d", "ptbr": "Rede Inevitável"}
+{"id": "LocalText/fateName100032", "revision": "4db43e4d05c1c8bcb74286a3d4cc0f6ea691f7db37d2c0b4464f0dc269cd3f1a", "ptbr": "Asas Flamejantes"}
+{"id": "LocalText/fateName100033", "revision": "ba33858e1cb55a4e10929f5ebcd21ef7474787d3be1fc305d310f1c9d009e8e5", "ptbr": "Dragão Planador"}
+{"id": "LocalText/fateName100034", "revision": "f22e130ba23ab57d8fc6702b9d7fcca9e30ec992d88e4dffe4adb14d41604889", "ptbr": "Espírito Indomável"}
+{"id": "LocalText/fateName100039", "revision": "6f7cf7583e9492e3c077f0a188fc5603fcfae78f215ac9b5da9be477060b202d", "ptbr": "Saque Rápido"}
+{"id": "LocalText/fateName100040", "revision": "7c3b716644dde3f4a0a285d25b9975eaf5291d9004d98cfadf11c051869fce01", "ptbr": "Inabalável"}
+{"id": "LocalText/fateName100041", "revision": "d34c19ffa509d56b4560012dd9dbcb844130cc8f3a2193e52b7648e2557e4653", "ptbr": "Penas Afiadas"}
+{"id": "LocalText/fateName100042", "revision": "795c00456151ad7a93f7278c436abcf3e14c21149ab5eadc13aae2e9f0d279f1", "ptbr": "Olhos Sortudos"}
+{"id": "LocalText/fateName100043", "revision": "6b7dd004e6674d1ea140921b58151c4efc972f772c10ef214d05a18815ae7254", "ptbr": "Vitalidade Duradoura"}
+{"id": "LocalText/fateName100044", "revision": "2cd0868cf2b09768a21930fe102db04e363c9d167df9acffc781fa3be05c3391", "ptbr": "Bifurcações da Incerteza"}
+{"id": "LocalText/fateName100045", "revision": "b9c86e6eb215d43b3fe8eee701385108839ec1588d62000ccb6a348b548ab4e3", "ptbr": "Oásis Boreal"}
+{"id": "LocalText/fateName100046", "revision": "bc37aa1e00ef9e78f07a99555742427267c2950bb10f6cb18c5f2a6f28f801fa", "ptbr": "Insuperável"}
+{"id": "LocalText/fateName100047", "revision": "917dde20c825027ff5f3b8a827d82bcde2bc863ad2fc560cadf17bab1edf3555", "ptbr": "Cogumelo da Simplicidade"}
+{"id": "LocalText/fateName100048", "revision": "a36f5acbe5b201ee0d8321fedc584e92ccc5757b67b1f4a5162ccc796f693ee8", "ptbr": "Domínio Supremo"}
+{"id": "LocalText/fateName10104", "revision": "9104ca5721c230c173f91ce6cd1fb14457fa924b24a0419bad10a5123fd69aa6", "ptbr": "Lâmina Frenética"}
+{"id": "LocalText/fateName10204", "revision": "ceba8abde1dc9b781adfa260810777b45474a0ba702ec90bb42ae4f548140725", "ptbr": "Tempestade da Justiça"}
+{"id": "LocalText/fateName10304", "revision": "f5a3a3e4e736308b22302f70f31c4d94219022b164c08fddd305470f2106eaa9", "ptbr": "Prata Cintilante"}
+{"id": "LocalText/fateName10404", "revision": "ef545b3cee002398d80d4ed4b255234aed9235fccb2b35431c050830055f0779", "ptbr": "Punhos Pontudos"}
+{"id": "LocalText/fateName10504", "revision": "2eff38d16a3b222fd784678dc01912b25b09097d87317abaf5c21f66d08f2ed4", "ptbr": "Palma de Segredos"}
+{"id": "LocalText/fateName10604", "revision": "9cb738fc665c75933810f5646a74eca74718d5e1c689235de7484186a2eb7f98", "ptbr": "Toque Arcano"}
+{"id": "LocalText/fateName11104", "revision": "2e8a69b871c1167c8b18da7053280b1a45b04c9f65a635249a7ef36bb2162cf5", "ptbr": "Mar de Fogo"}
+{"id": "LocalText/fateName11204", "revision": "ba31a1e30e9590a1c4ca013a159235912d8c4a00c05a4321b569853557ba79d8", "ptbr": "Garoa Suave"}
+{"id": "LocalText/fateName11304", "revision": "f328ca404c05abe8c285df5e00ee92d5a8d253285250156b233d00627f850f93", "ptbr": "Velocidade do Trovão"}
+{"id": "LocalText/fateName11404", "revision": "838da08852cf3a13bce84a5f21aa9d5ef28cd63aafded05454a79ae14558d7c5", "ptbr": "Hálito Despreocupado"}
+{"id": "LocalText/fateName11504", "revision": "47ccce760dd2236ceac8def786631c56ad89eae264fc463525ec431c95c25f89", "ptbr": "Terra Ilimitada"}
+{"id": "LocalText/fateName11604", "revision": "f22904e20b3afff46428ccbc397655a09e0285dfafa2bd401dbf9094b2b6fde9", "ptbr": "Floresta Próspera"}
+{"id": "LocalText/fateName201001", "revision": "8ce3adb1c6df66c1627592863c3bcf89d73d53fc880a253c222f7b37f66fe1cc", "ptbr": "Sacrifício de Vitalidade"}
+{"id": "LocalText/fateName201002", "revision": "f42e59a0397d441cbd8457b81670a2f004f95d49c98a9f33c14338d32ecd93c4", "ptbr": "Sorte Torcida"}
+{"id": "LocalText/fateName20101", "revision": "d6c7c20aca0c1305dab741818fec7fc62f28c98d1947dd211f9fe75e46042044", "ptbr": "Talento de Lâmina"}
+{"id": "LocalText/fateName20102", "revision": "f3340f71868ad825a36b9c270e95e1298877ae44d6d605bfb80e7473c11ef03b", "ptbr": "Gigante Espiritual"}
+{"id": "LocalText/fateName20103", "revision": "854a3e8f6ef490d4fd60e7b4327d0a1fa1a5a1396d80287e0512cb44f9d709fb", "ptbr": "Lâmina Veloz"}
+{"id": "LocalText/fateName2020003", "revision": "1b7bcb5928014790cb0d5a3623bf78955fa2bfa996b18536a42c7e53887f4484", "ptbr": "Lutador Aliado"}
+{"id": "LocalText/fateName2020004", "revision": "f4560f384b10727684bb07bfb374a5cb6749562a009e98469c46891488881955", "ptbr": "Essência Floral"}
+{"id": "LocalText/fateName202001", "revision": "ba278c391a8a9850a26b980ed6892ec597d653efcd08dd9e2dd67a00fdef9b09", "ptbr": "Invocador Talentoso"}
+{"id": "LocalText/fateName202002", "revision": "be6209a6252547de4677863da5166d20a4d447b60a8d2178950682c1ff3fe37e", "ptbr": "Solo Nutritivo"}
+{"id": "LocalText/fateName20201", "revision": "d0eb765c1dd905f12f04e6ade5fcab4ea55c7d4349bb424e19dbf66a474df474", "ptbr": "Talento de Lança"}
+{"id": "LocalText/fateName20202", "revision": "f61def2ecbab8818a6954f8d8c0830bc19f699a5cc730354fd589971bb74748c", "ptbr": "Postura Equilibrada"}
+{"id": "LocalText/fateName203001", "revision": "00d2863d5a6c4bf7a40637cdc04c3d0d455087bdeb59554b93c66490ba783168", "ptbr": "Precisão Inigualável"}
+{"id": "LocalText/fateName203002", "revision": "c998105ae7200628be6cd137bb68273a711c585b2377dde3e60691d94f00b8fe", "ptbr": "Atirador Mestre"}
+{"id": "LocalText/fateName20301", "revision": "4463a70f6e279d2b01e0c71a777d3dcaa29abd9db2f31d699344629fd21bb778", "ptbr": "Talento de Espada"}
+{"id": "LocalText/fateName20302", "revision": "fdacd8161e9b67d338b77a7e39a619bfad2688db8d333b51b8249d61be39887e", "ptbr": "Movimento Sem Sombra"}
+{"id": "LocalText/fateName20303", "revision": "7c8715f965a35f2db54fac6281ac0c0de5d99c3f24fbf410c98de8a04e773aa4", "ptbr": "Espada Serena"}
+{"id": "LocalText/fateName2040001", "revision": "bd7ee18658eef2f18511e4c453e1c850fa4ccafcf6368f958008693cda046449", "ptbr": "Lutador Solitário"}
+{"id": "LocalText/fateName2040002", "revision": "6188f171b88f5c1e875690221b1321e8909bf80f961ea88da04d6fbbd0615f88", "ptbr": "Guerreiro Focado"}
+{"id": "LocalText/fateName20401", "revision": "77e52e7ff367a7187a784d7a44c66168f2e545ada763238ee354fa541bbb2375", "ptbr": "Talento de Punho"}
+{"id": "LocalText/fateName20402", "revision": "610cad11b8a288157d42bcc851c7a2b9de462922d6f2480bde2d5841f8bccd44", "ptbr": "Fantasma do Senhor da Guerra"}
+{"id": "LocalText/fateName20403", "revision": "7990541cbb80cb980efc667d2180c08df9b11a5b649aa7137e1e11c9d6d49e0f", "ptbr": "Jade Indestrutível"}
+{"id": "LocalText/fateName2050001", "revision": "f1663972415a2083ed236bce94ea638452a35c11a636f596caa0279d183a41aa", "ptbr": "Olho para Fraquezas"}
+{"id": "LocalText/fateName2050002", "revision": "ccb618ae633ae10d980f7dc528a80ac70e2c527a31aa911d3575db114eb7ce06", "ptbr": "Maldição Vulpina"}
+{"id": "LocalText/fateName20501", "revision": "22ecad7daa7f48bbda126a341cd8bd4ce586d54a0295da8c8ceda61da89d337b", "ptbr": "Talento de Palma"}
+{"id": "LocalText/fateName20502", "revision": "ca094d984d6f6e005b0330db801f7eec14a0acc4022564e4cd535611522fff6c", "ptbr": "Energia Circulante"}
+{"id": "LocalText/fateName20503", "revision": "a4c99fb616d4187b8713ad208c71531e69a38d85e660c072372c1a1b4f558665", "ptbr": "Postura Tranquila"}
+{"id": "LocalText/fateName2060001", "revision": "e1b9c8e1eaa1cc7a2826286449543e72bdaad49292b96189a92f6648466cd88d", "ptbr": "Passos Pesados"}
+{"id": "LocalText/fateName2060002", "revision": "40112707945448c6266da6bb5ba9ac1df1d67cf73aec16adeb4b3d197b0265fa", "ptbr": "Atacante Imóvel"}
+{"id": "LocalText/fateName20601", "revision": "31e4ec74ec2f35e0ecf6d9f195b458be6740f3997f37d2ec026556fe3a25894c", "ptbr": "Talento de Dedo"}
+{"id": "LocalText/fateName20602", "revision": "83e3e4365f8e1610c0bf3fd04381309d660264ca80cad4fef4b1cc5f5f0a016c", "ptbr": "Explosão Ressonante"}
+{"id": "LocalText/fateName20603", "revision": "f155ca8ae01e4b4d1d762d4519cab8b5611f48c8a736ae678cfb8ba0be034cb8", "ptbr": "Explosão Alimentada"}
+{"id": "LocalText/fateName20604", "revision": "f3ee7ccb23bf7a128e736e4953df614c7b2b30cf8d7f848b6d57b3b8ede21f74", "ptbr": "Poder Sustentado"}
+{"id": "LocalText/fateName20605", "revision": "579ff56800ec6a48755c2e6fdd4f969bf7d5b9ef0ca21f8395f56f3409bf3e48", "ptbr": "Tudo de Uma Vez"}
+{"id": "LocalText/fateName211001", "revision": "47a2d7ca3f19839542e151bab7f4bb6a214f163ea25e84a9565ded49252a10c9", "ptbr": "Pena Mais Leve"}
+{"id": "LocalText/fateName211002", "revision": "444a205f295eba2eb0ded1ed0c01ea1ffac33656af3ec44abef7eda78e52ce57", "ptbr": "Espírito Filhote"}
+{"id": "LocalText/fateName21101", "revision": "4594f9af0bf8571c9e948d915e3586111f179eda4923bd162f0c85a9ae1b0a30", "ptbr": "Talento de Fogo"}
+{"id": "LocalText/fateName21102", "revision": "14b765c7c91b41124313bd035588ccc9d0cc3399c0144447281339b2b27c0c27", "ptbr": "Chama da Fênix"}
+{"id": "LocalText/fateName212001", "revision": "8ba55256ccd5ac00d5690e8d7b166006e2c2ff853eb67b82f2ded0b89f56581e", "ptbr": "Fortaleza Móvel"}
+{"id": "LocalText/fateName212002", "revision": "5fef51399600ff85470bb1410f45f33357ca2c5eacf9495aaa7b08bc709946d5", "ptbr": "Corpo a Corpo"}
+{"id": "LocalText/fateName21201", "revision": "6191dd62fde3a7ae1774dae7662551a3939822eb28632335e910b29289912e26", "ptbr": "Talento de Água"}
+{"id": "LocalText/fateName21202", "revision": "1fac2e8ec30719cef801c1932e054292f17c2e63a8537d3f02665ae4453450e1", "ptbr": "Nirvana Oculto"}
+{"id": "LocalText/fateName21203", "revision": "161ee9a6562d538dc2ac08c3eeb880809c01df70d13c35c55afc1452e1fba1e6", "ptbr": "Realidade Espelhada"}
+{"id": "LocalText/fateName213001", "revision": "6cff7213088ce2179ed8bd182d63d3d276afab3314da5250aeb4abd2bfccfc63", "ptbr": "Elementos Rebeldes"}
+{"id": "LocalText/fateName213002", "revision": "75b422760728fe909d2681936dc1a10222a68db8e07759a46959b8559d47d101", "ptbr": "Exibição de Luxo"}
+{"id": "LocalText/fateName21301", "revision": "1083a67dfaa31d2f423f573b664679c5b8dacbea1e19824213dc9af52e3c26e3", "ptbr": "Talento de Relâmpago"}
+{"id": "LocalText/fateName21302", "revision": "c3456c1d4c1bc7d609b9ede430a18d8c02826f4971791b8106b7ae35c7176f0a", "ptbr": "Lança do Chamador de Trovões"}
+{"id": "LocalText/fateName214001", "revision": "c02b96e4eafcc7b1d9f3ce9548766af4fdc0a1f66622f78b3f2dcd339b3e884e", "ptbr": "Movimento Espelhado"}
+{"id": "LocalText/fateName214002", "revision": "415c3ad61ac2a339706fdcffe521c263f3ba4d70b13970a9e3e6c1b01d3445a2", "ptbr": "Sangue Antigo"}
+{"id": "LocalText/fateName21401", "revision": "afeb91b3f3a2ac24fdea70eef467671a1085bbcf361e66cde5953ee419d205ff", "ptbr": "Talento de Vento"}
+{"id": "LocalText/fateName21402", "revision": "7eb8c6649c973c2ed9282c107b1b67838c4bae4e4080f65196ea4656d179bcfd", "ptbr": "Poder Irresistível"}
+{"id": "LocalText/fateName215001", "revision": "bdd31005af127789f51a1d156d600cc516661c76ecaaa3f6870d6fcdb99c9b68", "ptbr": "Cogumelo Saltitante"}
+{"id": "LocalText/fateName215002", "revision": "a819a3ffa4f36af86b91917da55fc09e7b979865aeed26644ce8969699a4cefd", "ptbr": "Esporo Brotante"}
+{"id": "LocalText/fateName21501", "revision": "adf746594c3759c679bdc5205ec12f498cdbab4b9a7d7fd4a8146fb008c66334", "ptbr": "Talento de Terra"}
+{"id": "LocalText/fateName21502", "revision": "065c3a4e442e7310a27fd086313c0e4869d1fefdddc0d2fabc157a3e39856b1a", "ptbr": "Fusão de Golems"}
+{"id": "LocalText/fateName216001", "revision": "90c250bc5d19ebef721bc66ae9ddad2104ef9543dc8f079c66dc99c534e409b8", "ptbr": "Mente Sanguinária"}
+{"id": "LocalText/fateName216002", "revision": "f3f2a4699f098594ad254797e854003621da2d3de04df59b05109ee514eccb07", "ptbr": "Mordido pelo Submundo"}
+{"id": "LocalText/fateName21601", "revision": "079f588c115822a3f98f91565a4bab04371340432dc6af8ae0b4a5ee02d6436c", "ptbr": "Talento de Madeira"}
+{"id": "LocalText/fateName21602", "revision": "f01088fa75bb3700f815def152b1ce9532a1d796e9b3c7bdcc2efb34b651881c", "ptbr": "Flores Esplêndidas"}
+{"id": "LocalText/fateName217001", "revision": "d921259070e18fce19675c5ca6ee4b7e7a84273439c3d7f597da7dccf7beb10e", "ptbr": "Vento Gélido"}
+{"id": "LocalText/fateName217002", "revision": "fad5d988db901a68cd16eb36fe2173066e29cd8c88309d0df44e83cec18f3e9d", "ptbr": "Passos Ligeiros"}
+{"id": "LocalText/prefixDescS11101", "revision": "2ad57205a44508f7daf7a4e7ec95340a97d8532935d678939f78598a2d1e0f6c", "ptbr": "Dano &11101_dmgSum&%\\nTempo do Próximo Nível &11101_timeSum&s"}
+{"id": "LocalText/prefixDescS11102", "revision": "3277cae5f15117e9a1afff1fda7f7b5e289467f0187dfc0c8e1a1612bc694ddb", "ptbr": "Vitalidade Máxima &11102_hpSum&\\nVelocidade de Ataque de Unidade Invocada &11102_attSpeedSum&%"}
+{"id": "LocalText/prefixDescS11103", "revision": "9f2b334c1e644e313508cbdb025e17c368fd493e3edc88465ede49136be83028", "ptbr": "Dano da Chama Feroz &11103_fireDmgProb&%\\nDano dos Inimigos no próximo nível &11103_dmgUpSum&%"}
+{"id": "LocalText/prefixDescS11104", "revision": "8803ed040310ca4cb2edab6cb877dc763a7882774903d75a984e43c00a927802", "ptbr": "Cada Raiz de Fogo vai &11104_fireRange&% o Raio da Chama Feroz"}
+{"id": "LocalText/prefixDescS11105", "revision": "c30754e7f2f38dbc26be4248bef7890f9b4cb5932f309cfbf5a99618eeb475e2", "ptbr": "Cada &11105_fireSum& de Vitalidade atual vai &11105_fireRange&s a Duração da Chama Feroz"}
+{"id": "LocalText/prefixDescS11106", "revision": "52f202c872072de47c88c57bccacce9c165febc1d4b29cbd830f34b92480d2ef", "ptbr": "Dano da Chama Feroz &11106_fireDmg&%, Agilidade dos Inimigos &11106_speedSum&%"}
+{"id": "LocalText/prefixDescS11107", "revision": "472b00c6f5d01e6471fe3474a1c18d2605486230e6a8570e7e2e5ea71f8b6b83", "ptbr": "Dano &11107_lostDmg&%\\n&11107_uoDmg&% de Dano por segundo depois de entrar em batalha, até 100%."}
+{"id": "LocalText/prefixDescS11108", "revision": "e04efb80a28d9854dc8cc6bc4b163b10eedfff8f45e69593a9e50df14a622e6a", "ptbr": "Raízes de Fogo e Água &11108_fire&"}
+{"id": "LocalText/prefixDescS11109", "revision": "ecb4617944bb71d2585bfd243d187deafff713224c7430925df08175558fc9b0", "ptbr": "Ganha &11109_hpRestore& de Restauração de Vitalidade quando estiver de pé numa Chama Feroz"}
+{"id": "LocalText/prefixDescS11110", "revision": "a72f7fb09704315aea1a97ab358a2d6e043c31297eee6f15af4e412f003741aa", "ptbr": "Cada &11110_fireSum& disparos de Chama Feroz vai criar um Núcleo de Fogo durando &11110_time&s. Recarga: &11110_cd&s"}
+{"id": "LocalText/prefixDescS11111", "revision": "afd6e02e0ef552673a164b896f26b2c78ca8460680a360b006c96249c34ab530", "ptbr": "Dano &11111_power&%, Sorte &11111_luck&"}
+{"id": "LocalText/prefixDescS11112", "revision": "5ddb179cce183815774a44719f1c8e164aeb3b2b8e40ee7a36ed39b5c39c3ccb", "ptbr": "Dano &11112_power&%\\nEsquiva &11112_evade&%"}
+{"id": "LocalText/prefixDescS11113", "revision": "4791670c1b5b070152ba4b15ee9569a2c690c80ea5e6626b92fa331b14e9ee83", "ptbr": "Duração de Técnica &11113_jncx&%\\nDano &11113_power&%"}
+{"id": "LocalText/prefixDescS11114", "revision": "f63d1dfcdaf923c520121079df070fb19bb15a2ca8a63d6265b2d47a8c452306", "ptbr": "Dano &11114_power&%, Raio da Chama Feroz &11114_fireRange&%, Resistência &11114_pfr&"}
+{"id": "LocalText/prefixDescS11115", "revision": "3d4ebffbbe44e317105dd72ea9851fdd39fbed72b8f154eaf3a1eb85f5bb4f5e", "ptbr": "Vitalidade &11115_hp&, Raio da Chama Feroz &11115_fireRange&%"}
+{"id": "LocalText/prefixDescS11116", "revision": "6cc6164a6a72e4ecb2af2f0260cf0a122cfa0b06875908a96d1033c3dbadbfe5", "ptbr": "Dano da Chama Feroz &11116_fireDmg&%, Vitalidade &11116_hp&"}
+{"id": "LocalText/prefixDescS11201", "revision": "d2a837c8a0431f50b415adb0c5cf9c198145b30d30ab7c73ff267d8572da28af", "ptbr": "Cada Fantasma existente vai &11201_pfrSum& a sua Resistência"}
+{"id": "LocalText/prefixDescS11202", "revision": "eb28248ca8ffab67e35f02c997927bc7dc1b7c3324a6469eb422921c27043899", "ptbr": "Restauração de Vitalidade &11202_hpBack&\\nEsquiva &11202_mspSum&%"}
+{"id": "LocalText/prefixDescS11203", "revision": "01120b614ac0c65277db6580a466f655384c8bc96d49b63044119d30a189560f", "ptbr": "A Lentidão do Gelo vai ser de 10%\\nDuração &11203_timeSum&s"}
+{"id": "LocalText/prefixDescS11204", "revision": "199e39724117c68ede6ad40e23847ae7a4012e05caa56173f0dd58dadcc42377", "ptbr": "Cada Raiz de Água vai &11204_hpBack& de Restauração de Vitalidade"}
+{"id": "LocalText/prefixDescS11205", "revision": "cbae6ca00a3f802bfcec960785738cd0fd8cac46c6574d9f1ad55dffbaee3ffc", "ptbr": "Resistência &11205_pfr&\\nInflige Gelo nos inimigos que causam dano a você"}
+{"id": "LocalText/prefixDescS11206", "revision": "a9fe74664a2c84fce0d6bf5f744dcddabf47cecf156b43d85a8cce5e940e4c64", "ptbr": "Na morte deles, as suas Fantasmas e Unidades Invocadas vão infligir Gelo nos inimigos no Alcance de &11206_iceRange& ao redor delas"}
+{"id": "LocalText/prefixDescS11207", "revision": "9a4cbc9a1fa7feb823c981324faf742dbb6b525c56831254bf91b1f2b9d8b8cf", "ptbr": "Cada &11207_hpMax& de Vitalidade Máxima vai &11207_hpBack& a sua Restauração de Vitalidade"}
+{"id": "LocalText/prefixDescS11208", "revision": "8e2420c23a6505cdb9b57288dab26477d93b9a9bf9fa897a0cf1f5a641add79c", "ptbr": "Todas as Raízes Espirituais &11208_allSum&"}
+{"id": "LocalText/prefixDescS11209", "revision": "1a5dbd4c68f9ca933f7c9e7d1a8bbeb3cb5bb7a9789f4f0fb4b574ab113ea8dd", "ptbr": "Depois de &11209_one&s de ficar imóvel, você ganha &11209_three& de Resistência a cada &11209_two&s, até &11209_four&"}
+{"id": "LocalText/prefixDescS11210", "revision": "99caa491d9af336a9e5814b82a529f9bb04759d2c17de3eaa2856e11d1737c9a", "ptbr": "Dano &11210_two&% para alvos além de &11210_one& de distância"}
+{"id": "LocalText/prefixDescS11211", "revision": "db409c90e56857961b65482deeaa7ff751ec997ec62f101c4099913012a26bb3", "ptbr": "Cada infligação de Gelo vai ter uma chance de &11211_one%1&% de gerar um redemoinho no centro do campo de batalha por &11211_two&s, atraindo os inimigos (exceto Feras Míticas) para dentro dele. Pode ser disparado uma vez a cada &11211_three&s."}
+{"id": "LocalText/prefixDescS11212", "revision": "2ef3237804ef78dcb311059bc27d45208c40b992d0430d363bc1ce79dbbb8df2", "ptbr": "&11212_one&% de chance de gerar um Cono de Gelo na sua localização toda vez que você mata um inimigo afetado por Gelo."}
+{"id": "LocalText/prefixDescS11213", "revision": "586c5e1aeb6b3b2051f9be1aabe72023c60d559fe35c1b65a53deb6589a8450f", "ptbr": "Raio da Técnica &11213_one&%\\nDano &11213_two&%"}
+{"id": "LocalText/prefixDescS11214", "revision": "4a4f591fb7e035ccc1e044f98614d16998a2e66859795f30c470925001a9cce4", "ptbr": "Duração da Técnica &11214_one&%\\nChance de Crítico &11214_two&%"}
+{"id": "LocalText/prefixDescS11215", "revision": "6f1761f2cb80b097abd2457a7a979674ac953094e663c82afc07c1d795c07624", "ptbr": "Dano &11215_one&%\\nVitalidade Máxima &11215_two&"}
+{"id": "LocalText/prefixDescS11301", "revision": "02d790c34b02c46a8dc259c68c71b1b09e1b0ade778e0c414156b7d2219c3666", "ptbr": "Resistência &11301_pfr&\\nGanha a habilidade Chamador de Trovões. A cada 200 vezes de dano de Relâmpago que você causou vai disparar uma Tempestade de Trovões, golpeando inimigos aleatórios por um total de 20 vezes."}
+{"id": "LocalText/prefixDescS11302", "revision": "e4c231548881ebb3730afd9ea784e986056c0dd7b538ba9cb00ab64eabe379be", "ptbr": "Velocidade de Ataque &11302_msp&%\\nResistência &11302_pfr&"}
+{"id": "LocalText/prefixDescS11303", "revision": "5452f1dd6d7bef0c929687733ae4f91db51786c0464f5cafbe64ddc57cfb9982", "ptbr": "Cada vez de ser atingido vai &11303_evade&% da sua Esquiva por &11303_time&s (não acumulável)"}
+{"id": "LocalText/prefixDescS11304", "revision": "0c1368087a1eca0506ead26d41c4641d3c4408b0247bf30a79a50fc7c72346f6", "ptbr": "Cada Raiz de Relâmpago vai &11304_mspUp&% da sua Velocidade de Ataque"}
+{"id": "LocalText/prefixDescS11305", "revision": "24258a0033f3c007aa6158e02ca32c22d1b47d5febc1af31a90ea99c2041830b", "ptbr": "O Dano da Tempestade de Trovões vai variar de &11305_dmgUoMin&~&11305_dmgUpMax&"}
+{"id": "LocalText/prefixDescS11306", "revision": "36c2907ada0af696f6952096bed85159b8f41d938a86b4075c7e40fdb1c321bc", "ptbr": "Ataques de Relâmpago necessários para disparar a Tempestade de Trovões &11306_sum&"}
+{"id": "LocalText/prefixDescS11307", "revision": "7eb7765423bb245b0a118140c80df5878435d71383217af00674be3802fc61ad", "ptbr": "Velocidade de Ataque &11307_agile&%\\nCada 10 de Agilidade vai &11307_agileUp&% a Velocidade de Ataque"}
+{"id": "LocalText/prefixDescS11308", "revision": "043852d686f57921eb217770f606d7cf27fcf3d0f4b9caaa9012ac7d990f588e", "ptbr": "Raiz de Relâmpago &11308_lighting&"}
+{"id": "LocalText/prefixDescS11309", "revision": "faecd0bd5ec9c82224f2df8e121f1402f9b5aad96b0eef5209ebf98cc692783f", "ptbr": "Chance de Crítico &11309_crit&%\\nDano &11309_power&%"}
+{"id": "LocalText/prefixDescS11310", "revision": "732db120349c2c08a3b25166bb1064ab5f26cacb51bd330424a79957c9850a10", "ptbr": "Chance de Crítico &11310_crit&%\\nResistência &11310_power&"}
+{"id": "LocalText/prefixDescS11311", "revision": "735c6c425470f5f9b5b7158fbc8ea7fd7069dbc6ee298eaa357114aa670a9df4", "ptbr": "Dano &11311_power&%\\nRaio da Técnica &11311_jnfw&%"}
+{"id": "LocalText/prefixDescS11312", "revision": "f6ad2684cc07c3ebd2bc18234983e6d62a42860a42dc762296e1d388599b0c49", "ptbr": "Dano &11312_power&%\\nAlcance da Técnica &11312_jnsc&%"}
+{"id": "LocalText/prefixDescS11313", "revision": "80dfab970823fa2cc3bac24a8f415a15b3ab3702ddccd1fe2ce2e02ed5537f5b", "ptbr": "Alcance do Projétil da Técnica &11313_power&%\\nAgilidade dos Inimigos &11313_enemyMsp&"}
+{"id": "LocalText/prefixDescS11314", "revision": "dcc8a7cee8817b7aa40bf881a342d1e1e6a51302bc442f9027d25fbe44fcb219", "ptbr": "Dano &11314_power&%\\nDano dos Inimigos &11314_enemyPow&%"}
+{"id": "LocalText/prefixDescS11315", "revision": "32efba766eebab3d348ececf59fa547d8883e102cac6f55759df2b378dff98a3", "ptbr": "Raio da Técnica &11315_power&%\\nVelocidade de Ataque &11315_agile&%"}
+{"id": "LocalText/prefixDescS11316", "revision": "0d6a13882c44b57da4139962cd94fb9baef7a0b6a9e0260bcd3d5ca47a3cf7ba", "ptbr": "Agilidade &11316_hpSuck&\\nRestauração de Vitalidade &11316_hpRestore&"}
+{"id": "LocalText/prefixDescS11317", "revision": "973084bbfcc4ac56be32c437ae18543087c401efd3dec4be1b062568cf5cb136", "ptbr": "Velocidade de Ataque &11317_power&%\\nResistência &11317_pfr&"}
+{"id": "LocalText/prefixDescS11318", "revision": "6ebaf92e3d6f4a2797ddb9a8df2d18c407aba7b0678d363586e37f770dca0a4a", "ptbr": "Dano &11318_power&%\\nEsquiva &11318_evade&%"}
+{"id": "LocalText/prefixDescS11319", "revision": "a4aea360580173448f2951454cd31b252824ebf760178cfae4f538a8ab7c7ff4", "ptbr": "Os inimigos golpeados pela Tempestade de Trovões vão &11319_dmgCost&% de dano por &11319_time&s"}
+{"id": "LocalText/prefixDescS11320", "revision": "67399ff4ca87210bd14324677ffa38a16723bb1bd73a5d98fab79b50c07df9d5", "ptbr": "Fica Invencível por &11320_wudiTIme&s quando a sua Vitalidade cai abaixo de &11320_hp&% pela primeira vez em cada nível.\\nEste efeito também vai disparar um Choque de Trovão e Paralisar os inimigos afetados por &11320_conTime&s."}
+{"id": "LocalText/prefixDescS11321", "revision": "e6fb4c9379f4e81ec9d567c057c02e721f1af9ae2d6cbe76112ce46cc7496453", "ptbr": "Ganha um bônus enorme de Agilidade por &11321_upSpeedTime&s depois de &11321_yanchi&s de disparar a Tempestade de Trovões. Recarga: &11321_cd&s"}
+{"id": "LocalText/prefixDescS11322", "revision": "1e771a23e798bd631c3ce083874d583f0c6f4a5f6316808f6ce87988a73a1b9d", "ptbr": "Ataques de Relâmpago têm chance de &11322_prob&% de Paralisar o inimigo seu por &11322_time&s. (Feras Míticas são imunes ao efeito)"}
+{"id": "LocalText/prefixDescS11323", "revision": "4d796493bdab460fe8da0a878816510a76aa3ae814691c393c610eaf1c3f04d4", "ptbr": "Cada disparo da Tempestade de Trovões vai &11323_critUp&% da sua Chance de Crítico permanentemente, mas o seu Dano Crítico vai &11323_critV&%"}
+{"id": "LocalText/prefixDescS11401", "revision": "ff5074cac232c8a89ab5588187c7c42d94c08223eaeef0423c710ce3eca5d421", "ptbr": "Esquiva &11401_evade&%\\nChance de Crítico &11401_pfr&%"}
+{"id": "LocalText/prefixDescS11402", "revision": "ef9af9d68a76d004129d9c6b26490af730b3bc3a36429c652c1c3eba42e7c20d", "ptbr": "Distância de Recuo &11402_ddjt&%, eficaz só para técnicas com recuo"}
+{"id": "LocalText/prefixDescS11403", "revision": "3175fa6ae1a2b279c7248c2215449f7e58f803ae8a42e034ab718fe372231652", "ptbr": "Duração de Técnica &11403_jncx&%"}
+{"id": "LocalText/prefixDescS11404", "revision": "2926ac467a43171d47afb7a3366dccd9909c60f41adc486b176ba8947de48d67", "ptbr": "Cada 2 Raízes de Vento vão &11404_jncx&% da sua Esquiva"}
+{"id": "LocalText/prefixDescS11405", "revision": "d96276821557dcba78893cb5021a74267ae5e1129de36f0ffc0c3f34e2f1eb2e", "ptbr": "Dano &11405_dmg&%\\nCada Resistência vai &11405_dmgLost&% do seu Dano"}
+{"id": "LocalText/prefixDescS11406", "revision": "b0f8e5de7c94066b59c27bc64443338801792017c615f0bf1947e09aa2d3664d", "ptbr": "Cada 10 de Agilidade vão &11406_windDmg&% do Dano da Lâmina de Vento"}
+{"id": "LocalText/prefixDescS11407", "revision": "4366a07b19fb12cfdfedd41d781c31f31241467e99fea86aabee9b91e8779911", "ptbr": "Cada 1% de Esquiva vai &11407_modSize&% do Tamanho da Lâmina de Vento"}
+{"id": "LocalText/prefixDescS11408", "revision": "90e4b93519712a0ca9ef74a613debab1e7335a58fedd8805ef6a0c75243b9df4", "ptbr": "Raízes de Vento, Relâmpago e Fogo &11408_wind&"}
+{"id": "LocalText/prefixDescS11409", "revision": "bac5fbc5bc0a497ece560db0475628e1ef49488166cf621a364d6f2ffda7a75a", "ptbr": "Vitalidade Máxima &11409_hpMax&\\nEsquiva &11409_evade&%"}
+{"id": "LocalText/prefixDescS11410", "revision": "b1b869b7ef122752010e396466306c1dfbbcadbf01aeb9c1e8ea9059b3a24a73", "ptbr": "Esquiva &11410_evade&%\\nResistência &11410_pfr&"}
+{"id": "LocalText/prefixDescS11411", "revision": "f6c5952909d7eb2baadd0d2ab5bd5fa031c66e231afb84e9555cebc3c97a788d", "ptbr": "Cada Esquiva vai conceder-lhe &11411_zhsh& de Dano de Unidade Invocada"}
+{"id": "LocalText/prefixDescS11412", "revision": "034d5291d352df741e661968b687e7832ff9eac695791dda9a74d32644d6c680", "ptbr": "Agilidade &11412_agile&\\nVelocidade de Ataque de Unidade Invocada &11412_zhgjsd&%"}
+{"id": "LocalText/prefixDescS11413", "revision": "48001afb1ffa88192ec3be2a087e9e158ce72ef50125329a55cc09baf7797441", "ptbr": "Agilidade &11413_agile&\\nVelocidade de Ataque de Unidade Invocada &11413_zhgjsd&%"}
+{"id": "LocalText/prefixDescS11414", "revision": "ec9b3e3fa58ad97939bb8e82113a352d5aa5848b62fb861aa6bd146d75b81097", "ptbr": "EXP Ganha &11414_agile&%\\nVelocidade de Ataque de Unidade Invocada &11414_zhgjsd&%"}
+{"id": "LocalText/prefixDescS11415", "revision": "65a78de5e48cdbb8f0c37eb1ed5107286f11973ac02421e0fbec46c362897a20", "ptbr": "Velocidade de Ataque &11415_agile&%\\nAgilidade &11415_msp&"}
+{"id": "LocalText/prefixDescS11416", "revision": "7b27578b55a195ccd7a1ae16cb72ec3f20ba4178b5877e2416baa4cbdebf76b7", "ptbr": "Restauração de Vitalidade &11416_hpMax&\\nEsquiva &11416_evade&%"}
+{"id": "LocalText/prefixDescS11417", "revision": "a19470b9a67a55fb3fcb54d6cc86bc5534a983cdc229970eab05ab1ad6a7da65", "ptbr": "Ganha &11417_hpRestore& de Restauração de Vitalidade se a sua Agilidade atingir &11417_msp&"}
+{"id": "LocalText/prefixDescS11418", "revision": "21caa78aeac11461b6f58790389c588fb756050eb41c431d639f7ea7fadd572a", "ptbr": "Ganha &11418_power&% de Dano se a sua Agilidade atingir &11418_msp&"}
+{"id": "LocalText/prefixDescS11419", "revision": "324b391abf1184b94485fe6dc3843275a2212cb964362e818feb718ac72c8fcd", "ptbr": "A sua Lâmina de Vento vai &11419_costMsp&% a Agilidade do alvo por &11419_time&s"}
+{"id": "LocalText/prefixDescS11420", "revision": "b44423f3690f40c9d616826a8f68fb4d3271b3a19a004cdb69941a344bfbbef6", "ptbr": "Gera um tornado enorme depois de &11420_duntSum& disparos de Lâminas de Vento, arrastando os inimigos ao centro dele e deixando os inimigos existentes lentos em &11420_costMsp&% por &11420_time&s"}
+{"id": "LocalText/prefixDescS11421", "revision": "96a379a4a9c15902d54c703a9a866a107d0c2f35be1bc558e321bac5b2596996", "ptbr": "Cada Esquiva bem-sucedida vai &11421_hpMax& a sua Vitalidade Máxima permanentemente, até &11421_hpMaxEnd& por nível"}
+{"id": "LocalText/prefixDescS11422", "revision": "2b0ffc66228a93f25abe6131a9d97b6d715b52de3d31fcbc70b8c46b967cf9cb", "ptbr": "A Lâmina de Vento vai ter uma chance de &11422_prob%1&% de infligir &11422_bleed& camadas de Sangramento nos inimigos atingidos"}
+{"id": "LocalText/prefixDescS11423", "revision": "07365e20a77bc092f662377888e300c703d23ecfcb8ac5688f0540ec6f00e4bd", "ptbr": "Ganha um bônus de Agilidade numa duração curta se a sua Vitalidade está abaixo de &11423_hpLost&%. Pode ser disparado uma vez a cada &11423_cdWind&s"}
+{"id": "LocalText/prefixDescS11424", "revision": "8d8ae6f66c44372d106f1218d165a2d01fc505e1ea472d83a997eb845aedd306", "ptbr": "Sofre &11424_hurtSum&% de dano de inimigos com Agilidade menor que a sua"}
+{"id": "LocalText/prefixDescS11425", "revision": "c11f4a0d7cfc3d47c94458b14d72af305a31992f291ebe2a50752c3ca3ba1dcf", "ptbr": "Sorte &11425_agile&\\nAgilidade &11425_msp&"}
+{"id": "LocalText/prefixDescS11426", "revision": "9c953c7a893862dd051a63dab9c360200244c8d70d1290a2efbec4dd15484677", "ptbr": "Resistência &11426_agile&\\nAgilidade &11426_msp&"}
+{"id": "LocalText/prefixDescS11427", "revision": "7b58db8279814b5408d076f9122e3c9e3b73ca55ce5c82e7e62a28f23ab3ef26", "ptbr": "Você vai liberar um Gume do Vento para &11427_two& inimigos aleatórios depois de cada &11427_one&s de conjuração contínua."}
+{"id": "LocalText/prefixDescS11501", "revision": "44821faf828f13f96b7c8a3ca952c0d627a5efa255bcc1c0de650996f10371d9", "ptbr": "Dano &11501_dmg&%\\nDuração de Unidade Invocada &11501_zhsj&%"}
+{"id": "LocalText/prefixDescS11502", "revision": "607b2bb9611117f5d81c6d58d977dd6fca98413203d93b5969fbb09e5785a855", "ptbr": "Resistência &11502_pfr&\\nAgilidade &11502_msp&"}
+{"id": "LocalText/prefixDescS11503", "revision": "929bd191894cb125116386262296865266c601e6abce2fc43c505459c4b29368", "ptbr": "Cada &11503_hurtSum& vezes de ser atingido vão &11503_pfr& a sua Resistência, em até &11503_pfrUpMax& camadas. Eficaz até o fim da batalha."}
+{"id": "LocalText/prefixDescS11504", "revision": "e50179d4c5a35f3c68ca8f9b74ac7aabf6f9e884463325e1dd741ceff97759c8", "ptbr": "Cada 5 Raízes de Terra vão &11504_pfr& a sua Resistência"}
+{"id": "LocalText/prefixDescS11505", "revision": "fa1a063eb8ee24fe90de0466823997ce6a6c55ef74b6a5b08fcba3f08a1d88cf", "ptbr": "Raio da Técnica &11505_msp&%\\nAgilidade de Unidade Invocada &11505_speedMove&%"}
+{"id": "LocalText/prefixDescS11506", "revision": "4d1233594838eee01a6fa8af4587f28c906771ab2c65adf07dfd9c62b3c67f42", "ptbr": "Cada Resistência vai &11506_stoneDmg&% de Dano para o seu Golem de Terra e Gigante Espiritual"}
+{"id": "LocalText/prefixDescS11507", "revision": "4694c86c9c58734d6116e5dc27fc2f1635cd1fccfc53e47c79aa42746fa572dd", "ptbr": "Cada unidade invocada no campo de batalha vai fornecer-lhe &11507_shield& de PV de Escudo por segundo"}
+{"id": "LocalText/prefixDescS11508", "revision": "6fca0274d7a58397fc767b82aa186068794bf2f8b394960853abc13eaecced02", "ptbr": "Raízes de Terra, Água e Madeira &11508_stone&"}
+{"id": "LocalText/prefixDescS11509", "revision": "b09a6dc04ec7bdb8f5d2e8b5ce3dcb2fe318d76848a698b27cbc55301332efd7", "ptbr": "Perde &11509_one&% de Vitalidade por segundo para ganhar &11509_two&% de Dano de Unidade Invocada Bônus. A sua Vitalidade não vai ser sacrificada se estiver abaixo de &11509_three&%"}
+{"id": "LocalText/prefixDescS11510", "revision": "82a242bd152470f43fa6012e083fe70df562d6c9c85d109bb54c4aa53cbea859", "ptbr": "Agilidade de Unidade Invocada &11510_two& se a sua Resistência está acima de &11510_one&"}
+{"id": "LocalText/prefixDescS11511", "revision": "353b392a98be1a703f8ee396eb9ff533b4da74c428ad3e6523cae7d9121f5840", "ptbr": "Ganha &11511_one& de Restauração de Vitalidade ao desaparecerem as suas unidades invocadas"}
+{"id": "LocalText/prefixDescS11512", "revision": "d2806fa98ae6c495a6b973029db8a3afde271d6ddb4db2245d6f37882198a4b3", "ptbr": "Gera uma Areia movediça para atrair os inimigos sobre ela ao centro dela por &11512_three&s depois de cada &11512_one& de distância movida."}
+{"id": "LocalText/prefixDescS11601", "revision": "137fcfe747d2064b4222e75a81ab55550084cd7aa03611e8db730d416eba1cd1", "ptbr": "Dano &11601_dmg&%\\nMáximo de Fadas Flor &16011_numSum%1&"}
+{"id": "LocalText/prefixDescS11602", "revision": "0a2df56f85ccd02a6d46eb22ebb6a66774200d8c03726057fdc5ff33f9cd2911", "ptbr": "O Espinho Venenoso inflige &11602_telsondmg& de dano por camada"}
+{"id": "LocalText/prefixDescS11603", "revision": "428caa2abfb93170a4bfdb8d6c295b23964f99059cac68c5c7a0783d506a1f9b", "ptbr": "Chance de Crítico &11603_crit&%\\nDano de Unidade Invocada &11603_zhsh&%"}
+{"id": "LocalText/prefixDescS11604", "revision": "ca859447b7b7595c6480fe8f32e73c564ec68c7ddb47a39ed727917628b73a3e", "ptbr": "Cada Raiz de Madeira vai &11604_hpMax& a sua Vitalidade Máxima"}
+{"id": "LocalText/prefixDescS11605", "revision": "7e2874ec8abdb9e446de260999690ac681d0c68706863eb44a41b43ee2a8e55a", "ptbr": "Cada Restauração de Vitalidade vai &11605_flowerAgile&% a Velocidade de Ataque da Fada Flor Pequena"}
+{"id": "LocalText/prefixDescS11606", "revision": "07f9ea60737e946dba0ae37b7f3b84fb6f7003b0ba1b149a45b810bae3c8737e", "ptbr": "Cada Sorte vai &11606_zhCrit&% a Chance de Crítico da Unidade Invocada"}
+{"id": "LocalText/prefixDescS11607", "revision": "e0b362b577a9c1a7cdb2a6c634444462bb669af462ac1ae2a1f44ccf353600eb", "ptbr": "Restaura &11607_hpBack& de Vitalidade toda vez que um inimigo com Espinho Venenoso morre"}
+{"id": "LocalText/prefixDescS11608", "revision": "c17e94631c8c2f5c1b257b1bcab733c2a9b8b5fe98e350e49fab2f7afc01f5f3", "ptbr": "Todas as Raízes Espirituais &11608_allTwo&"}
+{"id": "LocalText/prefixDescS11609", "revision": "4b96d0ba7aa902cfa1a29220a92ca8916a6ab0df5b5bfb53160da2286f22dc73", "ptbr": "Perfuração do Projétil da Fada Flor Pequena &16011_throughCount%1&"}
+{"id": "LocalText/prefixDescS11610", "revision": "e793a4a86d4b2cd4604e04a61cb714cfb45b658234bb7ad30a4caf8b146997c5", "ptbr": "Ganha &11610_two&% de Dano Bônus para as suas unidades invocadas se há &11610_one& unidades invocadas aliadas no campo de batalha"}
+{"id": "LocalText/prefixDescS11611", "revision": "e207a959e93520e386f3e68f743c1b466efd195604ce34f952ba3af05750d764", "ptbr": "Ganha &11611_two& de Dano Crítico de Unidade Invocada por Esquiva"}
+{"id": "LocalText/prefixDescS11612", "revision": "11b33a9ab94fa422b26a852fe6f097a3e3406c15c55223b220a8628e0baf60c2", "ptbr": "Agilidade &11612_one&, Chance de Crítico da Unidade Invocada &11612_two&%"}
+{"id": "LocalText/prefixDescS30101", "revision": "b23669fb06d8dea123b1ede4e95bc9058785c2e466d7d0cf3be96e4ff8dc1832", "ptbr": "EXP Ganha &30101_expUp&%\\nVitalidade Máxima &30101_luckDown&"}
+{"id": "LocalText/prefixDescS30102", "revision": "7064f46a791ae72d855499a2da54f820fadace4af874fbd40efe3bd89d1f9ed5", "ptbr": "EXP Ganha &30102_expUp&%"}
+{"id": "LocalText/prefixDescS30103", "revision": "f879a1ed962307bd166e6d7ac7085a7d0bc8d3efd2fadcabf55f158d43bd9d6a", "ptbr": "Sorte &30103_luckUp&"}
+{"id": "LocalText/prefixDescS30104", "revision": "1b707346db8de7693e64dbfe487e0e4156f6bf5c529c258276c2043acf2ff0c8", "ptbr": "Sorte &30104_luckUp&\\nDano &30104_powerDown&%"}
+{"id": "LocalText/prefixDescS30105", "revision": "b23e465c0c4a0625c419da6c4b3c8b2603868f255d9aa2b85d083c4ea906b88e", "ptbr": "Sorte &30105_luckUp&\\nVitalidade Máxima &30105_mspDown&"}
+{"id": "LocalText/prefixDescS30106", "revision": "53331c478689f82d4d7d4d4460e0061341ea7ce297f203f62d18351ac6a2bc71", "ptbr": "Raio de Coleta de Itens &30106_prgUp&"}
+{"id": "LocalText/prefixDescS30107", "revision": "8b32bd8814d93b4a5eb8359657f2be2495311c56fffca905c3218eb7ea0e9651", "ptbr": "Raio de Coleta de Itens &30107_prgUp&"}
+{"id": "LocalText/prefixDescS30108", "revision": "75654dc9c38f88413063e56d4a7cb22bd1b546d8770bbbf893dd51cb1d9a63b0", "ptbr": "Raio de Coleta de Itens &30108_prgUp&\\nEsquiva &30108_evadeDown&%"}
+{"id": "LocalText/prefixDescS30109", "revision": "98465fc385f03baeabaa820209a36ed31d34d405f4b386ef37cf204d56ea078d", "ptbr": "Raio de Coleta de Itens &30109_prgUp&\\nAgilidade &30109_mspUp&"}
+{"id": "LocalText/prefixDescS30110", "revision": "6bf0fb91872af917b39a1cb619947651de8cffc477be2452e62bf0a2594eae01", "ptbr": "Atualizações de Loja Grátis &30110_storeRefreshUp&"}
+{"id": "LocalText/prefixDescS30111", "revision": "97ba450fa6116b6ac0b925b6e6e8012387bf8221d802dc55de0e179e8b79ba6a", "ptbr": "Velocidade de Ressurgimento de Pote &30111_jarRefreshUp&%"}
+{"id": "LocalText/prefixDescS30112", "revision": "461c829bc40069dd634109145fa0868c6f1d789db0d553b9a9cab087bf39bb5f", "ptbr": "Dano &30112_powerUp&%\\nQuantidade de Ressurgimento de Inimigos &30112_enemyCountUp&"}
+{"id": "LocalText/prefixDescS30113", "revision": "f9ec998cd1b4d4d196c4c9a24b4d75e985befa11cc78d7ddb987cac11e67d3fa", "ptbr": "Agilidade dos Inimigos &30113_enemyMspUp&\\nAgilidade do Personagem &30113_mspUp&"}
+{"id": "LocalText/prefixDescS30114", "revision": "4574a8147fcf705067988ab36291497a3dee44621f4049033bc656d4d0bbcfcb", "ptbr": "Dano de Técnica dos Inimigos &30114_enemyPowUp&%\\nVitalidade Máxima dos Inimigos &30114_enemyMaxhpFixDown&%"}
+{"id": "LocalText/prefixDescS30115", "revision": "04a5a8ad07f773e0a70d3639b59c46ad3eecad1b80efde13cd0098b1d3841ef8", "ptbr": "Dano de Técnica dos Inimigos &30115_enemyPowUp&%\\nSorte &30115_luckUp&"}
+{"id": "LocalText/prefixDescS30116", "revision": "21e4c85f9afac5094872ecf216dff1e75ac81fb5a541b5ab17afda1b0d5ddcdf", "ptbr": "Ganha &30116_expGain&% de EXP no grau atual"}
+{"id": "LocalText/prefixDescS30117", "revision": "fdefab89ae410f92eb330d9bfb925f959fe3ff12fddbc300a03ea4cdb3ca343b", "ptbr": "Vitalidade Máxima &30117_hpMaxUp&\\nGera &30117_extraEliteEnemy& inimigos de Elite extras na próxima batalha"}
+{"id": "LocalText/prefixDescS30118", "revision": "9a8ac89efafe46463598ce146fee9562a005ab7cfeef493e25946af55e29d54a", "ptbr": "Ganha 50 Pedras Espirituais\\nComeça a próxima batalha com &30118_hpLeft& de Vitalidade"}
+{"id": "LocalText/prefixDescS30119", "revision": "f103f74b062b0f9040f7e7b9c2facb2954199b367513b3db12e64e0ba2781c0b", "ptbr": "Ganha um extra de &30119_manaStoneUp&% da Pedra Espiritual atual depois de terminar uma batalha"}
+{"id": "LocalText/prefixDescS30120", "revision": "cbca82677a5b09aff96e788991039f0317cfce61988c184c385e3debd898f2f1", "ptbr": "Ganha &30120_expUp&% de EXP depois de terminar uma batalha"}
+{"id": "LocalText/prefixDescS30121", "revision": "6547fb95eff7a65b00da44d7959c8bba7dcb73a44910b4cbb0dedb25e3db7ff7", "ptbr": "Ganha &30121_poweUp&% de Dano e &30121_mspUp& de Agilidade depois de terminar uma batalha"}
+{"id": "LocalText/prefixDescS30122", "revision": "78c0dd6c8caf52241d15adccc5a1ba20318254a835d409ff6f360008a58cc346", "ptbr": "Vitalidade &30122_hpMaxUp&"}
+{"id": "LocalText/prefixDescS30123", "revision": "855f8dac6a8884499572af5a9d384cf926b4d99737becb6f706ea0c6661996a7", "ptbr": "Dano &30123_powerUp&%"}
+{"id": "LocalText/prefixDescS30124", "revision": "6818a79189ab7a25aee4adf2c77d52820b0d41fc8e4779db385636e24f86335c", "ptbr": "Dano &30124_powerUp&%"}
+{"id": "LocalText/prefixDescS30125", "revision": "a92582ad409d28bcc6ef298368a7f3533a699a7dfb33cd96b30eafbfd722eccb", "ptbr": "Resistência &30125_prfUp&"}
+{"id": "LocalText/prefixDescS30126", "revision": "58984a483519b51c8103605ec7405d4f6b0b29dd85fdd2f1130551709eae2ec2", "ptbr": "Velocidade de Ataque &30126_agileUp&%"}
+{"id": "LocalText/prefixDescS30127", "revision": "0a684dfaeb93547ba4d69b1dc5eb3fc74ff09bb7bf8b34a3ed490655bb1b0163", "ptbr": "Chance de Crítico &30127_critUp&%"}
+{"id": "LocalText/prefixDescS30128", "revision": "ca16919251225fd26df40343b86b6dc4423ee98ac60eba704e12347116ffb92b", "ptbr": "Taxa de Crítico &30128_critVUp&%"}
+{"id": "LocalText/prefixDescS30129", "revision": "d0dfe5d9cb647d9afee01f56f43a499b2d2935cf63ddeeda3173aeadf53d7ff4", "ptbr": "Agilidade &30129_mspUp&"}
+{"id": "LocalText/prefixDescS30130", "revision": "c45a1d0d9f52ff14fb8d1e8761d6c8d2c71c56be1fb657249ffe0f0313bd6ff4", "ptbr": "Sorte &30130_luckUp&"}
+{"id": "LocalText/prefixDescS30131", "revision": "cc36778157be3ee0aa4abc9bbfd47c87f1db806ae3af80633ca4d8225128da71", "ptbr": "Dano de Unidade Invocada &30131_zhshUp&%"}
+{"id": "LocalText/prefixDescS30132", "revision": "7bb1e5eeee820591bf6a8fee51f90374684a9e050f5e7d48de17e9971c424cc2", "ptbr": "Duração de Unidade Invocada &30132_zhsjUp&%"}
+{"id": "LocalText/prefixDescS30133", "revision": "2b41b81ba47904bdcba6887f5424c2e8fe4be1cd392f52d94c5a8816c30f04c1", "ptbr": "Raio da Técnica &30133_jnfwUp&%"}
+{"id": "LocalText/prefixDescS30134", "revision": "23dd584e193284d868a6ca659a5e846794a530e5fb01b7d184f61f1c4b873df6", "ptbr": "Duração da Técnica &30134_jncxUp&%"}
+{"id": "LocalText/prefixDescS30135", "revision": "1f2415ff6df05c5d546c251b9bed08c3c78516c1cca6c8bd341809497b1d8aba", "ptbr": "Lâmina &30135_basBladeUp&"}
+{"id": "LocalText/prefixDescS30136", "revision": "8e1e199abe48d30e5be223da1e0a5c3ddec2fa685af5c10580b072ed12d70243", "ptbr": "Lâmina &30136_basBladeUp&"}
+{"id": "LocalText/prefixDescS30137", "revision": "30943672519002afaba277a57fb0ec7f59e68279fbba9bbfac0db734a7852c7c", "ptbr": "Lança &30137_basSpearUp&"}
+{"id": "LocalText/prefixDescS30138", "revision": "95ca6886a54ce03ab1cdaad07b55ab60d5059d84e89e291a56f4b4860ee95c22", "ptbr": "Lança &30138_basSpearUp&"}
+{"id": "LocalText/prefixDescS30139", "revision": "2c2c1bb1e544bdf8c7a85177178f740471dc71993e5b841a09ec80c1e66419fa", "ptbr": "Espada &30139_basSwordUp&"}
+{"id": "LocalText/prefixDescS30140", "revision": "affe4b0041e06f610db34921df94e41e0fde9740ac6a75477774fa20d890c3f7", "ptbr": "Espada &30140_basSwordUp&"}
+{"id": "LocalText/prefixDescS30141", "revision": "2f48cd1d8b402d10bb28a16ac4dcdb1a8acd4650dffa20d17ef35dd0ef8beb98", "ptbr": "Punho &30141_basFistUp&"}
+{"id": "LocalText/prefixDescS30142", "revision": "012b021b5295d52f4f70a100175b6a8f3e2b55311325d1cf1e22a0accafdda7d", "ptbr": "Punho &30142_basFistUp&"}
+{"id": "LocalText/prefixDescS30143", "revision": "a2c566cbc392e4ad3e4fffb1946dec3c5c728501693dffb7e66b7cff3720fbe3", "ptbr": "Palma &30143_basPalmUp&"}
+{"id": "LocalText/prefixDescS30144", "revision": "229ad57628d603c6129e99baf161f45adbae99fe206657065a90c4eff578f71d", "ptbr": "Palma &30144_basPalmUp&"}
+{"id": "LocalText/prefixDescS30145", "revision": "2f700e795d1dcf87cd24b4fe9c1625304dab76244653a5e1e98bdbabf8854095", "ptbr": "Dedo &30145_basFingerUp&"}
+{"id": "LocalText/prefixDescS30146", "revision": "4f051764e9cb512481844dba2b176f5ea90d5a9bf4b0f8baf38712c8d6f7d197", "ptbr": "Dedo &30146_basFingerUp&"}
+{"id": "LocalText/prefixDescS30147", "revision": "a1b5250cc1929c9e103bdadb1f5de9d34431395dd92b38c6324f0c9027279863", "ptbr": "Raiz de Fogo &30147_basFireUp&"}
+{"id": "LocalText/prefixDescS30148", "revision": "760c85330cf02e55e7820660cb453a4c7021f5dde0b0ef262ba7725d069feac3", "ptbr": "Raiz de Fogo &30148_basFireUp&"}
+{"id": "LocalText/prefixDescS30149", "revision": "3a6c0a5cd0b9cead5a96c7744ac43fdfb75217032f09828b2db7258f30d6f73a", "ptbr": "Raiz de Água &30149_basFrozeUp&"}
+{"id": "LocalText/prefixDescS30150", "revision": "67dceedebc1e5d951f799d08f72a0aa316632820ce710adeddd8289ed0498998", "ptbr": "Raiz de Água &30150_basFrozeUp&"}
+{"id": "LocalText/prefixDescS30151", "revision": "75afae8bbe1c41f93065aa88a522718090e3813ac867dcc75b35a9808679c4e4", "ptbr": "Raiz de Relâmpago &30151_basThunderUp&"}
+{"id": "LocalText/prefixDescS30152", "revision": "fcc0ae213ababac9192d4214c981b93b83beed7b7b32e136558e0f0b92e6c274", "ptbr": "Raiz de Relâmpago &30152_basThunderUp&"}
+{"id": "LocalText/prefixDescS30153", "revision": "bc85d03b91a85f4656f9bcb2d497192348f12441d7ada991f10cbbe5bf5aae13", "ptbr": "Raiz de Vento &30153_basWindUp&"}
+{"id": "LocalText/prefixDescS30154", "revision": "fec2b0cd247ee42a65cb418a80f6b4b27804393febb80a881bd518e61323f5a5", "ptbr": "Raiz de Vento &30154_basWindUp&"}
+{"id": "LocalText/prefixDescS30155", "revision": "66eff869c895f4803a16f35a2400639e3d754e6976db8c1acc4f9f71396f0be9", "ptbr": "Raiz de Terra &30155_basEarthUp&"}
+{"id": "LocalText/prefixDescS30156", "revision": "5b2bce98c15f8799228be008d66a18987a4dd9cce8919d2d02d085fd34cf1e85", "ptbr": "Raiz de Terra &30156_basEarthUp&"}
+{"id": "LocalText/prefixDescS30157", "revision": "27cda0aa35b12cf24bcb56bc25e69040ddfe7b27dc9f69235d808719d0c50ad5", "ptbr": "Raiz de Madeira &30157_basWoodUp&"}
+{"id": "LocalText/prefixDescS30158", "revision": "cb4a027795baa29a98c42bf795ab549d4013820163a39f571264ef41f2920042", "ptbr": "Raiz de Madeira &30158_basWoodUp&"}
+{"id": "LocalText/prefixDescS30159", "revision": "fb09098ee41532958b14c05a91696be9b20d0d2b38109aa18e624494361ca3c2", "ptbr": "Vitalidade &30159_hpMaxUp&\\nDano &30159_mspDonw&%"}
+{"id": "LocalText/prefixDescS30160", "revision": "bb36d90fb49484c550c268597178cab2678e3034acdb38b76c99920e81a960da", "ptbr": "Vitalidade &30160_hpMaxUp&\\nSorte &30160_luckDonw&"}
+{"id": "LocalText/prefixDescS30161", "revision": "ab8c4d517e0c2b62150b639c38e76db981503a3b673ad7397b4b7100ab4db1d7", "ptbr": "Vitalidade &30161_hpMaxUp&\\nRaio da Técnica &30161_jnfwUp&"}
+{"id": "LocalText/prefixDescS30162", "revision": "f9f347743b0408dd25b511a079185024dacfb7f8d953e0f96e0fce7db14ae4f6", "ptbr": "Vitalidade &30162_hpMaxUp&\\nSorte &30162_zhshDown&"}
+{"id": "LocalText/prefixDescS30163", "revision": "74b32ab450d9a2c361b685c48dd0adef1257e360d5b719b137c9f79197f3a323", "ptbr": "Vitalidade &30163_hpMaxUp&"}
+{"id": "LocalText/prefixDescS30164", "revision": "a30091e122f698673f619dd68087050a1931a3e68b992ad33c099cf75b7d3437", "ptbr": "Vitalidade &30164_hpMaxUp&\\nChance de Crítico &30164_pfrDown&%"}
+{"id": "LocalText/prefixDescS30165", "revision": "5bccb91dafa8aad493090251a89345afcf3307dcabf88a665f58ac85bd5e1c1a", "ptbr": "Vitalidade &30165_hpMaxUp&\\nEsquiva &30165_evadeUp&%"}
+{"id": "LocalText/prefixDescS30166", "revision": "8807bdc920d4cc02323f62e2e76386bfb34cc619d0cf58bd9f280c740b1e1fa2", "ptbr": "Vitalidade &30166_hpMaxUp&\\nDuração de Técnica &30166_jncxUp&%"}
+{"id": "LocalText/prefixDescS30167", "revision": "e43fafa81ca6034e1a3248bbc8417e3d8ab50e2ce7a96a56935a83796c7fca70", "ptbr": "Vitalidade &30167_hpMaxUp&"}
+{"id": "LocalText/prefixDescS30168", "revision": "9f956fa6a052c399d9bd7c788ef67c43de96e994b1578fc88a744482a507b8c2", "ptbr": "Vitalidade &30168_hpMaxUp&\\nEsquiva &30168_evadeDown&%"}
+{"id": "LocalText/prefixDescS30169", "revision": "53db7b69b70749a8df05eeb4ad47584282fc66d84f8a3f3b69bf39e58c57e67a", "ptbr": "Vitalidade &30169_hpMaxUp&\\nTaxa de Crítico &30169_hpRestoreDown&%"}
+{"id": "LocalText/prefixDescS30170", "revision": "a4d47519fc4900fc44c97dc2d3d7fbb167a787c6c1c7a51d9edbe58f7a1550df", "ptbr": "Vitalidade &30170_hpMaxUp&\\nVelocidade de Ataque &30170_agileUp&%"}
+{"id": "LocalText/prefixNameS11101", "revision": "349512b648544e04e5c068858216388fad75df98d27a176bb81f8b0ecf01b7be", "ptbr": "Cicatriz Queimada"}
+{"id": "LocalText/prefixNameS11102", "revision": "777d6b9fd40614570441e2d66ace301aec65623096ab7ebe9709ab13d498d3b4", "ptbr": "Brasa Brilhante"}
+{"id": "LocalText/prefixNameS11103", "revision": "2173239e489710e47dd9581e23dece63cfdd401c133b8d15cb1a30b2a3b543ae", "ptbr": "Chama Brilhante"}
+{"id": "LocalText/prefixNameS11104", "revision": "b7561732d9e6baee5d11f3281dfb68bd088400f37338094cc69ad39b79178035", "ptbr": "Oceano em Chamas"}
+{"id": "LocalText/prefixNameS11105", "revision": "ff1bb51bb8659c0184f6c10c1906914b663f08bce343937b7711bb27b4d38595", "ptbr": "Queimador de Vitalidade"}
+{"id": "LocalText/prefixNameS11106", "revision": "3f1f9b9cd0de6c97f498954f85c0e5be7bb19984ebf0d8031af00507649296ff", "ptbr": "Trilha Abrasadora"}
+{"id": "LocalText/prefixNameS11107", "revision": "2e7412bd857606c6eba46e69966ebe90be7e84ef3476a40ac23b9ef8db399c62", "ptbr": "Fogo Estalante"}
+{"id": "LocalText/prefixNameS11108", "revision": "3c592f1e82f732b3f31c2e89dc0c45de65045d6bae8d12b8182be449bf6d25f3", "ptbr": "Onda Flamejante"}
+{"id": "LocalText/prefixNameS11109", "revision": "c8bfc3142c454e214375fab16c585aaf306cb0c0448fa359de946fe18cd3f9a9", "ptbr": "Corpo Flamejante"}
+{"id": "LocalText/prefixNameS11110", "revision": "8b926db3097f2a3c2d3bf6fdf5731625f80229246f0b750805d6e2bc44865233", "ptbr": "Núcleo de Fogo"}
+{"id": "LocalText/prefixNameS11111", "revision": "71fcd13ed61a3d625c506dd4691de4f38436dbd8b8751fdede3ce3baf1a55ecc", "ptbr": "Fogo Pecaminoso"}
+{"id": "LocalText/prefixNameS11112", "revision": "f9ebb9961e91b0e86555ee54fff6f48feaa9917231291364e38469ac200c0987", "ptbr": "Sem Medo"}
+{"id": "LocalText/prefixNameS11113", "revision": "99edd3b4b97d5cdd4e17243dc5ba5d78d180a3c29f7fe330d662c89102fdf83b", "ptbr": "Cinzas Mornas"}
+{"id": "LocalText/prefixNameS11114", "revision": "4ed2318869fb67e522a27eaacc559902828a712de257deee7ebe5e8d7c037813", "ptbr": "Chama da Fúria"}
+{"id": "LocalText/prefixNameS11115", "revision": "ba0552b444f66f5c3a685362d79164052e1dea704f31a81c480e78c5b0f633ec", "ptbr": "Fogo Devorador"}
+{"id": "LocalText/prefixNameS11116", "revision": "7b653b25b72d01b0f11e994c495e38d5ab25e6e452e632a7a3f223cde9a45a18", "ptbr": "Ondas Radiantes"}
+{"id": "LocalText/prefixNameS11201", "revision": "cbc68ac382bbed237301764a16ded67d4cbf175a3f2a269b541c0ce184d93e80", "ptbr": "Servo de Miragem"}
+{"id": "LocalText/prefixNameS11202", "revision": "440b229a10053d4f6ec94969e924375e3ca41d68b38cb378a9008e251f9575f9", "ptbr": "Energia Curativa"}
+{"id": "LocalText/prefixNameS11203", "revision": "3e24a2e11605331ce1f1d4c10a118a7a96f38845e44ba121a82b61291e131c30", "ptbr": "Andarilho do Gelo"}
+{"id": "LocalText/prefixNameS11204", "revision": "a00d5d039dc1ba08ac831c2e3bf8cbc6c6b263cd3112d455025226c84626a162", "ptbr": "Chuva Restauradora"}
+{"id": "LocalText/prefixNameS11205", "revision": "1a04894ca559aedf2ece730b4c9446c2766d12717319994bb6a63780458e23c0", "ptbr": "Armadura Gélida"}
+{"id": "LocalText/prefixNameS11206", "revision": "40e2bf36bf1378204ccad226cc212314325e8b40072b630eb28a7025d25eb5d4", "ptbr": "Miragem Congelante"}
+{"id": "LocalText/prefixNameS11207", "revision": "a5ab7fdbf265914513697e450441b3d7abaf9205b60cce943c41d185c53052de", "ptbr": "Rejuvenescedor"}
+{"id": "LocalText/prefixNameS11208", "revision": "e9f66c5cc2eb903bd93832bfe9c02b69ba096b2fd794dec5e395bcdfead10ea4", "ptbr": "Dom da Natureza"}
+{"id": "LocalText/prefixNameS11209", "revision": "e9338e15f9e28472886da28fc7c77c6df650dea5de8d6d5c09b5fc1da4dbbce4", "ptbr": "Imperturbável"}
+{"id": "LocalText/prefixNameS11210", "revision": "f599164ce4abe24819f76ee8ff2ac82a29f9223d3fa53e6a95e25468da61ed72", "ptbr": "Caminho Solitário"}
+{"id": "LocalText/prefixNameS11211", "revision": "147893adb34c2c33da53b9a70af765cfb06af0229543b8ddaae22e79a1008482", "ptbr": "Redemoinho"}
+{"id": "LocalText/prefixNameS11212", "revision": "ef319b11e4e01916aa82a2a9be263257d967c9723889ca383aeb96b7bd054a7a", "ptbr": "Condensado"}
+{"id": "LocalText/prefixNameS11213", "revision": "c152f6fa13a5b45d00024ae7e6eb55591662ea270c8684649b218d77c8ae9f79", "ptbr": "Chuva Fina"}
+{"id": "LocalText/prefixNameS11214", "revision": "53a2e3984d657a0a09144614a49f69981d39dfe839f758bc3d8c268f8e4bf38c", "ptbr": "Onda Furiosa"}
+{"id": "LocalText/prefixNameS11215", "revision": "cedfc1e573510c2e2189c4219688c844707733c3bfbf9647db6f73568d47fdc3", "ptbr": "Salto Vigoroso"}
+{"id": "LocalText/prefixNameS11301", "revision": "1524ca9da8f9ae5dafa425a5b2fd9d4c6444a274413d91a25cda44a8b9d8f83e", "ptbr": "Chamador de Trovões"}
+{"id": "LocalText/prefixNameS11302", "revision": "a0c85f59848e506605b6fca9d1b0abb4dad7636989a6e443177a87f4d77064b9", "ptbr": "Cintilante"}
+{"id": "LocalText/prefixNameS11303", "revision": "0fcb2a4c12d22da2e2dc5407616f832a7ccb155aff1ef2ddadbed9cf909e858c", "ptbr": "Faísca Esquivante"}
+{"id": "LocalText/prefixNameS11304", "revision": "19c1be1cf9dee92bf9e5ff92a858c505a98a6f25b4f5c3c83c215cc6f2310ae4", "ptbr": "Domínio do Relâmpago"}
+{"id": "LocalText/prefixNameS11305", "revision": "655a67f02b9890b87de562510d9c8ab55932434d6c01e9d61a08ed7090bd4a11", "ptbr": "Relâmpago Extremo"}
+{"id": "LocalText/prefixNameS11306", "revision": "f263ed5b4d3e2664569e0f57f258405202d4bb8ba833f7d07d5663dc144eb828", "ptbr": "Deslumbrante"}
+{"id": "LocalText/prefixNameS11307", "revision": "53b6d56664521f7827db393b6d723e0d4058b7f87a20e116db4459ddfa2ec5b6", "ptbr": "Trovão Veloz"}
+{"id": "LocalText/prefixNameS11308", "revision": "d809ce9e07162f7681a1c339dd4c18cfb8d10ebfac7f4405e912a359c2cf0263", "ptbr": "Relâmpago Solitário"}
+{"id": "LocalText/prefixNameS11309", "revision": "258bb52d93c5174cda4f3ada1c5d46922439a9698cfff96d57c76300e36550ee", "ptbr": "Golpe de Relâmpago I"}
+{"id": "LocalText/prefixNameS11310", "revision": "242767ca00ecce2b9741c7735cc349566cb6a6daa9c5447e0b8b0ad55b071658", "ptbr": "Golpe de Relâmpago II"}
+{"id": "LocalText/prefixNameS11311", "revision": "15c8c6dce7df20c04a595c7cc1cf95d63e76e45ab4340dc13af46f92146ca75d", "ptbr": "Raio Sinistro I"}
+{"id": "LocalText/prefixNameS11312", "revision": "24f5df69a3c5404c8c8ac1aa09fc9a385988d330027359680a1971ed58f86461", "ptbr": "Raio Sinistro II"}
+{"id": "LocalText/prefixNameS11313", "revision": "8a06bd5cc16619d780824810f538e69bd51dfb841b4d7713549f76babafb7ee2", "ptbr": "Raio Sinistro III"}
+{"id": "LocalText/prefixNameS11314", "revision": "aac113a9495b560502abd56b6d6eff051f679f96a3ffd639e7eb58b493e0188e", "ptbr": "Raio Sinistro IV"}
+{"id": "LocalText/prefixNameS11315", "revision": "57095c0d5f3552daa78a4bf786f6db04930ee1685f9e49c0f75609c80a455bbb", "ptbr": "Raio Sinistro V"}
+{"id": "LocalText/prefixNameS11316", "revision": "36fc0ecaefad0c6febf42416cbd0e08cf2d0d86a4e4401bb254600c3f4cc549c", "ptbr": "Energia Regenerativa"}
+{"id": "LocalText/prefixNameS11317", "revision": "fc3f7fa05c954a1d69670fb7b5a1d71f8ed872f245c0989cb5dec02e1510b549", "ptbr": "Trovão Potencializado I"}
+{"id": "LocalText/prefixNameS11318", "revision": "310c755de4ab0143725dee165de6ff4262a26b5dc5702aae1cd34ded33400e0d", "ptbr": "Trovão Potencializado II"}
+{"id": "LocalText/prefixNameS11319", "revision": "7dd59e209f615fe47dd5e6bc0f6f46811b217f667a899e73b2403bb6052318e5", "ptbr": "Faísca Persistente"}
+{"id": "LocalText/prefixNameS11320", "revision": "785f73f542fb55702ac44d0f0f754c41b17f73827e3af93bb8cdf4639de9159a", "ptbr": "Armadura de Relâmpago"}
+{"id": "LocalText/prefixNameS11321", "revision": "71b7766cb0f0219bd468634919c81e49f260b8d4e443a68bb9e97c1d67c4bc19", "ptbr": "Velocidade Relampejante"}
+{"id": "LocalText/prefixNameS11322", "revision": "251c66900fc04ab4441973dc01c63d7a7cbe252a0202277f7c40f9827194e9c5", "ptbr": "Surto de Relâmpago"}
+{"id": "LocalText/prefixNameS11323", "revision": "10021c745b2a83576f0ce6f79344aa52e1f108723af6453b79df8ebe096dd093", "ptbr": "Faísca Instável"}
+{"id": "LocalText/prefixNameS11401", "revision": "c0a57edce2d6de0c77d0ca3829bf8aeb9abf5ee511ab06751607a7b5ba640c83", "ptbr": "Planante"}
+{"id": "LocalText/prefixNameS11402", "revision": "1ccf8a6ff6a09da0200b779323c17e022c10db7fe66d7b9e051cc4f49d592952", "ptbr": "Dissipante"}
+{"id": "LocalText/prefixNameS11403", "revision": "3dd482be6d765b24e8242ca5084e81d75fa2d5384b4ad2718500865973515d6f", "ptbr": "Uivante"}
+{"id": "LocalText/prefixNameS11404", "revision": "713931fed06136cdbae3d81ae219b3f4eb0180fba870cd05feb9732e95a25fb4", "ptbr": "Domínio do Vento"}
+{"id": "LocalText/prefixNameS11405", "revision": "2dff0bcf2168eefdf713eef20877fa9929c7761481f283fce65ef44cb1d46be4", "ptbr": "Proteção do Vento"}
+{"id": "LocalText/prefixNameS11406", "revision": "816c4790dec69eedb57c7f1104e5cbe77ea787da1e49e6bdb6a74367a2c789ff", "ptbr": "Vento Ágil"}
+{"id": "LocalText/prefixNameS11407", "revision": "f904331e1c8c1ae8c996eddf6b78a439c1ac3edf6369c4de40c44239c5d66994", "ptbr": "Gume do Vento"}
+{"id": "LocalText/prefixNameS11408", "revision": "b1b3a07bcdda4deaeeb3cabf86651e306b089140788403ce4e29166907b01073", "ptbr": "Hálito Indômito"}
+{"id": "LocalText/prefixNameS11409", "revision": "28bfe78e85eedad483042ef9f15013422d214f62e03cdfea9b1571633d9633b3", "ptbr": "Vento Vigoroso"}
+{"id": "LocalText/prefixNameS11410", "revision": "6817c7ebad8c346c77b1c9719dfcb5605d59c00759519886d481238554e185d8", "ptbr": "Vento Feroz"}
+{"id": "LocalText/prefixNameS11411", "revision": "4656ea4d689b0edb274490cf16eb3c7f0599c33ba0bc10d88b06c3fd704ee00c", "ptbr": "Vento da Colheita"}
+{"id": "LocalText/prefixNameS11412", "revision": "1bd9e34a89738c563ce8e68782a7fcd2afc7e9e279c3647dbbb6b4b7e35b0989", "ptbr": "Vento Destro I"}
+{"id": "LocalText/prefixNameS11413", "revision": "4b4dbe3f775122e890ffd7b341bf3a08da1e0c8fdcb491dd8b0225fd47692ce9", "ptbr": "Vento Destro II"}
+{"id": "LocalText/prefixNameS11414", "revision": "0b2a04c0dc81aa30efb71be67feb5bcc6ad4914ec81718f27b97c8ba37b5ad9e", "ptbr": "Vento Destro III"}
+{"id": "LocalText/prefixNameS11415", "revision": "ff31c3f9ea93a25e225c9ead7d09da7d4eb0b792e77f5d4246413aab714c2b06", "ptbr": "Movimentos Ligeiros"}
+{"id": "LocalText/prefixNameS11416", "revision": "9caf969df48abb1d1db162245761166dfa51a00f85634e2930bb7719292265f6", "ptbr": "Sombra Etérea"}
+{"id": "LocalText/prefixNameS11417", "revision": "c16c85e31a6fdcf67497f9368d082ddaa19d89888a3069be23382bc4f93bb997", "ptbr": "Ar Perfumado"}
+{"id": "LocalText/prefixNameS11418", "revision": "ba142184f7f1f31c3a8c66516d1c63950dbf5fffd89c5b45fc04a26966e8e95d", "ptbr": "Afiador de Ar"}
+{"id": "LocalText/prefixNameS11419", "revision": "999b03cd6431074ed182781b76c1bb94dc8846071f79d25b40e54e4ea53f9a34", "ptbr": "Gume Rodante"}
+{"id": "LocalText/prefixNameS11420", "revision": "b4ed8bbe8e16c804d1cee1b38086109a76d2cd8aea6715f96788c961a90405f9", "ptbr": "Ventania"}
+{"id": "LocalText/prefixNameS11421", "revision": "5432f3ef31cb27c66954d01e078d9f0dede6b9db66f59de4409f0d368378e624", "ptbr": "Brisa"}
+{"id": "LocalText/prefixNameS11422", "revision": "0567aedc35b38148b4befbbdc42fd93a4bfa7c727b5bda9cc02da08ea748d883", "ptbr": "Fatiador de Vento"}
+{"id": "LocalText/prefixNameS11423", "revision": "e585c2169f580c9d733bf9f3b7043bfe4604868677734b36d16cad8c06985a88", "ptbr": "Vento Veloz"}
+{"id": "LocalText/prefixNameS11424", "revision": "3119c30113963572118f90cf309776d1f601f0e2e37f2b7eda62ccbc82f2b811", "ptbr": "Armadura de Vento"}
+{"id": "LocalText/prefixNameS11425", "revision": "b6efa3c5663809752bf12761485d5bafe5b3ab0ca80dfb4788bc42751d9e01ce", "ptbr": "Atacante Rápido I"}
+{"id": "LocalText/prefixNameS11426", "revision": "922191d38b104f0561cae77658867004f62224ae450b7ab9de114ca3321184d5", "ptbr": "Atacante Rápido II"}
+{"id": "LocalText/prefixNameS11427", "revision": "ad09129fbe2dfa3af70a41b310ba6f660a7d6f8bd86ed2b47871312d85ae8cec", "ptbr": "Vento Dispersante"}
+{"id": "LocalText/prefixNameS11501", "revision": "e341a8b4bbd0c2a17fa7836ab5d79c7e99dde8946b91c6c595d5a575018982d5", "ptbr": "Servo Sustentado"}
+{"id": "LocalText/prefixNameS11502", "revision": "9979c7e42a01d062e14250a4e1d4fae1f808a8073c3d125c8b0277fe76fe2cc1", "ptbr": "Terra Resistente"}
+{"id": "LocalText/prefixNameS11503", "revision": "3ee8647d11dcbe9eff1fd82c488d88fb93d452b90afed50b1e4a22b06320bccc", "ptbr": "Solo Sagrado"}
+{"id": "LocalText/prefixNameS11504", "revision": "3fa58abaca5b211a295a9bec778394c24afa754c4e1b39c9154f97215755634f", "ptbr": "Domínio da Terra"}
+{"id": "LocalText/prefixNameS11505", "revision": "b00f94bb711b7bbb07708ecfd51ece878d938ef01aafa9ac2b20b0377cbf2cfb", "ptbr": "Espírito da Terra"}
+{"id": "LocalText/prefixNameS11506", "revision": "825efc3a9dc393b3816632410e7016a680ac8c10de39318ccca7c07c3a44f5db", "ptbr": "Pedra Durável"}
+{"id": "LocalText/prefixNameS11507", "revision": "8d15d9d208e5562bd50aeefc71d2d451103cd3b519ce6d4caeac0bc3c320abc4", "ptbr": "Proteção da Terra"}
+{"id": "LocalText/prefixNameS11508", "revision": "b9dacc7170940fd475c44b24889736b95ea5f24ca482b69f0a1bc517dfc2a979", "ptbr": "Bênção da Natureza"}
+{"id": "LocalText/prefixNameS11509", "revision": "6bbb33f52db4e24c4f6210a397bcba53e4acf5cba91f34c6a94df95d334d7e74", "ptbr": "Oferenda Vital"}
+{"id": "LocalText/prefixNameS11510", "revision": "753461433867fe3c48673571fddf92a6dc8d50760b15c31b275b280926362013", "ptbr": "Firme"}
+{"id": "LocalText/prefixNameS11511", "revision": "bd980f7580e17392f4e139589003db9cefc839b498471a9a0f8a8a0d3994b554", "ptbr": "Alma Retornante"}
+{"id": "LocalText/prefixNameS11512", "revision": "f23e65b6773875db983518c1f4978c9f039629170ee51536b3fb2695d21ac097", "ptbr": "Passos Arenosos"}
+{"id": "LocalText/prefixNameS11601", "revision": "595579ce111db05dbd7f6edf5ca9734a555991c546d8ea98c5c5a6f5dd2ace2a", "ptbr": "Espírito Transbordante"}
+{"id": "LocalText/prefixNameS11602", "revision": "ed8cf75ddf6e15877059d0c877172a441181888a1679e35cc9905f95263287a8", "ptbr": "Espinho Pontudo"}
+{"id": "LocalText/prefixNameS11603", "revision": "540d356fcf07c1723428c704d7bdc43e375a0539fd79e21ca0657162ebbc4429", "ptbr": "Impulso de Vitalidade"}
+{"id": "LocalText/prefixNameS11604", "revision": "b118e85752fdc285527ea6e17e6343ced5bf24f34e2be6c0440ef56f0fe3054b", "ptbr": "Domínio da Madeira"}
+{"id": "LocalText/prefixNameS11605", "revision": "39d4bdcf2ece21da3d9a066432691985e6a78a7d28512ec0fa61dcbe85cd4c90", "ptbr": "Energia Vitalizante"}
+{"id": "LocalText/prefixNameS11606", "revision": "e0d1ee52d627d8961ae86a9085f43a4412939187fe583fd51618f5410391782f", "ptbr": "Sorte Compartilhada"}
+{"id": "LocalText/prefixNameS11607", "revision": "5d294290202a05c7e7eac3f534fe460049c5ddc4a164d24ba3bc6df638305ca1", "ptbr": "Vitalidade Espinhosa"}
+{"id": "LocalText/prefixNameS11608", "revision": "ca095080ff0352a1470cb433fcb3d0f16034bd64ae6252e02be029efe62a3576", "ptbr": "Espírito da Natureza"}
+{"id": "LocalText/prefixNameS11609", "revision": "c1ffd4f34de585a7e9ad87f4a39d153a24c93a9e6d7eddf49d48c48ac0267ad1", "ptbr": "Trepadeira Disseminante"}
+{"id": "LocalText/prefixNameS11610", "revision": "aca0ca0b914d7fa68468366a26eea9b39b1b61427353fb3ee20549dbe4968b39", "ptbr": "Muda em Crescimento"}
+{"id": "LocalText/prefixNameS11611", "revision": "68ee7295fdccbc030291be17f36086687c6f419e235411d72f6ba36ca595ab10", "ptbr": "Folha Sombria"}
+{"id": "LocalText/prefixNameS11612", "revision": "5de49e926ef2aa4b0b7327b1a07de1ed486c506f13f1b915ea5244bd7e3fd9c6", "ptbr": "Gume Espinhoso"}
+{"id": "LocalText/prefixNameS30105", "revision": "4ce9ce72e7957f7cb9dc8ef9ea54528f18124245fb870934d22076c6d0933d27", "ptbr": "Sortudo III"}
+{"id": "LocalText/prefixNameS30106", "revision": "1a3483a90b48883aff7e84fdb661465b7180d690fb2dd1d76eb6293113307978", "ptbr": "Mão Rápida I"}
+{"id": "LocalText/prefixNameS30107", "revision": "6693802863b796c99e9d3f84aa495b803a0173de140c4170550087bbc5ab57f4", "ptbr": "Mão Rápida II"}
+{"id": "LocalText/prefixNameS30108", "revision": "5e45d884fa8caaaa753c5a7eb83beee18d4cc5d4b867768a8082af5b8458fc4c", "ptbr": "Mão Rápida III"}
+{"id": "LocalText/prefixNameS30109", "revision": "73bc147e365f19d8d2d2eb8e41ea43e0fc552b4569b36dc3070c0d3233433fad", "ptbr": "Mão Rápida IV"}
+{"id": "LocalText/prefixNameS30110", "revision": "9317532ad98f4d78aa52fc3cb7e80fb8260390391f26573afa160237876c656a", "ptbr": "Loja de Tesouros"}
+{"id": "LocalText/prefixNameS30111", "revision": "4aba05c794fa7ed546c0ef9979ff2f98b8b87bd34ff3c59f1440fa89055f078d", "ptbr": "Pote de Tesouros"}
+{"id": "LocalText/prefixNameS30112", "revision": "eb7833ed5b2db538a78798487e121188edc10b3771e128fb972e539286b643e2", "ptbr": "Destemido"}
+{"id": "LocalText/prefixNameS30113", "revision": "6b26cc29eb435dfc503295f3f1b0c696d98a9cf6bb08e23217fd50d5028e85fb", "ptbr": "Movimentos Hábeis"}
+{"id": "LocalText/prefixNameS30114", "revision": "3b4277fb88658236ae5fa4811e7f8d978dfb9fd0c0c2cd2bdd897cff4fef4c6e", "ptbr": "Frágil"}
+{"id": "LocalText/prefixNameS30115", "revision": "4808e48b236a377ff45581f88cf4ee52f727f5b68b0f91628a0e30c8fd801604", "ptbr": "Sorte Encrenqueira"}
+{"id": "LocalText/prefixNameS30116", "revision": "48a30d6c3d79809c45138c58e7a75eb590d8ea2a00fc15cf6a86c48ef06e17f4", "ptbr": "Aprendiz Brilhante"}
+{"id": "LocalText/prefixNameS30117", "revision": "510dfa8f9c9a3a0ab663c2dfedbb182edb9ee99f4135d09defc7297f64b773ce", "ptbr": "Desafiador"}
+{"id": "LocalText/prefixNameS30118", "revision": "022996f3d7194572ea4c633d71b1a0641ae23ad6dd6e40b6803d7dae826a83e2", "ptbr": "Peleja Traiçoeira"}
+{"id": "LocalText/prefixNameS30119", "revision": "95f5ead7107089540ae95d10a67717c998ae173ae4659cac6e130d37c1f8469d", "ptbr": "Talentoso"}
+{"id": "LocalText/prefixNameS30120", "revision": "a1ac3acdfbbb0fb272943c3acaf51a5e726c3eef6a36862b46cb1533de051869", "ptbr": "Dedicado"}
+{"id": "LocalText/prefixNameS30121", "revision": "e06370bc6950ed921f66041da47d5b8bc0763cdf60601ebcbd3ddd74c86e1a59", "ptbr": "Veterano"}
+{"id": "LocalText/prefixNameS30122", "revision": "fc769f64476d9762400c164e91f350e15e8a4d910025267b826258340c065139", "ptbr": "Impulso de Vitalidade"}
+{"id": "LocalText/prefixNameS30123", "revision": "b461320674e350fdd197543a395ccbc8f43ea5b19a9b3e5a7f3fd00a9dc9241a", "ptbr": "Impulso de Ataque I"}
+{"id": "LocalText/prefixNameS30124", "revision": "dad37a261ab5e0a409fe59b6e6fc960916488c343c03cf549c5c492627ca51cb", "ptbr": "Impulso de Ataque II"}
+{"id": "LocalText/prefixNameS30125", "revision": "fa4793ff48999830b1805e5b618ea18a9e0eda278f437ecb06e7c3adce8f0e3a", "ptbr": "Impulso de Resistência"}
+{"id": "LocalText/prefixNameS30126", "revision": "352014b97b8b99d17dff6bd637f33a84a45404c57127985f1153c20512a5e38e", "ptbr": "Impulso de Velocidade de Ataque"}
+{"id": "LocalText/prefixNameS30127", "revision": "89f70a0e5b8533eb94bd1ab449374dd24122cfa3fe542714a3d8967c5c019684", "ptbr": "Impulso de Chance de Crítico"}
+{"id": "LocalText/prefixNameS30128", "revision": "4c53e6592b3a1b4d31d14c2f66c0daf6f5cd2c2f1cf637fa1b21788ad4694fe2", "ptbr": "Impulso de Taxa de Crítico"}
+{"id": "LocalText/prefixNameS30129", "revision": "af5101b2c6fb28faa766f4eaf94e67b322fc58f4b3fb1c67c51f69e3ce633e1b", "ptbr": "Impulso de Agilidade"}
+{"id": "LocalText/prefixNameS30130", "revision": "b94d4c9a7f6b126be59f0b88e6feba7564cb04fb3ba26e05ad0d6fed4fe68131", "ptbr": "Impulso de Sorte"}
+{"id": "LocalText/prefixNameS30131", "revision": "4fa7df89b039e8e6dc32ebea22778f8b19af7ab803f4ea0d75177142d85bbc0a", "ptbr": "Impulso de Dano de Unidade"}
+{"id": "LocalText/prefixNameS30132", "revision": "6b29e432b3505a15be17fbe4f07b3acaa1443d5f9a16870a6be0d881f93942eb", "ptbr": "Impulso de Duração de Unidade"}
+{"id": "LocalText/prefixNameS30133", "revision": "dbacbc6e394102ac740691b5155b3eb9b49650415c408c63f2df74bf33262584", "ptbr": "Impulso de Área de Efeito"}
+{"id": "LocalText/prefixNameS30134", "revision": "de8749d0f7adebf064aa3b6657bdcf4fc4e2eaa73f960cc4a130afb776ddb282", "ptbr": "Impulso de Duração de Técnica"}
+{"id": "LocalText/prefixNameS30135", "revision": "f4904560c14db7d23564020d54f6f010878c12cc25e3bf7f408c7d075d34c74a", "ptbr": "Especialista em Lâmina I"}
+{"id": "LocalText/prefixNameS30136", "revision": "56c8801d625f0281e9e063d57ab9cca3651481d3f067f6e724e952181701fd44", "ptbr": "Especialista em Lâmina II"}
+{"id": "LocalText/prefixNameS30137", "revision": "51a9b2886a1fce5ce08c1edc48ca5f39e2765b5efb69a1da8ef3bc01fd0b45b6", "ptbr": "Especialista em Lança I"}
+{"id": "LocalText/prefixNameS30138", "revision": "18e99618ab2c274e8d969f9043c60abf222c93d1787c270d9205d4a5ec935779", "ptbr": "Especialista em Lança II"}
+{"id": "LocalText/prefixNameS30139", "revision": "587741966c7dec03a096d908c79d8f8e395adcd347ce47ce2517cb3a18e95e8f", "ptbr": "Especialista em Espada I"}
+{"id": "LocalText/prefixNameS30140", "revision": "4f0a7ea8de1a265d2053f6411afa7772a590747bd0f11a426e7e24eaad887c87", "ptbr": "Especialista em Espada II"}
+{"id": "LocalText/prefixNameS30141", "revision": "9836484c94ed9bddfaa0bceb98542e7cb93dbf32eab4474d40452041c9b9956b", "ptbr": "Especialista em Punho I"}
+{"id": "LocalText/prefixNameS30142", "revision": "532bfc8df0fb58d5bdd323405ce2634a4a9795ea4a96d1d2cb96542acc4f7dcd", "ptbr": "Especialista em Punho II"}
+{"id": "LocalText/prefixNameS30143", "revision": "ae80feaee677a24ae3a0df2aabfe5b3daeaba0c28b14ee33cf2304b10562e2d0", "ptbr": "Especialista em Palma I"}
+{"id": "LocalText/prefixNameS30144", "revision": "82cdacc20a5a793dd025d71f202015990fea9fa920292b8759a56f2ac3fcd7fb", "ptbr": "Especialista em Palma II"}
+{"id": "LocalText/prefixNameS30145", "revision": "8989949a5a14d92f45b8864c85f77c7270e390f1c3339ebba4fb2db20c814924", "ptbr": "Especialista em Dedo I"}
+{"id": "LocalText/prefixNameS30146", "revision": "dc0d1ced4bd988e9ed9f2dfee777311574f034cfed636013f02b7085927bbf01", "ptbr": "Especialista em Dedo II"}
+{"id": "LocalText/prefixNameS30147", "revision": "4aa8f18ec534328233a9a7f9c9b704c1bbad7ef44ce121206d9a10ec4a307640", "ptbr": "Especialista em Fogo I"}
+{"id": "LocalText/prefixNameS30148", "revision": "06b064b84372faaede0f3eb56b70460149d4412f102a8670d2dd3dd7d37fd90f", "ptbr": "Especialista em Fogo II"}
+{"id": "LocalText/prefixNameS30149", "revision": "26031fbc1f1fa639a9c8d9fd8206f8738bbf011a59cc6c6671a600b860dcece2", "ptbr": "Especialista em Água I"}
+{"id": "LocalText/prefixNameS30150", "revision": "e3a0707a5cf03cedd6f6bd9b1558398935831133b762e8b20576b231d7b58cad", "ptbr": "Especialista em Água II"}
+{"id": "LocalText/prefixNameS30151", "revision": "5db714601652826fb0d56abd1038035510dfa640cd003bfb50e11f9c8b2aafb2", "ptbr": "Especialista em Relâmpago I"}
+{"id": "LocalText/prefixNameS30152", "revision": "076ae3df32f985797fbe0c2bc836541de5eee8e6e876ac8a9954a61cbd0cc9da", "ptbr": "Especialista em Relâmpago II"}
+{"id": "LocalText/prefixNameS30153", "revision": "9da988258a4511c979c1087e2a243ad60b580aeedaba53b8b1f124c5cc3f703f", "ptbr": "Especialista em Vento I"}
+{"id": "LocalText/prefixNameS30154", "revision": "93f1bd9bf199fa9e306464493cf7fd3d940aa0314eee1c3cc465495ed6400b84", "ptbr": "Especialista em Vento II"}
+{"id": "LocalText/prefixNameS30155", "revision": "2f2ff7bbd258746465a18b5dc34fd9e43f16a9e4cd1a4a6e747ea36646439ba4", "ptbr": "Especialista em Terra I"}
+{"id": "LocalText/prefixNameS30156", "revision": "8d395304408dd6cb20708f72481d3e98b6a4de3d4cdaf0a44cbc725514cc9b3b", "ptbr": "Especialista em Terra II"}
+{"id": "LocalText/prefixNameS30157", "revision": "87cc7e39af7e120fb2b06ef84ec5b782dee221632d47ede8ffac6c3adcbef1be", "ptbr": "Especialista em Madeira I"}
+{"id": "LocalText/prefixNameS30158", "revision": "088b53ece174fbe4abac395676f4d52ef2c80feff46aae888d429f09391f7e2a", "ptbr": "Especialista em Madeira II"}
+{"id": "LocalText/prefixNameS30159", "revision": "642f26d025ee0e650129453d95f64ab454fea623df4cd90fdbddb01b1e65c5aa", "ptbr": "Postura Firme"}
+{"id": "LocalText/prefixNameS30160", "revision": "22875c71711d8b445263659d951cd01c5a564c45e5d9ede837a02aa8c99447a7", "ptbr": "Guerreiro Resistente"}
+{"id": "LocalText/prefixNameS30161", "revision": "7a499d934b88e3f0aa08bf57dd53b4399d47fe4b008d25f583100533dab80804", "ptbr": "Golpe Poderoso"}
+{"id": "LocalText/prefixNameS30162", "revision": "8d4f1039fbd71f5be8e27957d9a4eb7839216916f8e732ca74868864470b6542", "ptbr": "Matador de Demônios"}
+{"id": "LocalText/prefixNameS30163", "revision": "617b3613eacf640ab32609a68e5bcd6e7116cd90a5db62105ff933cf8316793f", "ptbr": "Corpo Fortificado"}
+{"id": "LocalText/prefixNameS30164", "revision": "95bd48450f42f5cb8edcb72c644ab91051bc75b380bbefaa712c9586b160f90c", "ptbr": "Braços Firmes"}
+{"id": "LocalText/prefixNameS30165", "revision": "d0496fd689a11a15772b2782e932326979aa0eacecc427d072a128e8ce7cf10e", "ptbr": "Movimentos Fluidos"}
+{"id": "LocalText/prefixNameS30166", "revision": "25d997942290e550e78bcd6f7e89c8acdb31035f0f6106efcf23b93cab44ae28", "ptbr": "Força Reabastecida"}
+{"id": "LocalText/prefixNameS30167", "revision": "c7193457786b6a307a645d68000d78878593b303d815ed34345fc82c16742066", "ptbr": "Vida Prolongada"}
+{"id": "LocalText/prefixNameS30168", "revision": "2714e5935eccca249c934050f1c42cfb52a1ca25da974770dbb80ad4f7af0158", "ptbr": "Ramo Florejante"}
+{"id": "LocalText/prefixNameS30169", "revision": "b5502cb81867f85fa24da36d9c679a2d3d25bc3e195cbf080687e530349e1389", "ptbr": "Defesa Muralhada"}
+{"id": "LocalText/prefixNameS30170", "revision": "da44aa10d53f2300cc28940776549d75662d41bf37db35c6d6fd3423a71853c7", "ptbr": "Atacante Veloz"}

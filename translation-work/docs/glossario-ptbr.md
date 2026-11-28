@@ -1509,3 +1509,18 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Internal Injury | Ferida Interna | dano fixo por camada |
 | Charge Skills / Charge Distance | técnicas de Investida / Distância de Investida | categoria |
 | Recharging Point | Ponto de Recarga | consistente com o lote 102 |
+
+### Lote 0104 (Sistema de Destinos da DLC e prefixos elementais)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Fate (sistema) | Destino | talentos de batalha, fateName/Desc |
+| Spirit Giant | Gigante Espiritual | fusão de Golems de Terra |
+| Flower Faerie Queen | Rainha Fada Flor | invocação suprema de madeira |
+| Execution | Execução | limiar de vitalidade (Talho Impiedoso) |
+| Thunderstorm | Tempestade de Trovões | habilidade Chamador de Trovões |
+| Wind Blade | Lâmina de Vento | consistente com o lote 103 |
+| Quick Hand / Fortunate / Diligent | Mão Rápida / Sortudo / Diligente | séries de prefixos |
+| Expert (arma/elemento) | Especialista em ... | séries I/II |
+| Boost (prefixo) | Impulso de ... | séries de bônus |
+| Mystery Man / Chicken King | Homem Misterioso / Rei das Galinhas | socorros de destino |
