@@ -2959,3 +2959,35 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | |Duelo de Astúcia | título do jogo |
 | treacheroous disciple | discípulo traidor | taverna |
 | defending the tree | defender a árvore | posse |
+
+### Lote 0161 (o Ceifeiro de Almas, os espíritos da Cabaça e a Caixa de Origem)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Soul Reaver | Ceifeiro de Almas | arma amaldiçoada |
+| mystic connection | conexão mística | laço |
+| Righteous cultivators | cultivadores Justos | inimigos |
+| scapegoats | bodes expiatórios | jogar a culpa |
+| shards / blade | lascas / lâmina | madeira |
+| fellow cultivator (dados) | colega cultivador | jogo de dados |
+| Gambling | apostas | 8116xxx |
+| Lotus Seed | Semente de Lótus | furtiva |
+| Interspatial Ring | Anel Interspacial | consistente |
+| second soul | segunda alma | espírito |
+| handmaid / Handmaiden | Criada Guardiã | marionete |
+| Origin Box | Caixa de Origem | casa-oficina |
+| divination table | mesa de adivinhação | areia |
+| trinket | engenho | presente |
+| paperweight | peso de papel | paisagem |
+| lean-to | tenda de lona | abrigo |
+| Earthly and Heavenly Materials | Materiais Terrestres e Celestiais | |
+| Wind Essence Bamboo | Bambu da Essência do Vento | troca |
+| shed light on | sacar a luz sobre | |
+| Spiritual Sight | Visão Espiritual | 3004 |
+| Dual Cultivation partner | parceiro de Cultivo Duplo | |
+| hand in hand | de mãos dadas | casal |
+| detaching | arrancar | perna |
+| purifying the sect | purificar a seita | mestre |
+| realm breakthrough | ruptura de reino | estagnação |
+| drain away | livrar | ferimentos |
+| life essence | essência vital | Raiz Ilusória |
