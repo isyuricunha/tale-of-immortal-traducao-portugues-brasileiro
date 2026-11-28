@@ -1905,3 +1905,30 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Trial of Lightning | Provação do Raio | fortuitos |
 | Holy Spring | Fonte Sagrada | fortuito |
 | mother lode | veio-mãe | mineração |
+
+### Lote 0128 (Cartas de furtos, Torneio Imortal e esquemas de NPC)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| turn over a new leaf | recomeçar | cartas de furtos |
+| Water under the bridge | Água passada | idiomática |
+| wake up to yourself | acorde | cartas de mestres |
+| hateful scoundrel | canalha odiosa | insulto |
+| mandarin ducks | patos mandarins | metáfora de casamento |
+| turtle doves | rolas | metáfora de casamento |
+| Sect Arena | Arena de Seita | promoção |
+| Immortal Tournament | Torneio Imortal | recorrente |
+| bring your A game | trazer o jogo A | idiomática |
+| Interspatial Ring | Anel Interspacial | consistente |
+| get your back | cubro as costas suas | recorrente |
+| Have at you! | Ao ataque! | desafios |
+| draw steel | desembainhe o aço | recorrente |
+| nemesis | arquinimigo | recorrente |
+| Tree Vault / Tree Vault Library | Cofre da Árvore / Biblioteca do Cofre da Árvore | armazenamento |
+| spiritual pet | bicho espiritual | missão do galo |
+| Qi Refining Pill I | Pílula de Refinamento de Qi I | esquema de vendedor |
+| middle stage | estágio do Meio | reinos |
+| Untamed | Domados | facção (ironia do EN mantida) |
+| crossfires | fogo cruzados | recorrente |
+| drama_option labels | verbos no infinitivo | UI de opções |
+| (me): | (eu): | narração em 1ª pessoa |
