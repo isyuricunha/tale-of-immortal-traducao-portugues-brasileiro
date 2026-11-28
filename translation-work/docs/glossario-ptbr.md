@@ -2898,3 +2898,35 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | miser | sovina | presentes |
 | listless kites | pipas sem vida | resgates |
 | narrow escape | fuga por pouco | consistente |
+
+### Lote 0159 (Jade Flor, o libertador de selos e a Raiz Ilusória)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Blossom Jade | Jade Flor | duas metades |
+| Illusion Root | Raiz Ilusória | tesouro assombrado |
+| blood puppet | marionete de sangue | consistente (lote 103) |
+| Border Gate | Portão de Fronteira | tática de cerco |
+| suppressing seals | selos supressores | monstros |
+| senior brother | irmão mais velho | seita |
+| sworn brother | irmão jurado | luto |
+| my saver | minha salvadora | fanfarrão |
+| priceless treasure | tesouro inestimável | promessa |
+| interest I paid | o juro que paguei | fórmula |
+| windfall | ganho inesperado | aldeia |
+| blessed by the earth | abençoada pela terra | vila |
+| cursed by heaven | maldito pelo céu | aldeão |
+| pastries | pastelarias | presentes |
+| head over heels in love | apaixonada de cabeça aos pés | idiomática |
+| silver-tongued | lábia boa | idiomática |
+| honey-tongued | meloso | consistente |
+| sharp-witted | esperta | presente |
+| at a loss | perdida | estados |
+| casualty / causalities | baixa / baixas | lutas |
+| covert contest | certame encoberto | rivalidade |
+| duped | enrolados | idiomática |
+| beholden | devedor | luto |
+| burned out | exausto | advertências |
+|Qi Deviated | Desvio de Qi | consistente |
+| mindless monster | monstruosidade sem mente | misericórdia |
+| wronged | injustiçada | juros |
