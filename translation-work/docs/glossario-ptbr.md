@@ -1269,3 +1269,17 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Mother Earth / Mountain's Weight / Spirit of Mountains | Mãe Terra / Peso da Montanha / Espírito das Montanhas | Houtu 815x |
 | instakilled by the Sword Sage | morto instantaneamente pelo Sábio da Espada | 8460/8470/8480/8490/8500 |
 | Battle Skills (from lote 89) | Técnicas de Batalha | — |
+
+### Lote 0091 (Elixires G6-G1, traços de personagem e técnicas de chefe Hengtian/Jo)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| G6-G1 elixirs (13 tipos x 6 graus) | G6-G1 [Elixir/Pó/Bálsamo/Pílula/Incenso] | grades mantidas como G1..G6 |
+| Venomous Balm / Passionate Powder | Bálsamo Venenoso / Pó Apaixonado | elixires de Imp da Cabaça |
+| Plum Blossom on Snow / Tiangang Pill | Flor de Ameixa na Neve / Pílula Tiangang | — |
+| Lawbearer's Elixir / Evildoer's Elixir | Elixir do Portador da Lei / Elixir do Maligno | — |
+| role_feature_postnatal 8011xxx (36) | traços de personagem (Estrito com os Outros, Rosa Espinhosa etc.) | dicas de atributo com Raízes Espirituais |
+| Jo's Huge Flying Sword | Grande Espada Voadora de Jo | 857x |
+| Hengtian / Night Rain / Zhang San | Hengtian / Chuva Noturna / Zhang San | 860x-864x |
+| Wish Power | Poder do Desejo | 8616 |
+| Martial Arts Arena | Arena de Artes Marciais | boneco de dano |
