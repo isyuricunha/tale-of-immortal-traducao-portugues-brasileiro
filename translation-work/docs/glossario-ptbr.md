@@ -1004,3 +1004,19 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Eye of Providence | Olho da Providência | proteção do save |
 | Mirage Pot / Mythical Gourd / Imp | Pote Miragem / Cabaça Mítica / Imp | talentos de elixir |
 | High Dragon Birth / Fine Dragon Gathering / Abyss Dragon / Dragon Roar | Nascimento de Dragão Superior / Reunião de Dragão Fino / Dragão do Abismo / Rugido do Dragão | destinos do Dragão Seguidor |
+
+### Lote 0075 (Olho da Providência e Técnicas de Fera, reencontros de Bitterfly e Tianxuan, TVB/TMF no mundo aberto)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Eye of Providence / Heavenly Path Protection | Olho da Providência / Proteção do Caminho Celestial | sistema anti-morte; reparo com Pedras Espirituais |
+| Beast Technique / Dharma Eye | Técnica de Fera / Olho da Providência | técnicas desbloqueadas ao matar feras |
+| Cloud Sovereign of the Cloud Cavern | Soberano das Nuvens da Caverna das Nuvens | — |
+| Taoist Mind Tree / manure | Árvore do Coração de Dao / adubo | — |
+| Immortal Tournament Announcer | Locutor do Torneio Imortal | — |
+| Yangze (bandit leader) | Yangze | — |
+| Danghu / Bibi (aves) | Danghu / Bibi | presentes das facções, lore Shan Hai Jing |
+| Jade Plaque of Taoist Mind / Mindsnap Lacquered Plaque | Placa de Jade do Coração de Dao / Placa Lacrada da Mente Fulminante | transferem Frutos Taoístas |
+| Secret Letter / Mysterious Letter / Mysterious Object | Carta Secreta / Carta Misteriosa / Objeto Misterioso | — |
+| Divine Tale of the Heavenly Wyvern (do lote 74) | Conto Divino da Serpente Alada Celestial | — |
+| Técnicas de fera (~100 nomes) | Vento de Salgueiro, Folhas e Pétalas, Broto de Bambu, Fungo Relâmpago, Explosão de Lava, Chuva de Areias, Inferno Ígneo, Lápide Letal, Maldição do Trovão, Chuva Corrosiva, Caldeirão do Dragão de Água, Mil Globos Oculares etc. | tokens &...& preservados |
