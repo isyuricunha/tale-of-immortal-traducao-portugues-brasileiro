@@ -968,3 +968,20 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Taoist Mind estados | Nascimento, Essência, Perfeição, Abalo, Decadência, Desaparecido | — |
 | Shun the World / Dispirited / Setback in Belief | Fugir do Mundo / Sem Ânimo / Revesse na Crença | pós-humilhação |
 | Black-Robed Person Witnessed / Nether Demons / Netherworld Commander | Pessoa de Robes Pretos Testemunhada / Demônios Sombrios / Comandante do Submundo | logs mensais |
+
+### Lote 0073 (Título Taoísta: dicas e modos de obtenção, Lago de Escamas Verdes, Lago de Físico, Qin Yuan)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Following Bug / Following Dragon | Inseto Seguidor / Dragão Seguidor | consolidados |
+| Greenscale Spring | Lago de Escamas Verdes | consolidado do lote 66 |
+| Qin Yuan | Qin Yuan | abelha monstro antiga |
+| Cosmos Essence | Essência do Cosmos | tesouro céu-terra |
+| Formas do dragão: Azure/Crimson/Yellow | Azulado / Carmesim / Amarelo | efeitos 9901131-33 |
+| Dragon efeitos (18) | Voo, Escama, Majestade, Fúria, Sangue, Rugido, Veia, Dente, Espírito, Vitalidade, Coração, Véu, Canto, Guarda do Dragão; Alma do Dragão Aprimorada; Escudo da Veia; Pavor | — |
+| Physique Pool / Divine Physique Sutra | Lago de Físico / Sutra do Físico Divino | sistema da seita |
+| Power Build / Unyielding / Rule Breaker | Acúmulo de Poder / Inabalável / Quebra-Regras | efeitos de batalha |
+| Worldly Fortune Stick | Varinha da Fortuna Mundana | rastreia Título Taoísta |
+| Heavenly Ranking / Rookie-Hero-Philosopher-Saint-Master Board | Ranking Celestial / Painel de Novatos/Heróis/Filósofos/Santos/Mestres | painéis por região |
+| Freeze titles (12) | Congelamento de Lâmina/Lança/… | contra o N.º 1 |
+| Realm pairs (descs de obtenção) | Reino de Refinamento de Qi e Fundação; Condensação de Qi e Núcleo Dourado; Espírito Original e Alma Nascente; Formação de Alma e Iluminação; Renascido e Transcendente | — |
