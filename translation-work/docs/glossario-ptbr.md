@@ -879,3 +879,21 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Sect Calling / Sect Rules / Sect Tactics | Chamado da Seita / Regras da Seita / Táticas da Seita | lobby da seita |
 | Martial Arts Library | Biblioteca de Artes Marciais | — |
 | Animated Portrait | Retrato Animado | — |
+
+### Lote 0067 (Tarefas mensais da seita, promoção de cargos, Tradução da Tradição, dramas de campo)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Taixuan Matsutake | Cogumelo Matsutake de Taixuan | tarefa de coleta |
+| Sect Tradition / Tradition Effect | Tradição da Seita / Efeito de Tradição | herança do líder |
+| Shadow of Traditions | Sombra das Tradições | desafio de liderança |
+| True Disciples | Discípulos Diretos | do ancião |
+| Sect Traits | Traços da Seita | — |
+| Qi Deviation / Deviation: Yin/Yang | Desvio de Qi / Desvio: Yin/Yang | bonecos de sangue |
+| Blood Puppet (King) | Boneco de Sangue (Rei dos Bonecos de Sangue) | — |
+| Offender Disciple | Discípulo Infrator | — |
+| “Greatsky” Dragon God | “Greatsky” Deus Dragão | serpente do discípulo infrator |
+| Energy Cannon | Canhão de Energia | guerra de seitas |
+| Beacon Platform / Spirit Platform | Plataforma do Sinal / Plataforma Espiritual | edifícios |
+| Resident Member | Membro Residente | mapa da seita |
+| Non-Bound Gear | Equipamento Não-Vinculado | missão de nova seita |
