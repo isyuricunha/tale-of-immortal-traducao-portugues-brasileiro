@@ -1803,3 +1803,30 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | bottleneck | gargalo | cultivo |
 | members of same ilk expressions preserved | expressões idiomáticas adaptadas | diálogos de seitas |
 | servant debt of my friend lines | fraseamento formal estilo wuxia | dialogRoleChat1 |
+
+### Lote 0124 (Conversas de seitas, presentes e rixas de parentes)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| rogue cultivator / Rogue Cultivator | cultivador errante / Cultivador Errante | identidade |
+| Heaven-chosen / Rogue Heaven-chosen | Escolhido do Céu / Escolhido do Céu Errante | recorrente |
+| Sect Leader | Líder da Seita | cargo |
+| sect Elder | Ancião da Seita | cargo |
+| Council Hall | Salão do Conselho | prédio |
+| bottleneck | gargalo | recorrente |
+| make a name for yourself | fazer um nome para si | recorrente |
+| leave you in the dust / my dust | deixar na poeira | rivalidade |
+| over the moon | nas nuvens | presentes |
+| take a liking to | ter gostado de | recorrente |
+| bear a grudge | guardar um ressentimento | recorrente |
+| mortal enemy | inimigo mortal | recorrente |
+| deal the final blow | desferir o golpe final | recorrente |
+| let them go | deixá-lo ir / deixá-lo escapar | clemência |
+| bury the hatchet | enterre a machadinha | idiomática |
+| pain in the ass | pedrinha no sapato | idiomática |
+| country bumpkin | caipira | insulto |
+| lowlife | vagabundo | insulto |
+| footloose and fancy free | soltos e sem compromissos | idiomática |
+| dog-eat-dog world | mundo de cão come cão | idiomática |
+| match made in heaven | par feito no Céu | idiomática |
+| Demonic Path | Caminho Demoníaco | facção |
