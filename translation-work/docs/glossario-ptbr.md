@@ -2602,3 +2602,37 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | heart-to-heart | conversa de coração | idiomática |
 | a piece of cake | mamão com açúcar | consistente |
 | I've got some ass to kick | tenho umas rabecas para dar chute | gíria de Gu Yuan'er |
+
+### Lote 0151 (Percepção Celestial, a verdade de Gu Nangang e o Altar demolido)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Heavenly Insight | Percepção Celestial | espelho de bronze (consistente lote 78) |
+| Nether Condensation | Condensação do Submundo | combustível do espelho |
+| Nether Crystal | Cristal do Submundo | item trazido |
+| Duanmu Yinglan / Duanmu Shenghan | nomes próprios mantidos | Jiuying e o prisioneiro |
+| Taotie, the Monster of Chaos | Taotie, o Monstro do Caos | guarda do Jiuying |
+| Beast Chaos | Fera do Caos | cena |
+| Sharp Awl | Ponta Perfurante | artefato contra Xingtian |
+| Exorciser | Exorcisador | nome do item retomado |
+| Immortal Bird | Pássaro Imortal | Sunny |
+| Scarlet Sun Arrow | Flecha Sol Escarlate | de Sunny |
+| Mulberry Branch | Ramo de Amora | flecha de Hou Yi |
+| Day of Clear Sky | Dia de Céu Claro | uma vez a cada três anos |
+| Chi You Anecdotes | Anedotas de Chi You | livro de Gu Nangang |
+| Wenji Mansion | Mansão Wenji | local |
+| Azure Peach Mansion | Mansão do Pêssego Azul | local |
+| Alliance Mission Hall | Salão de Missões da Aliança | consistente (lote 70) |
+| Alliance Master / Master of the Cultivator Alliance | Mestre da Aliança / Mestre da Aliança dos Cultivadores | cargo |
+| Alliance Guards | Guardas da Aliança | consistente (lote 150) |
+| Main Sect | Seita Principal | realocação |
+| blessed land | terra abençoada | assentamento |
+| Mind Sea | Mar Mental | visões |
+| Nether Condensation (cub lore) | Condensação do Submundo | autoexplosão |
+| sworn brothers and sisters | irmãos e irmãs juradas | passado |
+| A1, f6, Tongren, Dayou | mantidos verbatim | sequência do feitiço (notação Go) |
+| lady image | imagem de dama | Yuan'er |
+| pedantic | pedante | Xiang sobre Nangang |
+| garrulous mother | mãe tagarela | Yuan'er sobre Luo Ying |
+| a handful | um punhado | criança difícil |
+| heaven-chosen | Escolhido do Céu | consistente |
