@@ -2562,3 +2562,43 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | what goes up must come down | o que sobe tem de descer | provérbio |
 | fangirl | fã | recorrente |
 | killjoy | desanimado | idiomática |
+
+### Lote 0150 (Dama da Neve conselheira, Houtu e o prólogo de Chi You)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Shuang Ling | Shuang Ling | nome próprio |
+| Heaven Aura | Aura Celestial | item de supressão |
+| Houtu | Houtu |juiz Transcendente |
+| Mirror Image of Houtu | Imagem Espelho de Houtu | desafio |
+| Transcendent Middle (bottleneck) | Gargalo do Transcendente Médio | reino |
+| World Cultivator Realm | Reino de Cultivador do Mundo | pico |
+| Xirang | Xirang | terra viva de Yu |
+| Heavenly Path | Caminho Celestial | consistente |
+| Heavenly Path Destiny | Destino do Caminho Celestial | majestade |
+| Taoist Mind | Mente Taoísta | consistente (lote 130) |
+| Blood Lord | Senhor do Sangue | consistente (lote 101) |
+| Lady Sunny | Dama Sunny | corvo dourado (DLC Chi You) |
+| golden crow | corvo dourado | forma dela |
+| Xiang Lingjun | Xiang Lingjun | Mestre da Aliança |
+| Gu Yuan'er / Yuan'er | Gu Yuan'er / Yuan'er | personagem |
+| Luo Ying | Luo Ying | Anciã |
+| Xi Zhao | Xi Zhao | auxiliar |
+| Heaven Sacrifice Altar | Altar do Sacrifício Celestial | missão |
+| Monster Resisting Altar | Altar de Resistência aos Monstros | monthLog |
+| Shattered Altar | Altar Estilhaçado | consistente (lote 86) |
+| Nether Demon Elite | Elite dos Demônios do Submundo | monthLog |
+| Demonic god Xingtian | deus demoníaco Xingtian | recorrente |
+| Ancient Gate | Portão Antigo | entrada da Montanha |
+| Goumang, Deity of Wood | Goumang, a Divindade da Madeira | lore |
+| Flying Canoe | Canoa Voadora | consistente (lote 64) |
+| River Chart | Gráfico do Rio | consistente (lote 149) |
+| dragon-horse | cavalo-dragão | consistente |
+| self-destruction array | formação de autodestruição | Altar |
+| sixty-four trigrams | sessenta e quatro trigramas | fechadura |
+| Nether Air Condensation | Condensação de Ar do Submundo | estado do monstro |
+| through thick and thin | na paz e na guerra | idiomática |
+| keep at arm's length | manter à distância | idiomática |
+| heart-to-heart | conversa de coração | idiomática |
+| a piece of cake | mamão com açúcar | consistente |
+| I've got some ass to kick | tenho umas rabecas para dar chute | gíria de Gu Yuan'er |
