@@ -1283,3 +1283,17 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Hengtian / Night Rain / Zhang San | Hengtian / Chuva Noturna / Zhang San | 860x-864x |
 | Wish Power | Poder do Desejo | 8616 |
 | Martial Arts Arena | Arena de Artes Marciais | boneco de dano |
+
+### Lote 0092 (Elixires especiais da Cabaça Mítica: nomes e descrições)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Hallucination Incense / Butt-searing Orb | Incenso Alucinógeno / Orbe Chamusca-Traseiro | humor mantido do original |
+| Baneful Raindrops Elixir | Elixir de Gotas de Chuva Nefastas | — |
+| Netherworld's Call Elixir | Elixir do Chamado do Submundo | — |
+| item_desc3000/3010 (364) | elixires especiais por grau e cópia | templates por família; meses 1-6 |
+| Three Prodigals | Três Pródigos | apelido do Elixir da Benevolência |
+| Positive Affinity | Afinidade Positiva | — |
+| Poison Damage | Dano de Veneno | — |
+| Charge Skills | Técnicas de Carga | — |
+| Water Root | Raiz de Água | — |
