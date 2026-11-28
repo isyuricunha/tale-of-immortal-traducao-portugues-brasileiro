@@ -2531,3 +2531,34 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | divvy up the spoils | repartir o espólio | idiomática |
 | big shot | grandão | idiomática |
 | She still harbors secrets | Ela ainda guarda segredos | bilhete da aranha |
+
+### Lote 0149 (Ao Yao: reino místico, despedida e retorno)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Carpia | Carpia | monstro peixe |
+| Dragon Slayer | Matador de Dragões | disputa dos caçadores |
+| dragon horn | chifre de dragão | espólio |
+| River Chart (河图) | Gráfico do Rio | poder de transporte |
+| Star Chart | Gráfico de Estrelas | correspondente |
+| The Yellow River brings forth the Chart, and the Luo River brings forth the Book | O Rio Amarelo gera o Gráfico, e o Rio Luo gera o Livro | ditado antigo |
+| dragon-horse | cavalo-dragão | arranjo de estrelas |
+| Princess of the Dragon Palace in the East Sea | Princesa do Palácio do Dragão no Mar do Leste | identidade |
+| Dragon Princess | Princesa Dragão | variante |
+| royal father | pai real | rei do clã |
+| dimensional stowaway | clandestina dimensional | autodescrição |
+| parallel realm | reino paralelo | origem dela |
+| plane of existence | plano de existência | recorrente |
+| rift (spatial) | fenda (espacial) | passagem de volta |
+| star patterns | padrões de estrelas | no pulso |
+| Dragon's Essence (tea) | Essência do Dragão (chá) | bule |
+| Dragon Maiden | Donzela Dragão | nota de relacionamento |
+| Dangkang / Coatl | mantidos | fome dela |
+| eat, drink, and be merry | comer, beber e ser feliz | filosofia |
+| putting the cart before the horse | pôr a carroça na frente dos bois | idiomática |
+| through hell and high water | atravessar o fogo e a água | idiomática |
+| piece of cake | mamão com açúcar | consistente |
+| needle in a haystack | agulha num palheiro | idiomática |
+| what goes up must come down | o que sobe tem de descer | provérbio |
+| fangirl | fã | recorrente |
+| killjoy | desanimado | idiomática |
