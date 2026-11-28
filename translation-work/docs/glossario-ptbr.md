@@ -1163,3 +1163,19 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Sword fragment / Arcane Bead / Hanshan's Note | Fragmento de Espada Desconhecido / Conta Arcana / Nota de Hanshan | — |
 | Battle contribution monsters | Onda de Monstros: Leopardo Carmesim de Cinco Caudas, Felino de Rosto Humano, Cão Bípede etc. | — |
 | Heavenly Essence Elixir | Elixir da Essência Celestial | EXP pós-Transcendente |
+
+### Lote 0084 (Artes Celestiais em batalha, Onda de Monstros hierarquizada e Xingtian)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Heavenly Art active/passive + Abilities/Assistance (28220xx) | Arte Celestial ativa/passiva, Habilidade Celestial, Assistência Celestial 1-10 | itens de aprendizado dos 6 Imortais |
+| ImmortalMethod (7 artes ativas) | Arte - Filme de Geada, Ovos do Céu, Nascimento do Cogumelo, Iridescência Metálica, Serenata Melódica, Dragão Prateado Veloz, Meteoros Derretidos | Alma de Luta de Lizhu, Poder de Canglong, Caminho Imortal, Filme de Fungo |
+| Sword's Will (6) | Vontade da Espada: Trovão Flamejante, Céu Luminoso, Lago do Dragão, Geada Fina, Nuvens Etéreas, Penhasco Impossível | Jianti passivas |
+| Fungus Film / Mushroom Men | Filme de Fungo / Homens Cogumelo | transformação em batalha |
+| Nether Demon ranks (I-VI + formas) | Soldado a Comandante do Submundo; Formas: Noite Profunda, Floresta Verdejante, Maré Potente, Caçadora de Estrelas Espectral, Areia Movediça Transbordante, Inferno Furioso | herds |
+| Xingtian (machado e escudo dialogando) | Xingtian | chefe final de Chi You |
+| Wind Charm revisit / Jade-cored Ice Palace | Amuleto do Vento / Palácio de Gelo de Núcleo de Jade | Caverna em Mu Xian |
+| Cockfight Arena UI (chicken) | interface da Arena de Briga de Galinhas | Grau, ATQ, rodadas, Vitória/Derrota |
+| Shattered Altar (jitan) | Altar Estilhaçado | masmorra de desafio |
+| Immortal Shrine / Heavenly Art cast (shift) | Santuário Imortal / conjuração da Arte Celestial | comunicação Céu-Terra |
+| Realm of Wood Spirit | Reino do Espírito da Madeira | — |
