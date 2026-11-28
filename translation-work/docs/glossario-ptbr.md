@@ -1694,3 +1694,17 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Ugh—aaaaaah!!! | Argh: ááááh!!! | grito de morte, sem travessão |
 | Do you submit? | Se submete? | vitória de spar |
 | easy pickings | presa fácil | provocações |
+
+### Lote 0116 (Vinganças de parentes e noivas, feridas e assassinatos)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| we have had our differences / have history | tivemos as nossas diferenças / temos história juntos | recorrente |
+| on behalf of my {relation|X|B} | em nome do meu {relation|X|B} | recorrente |
+| not going to let you get away with it | não vou deixar barato | recorrente |
+| so rudely injured | feriu com tanta grosseria | recorrente |
+| so cruelly murdered | assassinou com tanta crueldade | recorrente |
+| the injury you did to | a ferida que fez ao | recorrente |
+| my intended | a minha noiva | referente feminino no corpus |
+| my favorite mentor | a minha mentora favorita | referente feminino no corpus |
+| Apprentice | Aprendiz | cargo do interlocutor |
