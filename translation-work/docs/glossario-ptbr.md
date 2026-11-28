@@ -1559,3 +1559,19 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Nil Root Constitution | Constituição Sem Raízes | traço congênito |
 | Gone with the Chicken's Wings | Fugir com as Asas da Galinha | arte secreta do Homem Cogumelo |
 | Just Notes | Notas Justas | música do Clã do Pássaro de Jade |
+
+### Lote 0107 (Interface da Terra do Sem-Retorno e desbloqueios)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Ground of No Return (nome da DLC) | Terra do Sem-Retorno | título da DLC |
+| Minions / Bosses | Compactos / Chefes | estatísticas de fim de campanha |
+| Unlearn | Desaprender | trocar de técnica na loja |
+| Ultimate Affix / Ult | Afixo Supremo | afixo 7 das técnicas |
+| Unlock (desbloqueios) | Destravar | metas de campanha |
+| Rewrite Destinies | Destinos Reescritos | cabeçalho da enciclopédia |
+| Charts / Artisanship | Tábuas / Artesanato | fabricação de talismãs |
+| Sky Prayer Talismans / Charms | Talismãs de Prece Celestial / Amuletos | conteúdo novo |
+| Ravine of Minds / Fiery Landscape / Mirage of Clouds / Skies Beyond | Desfiladeiro das Mentes / Paisagem Flamejante / Miragem de Nuvens / Céus Além | cenas de masmorra da DLC |
+| Violet Cosmos / Verdant Field / Connected Soul / Sunset Bolts / Lethal Charm / Fuse Dash | Cosmos Violeta / Campo Viçoso / Alma Conectada / Raios do Pôr do Sol / Feitiço Letal / Investida de Fusão | técnicas supremas dos personagens |
+| Difficulty: Normal/Hard/Nightmare/Hell | Dificuldade: Normal/Difícil/Pesadelo/Inferno | níveis da DLC |

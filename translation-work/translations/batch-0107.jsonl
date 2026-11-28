@@ -1,0 +1,492 @@
+{"id": "LocalText/DLCSelectRole_Unlock_dangkang_D", "revision": "fff63696a24651904c27ffa68b062054b29a987c881ccf624931c003b0c25363", "ptbr": "Pré-requisitos"}
+{"id": "LocalText/DLCSelectRole_Unlock_doushenfenglazi_D", "revision": "3b598bd72e64884a9571f10a9b4fda76ce416108b44f1f1ddb91fe1d2daf190d", "ptbr": "Pré-requisitos"}
+{"id": "LocalText/DLCSelectRole_Unlock_houyi_D", "revision": "bfd9aca401736c60731c96f8098dc94bbf8066095118692fefd1c737baa23768", "ptbr": "Pré-requisitos"}
+{"id": "LocalText/DLCSelectRole_Unlock_jingwei_D", "revision": "5f0c0cd313c1c98a0ec37cf49403fb32cdfac487be6ec4da886b001fb0089f2e", "ptbr": "Pré-requisitos"}
+{"id": "LocalText/DLCSelectRole_Unlock_jiuweihu_D", "revision": "5dce04f7b4fe6e0a97b1f6e85f36f40cbcda4809d22661028d55c78684f24d97", "ptbr": "Pré-requisitos"}
+{"id": "LocalText/DLCSelectRole_Unlock_kanyushi_D", "revision": "3e2c201e3d287123c3cdd8bbbf163e23422c76edeb421da5d45c89b567ead007", "ptbr": "Pré-requisitos"}
+{"id": "LocalText/DLCSelectRole_Unlock_kuafu_D", "revision": "8ac1b6debc6e23372202a7dd7c5d3df57412418817d0d463e5431db701647a8c", "ptbr": "Pré-requisitos"}
+{"id": "LocalText/DLCSelectRole_Unlock_langyagezhu_D", "revision": "df0a10c3c420b6f7844ffefc05ed50bdf2b4704cb9e13c7d6c95c48783f8af8e", "ptbr": "Pré-requisitos"}
+{"id": "LocalText/DLCSelectRole_Unlock_mogujing_D", "revision": "66b936463f8c686868b41cf6d8616202f472f7b57033a000e7d1755c448efa09", "ptbr": "Pré-requisitos"}
+{"id": "LocalText/DLCSelectRole_Unlock_suirenshi_D", "revision": "ed0f661ff158c06f139106901205891361a7c92e1fc12912151c7a18e71af2a6", "ptbr": "Pré-requisitos"}
+{"id": "LocalText/DLCSelectRole_Unlock_wuluo_D", "revision": "33ddc02642203becac58750add5d21e6585c9fbb9e94f3deef108ad29637694e", "ptbr": "Pré-requisitos"}
+{"id": "LocalText/DLCSelectRole_Unlock_zhangsan_D", "revision": "e612ab221f1ec90d0b9de44a630f3dc7b811549790b0221c617c2eefa324a180", "ptbr": "Pré-requisitos"}
+{"id": "LocalText/DLCdungenonSceneName1", "revision": "c79a47a8cafbe08f24a325eba6eff1d3eb3ab0934ff25c8f75d7c84444e6be0b", "ptbr": "Desfiladeiro das Mentes"}
+{"id": "LocalText/DLCdungenonSceneName2", "revision": "8df0a21534eeed2d14dac70f40d7d35a27ad85fbba35449eadddda47bb92d4dd", "ptbr": "Paisagem Flamejante"}
+{"id": "LocalText/DLCdungenonSceneName3", "revision": "ac48903f4004c7a534d638b1866624480a76a20a01b742f4224355b1bbcd5543", "ptbr": "Miragem de Nuvens"}
+{"id": "LocalText/DLCdungenonSceneName4", "revision": "3c9b0c730368acf9273326107432ab3f83c9429bc8a4ec65cc6ef56bf4889c04", "ptbr": "Céus Além"}
+{"id": "LocalText/D_battleInfo_dijiguan", "revision": "da97b1d609fab285c44851242e411f097ec19c683e043a3a4e4b07a2d16cf1e3", "ptbr": "Nível {0}"}
+{"id": "LocalText/D_battleStart_biaoti", "revision": "7a219b3d75000e6a631317752c4741858dd58dc780d015bd87e6bafb0757232a", "ptbr": "Condição de Vitória"}
+{"id": "LocalText/D_battleStart_nandu", "revision": "851709fab7ec480243f109c5e65c39d6b1e942d5af3b0d710985544271e0f901", "ptbr": "Terra do Sem-Retorno: {0}"}
+{"id": "LocalText/D_battleStart_shenglitiaojian", "revision": "bf647c05dd670ce77468f4001a0bb237f454c1d369945115d612457f4604753a", "ptbr": "Nível 20 Concluído"}
+{"id": "LocalText/D_battleStore_qiehuanshuxing", "revision": "1dada0659c8033a89c8c1abb1382ae7ae80c967c25b86817ccedd8fffec74bea", "ptbr": "Trocar"}
+{"id": "LocalText/D_end_baojicishu", "revision": "e217022d26626354cae3aac9f4fd993a6c2a9fcd55fcf8b38a129a8c7ba0d3e5", "ptbr": "Golpes Críticos Dados"}
+{"id": "LocalText/D_end_baojizongshanghai", "revision": "c803c00c214ff69548c13644d618cb9d080c8ba4e246a4c95d3384a79c4024e3", "ptbr": "Dano Crítico Total"}
+{"id": "LocalText/D_end_guanqiashu", "revision": "e46dc529ea8059c84bb96e8038bcc9b556695e8317b15d1a3587058509d7638e", "ptbr": "Nível Alcançado"}
+{"id": "LocalText/D_end_huifutili", "revision": "e89f4105cec108d972a7741ad60590b172c128687dcf92e422cc31701b2db917", "ptbr": "Vitalidade Restaurada"}
+{"id": "LocalText/D_end_jishaboss", "revision": "bbcd55819635da15f5e94eb5aac5bc540741e0a061898d28352d6ef0f7351050", "ptbr": "Chefes Mortos"}
+{"id": "LocalText/D_end_jishaxiaoguai", "revision": "25ff240c3cce6aa9269d89096a078b4e27682db41bebbb7f46f22e4f5987981d", "ptbr": "Compactos Mortos"}
+{"id": "LocalText/D_end_shanbicishu", "revision": "8cd0c7e9322c9231483607c4e3b5abb47af48dea65370470300f505605fea43a", "ptbr": "Esquivas Bem-sucedidas"}
+{"id": "LocalText/D_end_shoushangcishu", "revision": "62ea1dfe6cd5e1e7b0c390cb00bc7f6a7ebdf0f4242cf576e474c9841c5d3eeb", "ptbr": "Acertos Sofridos"}
+{"id": "LocalText/D_end_shoushangzongshanghai", "revision": "38ace47e551c1f23150d4b59861e19820a092c8875bc86552712760ac29e7e30", "ptbr": "Dano Total Sofrido"}
+{"id": "LocalText/D_end_zhandouhaoshi", "revision": "0509739497c31c337272d57b435749c26f8400dda4b8e71f9b720e3173e6013e", "ptbr": "Duração da Batalha"}
+{"id": "LocalText/D_end_zongshanghai", "revision": "b994f7c967ad33a1f04ab3248fb53f108f6686e039438db962000fbd3a356c22", "ptbr": "Dano Total"}
+{"id": "LocalText/D_end_zuigaoshanghai", "revision": "048d97822fab29b14bee41bc1d145b320c9aabdd06447c48630c0f162db8c2ce", "ptbr": "Maior Acerto Único"}
+{"id": "LocalText/D_playerInfoDesc_BXshuaxinsudu", "revision": "c95fd9e39819dffcee46831ae9c62ebbd3b10f650526559ee1da18d14dc47b19", "ptbr": "Indica com que frequência os potes quebráveis ressurgem nas batalhas."}
+{"id": "LocalText/D_playerInfoDesc_GWdiaoluo", "revision": "8e8aaaceed0be35447d5c6979a6861f3506cf8d2612622d42dd331a63e8c186e", "ptbr": "O percentual das quedas dos inimigos em batalha."}
+{"id": "LocalText/D_playerInfoDesc_GWjinengweili", "revision": "41658b50af3b9f5faa25988853d138cbdb7743eea874e308cbea62e1dff39b83", "ptbr": "O percentual do dano causado pelos inimigos em batalha."}
+{"id": "LocalText/D_playerInfoDesc_GWshuaxinshulaing", "revision": "32356fe1eb72cdb92fa0cf3c3deb6a6e31846768573f5fac40e766c51eb3d2c7", "ptbr": "O percentual da quantidade dos inimigos que ressurgem em batalha."}
+{"id": "LocalText/D_playerInfoDesc_GWyidongsudu", "revision": "7bdc1698db8d6d573d3f0c16986336b11a3aaa59f359d515c5078ef751cd7105", "ptbr": "O percentual da velocidade de movimento dos inimigos em batalha."}
+{"id": "LocalText/D_playerInfoDesc_JNDDchuantoucishu", "revision": "2eedaff73c3a3fd59510d527ab86f800a3e0b5ff886145aefa2b6119fc58eeb6", "ptbr": "Indica quantos inimigos o projétil da sua técnica pode perfurar."}
+{"id": "LocalText/D_playerInfoDesc_JNDDjituijuli", "revision": "21ef43202465ec9fd4cef9f1251b6544c158a1aa983347e2d4e36a6e3a901501", "ptbr": "Indica a distância de recuo do seu projétil."}
+{"id": "LocalText/D_playerInfoDesc_JNDDshecheng", "revision": "58841596d3d883cd669172a98e17056de45705f5a6e935c7295447c92693c9d2", "ptbr": "Indica a distância mais longa que os projéteis da sua técnica podem alcançar."}
+{"id": "LocalText/D_playerInfoDesc_JNDDshuliang", "revision": "38725232b03fc93ad9b53a62486b84594a5bacc38abb1623adb2f2b39aebd79c", "ptbr": "Indica as quantidades de projéteis da sua técnica."}
+{"id": "LocalText/D_playerInfoDesc_JNDDsudu", "revision": "c8b1da8d7478f077b4a2acf47e4a64a675a0abbc7910a7b9eb9abc746221d9e9", "ptbr": "Indica quão rápido os seus projéteis se movem."}
+{"id": "LocalText/D_playerInfoDesc_JNDDtanshecishu", "revision": "79f0e532b51e9778697b8f534681d3cdcc3463453f47016720f05ed25da2abaf", "ptbr": "Indica quantas vezes o projétil da sua técnica pode ricochetear entre os inimigos."}
+{"id": "LocalText/D_playerInfoDesc_JNchixu", "revision": "602054608142717ce4f4f8266c90d0fa2e4a734b4746d948eb83047fca6ffe87", "ptbr": "Indica o tempo de eficácia das suas técnicas."}
+{"id": "LocalText/D_playerInfoDesc_JNfanwei", "revision": "42e7686a6cfbbe6b9f1d1a007985fd9834130e68a8b0cfd4362af9e52730f004", "ptbr": "Indica o raio da área de efeito da sua técnica."}
+{"id": "LocalText/D_playerInfoDesc_JNxixue", "revision": "5c620b4edae9946df433a752fa1e3d1b0bd651d68434d735b7a9b5565ad45718", "ptbr": "0"}
+{"id": "LocalText/D_playerInfoDesc_JNxixuebilv", "revision": "1ee1ec97b607fa5cbe01d590403732e91e5a3b07f5a23e0b91a7821808e27ccd", "ptbr": "0"}
+{"id": "LocalText/D_playerInfoDesc_SDSXjiage", "revision": "e8cfcf68b53a0e228b23cf23fc0ba47815c3f1cc610ab8055061dbc63bb5bbe3", "ptbr": "Indica o preço a ser pago por atualizar a lista da loja."}
+{"id": "LocalText/D_playerInfoDesc_SDjiage", "revision": "278d0de6806130036fa184ebeaa053aa86eae8cc19b74927525c219bec556b6f", "ptbr": "Indica o preço dos manuais que você compra na loja."}
+{"id": "LocalText/D_playerInfoDesc_SDshuaxincishu", "revision": "d1d5cc9ffbdbec573e9010e01446fd6d2183674e48cbae1ee040d0c96772433a", "ptbr": "Indica as suas oportunidades grátis de atualizar a loja para outra seleção de itens."}
+{"id": "LocalText/D_playerInfoDesc_ZHWchixu", "revision": "86f9671d33676ba98f0f5a7ccda4a336e752353625c52a38d76c934f5faacc1b", "ptbr": "O percentual bônus do tempo de existência das unidades invocadas."}
+{"id": "LocalText/D_playerInfoDesc_ZHWgongsu", "revision": "50fe3e94ff82d8e60991a36c6f6330290192a0e54656789780a411a1df09fc3f", "ptbr": "O percentual bônus da Velocidade de Ataque das unidades invocadas."}
+{"id": "LocalText/D_playerInfoDesc_ZHWweili", "revision": "44a40ca338a8c10deab0ac8fd661155810e673b47bde485776fb03501b335b2c", "ptbr": "O percentual bônus do dano causado pelas unidades invocadas."}
+{"id": "LocalText/D_playerInfoDesc_baoji", "revision": "e553baafb8116a2b71f798b43c9cf63d56afaa2947b342c4ad99e7404d7ee67a", "ptbr": "Indica a sua chance de causar um golpe crítico."}
+{"id": "LocalText/D_playerInfoDesc_baojibeilv", "revision": "8276241b3c0ea90dc8d9e93579c040f6ef8c8d997e782cbf8ed2feb4adea646f", "ptbr": "O percentual amplificado do seu Dano Crítico."}
+{"id": "LocalText/D_playerInfoDesc_daozizhi", "revision": "5e91bc4f95b8a850e1ea0fdc62bb654bbbe1fe783fb28b0f906830133d168027", "ptbr": "Cada 1 de Lâmina vai +1 ao dano de Lâmina seu. Com teto de 99."}
+{"id": "LocalText/D_playerInfoDesc_enemyMaxhpfix", "revision": "3ce860c94368aa3d0100a73da886ef9c5cd1676920ff46e9fcd24036f8856a69", "ptbr": "O percentual dos pontos de vida máximos dos inimigos em batalha."}
+{"id": "LocalText/D_playerInfoDesc_fangyu", "revision": "e9444b656f731842aaac9e0222c8469d279a601fef8eb313e746384e72a90312", "ptbr": "A defesa do seu personagem."}
+{"id": "LocalText/D_playerInfoDesc_fengzizh", "revision": "df4a7955569fa51da064749295c6fe44b9e9ebdfa78ac3a20c59a641f09ad738", "ptbr": "Cada 1 Raiz de Vento vai +1 ao dano de Vento seu. Com teto de 99."}
+{"id": "LocalText/D_playerInfoDesc_gongji", "revision": "9824fbb9ab6ede57a2caaf1a292c42f1ce9e84dcc9fe599ac79259ee6d8f863b", "ptbr": "O ataque do seu personagem."}
+{"id": "LocalText/D_playerInfoDesc_gongjisudu", "revision": "883bc8a60aca3761ee1868e9920e302f68a293dcbb41eb7bb18857b21bcda80b", "ptbr": "Indica a sua frequência em conjurar técnicas adquiridas na loja. Uma Velocidade de Ataque mais alta vai trazer-lhe uma recarga de técnica mais curta."}
+{"id": "LocalText/D_playerInfoDesc_huozizhi", "revision": "2edcb005e9afb9f0105c421fc8f8b149575100ad4b6a46e56515f1a04487a227", "ptbr": "Cada 1 Raiz de Fogo vai +1 ao dano de Fogo seu. Com teto de 99."}
+{"id": "LocalText/D_playerInfoDesc_jianzizhi", "revision": "5faf2f636c0e34a559ae97ea4d36fde9444df82699930b97c92012c589b3e1ba", "ptbr": "Cada 1 de Espada vai +1 ao dano de Espada seu. Com teto de 99."}
+{"id": "LocalText/D_playerInfoDesc_jingyanbeilv", "revision": "2bc7f54f2d6638bd3da5ab953d8ebbe7d3ca73840413fb8846098b5a8fb7dc38", "ptbr": "O percentual de EXP ganha por derrotar inimigos."}
+{"id": "LocalText/D_playerInfoDesc_jituijuli", "revision": "eb5926c8a5cef8332920aa639cf801d4f4b84742542f18135b0658412ade2365", "ptbr": "Indica a sua distância de recuo."}
+{"id": "LocalText/D_playerInfoDesc_kangxing", "revision": "638700d6c5d4bc1a92a7180dae0f08f6618612da59c3f2ca593bcae1835ecd12", "ptbr": "Indica a sua redução de dano. Uma Resistência mais alta vai trazer-lhe um percentual de redução de dano mais alto."}
+{"id": "LocalText/D_playerInfoDesc_kangxingcanshu", "revision": "709b1a87d92fc8bf47330d4566c60646eb6d32d6563b5890de7108f7e697826e", "ptbr": "0"}
+{"id": "LocalText/D_playerInfoDesc_leizizhi", "revision": "e4eff891cd5925161cdd94c9985918ebe7e38a628e90e8e20b2204f40c68d1d9", "ptbr": "Cada 1 Raiz de Relâmpago vai +1 ao dano de Relâmpago seu. Com teto de 99."}
+{"id": "LocalText/D_playerInfoDesc_muzizhi", "revision": "e1c1681c6d50f1b46474b02e50a5b77b014ee1e22c4c634d262ebe79e02f0489", "ptbr": "Cada 1 Raiz de Madeira vai +1 ao dano de Madeira seu. Com teto de 99."}
+{"id": "LocalText/D_playerInfoDesc_qiangzizhi", "revision": "222356edb4cb1911c9e310283d30418fc50b4f1f73d1eb9d2c495328a5fb7737", "ptbr": "Cada 1 de Lança vai +1 ao dano de Lança seu. Com teto de 99."}
+{"id": "LocalText/D_playerInfoDesc_quanzizhi", "revision": "19450298f4b0b52223bf6f58700173a58c5782cc31db66c2f9d710289365f3d9", "ptbr": "Cada 1 de Punho vai +1 ao dano de Punho seu. Com teto de 99."}
+{"id": "LocalText/D_playerInfoDesc_shanbi", "revision": "8becbb2a7242d5f87174ed1f89d24bcbc2f536d8223db1513038ebb164c74739", "ptbr": "Indica a sua chance de esquivar um ataque iminente. Com teto de 60%."}
+{"id": "LocalText/D_playerInfoDesc_shiqufanwei", "revision": "1340b92c26b5b40a4be0159049887d3db399d766a665c43e76459c67a189f0ee", "ptbr": "A distância máxima que permite ao seu personagem pegar itens."}
+{"id": "LocalText/D_playerInfoDesc_shuizizhi", "revision": "cca96ee9ce48681eac6608d2299d3078fb30bdc93db5f4f56f381e57e4d05c68", "ptbr": "Cada 1 Raiz de Água vai +1 ao dano de Água seu. Com teto de 99."}
+{"id": "LocalText/D_playerInfoDesc_tili", "revision": "51cf166e688830f365939df5357f26c104e0aba7174a1e2a6e8c3f7ffc659e6b", "ptbr": "Os pontos de vida do seu personagem. Você vai perder o jogo quando a sua Vitalidade cair a 0."}
+{"id": "LocalText/D_playerInfoDesc_tilihuifu", "revision": "52da6047e9789adff34663b06c808e440222b5c33065a6621fcfcce2759fab5f", "ptbr": "A quantidade de vitalidade recuperada automaticamente por segundo durante a batalha."}
+{"id": "LocalText/D_playerInfoDesc_tuzizhi", "revision": "8bf1d228cc5814ffc7b34cfb76758b7b6a61decc05b3d7174a37ebf9ea5620fc", "ptbr": "Cada 1 Raiz de Terra vai +1 ao dano de Terra seu. Com teto de 99."}
+{"id": "LocalText/D_playerInfoDesc_weili", "revision": "9574084c9d4541612699684a6cabc6806609ac0deabd740be8a428bc83150b00", "ptbr": "O percentual bônus do dano do seu personagem. Ele se aplica à maioria dos tipos de dano que você causa, mas é ineficaz a alguns tipos especiais de dano como o dano percentual à Vitalidade."}
+{"id": "LocalText/D_playerInfoDesc_xingyun", "revision": "f4bd8cf53e3d63eb5ab6a8435d242b4c9b39d28ae77855a1049afbde9fcffb82", "ptbr": "Indica a chance do seu personagem de achar itens de alta qualidade no campo de batalha e na loja."}
+{"id": "LocalText/D_playerInfoDesc_yidongsudu", "revision": "8fd6abf0606644552028722b4ce941b11e34cdfcec9115e6d59f2dd0e191a269", "ptbr": "A velocidade de movimento do seu personagem durante o combate."}
+{"id": "LocalText/D_playerInfoDesc_zhangzizhi", "revision": "b073fd5203f3c70ca43969b9628bba8880cf3255a9547fb568d7a4819aaea161", "ptbr": "Cada 1 de Palma vai +1 ao dano de Palma seu. Com teto de 99."}
+{"id": "LocalText/D_playerInfoDesc_zhizizhi", "revision": "9c1bd5941df4c0ca38c0ce6b83b661bfdc5cc84b7df829709c3b06e66bd0ea98", "ptbr": "Cada 1 de Dedo vai +1 ao dano de Dedo seu. Com teto de 99."}
+{"id": "LocalText/D_playerInfoDesc_zizhicashu", "revision": "0ed86c979ff76bc59b3ed4a40d23c7e24752d95e282f9b7776c757a4aceea0dd", "ptbr": "0"}
+{"id": "LocalText/D_playerInfo_SDSXjiage", "revision": "71f265c07a5e29859ff457681926b9e07df542ec2645cf5bd837963aee40b11f", "ptbr": "Preço de Atualização da Loja"}
+{"id": "LocalText/D_playerInfo_ZHWgongsu", "revision": "b62ee7c997c6c9902df2512112c4a91dbbfec30ff3d5d2de71865d6af97e825c", "ptbr": "Velocidade de Ataque de Unidade Invocada"}
+{"id": "LocalText/D_selRole_weijiesuo", "revision": "e3168523032ee8f4ef78b5b9c07dc953e41fabde85cc76d99669fa417ccc4d51", "ptbr": "Você precisa destravar o personagem primeiro."}
+{"id": "LocalText/D_selSkill_tishi", "revision": "4bb6366dd39a1dfd4e348127026b4280be8dbba63a0430419c7e4b6c93ae66a5", "ptbr": "Por favor, selecione uma técnica."}
+{"id": "LocalText/D_selSkill_title", "revision": "91ece51460b447e7dd707a56c04fed0dc91cede4f575287d6a8fd1543e7c6db1", "ptbr": "Técnica Inicial"}
+{"id": "LocalText/D_store_bossWarning", "revision": "9e88cdb0f93c9d0fd074e9d82c49a53ce992cc8d1804e48abdf08f242f93eb05", "ptbr": "Fera Mítica Aparece Depois de {0} Níveis"}
+{"id": "LocalText/D_store_jinengshuliang", "revision": "77c532c3d261c7ca9529f7d18cc7f9097cd9ffa852aca58e1cfa2161dcbe33b0", "ptbr": "Você aprendeu técnicas demais. Desaprenda uma técnica para comprar uma nova."}
+{"id": "LocalText/D_store_lingshibuzu", "revision": "55da652f0b4eae1716387e3ed9791ab07a75fa25d7d84d1680a157bb8d9193be", "ptbr": "Pedras Espirituais insuficientes"}
+{"id": "LocalText/D_store_title", "revision": "c81bba563849ba3c760e66f98ffe0c6027305e4ca6052ca969c04c94c5f62918", "ptbr": "Marco Enigmático"}
+{"id": "LocalText/D_store_wujineng", "revision": "ddbd8def7a9606f4cd6dd1b40b8233f08ec947d3fa819f982ad5fd3f6db034f8", "ptbr": "Técnica não adquirida. Compra indisponível."}
+{"id": "LocalText/D_store_yiwang", "revision": "4f4b1a87f2acaa0fcf14f55e87aa348299e585d8bc81528916362ca0d7bc3212", "ptbr": "Desaprender"}
+{"id": "LocalText/D_store_yiwangtishi", "revision": "b7634646d96bac342ec5d3d52b7a02f771364e211127d49e188ced79f5697ee7", "ptbr": "Desaprender a técnica?"}
+{"id": "LocalText/D_tip1", "revision": "7d23d2ad74b6747e436ddd732b0c70fa3df4d40091b157aa593a70e03f557cc8", "ptbr": "O atributo é {0} menos eficaz. Agora ele vai ser calculado como {1}"}
+{"id": "LocalText/D_tip2", "revision": "95fcd6d89158dd3a1bb66a87e282b2d1836f83b58095db74f244a0090ceab044", "ptbr": "O atributo é {0} mais eficaz. Agora ele vai ser calculado como {1}"}
+{"id": "LocalText/D_tip3", "revision": "a220ae9b59d50e3db5510762e25266da1f69b380d14acb70d97a0b180eb45ed5", "ptbr": "Esta é a quantidade de Pedras Espirituais não coletadas na batalha anterior. Elas vão ser consumidas quando você coletar Pedras Espirituais da próxima vez e vão dobrar a quantidade de Pedras Espirituais coletadas sua."}
+{"id": "LocalText/D_tip4", "revision": "05adc8752f8201824a94e034238308478ea01cad7abd2786341ff1618cc9606d", "ptbr": "Você pode comprar Afixos de Técnica e Afixos de Técnica de Mente na loja.\\nExceto jogando com personagens especiais, você pode equipar 4 Técnicas ao mesmo tempo, cada uma com 5 Afixos no máximo. Você pode Desaprender técnicas adquiridas.\\nNão há limite para a quantidade de Técnicas de Mente equipadas.\\nO preço na loja vai aumentar conforme você avança.\\nVocê pode pagar Pedras Espirituais para atualizar a lista de inventário da loja. Itens trancados vão ser mantidos a cada atualização.\\nO preço de cada atualização também vai aumentar com a quantidade de atualizações feitas.\\nItens trancados precisam ser Destravados manualmente. Completar um nível não os vai destravar."}
+{"id": "LocalText/battle_unit_name42053", "revision": "3822a952a7e075548d11620eb0679b839ab4de06cf888a26d4ab92006a337031", "ptbr": "Liu Chengtao"}
+{"id": "LocalText/battle_unit_name42054", "revision": "5956488d9440524d44dcd24b361ab4f854440805b14426c68704b9459d7ca819", "ptbr": "Yue You"}
+{"id": "LocalText/battle_unit_name42055", "revision": "7a42ac06aae47677eaf8b5e1623bd6ead4006474fb02aa26cd778894e05bc527", "ptbr": "Jing Luo"}
+{"id": "LocalText/battle_unit_name42056", "revision": "f991bf2cbc36acef6b4e71e3c030c188bbaef6a128e0cb55612224f67701e79d", "ptbr": "Quan Eryang"}
+{"id": "LocalText/d_jixu", "revision": "918709d8665297a3247b1dc84574852ae856f888b287027d14bf86800f0766f9", "ptbr": "Continuar"}
+{"id": "LocalText/d_xinde", "revision": "c8f74c6a6771b2e713dcd04d61f079418a7b5abb29e2851a7ee0d985297f4d07", "ptbr": "Novo Jogo"}
+{"id": "LocalText/diffDescribe1", "revision": "44ec726394f9f34391f58fc5a52264ec94a9983a22c56218d9538acf2480f8b1", "ptbr": "Vitalidade e Dano dos inimigos normais."}
+{"id": "LocalText/diffDescribe2", "revision": "4cc3513f4e5404a8e0d3b30ef7f7dec5b3ac15836084254299b0cbea97fb4653", "ptbr": "Vitalidade e Dano dos inimigos aumentados.\\n<r>Inimigos de Elite vão surgir.</r>"}
+{"id": "LocalText/diffDescribe3", "revision": "55d4a8f52a22622ca9700aaa255278a22133b169884a5ab528e130a5e4a4abc1", "ptbr": "Vitalidade e Dano dos inimigos aumentados ainda mais.\\nMais inimigos de Elite vão surgir."}
+{"id": "LocalText/diffDescribe4", "revision": "58aaafb97e910a99fd80a678f8b05243e4529ce5c9ed128f32a3af97be8a455c", "ptbr": "Vitalidade e Dano dos inimigos consideravelmente aumentados.\\nMais tipos de inimigos de Elite.\\n<r>Mais tipos de Feras Míticas.</r>"}
+{"id": "LocalText/diffDescribe5", "revision": "3c5514a168679052d551d6ef7f6862d92573e1defb41ec047873bd07b6e3c192", "ptbr": "Vitalidade e Dano dos inimigos drasticamente aumentados.\\n<r>Pode gerar 2 inimigos de Elite em alguns níveis.</r>\\n<r>Pode gerar múltiplas Feras Míticas.</r>"}
+{"id": "LocalText/diffState1", "revision": "34d8a2ac33a78e461d777b83050731b3057a88f82c9aa6d386c5027d66350233", "ptbr": "Informações"}
+{"id": "LocalText/diffUnlock2", "revision": "8bcad5b7614c7bdc5bcc92a87863e701955ca0fc338bd45b7f7e89023eef75c8", "ptbr": "<r>Complete a dificuldade Normal para destravar</r>"}
+{"id": "LocalText/diffUnlock3", "revision": "57fe421f152e4761c233dd163076318e8ac6d3e085127e5aca4ab98a5111508e", "ptbr": "<r>Complete a dificuldade Difícil para destravar</r>"}
+{"id": "LocalText/diffUnlock4", "revision": "5669a5f0d4256fbf1ef4cfafb834659a75cdbb98cc340bfa14e83d3e34979af2", "ptbr": "<r>Complete a dificuldade Pesadelo para destravar</r>"}
+{"id": "LocalText/diffUnlock5", "revision": "c01750977e48d27fff66535a4eb82a02291304b4e9dfe1ce564db99968c49d94", "ptbr": "<r>Complete a dificuldade Inferno para destravar</r>"}
+{"id": "LocalText/dlcBook_abilityHead", "revision": "585a387044302cbd864b7ee8f23faca8a378f9f04bb422ca6e2661d545eecb0b", "ptbr": "Técnicas de Mente"}
+{"id": "LocalText/dlcBook_fateHead", "revision": "3e083655479106305bbbaa81d7fe443528e64f7bd9993ebe19d98921761ef61d", "ptbr": "Destinos Reescritos"}
+{"id": "LocalText/dlcBook_kejiesuo", "revision": "c31c3fc9aaf35364241d8f433adfb5b694d7661c6720cdad35952331371e9cfe", "ptbr": "Destravado:"}
+{"id": "LocalText/dlcBook_propHead", "revision": "ffbd1427670a5b4c6c4ba233cfbdfad4964d4d969fc7e654dfecb2a46a9fbe94", "ptbr": "Itens"}
+{"id": "LocalText/dlcBook_skillHead", "revision": "e1fd79a83240a9ea031ebc2e74370d9b51b6c8efbb82e126d3d11885dab4fce0", "ptbr": "Técnicas"}
+{"id": "LocalText/dlcBook_title", "revision": "45f917061cad25b9a3fca0a38aba042f11234fe11fb7d9d4db9575dd3585518d", "ptbr": "Enciclopédia"}
+{"id": "LocalText/dlcSkillInfo_jiesuo", "revision": "a08115c63524d6cb4f877f748d035c85c5b5d8a83cfa4c4449f7894c31090741", "ptbr": "Destravar"}
+{"id": "LocalText/dlcSkillInfo_xinzeng", "revision": "e0beaa4848b6b6c69aaf0596b6f11a2b80b0232570220f1ad863395bd0c204ff", "ptbr": "Nova"}
+{"id": "LocalText/dlcSkillInfo_zhongji", "revision": "8d97855befc3b22d8e08347b5bbd010e8c440fad74b5402c0fe238c4981895e6", "ptbr": "Suprema"}
+{"id": "LocalText/dlcSkillInfo_zhongjiTip", "revision": "6e5fc1e77f90c1c28412020b6d4c6b4eb3062fe67e29874a08aece86b89a5f18", "ptbr": "Você pode ter só 1 Afixo Supremo de uma técnica ao mesmo tempo."}
+{"id": "LocalText/dlcUI_unlockAbility", "revision": "b041af654e73920b7e1931feb0c85b2bfaa6aa6f69cf8df9ae9a72c5b87fff6b", "ptbr": "Destravar Técnicas de Mente"}
+{"id": "LocalText/dlcUI_unlockFate", "revision": "787a2643d2ddc7e776618585249070e3af673bd7604a95294e6fcb4152460893", "ptbr": "Destravar Destinos"}
+{"id": "LocalText/dlcUI_unlockProp", "revision": "81b73d4da52b4e8bf2c8a6c38401e0ea1cd60723cb3e20120cffc78fd8f0e473", "ptbr": "Destravar Itens"}
+{"id": "LocalText/dlcUI_unlockRole", "revision": "9fdbfa8ae16fc637bfe87fe0ba1f3f333155f2d3a5e4d558436faa607baff923", "ptbr": "Destravar Personagens"}
+{"id": "LocalText/dlcUI_unlockSkill", "revision": "a0f087280e0b4f5e7792a525e6bac8458cf17c47f3e11a647f71a2b121c01321", "ptbr": "Destravar Técnicas"}
+{"id": "LocalText/dlc_battleDieBtn", "revision": "d7a93a5d5e59117cd039826a6fc93b41329ce8fdb653982f318ed24982efd9d0", "ptbr": "Resumo da Campanha"}
+{"id": "LocalText/dlc_dieUnitTitle", "revision": "6b0ab33385496e02b1f2d255fee9027427f7c80562344b4eab375b67347be638", "ptbr": "Monstro"}
+{"id": "LocalText/dlc_name", "revision": "40756f181f048a6f178bad0b95f130721d812cb56625afc51cd818732e52bf10", "ptbr": "Terra do Sem-Retorno"}
+{"id": "LocalText/dlc_siwangyuanyin", "revision": "ec0ad7cab697e271e4ec61d166bd1c6c131985ceb1707b5dd8d4467cf893cc09", "ptbr": "Morto por {0}"}
+{"id": "LocalText/dlc_skill_attack_desc41101", "revision": "19e99f21c2dd889c5ad4827d3c18aee5db1b6b4a44d8c371c24d04507ab6e5db", "ptbr": "Pressione ESPAÇO para conjurar. Desdobra um dossel violeta, ganhando &41101_luckToAgile& de Velocidade de Ataque de cada Sorte por &41101_netherField&s, recarga: &41101_cd&s. Todos os inimigos vão sofrer dano ao longo do tempo do Ar do Submundo, e o dano sofrido deles &41101_vulnerable&%. Todas as Pedras Espirituais derrubadas dentro do dossel têm uma chance de &41101_manaMelt&% de derreter, mas uma Sorte mais alta vai reduzir a probabilidade."}
+{"id": "LocalText/dlc_skill_attack_desc41102", "revision": "a5f9c294e709564c2a75517967e9e1fa5c2f61727045ed8e66bb426ae25e3ca0", "ptbr": "Desdobra um dossel viçoso por &41102_flowerField&s, recarga: &41102_cd&s. Restaura &41102_hpRecover&% da Vitalidade Máxima por segundo para todas as unidades (incluindo inimigos) nele, e gera flores devoradoras dentro do dossel para comer monstros e cuspir as quedas deles."}
+{"id": "LocalText/dlc_skill_attack_desc41111", "revision": "77c9b1ff0d582db4f807e0dfaa31bb90e9b2ac8f56a5a355c91f7e6bbd4163d4", "ptbr": "Libera um orbe espiritual explosivo, causando dano aos inimigos ao redor."}
+{"id": "LocalText/dlc_skill_attack_desc42101", "revision": "d167c3cee61d6d7c5399a72e23ad9df1d900c39a6436fae272f15392812c29e2", "ptbr": "Duplica uma unidade invocada aliada aleatória e conecta-a por &42101_time&s. A unidade invocada vai ganhar um bônus de Velocidade de Ataque igual ao da Jagu, e a Jagu vai ganhar uma restauração de Vitalidade igual a 7% do dano da unidade invocada toda vez que ela atacar inimigos. Recarga: &42101_cd&s."}
+{"id": "LocalText/dlc_skill_attack_desc42102", "revision": "1d79d20f465af889d928821f9d74ec4f2006f94c67b5203bb1535f0684554b6c", "ptbr": "Concede a todas as unidades invocadas no campo de batalha uma Velocidade de Ataque e Chance de Crítico adicionais iguais às suas por &42102_time&s."}
+{"id": "LocalText/dlc_skill_attack_desc43101", "revision": "730060ed28620fe50bdb3ff26d78dad375ebe1cb1c8611e33b5482a4ec036a0b", "ptbr": "Pressione ESPAÇO para conjurar. Dispara flechas na direção do inimigo mais próximo por &43101_time&s, causando dano leve a eles e arremessando-os para trás. Na duração dela, as suas técnicas vão infligir dano ao alvo mais distante no alcance."}
+{"id": "LocalText/dlc_skill_attack_desc43102", "revision": "190e16169240c84c6637e4c6736f08509d4440a10c638776bdb77bd9572b424d", "ptbr": "Pressione ESPAÇO para conjurar. Ganha &43102_ddslUp& Projéteis extras, &43102_jnscUp&% de Alcance do Projétil da Técnica e &43102_agileUp&% de Velocidade de Ataque por &43102_time&s."}
+{"id": "LocalText/dlc_skill_attack_desc43111", "revision": "1ff09bf13c77a261d75f7906c2345315dd20dea50378fdc69a72f4dfcaeb25de", "ptbr": "Dispara um raio perfurante, causando dano a todos os inimigos no curso dele."}
+{"id": "LocalText/dlc_skill_attack_desc44101", "revision": "e71e83d197bf3ac7811695aaef9af91454847e1ac4b0163d3eca0fec2e3f1c72", "ptbr": "Invoca &44101_mirrorNum& imagens espelhadas imóveis e invencíveis no campo de batalha por &44101_time&s. As imagens espelhadas vão conjurar técnicas automaticamente, e os inimigos seus vão escolher as imagens como alvo."}
+{"id": "LocalText/dlc_skill_attack_desc45101", "revision": "e42016fab00e9754c1c26fc927d4d79a3c80f6636541431eda2fa6c556c9b3aa", "ptbr": "Enfeitiça &45101_enchantRate&% dos inimigos (exceto inimigos de elite e Feras Míticas) no campo de batalha. Inimigos enfeitiçados vão virar os seus aliados e vão morrer depois de &45101_enchantTime&s. Recarga: &45101_cd&s."}
+{"id": "LocalText/dlc_skill_attack_desc46101", "revision": "b03ced67d8e11ead3b3a72d42e83265df94b5a227fa2ef3bc544d0052bcc6137", "ptbr": "Avança para a frente depois de &46101_chargeTime&s de carga e arremessa para trás os inimigos no destino seu. Uma conjuração de carga completa da técnica vai redefinir a Recarga das outras técnicas de Investida. Recarga: &46101_cd&s."}
+{"id": "LocalText/dlc_skill_name_middle41101", "revision": "8fd242bc131daa3d6846400aa7fea4afcc94a98e254738202d6fb0c96ec2b1d1", "ptbr": "Cosmos Violeta"}
+{"id": "LocalText/dlc_skill_name_middle41102", "revision": "2ba900d5d3615f9ab0f339a9c50727d15a55f172ec8bc473df798f2136d93728", "ptbr": "Campo Viçoso"}
+{"id": "LocalText/dlc_skill_name_middle41111", "revision": "a6a573f21d1539115565951d8b5857472abe9ebb14496bcf7155b8a668f40892", "ptbr": "Técnica Inicial de Chuva da Noite"}
+{"id": "LocalText/dlc_skill_name_middle42101", "revision": "0030e3c1b7f6aa71c047beba4b1e98e172d96918c55c28cf300ab1c6d4ad8bac", "ptbr": "Alma Conectada"}
+{"id": "LocalText/dlc_skill_name_middle42102", "revision": "bb7dcbfa95ec9111b8cd01740d53681e9102fa82171ceb74132eeb2b761bd949", "ptbr": "Aliado dos Espíritos"}
+{"id": "LocalText/dlc_skill_name_middle43101", "revision": "1c5ef7a9352ee2c36db43bd4511f710a67a14d0d987d612f85ec16bfe06dc075", "ptbr": "Raios do Pôr do Sol"}
+{"id": "LocalText/dlc_skill_name_middle43102", "revision": "95e983d640562b8d1e04fff06797272346b13fe910025e2a7fc2f82f967bca62", "ptbr": "Arquearia das Constelações"}
+{"id": "LocalText/dlc_skill_name_middle43111", "revision": "d4eccee37756a0f3fdcea01c9bd1e60fb24f213b47a76c159bee8948a9bfdff6", "ptbr": "Técnica Inicial de Hou Yi"}
+{"id": "LocalText/dlc_skill_name_middle44101", "revision": "ab70fa6608c73028a68745c47758500c8c7a7a822656dae9756c1940a5e43fc8", "ptbr": "Trilocação de Qi"}
+{"id": "LocalText/dlc_skill_name_middle45101", "revision": "dc944798c81583bc090442560ccf61aa8883131859778a289be8cdeb8bb670d3", "ptbr": "Feitiço Letal"}
+{"id": "LocalText/dlc_skill_name_middle46101", "revision": "a5c8b01c797c7eefff1c2b8f7beac53351266c03cd5ed773b4641c60ce0ebd04", "ptbr": "Investida de Fusão"}
+{"id": "LocalText/drama_dialogue2502093", "revision": "d56db670465fe51ee8f78651de3b4779b66cc6f553bea137e10974354540e332", "ptbr": "Você sabe que o corcel inspirou você com os movimentos e posturas dele. Você ergue a cabeça para vê-lo de novo, só para achar fios de poeira fina derivando no ar."}
+{"id": "LocalText/drama_dialogue2502094", "revision": "b7ccb7aa1dbd6ce5fc44be3e81ed9cf12236fd40410e152c88426192fbb0a077", "ptbr": "Você tenta compreender o que aprendeu recentemente, e um clipe começa a se desenrolar na sua mente."}
+{"id": "LocalText/drama_dialogue2502095", "revision": "d6164cf7977e810a57cdc3d8053daf3378ebf5379335e1d7e9e2bdd59feac18d", "ptbr": "O homem está lendo debaixo de uma árvore, e o corcel caminha mais perto dele em passos ágeis."}
+{"id": "LocalText/drama_dialogue2502096", "revision": "3252c4c74abdd5e795c6e29dae6ad99d718d8cb38e5fcb54c2bf02ea2e2d87e4", "ptbr": "Parece que você está sempre interessado no que estou lendo. Tá, conto a você."}
+{"id": "LocalText/drama_dialogue2502097", "revision": "b3f3498967fb6958353abfc91b066b0504f29377a495e4bb6124f8038d281d4b", "ptbr": "O homem realmente começa a explicar o manual à criatura misteriosa. É curioso ver um ser humano ensinando algo a um corcel, e o que torna a cena mais incrível é que o aluno equino está escutando o mestre dele com atenção."}
+{"id": "LocalText/drama_dialogue2502098", "revision": "def0f54661bf1546bf90eac9cd582cd045e6c5b4f20beb8c1575df1341d7b0df", "ptbr": "Quero saber mais sobre o nexo crucial daqueles registros. Como a pessoa conseguiu ocultá-lo? Isso é inacreditável."}
+{"id": "LocalText/drama_dialogue2502120", "revision": "6045a5b544c3fea005f70967a0149e0cbed92106641ee774ef67ecd861e52f2f", "ptbr": "Um risco cerúleo relampeja diante dos seus olhos. O corcel com um chifre aparece diante de você de novo."}
+{"id": "LocalText/drama_dialogue2502121", "revision": "5b74196839550a288921c2dddd239604a295e3f5789d197b1b6d1ccc04712b52", "ptbr": "Ele vem até você em passos alegres e segura a sua manga na boca dele. Então, ele o leva a uma caverna misteriosa."}
+{"id": "LocalText/drama_dialogue2502130", "revision": "172dbf51ad572018ca302a309830e6f4e8800a6079cfb5bdc09fb65f913cf3c1", "ptbr": "Ele pega alguns cacos de rocha de lá e os põe nas suas mãos. Então, ele parte com relinchos vivos."}
+{"id": "LocalText/drama_dialogue2502140", "revision": "2801e6447f56f3dfd1f5cf8c8a860826bac20bf3264a841c9be55aade79facef", "ptbr": "Ele pega alguns cacos de rocha de lá e os põe nas suas mãos. Então, ele parte com relinchos vivos. Uma cena peculiar se desenrola diante de você quando você segura os cacos."}
+{"id": "LocalText/drama_dialogue2502141", "revision": "3bb3ded29b5cbff29aebbd54cb314a9ae2274312cea9ac487fb2e7cc59412a33", "ptbr": "Estes cacos brilhantes e afiados são realmente como o seu chifre. Nós cultivadores gostamos muito deles, já que ajudam muito na prática das artes marciais."}
+{"id": "LocalText/drama_dialogue2502142", "revision": "053b6c84e8b38b57b1b8e367441b96eee1d3e4ccaeed088265e0de1b172a352d", "ptbr": "E o seu chifre... Li nos livros que ele contém energia inimaginável, mas só pode ser usado três vezes na vida sua. Costuma ser difícil para a sua espécie conceber crias, e é ainda mais difícil ver os filhotes nascerem vivos."}
+{"id": "LocalText/drama_dialogue2502143", "revision": "f4fb08c864e8bbd1b158657757469983dce150dc20ea54f6a1851c232552998f", "ptbr": "Você já usou o seu chifre uma vez para garantir a sobrevivência sua na hora em que nasceu. Imagino que agora você possa usá-lo mais duas vezes. Você se importaria de emprestar-me uma chance?"}
+{"id": "LocalText/drama_dialogue2502144", "revision": "48adbf157aef49d77561a7be2e2e97ce0b6b95c8e097adb378e85818c67d5e82", "ptbr": "Bem, as minhas palavras o irritaram? Oh, não leve para o peito, bom corcel! Só estou brincando..."}
+{"id": "LocalText/drama_dialogue2502145", "revision": "4e08e918bfab5c470b1173941b03aee483dfc58da49857c6b65ae0bc12aad189", "ptbr": "O Unicórnio Flamejante parece entender o que o homem disse. Ele se vira para partir descontente. O homem ri e apressa-se ao corcel, e os dois vão embora juntos para a distância."}
+{"id": "LocalText/drama_dialogue2502146", "revision": "9df9e51a94854e1cf89e2343f15ae5429d03657992d1f2b8e1e66e6e2289f18d", "ptbr": "..."}
+{"id": "LocalText/drama_dialogue51001", "revision": "99064b4ae17b0bdcfa34a5818b36a48ed7f56560f6e08d6e7e101a57bffaebc3", "ptbr": "Você avança na Terra do Sem-Retorno e encontra uma garota num canto inesperado."}
+{"id": "LocalText/drama_dialogue51002", "revision": "4c259b5f5684178eb48d52e3724c41281e7c1960e96c6e5a1a5f17400e457f88", "ptbr": "Ah! Não esperava achar outros aqui! Achei que só havia eu."}
+{"id": "LocalText/drama_dialogue51003", "revision": "da87f423816d4e11b729595aa67e528d4e9fba4693eb9efc3f49fcd5d97f61d4", "ptbr": "Hehe. Olha isso! Quer dar uma provada? Você me dá as pedrinhas brilhantes, e ele vai ser seu!"}
+{"id": "LocalText/drama_dialogue51004", "revision": "51486d44b56b7b49383e2c5bf3d5726fd862cd7200b5d8c663681d55c45a5727", "ptbr": "Aquelas pedrinhas brilhantes são tão lindas! Gostaria de me dar algumas? Tenho uma cenoura para trocar com você!"}
+{"id": "LocalText/drama_dialogue51005", "revision": "3ea43a18a73fe076e27c3c364db540be8a5a40c0bcc6ccc329fa8d48c3f03110", "ptbr": "Aquelas pedrinhas brilhantes! Estou colecionando elas, gostaria de achar algumas para mim? Os monstros aqui são aterrorizantes demais. Posso pagar você com a minha cenoura!"}
+{"id": "LocalText/drama_dialogue51006", "revision": "d63584d1a961285f085cb9195b38dbfb28fe8c1d32bc810a20ee22b630015605", "ptbr": "Que pena. Agora só posso comê-la eu mesma."}
+{"id": "LocalText/drama_dialogue51011", "revision": "af09f6ed7ddf9c672993ab830ec3eb7ab4c80c11050917d5df34008fbe335f38", "ptbr": "Aqui, pegue. Hehe!"}
+{"id": "LocalText/drama_dialogue51021", "revision": "779b20400fb6d9208290407b34aacd2e929e01f7b47bb2a22001eb3f9bdc56a6", "ptbr": "Aqui, pegue. Hehe!"}
+{"id": "LocalText/drama_dialogue51031", "revision": "86b43147bdec7e403a959824479411070a3840d04a6de1bbe9c93b5018fc5b89", "ptbr": "Aqui, pegue. Hehe!"}
+{"id": "LocalText/drama_dialogue51041", "revision": "4bd5dea75063988a721d2098c3196bbaf09384080e3001746ad411937a50c7e9", "ptbr": "Aqui, pegue. Hehe!"}
+{"id": "LocalText/drama_dialogue51101", "revision": "436f78807e216a97b8e00f4795d0c9f39923cf060553ffa9ca60aa7f10dd5112", "ptbr": "Justo na hora em que você está prestes a pegar a cenoura, você ouve um rugido."}
+{"id": "LocalText/drama_dialogue51102", "revision": "68e04ff2f426347723c2bc288d9e6d2879e2f6ae843ad16a4c314ff321fdaefb", "ptbr": "Diabinho! Como ousa arrancar a minha Raiz de Terra Imortal!"}
+{"id": "LocalText/drama_dialogue51103", "revision": "54472b317cf1c06fc694efa5cdc21310ebdccb84f063dafe0d3949ec390c9fde", "ptbr": "Você está errado! Achei a cenoura primeiro, e agora ela foi presenteada ao meu amigo! Então, a cenoura não é sua! Ela não era, não é e não vai ser sua! Prrrr!"}
+{"id": "LocalText/drama_dialogue51104", "revision": "48d5771e56c7efc85c9bd947a0de30b7c85d1409dc6cb20f1305c878150012e5", "ptbr": "Você está cortejando a morte!"}
+{"id": "LocalText/drama_dialogue51105", "revision": "40f17c04bfb6b41ea71e6324cb68b932613754302d5edee09d50a150da01c94c", "ptbr": "Não! Me ajudem!"}
+{"id": "LocalText/drama_dialogue51111", "revision": "c9c3cdc73dd17ca92a9f659a7a553b68766ab0a3bb0e17ed70e4868c5b9255a3", "ptbr": "É tão doce! (Mas parece que... é realmente uma cenoura.)"}
+{"id": "LocalText/drama_dialogue52001", "revision": "1e78f3c48555dcf2648dab069a1a6d7c0e61b7a68b73e835b6206577e1367c26", "ptbr": "Bem? Saudações, colega cultivador! Gostaria de chegar mais perto?"}
+{"id": "LocalText/drama_dialogue52002", "revision": "96aed010b9682e2e0e6ced0111386ad1830ff4abb663499e276b971cb5d3f779", "ptbr": "Notei duas auras na sua cabeça: uma é dourada, e a outra, escura. Elas podem ser bons e maus agouros respectivamente."}
+{"id": "LocalText/drama_dialogue52003", "revision": "e8ac1ad46b0f9d220ce8246d4d3900387231ebe15f5fb62f1772d20f9e7f6be9", "ptbr": "Aqui está a minha explicação. O mau agouro significa que você está amaldiçoado pelo céu e vai logo ser apanhado por um desastre de derramamento de sangue! Mas felizmente, encontrou-me aqui. É isso que o bom agouro significa."}
+{"id": "LocalText/drama_dialogue52004", "revision": "7e9177310ca289a3f536fd7e86340df113e6d3f4473c848bccc21ee51c289c1a", "ptbr": "Agora posso ajudar você a dissipar o seu desastre ao custo de 50 Pedras Espirituais."}
+{"id": "LocalText/drama_dialogue52011", "revision": "cc5793bc0e4682758e712179f703dfbb30d4a0a45a3675af20885dc0690d7694", "ptbr": "Você fez uma escolha sábia. Aqui, pegue. O Orbe Melodioso pode resolver o seu infortúnio quando você precisar."}
+{"id": "LocalText/drama_dialogue52021", "revision": "4227438a46b95e6ec413bf8e4b639f90f2e5b7a71b154677dd3a23cd29be1392", "ptbr": "Como você pode ser tão irracional? Estou aqui para ajudar você, mas está tramando isso! Não é o estilo de uma pessoa com cultivo alto, como ousa..."}
+{"id": "LocalText/drama_dialogue52022", "revision": "24e70b581ede6678402baa61abc4c18b1a2b32f59f152384305baf733ee7e889", "ptbr": "O quê! Vamos ver quem vai ganhar!"}
+{"id": "LocalText/drama_dialogue52031", "revision": "c2ed5916ed27032414fbf4cab8b27876027c2c6e4f2de210956444f33f338f09", "ptbr": "Ufa. Dei um conselho por bondade, mas você não acredita em mim..."}
+{"id": "LocalText/drama_dialogue52041", "revision": "88a8c092452513b0075b2fcf4b4e40da630d3314bbd28f49a79b592a247e5f64", "ptbr": "Ufa. Eu realmente queria salvá-lo do seu desastre, mas você..."}
+{"id": "LocalText/drama_dialogue52042", "revision": "721d2c062fb9cf5b281ad9c995eb0e0515d5b448adb7153a4cb9c6af790b96e4", "ptbr": "Bem? O que está no chão..."}
+{"id": "LocalText/drama_dialogue53001", "revision": "c2eceacc8c50119876614d05a90369145eef51faafa85c72db87e9f51068591a", "ptbr": "Bem? Colega cultivador, você vem à Terra do Sem-Retorno também! Aqui, tem interesse nisso? É um tesouro extraordinário!"}
+{"id": "LocalText/drama_dialogue53002", "revision": "db69277585970e192e6209845c656952fffb69729c920b30104b710591d13706", "ptbr": "Meu amigo, tenho uma pílula que... bem, vendi-a ao sujeito em Bai Yuan, mas deixa isso! Tenho outra pílula incrível."}
+{"id": "LocalText/drama_dialogue53003", "revision": "d1c38e9f3622ce0276ce88ad706bb1de8d0fd9d6268f29b5aa21528866b651d4", "ptbr": "Esta pílula, com preço original de 999, está com 90% de desconto hoje! E vou dar-lhe um desconto adicional, já que nos encontramos num lugar tão bom! Que tal 99 Pedras Espirituais?"}
+{"id": "LocalText/drama_dialogue53011", "revision": "56a99ae8e0613ec703329aff007bcaacf359888bc579f28ea4773bdb2153af36", "ptbr": "Você tem olhos realmente aguçados! Desejo boa sorte na Terra e uma jornada tranquila achando o Hálito Haoran!"}
+{"id": "LocalText/drama_dialogue53012", "revision": "531deec1f01d7d79d4282986832518bdcde95a5dcc6b7f5d61f34cd691e8c115", "ptbr": "Você tem olhos realmente aguçados! Desejo boa sorte na Terra e uma jornada tranquila achando o Hálito Haoran!"}
+{"id": "LocalText/drama_dialogue53013", "revision": "50bb9495c589e4797059ca242edeebef9f0588f695ccf7b1c919afe012f3598e", "ptbr": "Você tem olhos realmente aguçados! Desejo boa sorte na Terra e uma jornada tranquila achando o Hálito Haoran!"}
+{"id": "LocalText/drama_dialogue53014", "revision": "51bf9efee72185f5c81c87e8f2010d91ce0bab1910b63c6baccaeccdda45f2a4", "ptbr": "Você tem olhos realmente aguçados! Desejo boa sorte na Terra e uma jornada tranquila achando o Hálito Haoran!"}
+{"id": "LocalText/drama_dialogue53021", "revision": "31fc6b77c9370bf0bbb1de70e26206bfbddda39d7fee0c7032ac4f6ac3fb2b44", "ptbr": "Bem, é compreensível... Mas está duvidando do efeito dela? Uma oportunidade assim bate só uma vez."}
+{"id": "LocalText/drama_dialogue8107301", "revision": "12cea94e4898ab36b03b2acc8a173497abec98311c3eb8cb1f9c554126cec9b9", "ptbr": "Como consigo Amuletos?"}
+{"id": "LocalText/drama_dialogue8107302", "revision": "b7336b6a3fa264be993829cdbaebb0a1ab6067b4e7af9bb0ee3bf8777e43999d", "ptbr": "Você é bem informado. Só soube da notícia recentemente. Dizem que um mestre cultivador em Yun Mo fez um rompimento na arte de desenhar talismãs e ganhou muito lucro das seitas famosas de lá com os amuletos nas mãos dele. Que incrível!"}
+{"id": "LocalText/drama_dialogue8107303", "revision": "7756e2447dacc132ef1931881ddcd3ed46236ec167e201d9b41e9fce0d11543e", "ptbr": "E alguém até disse que ele cavalgou sete estrelas e segurou um raio vingativo, e contou-nos sobre o poder dos amuletos!"}
+{"id": "LocalText/drama_dialogue8107304", "revision": "d111a6558662e0d319f4e15f630f8bc84b09e45e6cab443a718cbe4a47a928f5", "ptbr": "Bem... é só um boato, porque pelo que sei... eh, deixa isso. Se você tem interesse nisso, pode pedir mais informações em outras tavernas."}
+{"id": "LocalText/drama_dialogue8107305", "revision": "6bd89b048d37e7beb25ac2e2f857743d7977238ce495ca88a9928fa2b27f7bf8", "ptbr": "Ai! Um cultivador vil perturbou o clima intencionalmente usando Talismãs de Prece Celestial, e muitos monstros aproveitaram a chance para se transformarem em Feras Míticas. Cultivadores justos estão perseguindo a pessoa. Por favor, cuidado!"}
+{"id": "LocalText/drama_dialogue8107306", "revision": "4a5bad9b9352cdcf26f8cd34327c5dfb7ff37eabf397218b57810fcb26544884", "ptbr": "Dois cultivadores estão tagarelando no pavilhão ao lado da estrada. Escutá-los?"}
+{"id": "LocalText/drama_dialogue8107307", "revision": "75151a2c117e119c3848d43a273d28e0232201f487a14c61f282ce81919f749c", "ptbr": "Ficou sabendo? Um cultivador tentou mudar o clima com o Talismã de Prece Celestial, mas um monstro aproveitou a oportunidade e virou uma Fera Mítica com o poder interceptado."}
+{"id": "LocalText/drama_dialogue8107308", "revision": "51ab0d3a31b14aaf6faaf54cd6425bf24af02c83641bf9930354d5d9461da64e", "ptbr": "Uma Fera Mítica? O Talismã é tão... inacreditável. Como ele tem tal efeito?"}
+{"id": "LocalText/drama_dialogue8107309", "revision": "f3672e55e099cf7d2eb0f3bd9b2788a1bb7587cab9ebdb9d939d429e76965ec7", "ptbr": "A cultivadora balança um dedo, e a voz desaparece de repente."}
+{"id": "LocalText/drama_dialogue8107310", "revision": "198a174f60eab2516f95f9f24d4c47a4fec1ffd69607ce7feb89e9f60c9040e9", "ptbr": "Duas cultivadoras estão planando pelo ar. Elas parecem estar falando sobre coisas extraordinárias. Você decide..."}
+{"id": "LocalText/drama_dialogue8107311", "revision": "24c3d20b62449a92d123fa024dd234da9ce697a34f8048906cee1725a1df8614", "ptbr": "Ei, conto a você! Um cultivador estranho veio à taverna recentemente. Ele parece tão... bem, inconfundível, ao menos."}
+{"id": "LocalText/drama_dialogue8107312", "revision": "a58101dd2d48babdcd58241bd98d81c6b1b716bfaa95f5704ed623a1d7018956", "ptbr": "Oh? Também notei uma pessoa ontem. Talvez estejamos falando do mesmo? Hehe!"}
+{"id": "LocalText/drama_dialogue8107313", "revision": "4bd5ad7f2ed511b38a72b3dca3e165583ed40205f597ee3d5827264b67fccb97", "ptbr": "As vozes desvanecem na distância..."}
+{"id": "LocalText/drama_dialogue8107321", "revision": "318af3ffe1557a037c644bc166ce9ca32574abf2532f08a25443a9eeb5695b4b", "ptbr": "Alguma notícia sobre os Amuletos?"}
+{"id": "LocalText/drama_dialogue8107322", "revision": "18a02af336bd827ff6da1b1f35b0f2dc6bebeb57b472cb8d7e50820dbe286369", "ptbr": "Primeiro, você precisa aprender as Tábuas do seu inventário. Então vá a Talismãs na interface de Artesanato e selecione um amuleto para fabricá-lo."}
+{"id": "LocalText/drama_dialogue8107323", "revision": "d9546b0964752ad71bba8bd18f2f122ce100367eb1d783d908b70b5ca5c75dc6", "ptbr": "É tudo o que sei até agora. Você pode ir a Hua Feng para mais informações. As minhas notícias sobre amuletos são todas de lá."}
+{"id": "LocalText/drama_dialogue8107324", "revision": "a40862beb3382384da2ccfe0bde7760f80c00c953c81b431158759d8852c976c", "ptbr": "Bem, mais um conselho. Você pode usar o seu amuleto desde que o seu Foco atenda ao requisito dele, o que é diferente dos outros produtos fabricados com Artesanato. Então, cuidado com os cultivadores de seitas estabelecidas, já que eles podem carregar os amuletos lendários presenteado pelos antecessores deles e podem machucá-lo facilmente com eles!"}
+{"id": "LocalText/drama_option25000081", "revision": "13b0c31ab59f67d1e71a18a513298721c669123dff63fe899be722a58a438ee9", "ptbr": "Ir explorar"}
+{"id": "LocalText/drama_option25000082", "revision": "d1507af8156e129a40b56c9be4d41a196783bf626232b79b64a95993054e87c6", "ptbr": "Ignorá-lo"}
+{"id": "LocalText/drama_option25000611", "revision": "8bab1ae0b5d0340320f5f7656c80173731185c2166832717eb6bf18274bed40d", "ptbr": "Libertar a criatura"}
+{"id": "LocalText/drama_option25000612", "revision": "6cbefe75dc49f17c5de8c95f9d2f67172641bda9b33ecc308364093fa6f007ee", "ptbr": "Matar a criatura"}
+{"id": "LocalText/drama_option25000613", "revision": "cc63ad5337fc170d924e2773c7535eef7c9ebe34760919fc78b38391d141d600", "ptbr": "Partir por enquanto"}
+{"id": "LocalText/drama_option25001011", "revision": "5b825546877174a7eddefd4b481155b8860d14d5c1b5ef7655311def8a275db8", "ptbr": "Acariciar a cabeça dele"}
+{"id": "LocalText/drama_option25001012", "revision": "fea8fc454da583b9e28f068a080347409882017941e8157b16813235fbf7aa10", "ptbr": "Ignorar e sair"}
+{"id": "LocalText/drama_option25002011", "revision": "21e59380ccf7893c21daa9d57697a2d0fdda962ddae8d8844af2bfb49a7ea07b", "ptbr": "Seguir e ver"}
+{"id": "LocalText/drama_option25002012", "revision": "07674cc6013aad505954f3250ce6914c1ba7142409b68f28da3db69e18dc40ab", "ptbr": "Ignorá-lo"}
+{"id": "LocalText/drama_option25002221", "revision": "425ddd0ca54fdd76afead40df89bccd41d637bbb11c89e8c9cf23daada12757f", "ptbr": "Dar meia-volta e partir"}
+{"id": "LocalText/drama_option25002222", "revision": "45b3412ba7b62376de75808a2592e06f6bae642272252ddc63f5e1e001c293b5", "ptbr": "Enfrentá-lo"}
+{"id": "LocalText/drama_option25004011", "revision": "59baf6b2b5ad2f509686f4de4c0f257be997d5edec7c5e4fc9f4e66e665857a0", "ptbr": "Seguir e ver"}
+{"id": "LocalText/drama_option25004012", "revision": "e6c376bb02ccba3c15d03cade62a020b98a0bc3252223193fc0cc5d0de2bcef4", "ptbr": "Ignorá-lo"}
+{"id": "LocalText/drama_option25004201", "revision": "cca23c24ea869bf90fbae241f0088076da4ee0879fa3878b0faee63eafe6e5b7", "ptbr": "Fazer carinho na cabeça dele"}
+{"id": "LocalText/drama_option25004202", "revision": "710745a659b7492a48cc022137a66f9377729f3c47ddcc01fd0a1fb483e9d7c8", "ptbr": "Dar meia-volta e partir"}
+{"id": "LocalText/drama_option25004301", "revision": "ccd23be0a46628cf4598a93378a06b8805dd7a8e4824b364e331470a783b62eb", "ptbr": "Montá-lo"}
+{"id": "LocalText/drama_option25004302", "revision": "ffe13747720ae563b850fe68a34f26f2811b08bcf931698a423b8193031be6ff", "ptbr": "Dar meia-volta e partir"}
+{"id": "LocalText/drama_option25004411", "revision": "544283dc8ea32d6e62bde65c852eb52476947e8a0be8e902f8d25dd98107b328", "ptbr": "Tentar tocar a nuvem"}
+{"id": "LocalText/drama_option25004412", "revision": "bb63900b650c60a25de5ca9e1df0389e31d7afb24419fb4ffac0c2090d9d0f18", "ptbr": "Ficar imóvel"}
+{"id": "LocalText/drama_option25007511", "revision": "cf8b3058130637c6dfd3eb0eec13b31661bd8662aa01af177548acdb0ee051d2", "ptbr": "Ir resgatá-lo"}
+{"id": "LocalText/drama_option25007512", "revision": "3a0479941c7c7286374d0879624af2618565860c15f21141d778edbf980d2bac", "ptbr": "Ignorá-lo"}
+{"id": "LocalText/drama_option25008501", "revision": "6ee52eb131cd16d36cff28380dc5902e6f65b5822169c0dcdba588c714560652", "ptbr": "Entrar"}
+{"id": "LocalText/drama_option25008502", "revision": "cd488d907e63116e6ee3fa5b5ee444061b32b8ad33f1828db31cb74fdc296de0", "ptbr": "Partir por enquanto"}
+{"id": "LocalText/drama_option25009001", "revision": "c674f0011e9bb95df09335bfc26781b2841143aa3ad98ee86e65e11e4544038e", "ptbr": "Tratar a ferida dele"}
+{"id": "LocalText/drama_option25009002", "revision": "46cc56576921fb9cfe938807d7a24bc08521bc2fa2fc502b74e063c29346f0fe", "ptbr": "Deixar em paz"}
+{"id": "LocalText/drama_option25009111", "revision": "3053cd3a5fa4d5e150944f08108e2ffe33a609fd7a2fdc66c4d50e303a390de7", "ptbr": "Por que você o mataria"}
+{"id": "LocalText/drama_option25009112", "revision": "086d347c26630d0aded477d3c14e7820300e15915c51d7297418dc2e0aee2a36", "ptbr": "Atacar a pessoa"}
+{"id": "LocalText/drama_option25009113", "revision": "dd8986708161baa82c8790feb81736f4aeb0d474104f78238ec22105e0854591", "ptbr": "Matar o Unicórnio Flamejante"}
+{"id": "LocalText/drama_option25009201", "revision": "13d4b556e9b1f6a5e2bfeffdb35f4bdc71c722635e72089fd7e3e9ccb2ff1ee1", "ptbr": "Alguma evidência?"}
+{"id": "LocalText/drama_option25009202", "revision": "16b5ceafc7be00fa9d13872874155e37d72bd97fe90b1a524a468be5f701ae6d", "ptbr": "Você só quer o chifre dele"}
+{"id": "LocalText/drama_option25009203", "revision": "d5a2f43dbcc617df66afcf83c9aba8f8440a2612c15be60e9394b296e2b1ed31", "ptbr": "Atacar a pessoa"}
+{"id": "LocalText/drama_option25009204", "revision": "3bbccc6b68c33a98568da0a8487ea7650a246c82704466525c7e0ee30e8cfc87", "ptbr": "Acreditar e matar o Unicórnio"}
+{"id": "LocalText/drama_option25009301", "revision": "3083e8590dd0dfdf581a4fe42f0c1a21037692aa71e1d501ac3e190cc00da545", "ptbr": "Atacar o cultivador"}
+{"id": "LocalText/drama_option25009302", "revision": "36c3ddbc85370a1ef0178a01a5629ae0c66b5b9fdfb5fb0f069754baca33f36a", "ptbr": "Matar o Unicórnio Flamejante"}
+{"id": "LocalText/drama_option25009303", "revision": "e3fc9a1c3ef416ee14feb61fe81f6549aa744bbe480d7516822dff90ede0d192", "ptbr": "Partir por enquanto"}
+{"id": "LocalText/drama_option25010001", "revision": "417c12d53ac18b5d17ae1719d986e242863b422d54112231a7717ec70b52ee6d", "ptbr": "Atacar o cultivador"}
+{"id": "LocalText/drama_option25010002", "revision": "b55d796d31f3aa22827fb125b9c40d3cb313a7a222896ce458a19442c818bdf1", "ptbr": "Matar o Unicórnio Flamejante"}
+{"id": "LocalText/drama_option25010003", "revision": "4e65f2c82736544459d2fb54ba1ab081be8cea41fb2fd90ac871050e3778aa81", "ptbr": "Partir por enquanto"}
+{"id": "LocalText/drama_option25012011", "revision": "f19772406a80ba8ec8adc7b8a710e91a432f4e60cdbe3aabdca406626a843579", "ptbr": "Montá-lo"}
+{"id": "LocalText/drama_option25012012", "revision": "069da782627f6175148cb02a1baee6c7e29420d63a08e81400aaebb563013606", "ptbr": "Apertá-lo a partir"}
+{"id": "LocalText/drama_option25012091", "revision": "f9e685964446d402ebf6c67b42d885eb54d78c67a5eb5b605add591ce8152542", "ptbr": "Acenar com a mão"}
+{"id": "LocalText/drama_option25015501", "revision": "e8a06420ceb05fb6aa235a819750e04295a23c7c1a5655c9ab061168bac7c86a", "ptbr": "Cortar a corda do corcel"}
+{"id": "LocalText/drama_option25015701", "revision": "aedf99bda58b4d02fd3ca8a80369b9ae86fbad58179620670ecaf31f677c1944", "ptbr": "Observar com cuidado"}
+{"id": "LocalText/drama_option25015702", "revision": "5adfae9f27c39f72c20b0ac2c75cd3aaf957180cd7e80991fc7596f3e4541cf1", "ptbr": "Manter-se longe dele"}
+{"id": "LocalText/drama_option25016001", "revision": "fb780d621835e8e5461e20f13f8ff66d017446fe37524684a4282664c6515f5e", "ptbr": "Não ser visto por cultivadores de novo"}
+{"id": "LocalText/drama_option25016002", "revision": "5ee7a694b077f57389e8e56a4b73e7d46009881028e97dfdfc2829f2e0694b8f", "ptbr": "Ir livremente como o seu velho amigo esperava"}
+{"id": "LocalText/drama_option25016003", "revision": "e5ad0051de33238c9b3b140df5f1e6bf7ac857c10b9e9520e583c5a06b050fd8", "ptbr": "Quer morar na minha Cabaça?"}
+{"id": "LocalText/drama_option25016101", "revision": "84a29c26f6c18cd204f59f1531b50df947d9473b624c25240c052725ad030b54", "ptbr": "Talvez você prefira vagar livremente"}
+{"id": "LocalText/drama_option25016102", "revision": "a27a547b339734d24821dc8c005c1a246fe36c6126a3a416d7e0bd3ffb8659e9", "ptbr": "Quer morar na minha Cabaça?"}
+{"id": "LocalText/drama_option25020611", "revision": "76a66623e60ffb5212781dab71500044caa458527f0037f6b833de24387ecf7c", "ptbr": "Ir juntos"}
+{"id": "LocalText/drama_option25020612", "revision": "4d8a561f0893279a2459d9bd6bab97b7d5fad08076b2bb96947ac797c9cd4ccb", "ptbr": "Puxar a manga de volta"}
+{"id": "LocalText/drama_option25020621", "revision": "8ccfeb3153c3a575c10e260e0035cc658f1cd7416bbf9ea86cea69ba39dcd753", "ptbr": "Entrar"}
+{"id": "LocalText/drama_option25020622", "revision": "43d739d610e7a356fd75b5d80a91389e22b35d6dc822d1b99cab9ef7a39d7c87", "ptbr": "Não entrar por ora"}
+{"id": "LocalText/drama_option510051", "revision": "2d21efce2a33943435b0e2d8a92dab0126693bc26df8a3a1a542d5fbca3d74da", "ptbr": "Trocar pela \\\"cenoura\\\""}
+{"id": "LocalText/drama_option510052", "revision": "a8e7966472e149bc846bb7fbff8b5f9e3e586f7625246a41c1cbfeb81c08b1a7", "ptbr": "Recusar"}
+{"id": "LocalText/drama_option511051", "revision": "add66ce270270aa8871c0fb41ec0725b2c9f5de028f3cc927b7bb839ddaf10ec", "ptbr": "Agir"}
+{"id": "LocalText/drama_option511052", "revision": "ea8a52533bea1bab37cc281558207ee87465f4303b6b886dd12349fe7288da62", "ptbr": "Partir"}
+{"id": "LocalText/drama_option520011", "revision": "c6de38debd38c09d5018f4e0845be72f90defc9beebe51db27544d9e3b930b16", "ptbr": "Caminhar até lá"}
+{"id": "LocalText/drama_option520012", "revision": "ef5328f18474832c2bba66fc06cef852337e64c5d5471228c54b0557feeacf4d", "ptbr": "Partir"}
+{"id": "LocalText/drama_option520041", "revision": "22bea17909cc295c08bb309815806694b48f11d9f5edd8734a91c9d02fe40bf7", "ptbr": "Pagar para dissipar o desastre"}
+{"id": "LocalText/drama_option520042", "revision": "b1b3cb3fe635dd1b807fc019c144a478a65169805abe00b7bbf204b38b0bce5c", "ptbr": "Dar uma surda nele"}
+{"id": "LocalText/drama_option520043", "revision": "9c32dfc843a292089fbc131914c395c46c4d156cae0899a04ccf6a94baeafbb1", "ptbr": "Ignorar e sair"}
+{"id": "LocalText/drama_option530011", "revision": "b4b426a03d3ec67e77c94a40e254a806f6f6728c5d290f4aa2bdd2d23cad08df", "ptbr": "Ir dar uma olhada"}
+{"id": "LocalText/drama_option530012", "revision": "2f40b424dccf9331290c4d776e33dee65b6690f698fbe860c263c9c44ee48634", "ptbr": "Ignorar"}
+{"id": "LocalText/drama_option530031", "revision": "21e9ed470719a23951064b2bd80e86849f9c23ddd50a6729e1bb3015e50888c6", "ptbr": "Comprar"}
+{"id": "LocalText/drama_option530032", "revision": "9ab89e3a0fc5d3171dad57bc4caa816cd4ace8a2b32bed9b0917ae915fe11d6f", "ptbr": "Não comprar"}
+{"id": "LocalText/drama_option81073061", "revision": "b238cdf6f5a634a77f4f9d648c930623a941e850ca019ebd6f4909849f03162c", "ptbr": "Escutar a conversa"}
+{"id": "LocalText/drama_option81073062", "revision": "6c9d92982fd6a7272125b971137b3ec61c30af906b069a4782215e8e73542ed7", "ptbr": "Partir"}
+{"id": "LocalText/drama_option81073101", "revision": "bd22550bd3e9c8d19f95befdf757d368c9c93b929c773da0d02da6c83a5339b5", "ptbr": "Escutar com atenção"}
+{"id": "LocalText/drama_option81073102", "revision": "787a3b18689dfc081890919940d7b4687a5635511bd534005056f43e12971889", "ptbr": "Partir"}
+{"id": "LocalText/dungenonSceneName6601", "revision": "77c97a57ee46d1635d03194dcdfabdaec31eaacc9917fe9500ff73f6e6b17afb", "ptbr": "Terra Misteriosa"}
+{"id": "LocalText/effect_desc21500227", "revision": "a6ffb6c8ca4c19cbbbabba650e7d15986d858813294739a1f518e22581f41ae1", "ptbr": "A quantidade de cogumelos coletados pelo Homem Cogumelo"}
+{"id": "LocalText/ganwu_citiaosuoding", "revision": "2c8cb3ddb5a2bdaeaf59448e4f88cd8e43e5502742eb847c8a0444d4f4501eaa", "ptbr": "Trancar Afixo"}
+{"id": "LocalText/ganwu_quxiaosuoding", "revision": "85c532c7b77d6fb2f25b43ac30510ef32cc7b2453861f5fd7e77b27af2d5c561", "ptbr": "Destravar"}
+{"id": "LocalText/ganwu_xuanzecitiaoshangxian", "revision": "31f45c7df7e67a65462d2b6ab82c60f8155f851cfa0a98716fd2caa84884e8cc", "ptbr": "Afixos demais para fundir"}
+{"id": "LocalText/logContent1", "revision": "18a77d8cfb6f17a371b6b04215f46e716972b12a6dcbde32b8ac50fb000f2a93", "ptbr": "170 Destinos de Natureza atualizados.\\n100 Destinos Reescritos atualizados.\\n120 Técnicas atualizadas.\\n60 Trajes atualizados.\\nAdventures and Plots\\n Começo da Lâmpada de Alma, Xiegou, Fruto Precioso, Fênix, Tartaruga de Pérola, Long Zhi, Miragem do Deserto, Abutre Pairante, Esqueleto, Vento Gélido, Sapo Gélido, Adivinho, Peleja do Fruto Espiritual, Lili, Wen Jing, Pescando a Luz, Verão Nevoso, Pedra Estranha, Si, Gu Rong, Ru Pi, Fruto Carmesim, Ruínas Abandonadas, Tuofei, Xiaoshou, Pássaro Roro, Uma Noite na Encosta da Montanha, Árvore de Chongwu, Choça de Colmo junto à Fonte Sagrada.\\nMythical Beasts\\n Seis Caudas, Caranguejo Golias, Coatl, Harpia, Espectro da Montanha, Sempreverde, Leonida, Bicho Vil Felino, Hatuibwari, Dangkang, Maco Albino, Senhor dos Cadáveres, Lydra, Sagittar, Esfinge, Abominação, Nove Caudas."}
+{"id": "LocalText/logTime1", "revision": "5d5e5b8df32ee406649ea6f6aa645246a8f90533fcc4fff894d930350598a2bf", "ptbr": "Janeiro de 2021"}
+{"id": "LocalText/logTime2", "revision": "637c5a7b739321b91d2ee6c613abf3a491844cad821857d7b7391df576011a46", "ptbr": "Março de 2021"}
+{"id": "LocalText/logTitle1", "revision": "fa404f3bf9bddf9067b1fbeb5b6054a090abc3f2d9ea2d474dd41c90d465e69a", "ptbr": "Reinos atualizados: Alma Nascente e abaixo.\\nLinhas de missões principais: O Velho Tonto Move as Montanhas, Hou Yi Abate os Sóis, Jingwei Preenche o Mar, Suiren Acende a Primeira Chama."}
+{"id": "LocalText/logUpdate1", "revision": "bdeccc0d75f53c5c9e952663b443942390ab86190e04e21a3f596405eb17471f", "ptbr": "Lançamento do Acesso Antecipado"}
+{"id": "LocalText/logUpdate2", "revision": "93b6679b973da2cbd95530dfbf09365fcc8ff15da63cd2dbf2b344016445040c", "ptbr": "Formação da Alma e Iluminação"}
+{"id": "LocalText/npc_name6110", "revision": "0a38118bc0f8ffb40bc645e28952261636882fe341eaac1820ce9a79de76cfea", "ptbr": "Homem Desconhecido"}
+{"id": "LocalText/npc_name6111", "revision": "7177058470229bb11d1d87f2d9a12a53de70370b1cf0ae3d5f4c5cc9a80363e6", "ptbr": "Liu Chengtao"}
+{"id": "LocalText/npc_name6112", "revision": "d88e7b966228fddb2d634f43a03e0ff68d0f6ac557827dd9ffbc42d989334554", "ptbr": "Yue You"}
+{"id": "LocalText/npc_name6113", "revision": "700cef789d7475f6bae508979a921fa8ead69ad58c6941994920c0a5c4f16670", "ptbr": "Ding Zijun"}
+{"id": "LocalText/npc_name6114", "revision": "41733eab2de410713b73d40a17369eb1256a29672c3778b9a5fa0bca71d97425", "ptbr": "Jing Luo"}
+{"id": "LocalText/npc_name6115", "revision": "abfe8150ac1613c9a3da5a8c5c421f8b05837543b618ba5323eadf89df26578d", "ptbr": "Quan Eryang"}
+{"id": "LocalText/npc_name9100", "revision": "7b85953388d1bbe5e21687ddb1fcce84b84108d6f11716510fe90d32bc9a27bb", "ptbr": "Homem Cogumelo"}
+{"id": "LocalText/npc_name9101", "revision": "d6ca9243083ef8afc8cc019a0fe685ae6664061745934672d9022dddbff01402", "ptbr": "Dangkang"}
+{"id": "LocalText/npc_name9102", "revision": "7ccb32413d69d9679215be022326f4a43dc8f2ec8cba9e44747f795432b6549c", "ptbr": "Nove Caudas"}
+{"id": "LocalText/npc_name9103", "revision": "6b6fb56c93ae47abc63e7d37741165a5e61baa6708ec74677dab084d684d2b13", "ptbr": "Jagu"}
+{"id": "LocalText/npc_name9104", "revision": "2a934595caba39d413f32e6c1e985c610630cc6128689a1633a39f72cb23724c", "ptbr": "Zhang San"}
+{"id": "LocalText/potmonName10030", "revision": "8d886335be872497043f7d5e038723b9720cf8277e3c306749575b7155f2b0f7", "ptbr": "Espírito de Unicórnio Flamejante"}
+{"id": "LocalText/potmonRace10030", "revision": "5dd6e873aaf9e922470efd31b39ad270994b01ff8280772063640916f482c6f0", "ptbr": "Unicórnio Flamejante"}
+{"id": "LocalText/prefixDescS410001", "revision": "2c743de3645765e50d1b752d84f93de17a0b7dd46e7e64867af2612ab5d26695", "ptbr": "Vitalidade Máxima &410001_carrotHp&"}
+{"id": "LocalText/prefixDescS410002", "revision": "81c8dbc68aa9052f371f56b17a5668ba94925dc7696f75d734a34b3c1dbed197", "ptbr": "Restaura &410002_carrotRecoverHP&% de Vitalidade a cada &410002_carrotRecoverCD&s"}
+{"id": "LocalText/prefixDescS410003", "revision": "5199866f2a68e3fc83480a7f065f9f85863defd114907c2397285c4d6fe46c53", "ptbr": "Restauração de Vitalidade &20102_hpRestoreDown&. Vitalidade Máxima &20102_hpMaxUp& depois de entrar em batalha (não afeta a Vitalidade Atual), tamanho do personagem &20102_modelSizeUp|+100|f0&%"}
+{"id": "LocalText/prefixDescS410004", "revision": "2bc3102a75325742d7748b39a1d15e54430caee7b43c476fd4d52b7c88d9e160", "ptbr": "Velocidade de Ataque &410004_agileUp&%"}
+{"id": "LocalText/prefixDescS410005", "revision": "7ed75aa1b62fe579c9b878764f6edbb782716d2f2f4ad55262e132af64333c92", "ptbr": "Espada Voadora de Jo III Adquirida"}
+{"id": "LocalText/prefixDescS410006", "revision": "f1de38a772ba7c652ff975745a8eb17fd3fed6ea01fa411662cdc1652af628f1", "ptbr": "EXP Ganha &410006_expUp&%"}
+{"id": "LocalText/prefixDescS410007", "revision": "978304fb3dddd11b3d8ef7425a9d26720311bae39eda1440df1d0ba29550be04", "ptbr": "Resolve o seu infortúnio e desaparece depois dele, concedendo-lhe &410007_hpRestoreUp& de Restauração de Vitalidade e &410007_expUp&% de EXP Ganha na sua próxima batalha."}
+{"id": "LocalText/prefixDescS410008", "revision": "fd2cb17af48c43c39f16d532c5f805bee117b30686fcee3df4db6628a213b334", "ptbr": "Depois de cada 10 bloqueios, o seu escudo vai liberar uma onda de choque que causa dano aos inimigos no campo de batalha, reduzindo o Dano deles em &700012_jdsh&% e a Agilidade deles em &700011_jdys&% por &700012_jdsj&s. Pode ser disparado uma vez a cada &700012_shockCD&s."}
+{"id": "LocalText/pubAsk04", "revision": "f0445be221acbcff7081d342d997a116c4c0e114d6d904c1a2fa181c995c79c9", "ptbr": "Como se usam os Amuletos?"}
+{"id": "LocalText/pubAsk20", "revision": "c56dd6c97db71d6e9f21feef8746a3c89d993acb1229068f5679d585327b4b54", "ptbr": "Alguma notícia sobre os Amuletos?"}
+{"id": "LocalText/rolrNameS10", "revision": "c92e47780e9eefa8363298f451fb2077063becaa3e6755d4d6420cfb20f054c8", "ptbr": "Homem Cogumelo"}
+{"id": "LocalText/rolrNameS11", "revision": "f1fdfd7472b133693c0d084202c22cf30872ed7198d4de88136f362f0bc617a0", "ptbr": "Dangkang"}
+{"id": "LocalText/rolrNameS12", "revision": "559f8fcbee37f1dc14fbca9dc41eff4d09ebc2654b619fcd34a2a6b8e0fe7a19", "ptbr": "Nove Caudas"}
+{"id": "LocalText/rolrNameS13", "revision": "ce156d8961ce705d45ccab4d938a2acc4fc777e67e7411df208a6ff0a06d1919", "ptbr": "Feng Yunchuo"}
+{"id": "LocalText/rolrNameS14", "revision": "33a88bf7c3742a8972fbb7d8623397737c20e8c068f0dc246c83237b562b9007", "ptbr": "Mingxue"}
+{"id": "LocalText/rolrNameS6", "revision": "e33d4b1eae9970f0a790af425f023e3006d19396a05fa0b6ed230748b426eb2f", "ptbr": "Zhang San"}
+{"id": "LocalText/rolrNameS7", "revision": "a4513fd13baaa148e4e8461fd2faf76ace19e406404ad747b17fec5b72edb970", "ptbr": "Hengtian"}
+{"id": "LocalText/rolrNameS8", "revision": "fdd3bf6765cb6a8acc4a91fc5496f493b6cba823ceb2aa2adc476cf2c9f94a97", "ptbr": "Jagu"}
+{"id": "LocalText/rolrNameS9", "revision": "977ebc04b1609bb5391e009195bc26aabb4047cfdfa56934300f308c845bcc90", "ptbr": "Agar"}
+{"id": "LocalText/runNPCGoalTip", "revision": "f7f53fb1412d2301655005428b55165e0aa9b582052dfaf52c5d969bc7de432c", "ptbr": "Ocupado cultivando"}
+{"id": "LocalText/runNPCGoalTip_aiqing", "revision": "dace841f6ae4898c66767fbe14e505391b40c1f6b70f9a469d789b6db24e1021", "ptbr": "Perseguindo romances..."}
+{"id": "LocalText/runNPCGoalTip_chicu", "revision": "588c8e0a59440688c65ec4fb2b2810269a780b6e4da7fa7d82f3f717d60bf502", "ptbr": "Brigando com o par..."}
+{"id": "LocalText/runNPCGoalTip_gouwu", "revision": "beffb4bc525b1eb75796af74bfb9e35920b381205ccf3c46ca771fa0de4ce68c", "ptbr": "Comprando itens no mercado..."}
+{"id": "LocalText/runNPCGoalTip_huifu", "revision": "413c2aadab4ff5a6211946e03efd90013082254419fa7f75b96cea2ba395e6c2", "ptbr": "Descansando..."}
+{"id": "LocalText/runNPCGoalTip_jiaotan", "revision": "609cfafb0fd7b90a529bc2178b4ba24fb67c976595d366b4c84b292a8fb25fd9", "ptbr": "Encontrando cultivadores..."}
+{"id": "LocalText/runNPCGoalTip_lundao", "revision": "350026300d6983111984bb152fbba90c6ea4d55a24b4b9aaad604538585be436", "ptbr": "Tentando provar crenças..."}
+{"id": "LocalText/runNPCGoalTip_miji", "revision": "89a4052d7953d570c9d63ba677061b8bebfab5ec10b8e13fead13c39b925ba4e", "ptbr": "Aprendendo manuais..."}
+{"id": "LocalText/runNPCGoalTip_tupo", "revision": "465d1042eaf341877914e5e358897796f324405b2f49e7a0d4d2a327b29b2354", "ptbr": "Rompendo..."}
+{"id": "LocalText/runNPCGoalTip_xiulian", "revision": "3fc4c2e1ee8dfb0932b29a9220af0e4ded8e15bfd42d528e5e9d741d0eb76956", "ptbr": "Cultivando em reclusão..."}
+{"id": "LocalText/runNPCGoalTip_xuexi", "revision": "ecf3f499e6759f4f4926425e0977c72f9405ea8fc0061cdb94c5ecec07e5faca", "ptbr": "Estudando com esmero..."}
+{"id": "LocalText/runNPCGoalTip_xunchou", "revision": "592201753e0e637c8a6cd2c6b9122e58ca6c93946261967cbfbe2232c8aaddca", "ptbr": "Acertando contas..."}
+{"id": "LocalText/runNPCGoalTip_zhuren", "revision": "aa239cd94c732d22af79d8814cc28987325415097fc58e05b261d5f681be1e6e", "ptbr": "Ajudando os outros..."}
+{"id": "LocalText/runNPCGoalTip_zudui", "revision": "e7ca2036ea070968847eace64509c3333dffe459097c868da686e9d63fe22ac4", "ptbr": "Aventurando-se com amigos..."}
+{"id": "LocalText/skillDescS21011", "revision": "b21ee4635c793286c5f67d8859143d0f0f001931b9d59016863d65d51e6e0621", "ptbr": "Muda a sua forma para um pássaro, ganhando &21011_evadeSum& de Esquiva que pode exceder o teto de Esquiva por &21011_skillTime&s. Você vai ficar incapaz de conjurar técnicas durante ela, mas a técnica vai gerar Pássaros Guardiões iguais à quantidade de unidades aliadas no campo de batalha, causando dano aos inimigos tocados."}
+{"id": "LocalText/skillDescS210112", "revision": "0bb5510c28557f2ba4582bb459f40a0056f29b97415784ebeede0f0dee1d02e5", "ptbr": "Libera 3 lâminas de pena na direção dos inimigos."}
+{"id": "LocalText/skillDescS21012", "revision": "6e1ed9d4c1d10e11e9a3c261f0dd8774b5b4a4b7724a5b7594c57e2beedd2127", "ptbr": "O Rei Luhua postura-se em Estase e fica invencível, mas incapaz de conjurar técnicas ou mover-se. A técnica vai gerar um Escudo igual à sua Vitalidade Máxima por &21012_hudunTime&s e atrair todos os inimigos na sua direção, então invoca um punho de cima para causar dano (aumenta com a sua Resistência) e Atordoa os inimigos seus."}
+{"id": "LocalText/skillDescS210122", "revision": "6dcfed29e675be02d3b0110bc74137314f06e2b831d6ad0a2b0c64d40059d7eb", "ptbr": "Desfere um punho rápido na direção dos inimigos."}
+{"id": "LocalText/skillDescS21013", "revision": "91b95cc14aaee3b75839cb0149df0a1be6477605aa3f7a9c74fe6802a0e94e41", "ptbr": "Avassala o campo de batalha com o poder do relâmpago por &21013_time|-500|f0&s. Durante ela, você vai invocar um raio a cada 1 segundo, e a área de efeito da técnica vai se expandir, causando dano aos inimigos ao redor. A técnica também vai Paralisar os inimigos atingidos por &11320_conTime&s (ineficaz contra Feras Míticas) e o raio dela &21013_range&% depois de cada instância de dano. O seu atributo de Raio da Técnica vai conceder à técnica uma área de efeito adicional, e cada &21013_abilitySum& afixos de Técnica de Mente aprendidos também vão conceder-lhe uma Duração adicional de &21013_upTime&s, até &21013_upTimeEnd|+5|f0&s."}
+{"id": "LocalText/skillDescS21014", "revision": "58ed333296cf1e8b41bc7d56bd4ce398cb41c2aef8bca82ac9dd431a2039cc73", "ptbr": "Expande o tamanho do personagem do Agar por &21014_time&s, ganhando Vitalidade Máxima adicional de &21014_hpUp&x na duração dele e &21014_pfr& de Resistência."}
+{"id": "LocalText/skillDescS21015", "revision": "9efa981b9bffd371a0cdbb58ff516e678cf11b592a86195626e9d209131cc55a", "ptbr": "Gera &21015_moSum& cogumelos no campo de batalha e &21015_msp& de Agilidade por &21015_time&s. Cogumelos não são contados como unidades invocadas. Você vai arremessar &215002_sumOne& bombas de cogumelo quando coletar uma Pedra Espiritual, e &215002_sumTwo& bombas quando coletar um cogumelo ou um item. A bomba causa dano aos inimigos dentro da área de efeito dela e pode causar Dano Verdadeiro adicional igual a 0.1% da Vitalidade Máxima do inimigo atingido. O dano das bombas vai aumentar conforme você coleta um total de 50, 100 e 150 cogumelos."}
+{"id": "LocalText/skillDescS21016", "revision": "a371fc39d9b4122956007d7868e064c1d6e27d55f58de0e1471ae7f5e3411a83", "ptbr": "Libera o Ar do Submundo no seu corpo, ganhando &21016_critUp&% de Chance de Crítico e Taxa de Crítico igual a &21016_critV& * a sua Vitalidade Máxima ao custo de &21016_hpCost&% da sua Vitalidade Máxima por segundo. Durante ele, cada inimigo morto dentro do alcance de 250 vai restaurar-lhe &21016_hpBack& de Vitalidade. O efeito da técnica vai expirar depois de &21016_time&s ou na hora em que a sua Vitalidade está abaixo de &21016_hpNow&%."}
+{"id": "LocalText/skillDescS210171", "revision": "2d7771ceb8ce3253cb4d634bd548ef0c400cf281424e3f1b9b92baad58999cf3", "ptbr": "Cria 2 Imagens Espelhadas no campo de batalha por &21017_time&s. As Imagens Espelhadas herdam todos os efeitos no seu personagem e vão sofrer dano dos inimigos. As suas Lâminas de Vento vão perseguir os inimigos automaticamente na duração da técnica."}
+{"id": "LocalText/skillNameS21011", "revision": "4c6bf3c4f472fee5ef2d0fd13160baf20e6a3a0a305456fe43bf1716ffd21fb4", "ptbr": "Forma Emplumada"}
+{"id": "LocalText/skillNameS210112", "revision": "f748378a66d19520e4f1b58af838151159ad54727f6a93ed52904ec3fc4c6203", "ptbr": "Lâmina de Pena"}
+{"id": "LocalText/skillNameS21012", "revision": "d08204761b516c74b0cb8cb32b281a07d503e52863038229107024e8fb69a2c6", "ptbr": "Asas Imparáveis"}
+{"id": "LocalText/skillNameS210122", "revision": "b8e10f9233c1302f189a3e2e6691d295d4f7b08fb732403a466fc2eaac3e12fb", "ptbr": "Punho Rápido"}
+{"id": "LocalText/skillNameS21013", "revision": "07e198c38348be7ce8040e20fbc5ab523dac822962fb9c761fb3d22a806d61f7", "ptbr": "Barragem Trovejante"}
+{"id": "LocalText/skillNameS21014", "revision": "367750fb71a49443d1d599404e6ee0ad249800aa6ca9948bb3333b1106b492ee", "ptbr": "Linhagem Profunda"}
+{"id": "LocalText/skillNameS21015", "revision": "3cfdac66a4ed19ec62a937c27b87133954bc73b1b667132d5ec139d386d35a4f", "ptbr": "Colheita de Cogumelos"}
+{"id": "LocalText/skillNameS21016", "revision": "cb32abe1f89898557a932df6807c14ba4286ce228ed5c18fc8fd6960072dbb4f", "ptbr": "Revelação Demoníaca"}
+{"id": "LocalText/skillNameS210171", "revision": "3271a8c23a8e542c099a471584bf91eac9d4521bc12b7e4e296b2616568aca9f", "ptbr": "Trío Luminoso"}
+{"id": "LocalText/skill_attack_desc7961", "revision": "0563b21ffe492b706ef2abf65c3138a99dd27be44c21fca294a93c44679495bb", "ptbr": "O Unicórnio Flamejante abrasa o inimigo com fogo misterioso."}
+{"id": "LocalText/skill_attack_desc7962", "revision": "b7379f3237f33d6f86030970f52be240ce5d37be4e039c07794cc2695be5bf54", "ptbr": "O Unicórnio Flamejante induz uma erupção de fogo espiritual com o chifre dele."}
+{"id": "LocalText/skill_attack_desc7963", "revision": "e4ce480a9e796ffdb5f4c35d33fde8775cfe838221fdc491b5cfc2395ddc8dbd", "ptbr": "O Unicórnio Flamejante investe contra o inimigo."}
+{"id": "LocalText/skill_attack_desc7964", "revision": "27105eb3a901deeaecc15e3bd3afe48fe0c835e8b66ac87c16911978083f2647", "ptbr": "O Unicórnio Flamejante invoca raios para golpear o inimigo."}
+{"id": "LocalText/skill_name_middle7961", "revision": "f8f2fe292796a60fbcaec2218231224f87c8b6df1266f9b1a8c83e4985debcd0", "ptbr": "Chama Gloriosa"}
+{"id": "LocalText/skill_name_middle7962", "revision": "9c0188cf4c436b2c312fb20915e5430418414e6c5725c3da1a5cf4e46171eed6", "ptbr": "Fulgor Sobrenatural"}
+{"id": "LocalText/skill_name_middle7963", "revision": "76d4f871d3b674e0af27577282e7a205d8286c8de78731fe8e34327d19a04592", "ptbr": "Investida Deslumbrante"}
+{"id": "LocalText/skill_name_middle7964", "revision": "6a89b536c520b138ee8ca5230a05de5185676c6a9ec419cee1979bb247e3ef4d", "ptbr": "Relâmpago Sombrio"}
+{"id": "LocalText/storePropNameS210112", "revision": "9376cccec0070e6202b4ed7016435f2d6da52eba533d7ec1e478ad6ab64aebab", "ptbr": "Lâmina de Pena"}
+{"id": "LocalText/storePropNameS210122", "revision": "2ef9b164aff5b05d32857d7108bf008ca78410cea3a7152658010bc615693ca3", "ptbr": "Punho Rápido"}
+{"id": "LocalText/storePropNameS410001", "revision": "e4283e84df40a456ee7c40188a43d46fa33a72091d899d2bbf9ac88150a5459b", "ptbr": "Raiz de Terra Imortal - Dividir"}
+{"id": "LocalText/storePropNameS410002", "revision": "f4db888657e4e8b5ba38e47ee20f2e0fac0edd67fdde93cc5d0fbbd280a6b60e", "ptbr": "Raiz de Terra Imortal - Devolver"}
+{"id": "LocalText/storePropNameS410003", "revision": "80996469645cdb71e4755f9538e84126ce3efbbb38ca96f0f96f5508edf6eb37", "ptbr": "Raiz de Terra Imortal - Devolver"}
+{"id": "LocalText/storePropNameS410004", "revision": "433f216335f0b023942ac19e2441464c72068f925722765c218e73a70941ec2a", "ptbr": "Pílula Incrível"}
+{"id": "LocalText/storePropNameS410005", "revision": "792c1c36e7d54a108bb8a80ec8d3d0b47099e931391402af5a57ab3cce2ccc7d", "ptbr": "Pílula Incrível"}
+{"id": "LocalText/storePropNameS410006", "revision": "ed2014f84d9209133b46b178eb39b502a2fcade3823ea496262e5fa510648d63", "ptbr": "Pílula Incrível"}
+{"id": "LocalText/storePropNameS410007", "revision": "e0e8d3649d7dfad075f731a345a796aeff0829a6084a3c2f1712007376ebe7f5", "ptbr": "Orbe Melodioso"}
+{"id": "LocalText/storePropNameS410008", "revision": "936c6ee546879497d955f80fc0bae24ebb521d588dd5d0014c97d1826edd45a4", "ptbr": "Escudo Misterioso III"}
+{"id": "LocalText/storePropNameS41111", "revision": "29baea3021ba0e471ffd337ba52d1177ef8bbfc3ad0e16eb4696576bbdfff811", "ptbr": "Brilho Deslumbrante"}
+{"id": "LocalText/storePropNameS43111", "revision": "6578bfc068e9dfb028beda884128cc5877179edab38f2ad0564cac627b539c88", "ptbr": "Sombra Iminente"}
+{"id": "LocalText/ui_UpdateHistoryTitle", "revision": "c43dddd44f8854baf900c23ba94f64edb9494692c7b35dc3b92871b88e1d44b1", "ptbr": "Atualizações Maiores"}
+{"id": "LocalText/unlockDesc001", "revision": "ef609dc60e6980b5eba6de5ec6f9bfcbd0d3e0452b713fa1a415d5d580708bb5", "ptbr": "Termine a Linha de Missões Principal [Hou Yi Abate os Sóis] no Tale of Immortal em qualquer dificuldade."}
+{"id": "LocalText/unlockDesc0010", "revision": "394d78eac7b631a389442cbb09f675cb619cb044b40b2f0f78630a00041c7e61", "ptbr": "Massacrou mais de 1 Fera Mítica no fim da campanha."}
+{"id": "LocalText/unlockDesc0011", "revision": "adee4012af4792ba39c83701f3822597302983774ea5ba7398b416d2fb5057ca", "ptbr": "Complete o jogo com [Nove Caudas] na dificuldade Difícil ou acima."}
+{"id": "LocalText/unlockDesc0013", "revision": "0b2827a21821f7a7a85bb4a14345123d57003b9f35e45c0bf83c52c13e43f720", "ptbr": "Complete o jogo 6 vezes em qualquer dificuldade."}
+{"id": "LocalText/unlockDesc002", "revision": "721d199381b1350cc45bb098605443c7aa9a66242ce304eeef37e2104eb2ba98", "ptbr": "Termine a Linha de Missões Principal [Jingwei Preenche o Mar] no Tale of Immortal em qualquer dificuldade."}
+{"id": "LocalText/unlockDesc005", "revision": "6c6e648f5b47420482c137039f0191a7c126546a0575d20add94fba41e981d04", "ptbr": "Complete o jogo 3 vezes em qualquer dificuldade."}
+{"id": "LocalText/unlockDesc006", "revision": "15c142a9976df40312c8a4c0bcf0fcba3b679cbe40978c32e80dbe151b13142a", "ptbr": "Complete o jogo com [Agar] em qualquer dificuldade."}
+{"id": "LocalText/unlockDesc007", "revision": "c9266785de065fbd7533d68887c2e83a867b56960150dbe503e681bed0b51397", "ptbr": "Complete o jogo com [Chuva da Noite] em qualquer dificuldade."}
+{"id": "LocalText/unlockDesc100009", "revision": "402ce3eb7770399ab4becdc06fc893f28911ef74112b2eaf1569e5cd5994ad16", "ptbr": "Destravar: Complete o jogo com [Agar] em qualquer dificuldade."}
+{"id": "LocalText/unlockDesc100016", "revision": "81b988f271eab7babda46d6b957e58575a486720f39cc7c55c668af52a338075", "ptbr": "Destravar: Complete o jogo com [Zhang San] em qualquer dificuldade."}
+{"id": "LocalText/unlockDesc100021", "revision": "39b06e8b35e56c9f23d822cfa89b1427122edb53e730b6cb827b56b72d41779b", "ptbr": "Destravar: Complete o jogo com [Agar] na dificuldade Pesadelo ou acima."}
+{"id": "LocalText/unlockDesc100024", "revision": "9697185f4d99af5a884c05e8448a9868459a57ebb8828ede3aaf49ae185cab39", "ptbr": "Destravar: Recebeu 5000 de Dano no fim da campanha."}
+{"id": "LocalText/unlockDesc100030", "revision": "e4db30cb5fa540eedb3404ca593c44961ca4a8208331e125fd3f4f2a3c6df8d7", "ptbr": "Destravar: Complete o jogo com [Zhang San] na dificuldade Pesadelo ou acima."}
+{"id": "LocalText/unlockDesc10109", "revision": "bf3cbfcc4b90f5610aee1d0095ecca1433f3e110ca26d4a720f9f5532b54baae", "ptbr": "Destravar: Atingiu Alma Nascente no fim da campanha."}
+{"id": "LocalText/unlockDesc10112", "revision": "963dabf85224195991a27069a4c9fbf61f5dc942f2e713667d60231d75ff5c44", "ptbr": "Destravar: Teve 3 tipos de técnicas de Lâmina no fim da campanha."}
+{"id": "LocalText/unlockDesc102007", "revision": "54d290b575e18724f19dcc0daf7867b0813ad2325c5f2bf14dd6d12a5d11c4fc", "ptbr": "Destravar: Teve um Afixo Supremo da técnica no fim da campanha."}
+{"id": "LocalText/unlockDesc10209", "revision": "0f8a7ec629ab544155f5e2f3d3dc2cac72be183a385d8577dd58113640eaefd1", "ptbr": "Destravar: Lança acima de 20 no fim da campanha."}
+{"id": "LocalText/unlockDesc103008", "revision": "42d5783b4f831adac335a430eae44491e8cb68af9a59efe4ec96729d8ae3c16e", "ptbr": "Destravar: Teve um Afixo Supremo da técnica no fim da campanha."}
+{"id": "LocalText/unlockDesc10309", "revision": "6aeafb8bc0f158c81ad904916b5f340b5554231e7261fbe8d938a2d87a381243", "ptbr": "Destravar: Massacrou 800 compactos no fim da campanha."}
+{"id": "LocalText/unlockDesc104007", "revision": "baee899b861795e9fba352ecfd81d5e9b38b20b1f0ba00729eac6e2aac24dd83", "ptbr": "Destravar: Teve um Afixo Supremo da técnica no fim da campanha."}
+{"id": "LocalText/unlockDesc10410", "revision": "94aad94f733be695ddbcd9e9d90568bea363c56bbc0c7e2f1ec665923ffb2590", "ptbr": "Destravar: Complete o jogo com [Rei Luhua] em qualquer dificuldade."}
+{"id": "LocalText/unlockDesc10415", "revision": "2793067fb527fcf5c85a32b21714d595174511e5eb1ee102672de86ee008ed76", "ptbr": "Destravar: Complete o jogo com [Rei Luhua] na dificuldade Pesadelo ou acima."}
+{"id": "LocalText/unlockDesc10416", "revision": "97be93501180ce4e5ebdca053c31058885bff4e38d69c6573fa1c9af96238763", "ptbr": "Destravar: Foi atingido 20 vezes no fim da campanha."}
+{"id": "LocalText/unlockDesc10509", "revision": "0b2d1abc716aae95e40996712aec40d1f5c09c1c553503d28ea406f47bc7c851", "ptbr": "Destravar: Dano de acerto único alcançou 1000 no fim da campanha."}
+{"id": "LocalText/unlockDesc10601", "revision": "8aa6183d5d1e9b350808541a8408144a4c14d233ae301ae746c43663bfdf11fb", "ptbr": "Destravar: Chance de Crítico alcançou 100% no fim da campanha."}
+{"id": "LocalText/unlockDesc10607", "revision": "4be528f4ae123c3b5999146efbf26c1b94e7c5d64e23dddcfae3e5e37d34d9f3", "ptbr": "Destravar: Complete o jogo com [Chuva da Noite] na dificuldade Pesadelo ou acima."}
+{"id": "LocalText/unlockDesc1101007", "revision": "efe1feac2c68b3951a8bd1675196de9340d099d46fd30a4c816fa79645fcaaa3", "ptbr": "Destravar: Teve um Afixo Supremo da técnica no fim da campanha."}
+{"id": "LocalText/unlockDesc1102007", "revision": "2e3d1fe2e5ed32d93f3dcb5e08c08a90d6dbe7fd90de302dec0a1ad509d28a73", "ptbr": "Destravar: Teve um Afixo Supremo da técnica no fim da campanha."}
+{"id": "LocalText/unlockDesc1103007", "revision": "450cfc9686ff2eb7c785a0a9a7f1566e181c112588127ba0cff1c6011d568420", "ptbr": "Destravar: Teve um Afixo Supremo da técnica no fim da campanha."}
+{"id": "LocalText/unlockDesc11107", "revision": "9179c10386e35e99ec9f34f273abe7c85e6580f81883f70cc6f74e19b4663973", "ptbr": "Destravar: Complete o jogo com [Feng Yunchuo] em qualquer dificuldade."}
+{"id": "LocalText/unlockDesc11114", "revision": "3341b9f50251565b1fc91791859ad9c4cab32aa3b2f41073e5dba34306d418c9", "ptbr": "Destravar: Complete o jogo com [Hengtian] em qualquer dificuldade."}
+{"id": "LocalText/unlockDesc11206", "revision": "96462a728ca3a39ee7947521b188a926c9cfd1602cae4e7f454afd613b4ce39e", "ptbr": "Destravar: Complete o jogo com [Jagu] em qualquer dificuldade."}
+{"id": "LocalText/unlockDesc11210", "revision": "f3f66ec05e8d88e1460fe6f9ba52ff24be9344c13a212d592175621b93544c78", "ptbr": "Destravar: Complete o jogo com [Hou Yi] em qualquer dificuldade."}
+{"id": "LocalText/unlockDesc11303", "revision": "f11769fe0e85637036879e575f16aa0b68f756ff794aa5e662cbfaedaf8bbc7a", "ptbr": "Destravar: Esquivou com sucesso 20 vezes no fim da campanha."}
+{"id": "LocalText/unlockDesc11307", "revision": "cccce92e13dcf87f648a92cbf8c6a08cf57d53d6c2759de60df09d8e1aab17a7", "ptbr": "Destravar: Complete o jogo com [Jingwei] na dificuldade Pesadelo ou acima."}
+{"id": "LocalText/unlockDesc11310", "revision": "5971ad59cad6bef3ae2c7be8698f2783785a48709b7d830bed4a753bbb6778f3", "ptbr": "Destravar: Complete o jogo com [Feng Yunchuo] na dificuldade Pesadelo ou acima."}
+{"id": "LocalText/unlockDesc11316", "revision": "1a8e6dd7a9ca803e8e6fc38cc495cd3a9e88b1b70f0e411e12091e2955703066", "ptbr": "Destravar: Complete o jogo com [Dangkang] em qualquer dificuldade."}
+{"id": "LocalText/unlockDesc11322", "revision": "fc357645cf2008c8f98d0d2a3bc2bbb6dc67ec21411585f2333bee70c76a7a5b", "ptbr": "Destravar: Adquiriu mais de 30 Técnicas de Mente no fim da campanha."}
+{"id": "LocalText/unlockDesc11323", "revision": "a681c126836cea37c9c0bd6f753f33d824a82906d8dc5bcc6b573453e6b3ed8a", "ptbr": "Destravar: Teve 3 tipos de técnicas de Relâmpago no fim da campanha."}
+{"id": "LocalText/unlockDesc11417", "revision": "93881ee28e2734b061ec79b58e507a2f7d86c5acf84e18a9ad1d7e6a790d42bd", "ptbr": "Destravar: Complete o jogo com [Jingwei] em qualquer dificuldade."}
+{"id": "LocalText/unlockDesc11424", "revision": "5b691e4e6036efd817cd45fc28e57bc8c20c1cc4256b5b191ef4a4f1c7e13109", "ptbr": "Destravar: Complete o jogo com [Homem Cogumelo] em qualquer dificuldade."}
+{"id": "LocalText/unlockDesc11507", "revision": "346a6d808ef6a944e9774770e7204489b7f3a5dc88f754cd230b951e6e72c76a", "ptbr": "Destravar: Complete o jogo com [Jagu] na dificuldade Pesadelo ou acima."}
+{"id": "LocalText/unlockDesc11509", "revision": "f1c8c5931e5089f53badafd5f0fcaafcb51d25423d8c74e6af2c679bfb978eda", "ptbr": "Destravar: Bônus de Dano de Unidade Invocada acima de 100 no fim da campanha."}
+{"id": "LocalText/unlockDesc11512", "revision": "9e4078538a51eea946c1db1130ef3a7ea72a37d139f778e0825f5b7c895ea786", "ptbr": "Destravar: Complete o jogo com [Dangkang] na dificuldade Pesadelo ou acima."}
+{"id": "LocalText/unlockDesc11606", "revision": "ebede62ee3747ff9dd5ac84354d6810b23acb8a047b5f39e55c74b417961825c", "ptbr": "Destravar: Complete o jogo com [Chuva da Noite] em qualquer dificuldade."}
+{"id": "LocalText/unlockDesc11610", "revision": "ccd678a299dabadcc7b93579ca6e195a1b70821c493f3561cbf73ae61ea6976c", "ptbr": "Destravar: Complete o jogo com [Homem Cogumelo] na dificuldade Pesadelo ou acima."}
+{"id": "LocalText/unlockDesc1201007", "revision": "4ff541fd21d55b598a787ea14a4ca3d488f765bdd4156882d3d754f6cd20f145", "ptbr": "Destravar: Teve um Afixo Supremo da técnica no fim da campanha."}
+{"id": "LocalText/unlockDesc1202006", "revision": "fc3d445cab603d53300578b81e6aaa1afa7a0f97569c5861fb9852d544d6f5bd", "ptbr": "Destravar: Teve um Afixo Supremo da técnica no fim da campanha."}
+{"id": "LocalText/unlockDesc1203007", "revision": "03630465c7f6519816477c491c764c1f5fd5ee5e29e1811e49a349c8a9d15649", "ptbr": "Destravar: Teve um Afixo Supremo da técnica no fim da campanha."}
+{"id": "LocalText/unlockDesc1301007", "revision": "e5280f42db9494ed260504f01a6b68a7523b8004b73e349c19dc9c141b5210ab", "ptbr": "Destravar: Teve um Afixo Supremo da técnica no fim da campanha."}
+{"id": "LocalText/unlockDesc1302007", "revision": "21b5313473bed3c63c711b9eeddd2000d8f92454767d644fe477c46df714f9ac", "ptbr": "Destravar: Teve um Afixo Supremo da técnica no fim da campanha."}
+{"id": "LocalText/unlockDesc1303006", "revision": "34fba72ba7d1f28a67ead055605aacf128dcdd9a845d993d244f3e51ebda6f47", "ptbr": "Destravar: Teve um Afixo Supremo da técnica no fim da campanha."}
+{"id": "LocalText/unlockDesc1401006", "revision": "eb90b94775e64c102ba54e5b712c58b3150b857fae9a58ba3a2d23c70ca7b196", "ptbr": "Destravar: Teve um Afixo Supremo da técnica no fim da campanha."}
+{"id": "LocalText/unlockDesc1402006", "revision": "d14f12c1abae95f911ffffe74617f92bc9cffed415527d16efa906e6dec0aa6d", "ptbr": "Destravar: Teve um Afixo Supremo da técnica no fim da campanha."}
+{"id": "LocalText/unlockDesc1403007", "revision": "28771397232a303a2d523eeed0e0f0070a69371f2b62f2e2d5c8f99a3b3d69f1", "ptbr": "Destravar: Teve um Afixo Supremo da técnica no fim da campanha."}
+{"id": "LocalText/unlockDesc1501006", "revision": "dc73afb4091daf63de43ab3b375bea8fd941466b7689261fc5c2b681d0cd182a", "ptbr": "Destravar: Teve um Afixo Supremo da técnica no fim da campanha."}
+{"id": "LocalText/unlockDesc1502006", "revision": "9448252882973b2db61853a4f52d45fd97905fb2ba7c80f38c64e69bb3f78b9f", "ptbr": "Destravar: Teve um Afixo Supremo da técnica no fim da campanha."}
+{"id": "LocalText/unlockDesc1503007", "revision": "bd92101921e5ed11ab8c5d90f2a19964aa2a92b3a8366c25ff94f2bedb54893e", "ptbr": "Destravar: Teve um Afixo Supremo da técnica no fim da campanha."}
+{"id": "LocalText/unlockDesc1601007", "revision": "1e4c4766dd4aa72dce55c1d923f2b22c0be48e7ddb627d39647bde3e06ac62d2", "ptbr": "Destravar: Teve um Afixo Supremo da técnica no fim da campanha."}
+{"id": "LocalText/unlockDesc1603007", "revision": "230d03cca3265f38adf78541a7cf1f238f4e6b093eff1641e5e2af13f010191e", "ptbr": "Destravar: Teve um Afixo Supremo da técnica no fim da campanha."}
+{"id": "LocalText/unlockDesc1604007", "revision": "4575f381e5de91261401137b05df1b54f75b282a5bdeb025669d5fd3d64bdc92", "ptbr": "Destravar: Teve um Afixo Supremo da técnica no fim da campanha."}
+{"id": "LocalText/unlockDesc201007", "revision": "b92159d928301c75cc684c0a1e06c792f1d1f566c18829837cf383ddcfa31a87", "ptbr": "Destravar: Teve um Afixo Supremo da técnica no fim da campanha."}
+{"id": "LocalText/unlockDesc202007", "revision": "a20fc0334a13135faafc3f436574b56c1f6669a5157bf476f240e65bbb2fee72", "ptbr": "Destravar: Teve um Afixo Supremo da técnica no fim da campanha."}
+{"id": "LocalText/unlockDesc20302", "revision": "51bae0fc3f4f62afe5bed8477b95fd6c9a6c96122a2586d94822679ec80e2de2", "ptbr": "Destravar: Teve 3 tipos de técnicas de Espada no fim da campanha."}
+{"id": "LocalText/unlockDesc20502", "revision": "963499aa32368671943f1e5a5b51c5460a173ce9633da9b3fa058d99610b3c3d", "ptbr": "Destravar: Teve 3 tipos de técnicas de Investida no fim da campanha."}
+{"id": "LocalText/unlockDesc20604", "revision": "a21b4bdb55e06c5007f5d33d2e3eb17693c4d51ce892581431e4049ce0bf0d5b", "ptbr": "Destravar: Complete o jogo com [Hengtian] na dificuldade Pesadelo ou acima."}
+{"id": "LocalText/unlockDesc30104", "revision": "5142c914fd5f06fd68b4938074a4b0077aad77a2b328de93ea8717c5a09b9fe2", "ptbr": "Destravar: Coletou mais de 25 itens no fim da campanha."}
+{"id": "LocalText/unlockDesc30170", "revision": "1d57507e928f5a6f6331e0ccb568aa2ecd24e64a4a4f0d0d3b2508c96760431d", "ptbr": "Destravar: Vitalidade acima de 500 no fim da campanha."}
+{"id": "LocalText/unlockDesc302007", "revision": "36011ba9476282671b98342886b92407c745953a0a8c940479cfa364a5986192", "ptbr": "Destravar: Teve um Afixo Supremo da técnica no fim da campanha."}
+{"id": "LocalText/unlockDesc303007", "revision": "180f749e7ef2e4768701b4f895aa0dbaa03fb49911413182b3cc0ffa71cfcdeb", "ptbr": "Destravar: Teve um Afixo Supremo da técnica no fim da campanha."}
+{"id": "LocalText/unlockDesc304007", "revision": "1a79e0fd5645f8e62d93bc4bf0f95b5a99cbc835e26c815d9a7f17d8bcaa46e3", "ptbr": "Destravar: Teve um Afixo Supremo da técnica no fim da campanha."}
+{"id": "LocalText/unlockDesc400026", "revision": "45b9fff86b68ef499ec1df7be076a65a932a0fd73b2adae33a5c53f30bb5d25a", "ptbr": "Destravar: Complete o jogo com [Hou Yi] na dificuldade Pesadelo ou acima."}
+{"id": "LocalText/unlockDesc400027", "revision": "1ba0e18cb08caf43537e30dc473c7ab6bfac26cb44ce2442e03c0adcd6d18fc4", "ptbr": "Destravar: Velocidade de Ataque atinge 200% no fim da campanha."}
+{"id": "LocalText/unlockDesc400052", "revision": "4da0bc5a4140170b157885470b4733695fea25dd66d337be8c63bca201684691", "ptbr": "Destravar: Restaurou 2000 de Vitalidade no fim da campanha."}
+{"id": "LocalText/unlockDesc400057", "revision": "c9a4c3efd5aa13b7bd54fdd474ec07de2fa9a8479447b380bc9e5220e442f78a", "ptbr": "Destravar: Causou 10000 de Dano Crítico no fim da campanha."}
+{"id": "LocalText/unlockDesc400058", "revision": "a1f29c78ec94f255b5764f6882396e11acd1fa5373832a18bbe60b3c6cd0a89d", "ptbr": "Destravar: Complete o jogo com [Nove Caudas] em qualquer dificuldade."}
+{"id": "LocalText/unlockDesc400060", "revision": "d2298c4c707de0e3392351d07f090a300afb859eabef27bef1b184070af097cb", "ptbr": "Destravar: Foi atingido 100 vezes no fim da campanha."}
+{"id": "LocalText/unlockDesc400061", "revision": "7b62b9de4225066f65495bf7bfb10efc5e8fa7ff8eac226868e1c28c0959b5dd", "ptbr": "Destravar: Complete o jogo dentro de 20 minutos."}
+{"id": "LocalText/unlockDesc400062", "revision": "58181f7c7e234c5cd15b2398500cee896c8129993915fa672a5747c5faef950d", "ptbr": "Destravar: Complete o jogo com [Nove Caudas] na dificuldade Pesadelo ou acima."}
+{"id": "LocalText/unlockDesc400075", "revision": "2c6abeb8697eee48591d305e1077599ec3ec967c621e0c25bc2803e1c5bd5990", "ptbr": "Destravar: Raio da Técnica atinge 200 no fim da campanha."}
+{"id": "LocalText/unlockDesc400076", "revision": "886ffd570de060e36465e1bf88d6e0934dc362a5594fec19ce780ac1563e29ea", "ptbr": "Destravar: Adquiriu 15 ou mais Técnicas de Mente no fim da campanha."}
+{"id": "LocalText/unlockDesc400077", "revision": "8e826692a4bdcf9e2a9d8e730b40b9bdd2218ec9bbd371829aafbb766dd10f35", "ptbr": "Destravar: Concluiu mais de 10 Níveis no fim da campanha."}
+{"id": "LocalText/unlockDesc400078", "revision": "dacc38dfc76f051cf6205c590e51688c04b9d3ab3c637be95f812384c8626c7c", "ptbr": "Destravar: Teve o Destino [Fusão de Golems] no fim da campanha."}
+{"id": "LocalText/unlockDesc400079", "revision": "62c46bd6a77f736a3cc5c5b008f83fbdb3bffb402daa7974b87d20fa032ac7b5", "ptbr": "Destravar: Teve 3 tipos de técnicas de Madeira no fim da campanha."}
+{"id": "LocalText/unlockDesc400080", "revision": "f0f9db90cbf5dea5b864d42e288a2e327f05cc682192072b9917f58194097045", "ptbr": "Destravar: Teve o Destino [Flores Esplêndidas] no fim da campanha."}
+{"id": "LocalText/unlockDesc401006", "revision": "50555e610a98e128090c6b56be9f2c7c02a48f73beba6f35fe35a45ab02e96b9", "ptbr": "Destravar: Teve um Afixo Supremo da técnica no fim da campanha."}
+{"id": "LocalText/unlockDesc402006", "revision": "8343a5970161859fb86fe2c6ab4c53291183a156779f11ff249ae3a69a765207", "ptbr": "Destravar: Teve um Afixo Supremo da técnica no fim da campanha."}
+{"id": "LocalText/unlockDesc403006", "revision": "c008202324877254d4723190bc7e3915c7f666640cf29d6f8a78b5a8daf5097a", "ptbr": "Destravar: Teve um Afixo Supremo da técnica no fim da campanha."}
+{"id": "LocalText/unlockDesc501006", "revision": "0fc081f9d8d8fbc5a49c1e840c9e237cd0c93bec26d1707ce6cbda10245245d6", "ptbr": "Destravar: Teve um Afixo Supremo da técnica no fim da campanha."}
+{"id": "LocalText/unlockDesc502007", "revision": "eb80f9c73b150d6b03b324c6d01ae4fbe17bfaf568a69b5620f0c8362d3a387c", "ptbr": "Destravar: Teve um Afixo Supremo da técnica no fim da campanha."}
+{"id": "LocalText/unlockDesc503006", "revision": "950d3e7baffccbd0b1efad891eadf8c95829156a9a13f8aa2db3dc91fef4b9e1", "ptbr": "Destravar: Teve um Afixo Supremo da técnica no fim da campanha."}
+{"id": "LocalText/unlockDesc601007", "revision": "55fca57067c7e3e75cdb18cd24d6561d99fa2a57f2636c5346a01a8ca1df259d", "ptbr": "Destravar: Teve um Afixo Supremo da técnica no fim da campanha."}
+{"id": "LocalText/unlockDesc602007", "revision": "f1801b910eb53616696d4c2f1c5da7a002e926221da07d93d6841eef4cf92085", "ptbr": "Destravar: Teve um Afixo Supremo da técnica no fim da campanha."}
+{"id": "LocalText/unlockDesc603006", "revision": "0811c1a2a035b1281d9a4b559663f5ae66f56c2be01255172affcaa6cfa8e429", "ptbr": "Destravar: Teve um Afixo Supremo da técnica no fim da campanha."}
+{"id": "LocalText/weatherNameTianqiBaoyuOne", "revision": "d0567551af61f99502ebc06b036d1c72dba9c0c5b35df9d2a6c87ab4f6f949c9", "ptbr": "Chuvoso"}
+{"id": "LocalText/weatherNameTianqiJinwuOne", "revision": "dc16a14fce3c0e2c8c1ca0411addd14dc0797e845c4dc8f514d74180bdca669b", "ptbr": "Ensolarado"}
+{"id": "LocalText/weatherNameTianqiQingtianOne", "revision": "87bc1c2f9d06711211538053f72f89b2206a6fe29414587bd067758ae4932941", "ptbr": "Ensolarado"}
+{"id": "LocalText/weatherNameTianqiXuetianOne", "revision": "c80a3500a465e57c7ad582dea14a0ca7fd0239567fd419be83ac85b6ba7ab45a", "ptbr": "Nevando"}
+{"id": "LocalText/weatherNameTianqiYintianOne", "revision": "41f556b11e59a568cabe172687c992302915ccbcc1e2864445c55da6cf28a9e9", "ptbr": "Nublado"}
+{"id": "LocalText/weatherNameTianqiYutianOne", "revision": "ea56718e65492de0b328bbe319e58d219b20e1ac433bd1127d545241bf758ce1", "ptbr": "Chuvoso"}
+{"id": "LocalText/yichuzhuxian1", "revision": "b6379111a3ed91164ad9b2685684b232f00542c101e32e0c0865f4e7765dd898", "ptbr": "Pular a Linha de Missões Introdutória"}
+{"id": "LocalText/yichuzhuxian2", "revision": "3384259d6dcaf5a53485b52fe72395405b75434fd9f4bc97af3f090341918560", "ptbr": "Pular a linha de missões do Velho Tonto?"}
