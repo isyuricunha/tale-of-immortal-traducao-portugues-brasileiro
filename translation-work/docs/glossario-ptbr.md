@@ -2991,3 +2991,34 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | realm breakthrough | ruptura de reino | estagnação |
 | drain away | livrar | ferimentos |
 | life essence | essência vital | Raiz Ilusória |
+
+### Lote 0162 (o final da Criada Guardiã e os Três Princípios)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Guardian Handmaiden | Criada Guardiã | consistente (lote 161) |
+| Mirage Sand Table | Mesa da Miragem | nome próprio |
+| Three Principles | Três Princípios | selos |
+| Absolute Obedience | Obediência Absoluta | Primeiro |
+| Weakened Will | Vontade Enfraquecida | Segundo |
+| Baneful Power | Poder Nefasto | Terceiro |
+| Vessel of the Soul | Vaso da Alma | coração |
+| spirit blast | explosão espiritual | autodestruição |
+| Upper / Lower Realm | Reino Superior / Reino Inferior | consistente |
+| sworn sisters | irmãs juradas | vínculo |
+| ebony wood | madeira de ébano | busca |
+| nether crystal | cristal do Submundo | consistente |
+| artifact adhesives | adesivos de artefato | material |
+| Wind Essence Bamboo | Bambu da Essência do Vento | consistente |
+| G4 Blood Circulation Elixir | Elixir de Circulação de Sangue G4 | item |
+| Netherworld Stone | Pedra do Submundo | recurso |
+| Lifespan | Vida | custo |
+| to restore consciousness | restaurar a consciência | fragmento |
+| dimwit woman | mulher tola | inimigos |
+| conceal their light | ocultar a luz | conselho |
+| turn the tables | virar o jogo | lutas |
+| arm lock | chave de braço | luta |
+| frost-ridden freak | aberração tomada pelo frio | insulto |
+| ice sculpture | escultura de gelo | morte |
+| Haste makes waste | a pressa faz desperdício | provérbio |
+| self-destruction | autodestruição | selo |
