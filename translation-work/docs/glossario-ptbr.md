@@ -1352,3 +1352,22 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Recall/Use cooldown, Use cost | Recarga de chamada de volta / Recarga de uso / Custo de uso | formas de artefato |
 | Heavenly Card | Carta Celestial | mod function |
 | Feng Shui stat | atributo de Feng Shui | bônus de passos |
+
+### Lote 0096 (Montanha Tian Yuan: Chuva Noturna, a ascensão e Nuwa)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Sky Double Pupils | Pupilas Duplas do Céu | atributo de Chuva Noturna |
+| Night Rain / Lady Night | Chuva Noturna / Senhora Noturna | discípula do Mestre do Pavilhão |
+| ascension gateway | portão de ascensão | bloqueado durante o duelo |
+| Exorciser Elixir | Elixir Exorcizador | presente de Chuva Noturna |
+| Manual Pavilion / Master of the Manual Pavilion | Pavilhão de Manuais / Mestre do Pavilhão de Manuais | Hengtian |
+| Dream Dust Box | Caixa de Pó de Sonho | provas de profecia de Zhao Ling |
+| Thirteenth Verse | Décimo Terceiro Verso | música de Zhang San para o Dragão Negro |
+| Sandbank of Mist | Banco de Areia da Névoa | local de tocar o Verso |
+| You Huang Cave | Caverna You Huang | som antigo da criação |
+| ancient sound of creation | som antigo da criação | molda tudo |
+| Feng Clan / Feng Lixi / Feng Yunchuo / Feng Pingmo | Clã Feng / Feng Lixi / Feng Yunchuo / Feng Pingmo | Nuwa antes do despertar |
+| Tao Power | Poder de Tao | gravidade entre reinos |
+| guqin | guqin | instrumento mantido |
+| XII (destino) | XII | destino de Chuva Noturna no original |
