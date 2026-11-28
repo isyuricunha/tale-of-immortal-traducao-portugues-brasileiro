@@ -1,0 +1,499 @@
+{"id": "LocalText/MonthLog_title20467", "revision": "873ffe0e06b5c82be79c4d219ec99a81e7fb2dfae5751c5a8c8fe6f6bcc9f9ba", "ptbr": "Bingyi apareceu"}
+{"id": "LocalText/SchoolTaskAllotTaskDesc10001", "revision": "57fea0de91a96eec608f994d2a0c445e3a48f3446189d36f5891ca926aec767a", "ptbr": "Descrição de Acalmar Rebeliões"}
+{"id": "LocalText/SchoolTaskAllotTaskDesc10002", "revision": "cc736f43503065ff6c590d7bccf8fb53e1a807337c9963a31025f2501d4adeef", "ptbr": "Descrição de Entrega de Elixires"}
+{"id": "LocalText/SchoolTaskAllotTaskDesc10003", "revision": "200baafaf66ceccb522a4266de7fcbc059fe1cc99c4da2bbe28158f8b03c0c60", "ptbr": "Descrição de Expansão de Território"}
+{"id": "LocalText/SchoolTaskAllotTaskDesc10004", "revision": "7e06a517181b7be22a6da6cfd0ed0318d3a3b48fa64051d24838c1d906caea51", "ptbr": "Descrição de Eliminação de Inimigos"}
+{"id": "LocalText/SchoolTaskAllotTaskDesc10005", "revision": "94d7224ff00e1c2a39c73c260386ff7a8eaf7e2fcbf669a769af93632fbce302", "ptbr": "Descrição de Coletar Minérios"}
+{"id": "LocalText/SchoolTaskAllotTaskDesc1001", "revision": "6235255b2e85caf1c4bce3071b547206012dfb158ec6749383df35aba830e73c", "ptbr": "<color=#1a1a1a>Recrute <color=#004FCA>Nong Junhao</color>.\\n\\nDificuldade da missão: <color=#A100FF>Difícil</color>\\nRecompensa da missão: Contribuição de Seita +65, Pontos de Retidão +50, Reputação +94</color>"}
+{"id": "LocalText/SchoolTaskAllotTaskDesc1002", "revision": "eeacea07f00df2f31476a39adc70dc2637e65167407598ee04611ceae84871a3", "ptbr": "Descrição de Coletar Ervas"}
+{"id": "LocalText/SchoolTaskAllotTaskDesc1003", "revision": "76b4bb901f0c5f2ad3e8afd280eacba9420720e35824f6a8e6c788e45f4a8f83", "ptbr": "Descrição de Confeccionar Elixires"}
+{"id": "LocalText/SchoolTaskAllotTaskDesc1004", "revision": "4a931b14123b9aa6844a0fa9ace3812e7e6d97212bf70f5c7757e8828aab0216", "ptbr": "Descrição de Varrer Monstros"}
+{"id": "LocalText/SchoolTaskAllotTaskDesc1005", "revision": "8211869293d9639fd47ee60beb136c354b69a9c914022895cbc29401cbcd8fd3", "ptbr": "Descrição de Guarnição de Território"}
+{"id": "LocalText/SchoolTaskAllotTaskName10001", "revision": "32a607e3cc1bc94ce0822447639b15b72c43dd2af613aa77f3c540b53e6d0356", "ptbr": "Acalmar Rebeliões"}
+{"id": "LocalText/SchoolTaskAllotTaskName10002", "revision": "892218f34b294a39f2f354691dfc608ba9dc57d2cb6f85473dc156a2c9a2e079", "ptbr": "Entrega de Elixires"}
+{"id": "LocalText/SchoolTaskAllotTaskName10003", "revision": "baec2efb3d18a4207ae45368f37216495b6a3f2c56d02dfa4ee94dc387f5f7c9", "ptbr": "Expansão de Território"}
+{"id": "LocalText/SchoolTaskAllotTaskName10004", "revision": "58e1cb00a90d567ebd5b64b975ed49a2e28e35a0004c16f59eab2a7fb7aebde8", "ptbr": "Eliminação de Inimigos"}
+{"id": "LocalText/SchoolTaskAllotTaskName10005", "revision": "92595e7fbc8c61f1d0b56ea5d36b07f5c78b1f5a7d4c46823385f1e747d18c42", "ptbr": "Coletar Minérios"}
+{"id": "LocalText/SchoolTaskAllotTaskName1001", "revision": "717b7b86042efb2db8e033ce68f5b9d184eb8280b71c35d60d576996f6a7aeb3", "ptbr": "Recrutar"}
+{"id": "LocalText/SchoolTaskAllotTaskName1002", "revision": "bc96ce2b758366507b1654187743f23663ab3c4c36bd5f9bf19d14a43e98297d", "ptbr": "Coletar Ervas"}
+{"id": "LocalText/SchoolTaskAllotTaskName1003", "revision": "16056d5cc243516b745ae815d9b7e54cdc8e89620da61dfdde8c6014a6da65f2", "ptbr": "Confeccionar Elixires"}
+{"id": "LocalText/SchoolTaskAllotTaskName1004", "revision": "3093d0f976815352c6c572ca6a5933073dcfc1429d4bc9e1470b5f4ab7fb25af", "ptbr": "Varrer Monstros"}
+{"id": "LocalText/SchoolTaskAllotTaskName1005", "revision": "0a276f1b9e8ff077ba21a34ffdfb69de45293564af425ef0eade97cf78abdfd4", "ptbr": "Guarnição de Território"}
+{"id": "LocalText/SchoolTaskLobby_ClassDesc0", "revision": "23c8fff6c5417e11801b1ec0b137b476f2fc2964041f908657b48651e0507248", "ptbr": "O Salão de Missões é o lugar da Seita em que as Missões são atribuídas e aceitas. Todas as Missões de todos os Salões se reúnem aqui para que todos os Discípulos escolham e aceitem, e também é prático para os Anciões atribuírem e despacharem."}
+{"id": "LocalText/SchoolTaskLobby_ClassDesc1", "revision": "077ca5f48313e42d55e8420f8453096ff3e07216cb6d2a40f62b0ea2428d665b", "ptbr": "O Recrutamento é o lugar da Seita responsável por recrutar e gerenciar Discípulos. A maioria das Missões emitidas aqui se relaciona ao recrutamento e à segurança dos discípulos."}
+{"id": "LocalText/SchoolTaskLobby_ClassDesc2", "revision": "450adb9590160efbdbff93191f48248ccdb06a1919a513c3cfa78cdc5ab80c84", "ptbr": "A Patrulha é o lugar da Seita responsável pela ordem e pelo cumprimento das regras. A maioria das Missões emitidas aqui se relaciona a remover ameaças em potencial à Seita e lidar com Discípulos que violam as regras da Seita."}
+{"id": "LocalText/SchoolTaskLobby_ClassDesc3", "revision": "87ba0ab7e5fdb0a771b59dfa1b8fbd22a97ee7e35da77459291a845feb8b0e5a", "ptbr": "Os Assuntos Externos são o lugar da Seita responsável pela diplomacia. A maioria das Missões emitidas aqui se relaciona a lidar com as relações de seita e manter os interesses da Seita."}
+{"id": "LocalText/SchoolTaskLobby_ClassDesc4", "revision": "3f0535682415db1b9c3bb8aa1f7bdd932d2a7aa8b6a7dd0845837259dcf7a12c", "ptbr": "A Construção é o lugar da Seita responsável por cultivar ervas e minerar minério. A maioria das Missões emitidas aqui se relaciona a coletar itens e desenvolver e construir instalações da Seita."}
+{"id": "LocalText/SchoolTaskLobby_ClassDesc5", "revision": "f8b8699df3373be010ce45c367a3f81deac0b6a04fb27a85cef5b09c09ed40c7", "ptbr": "O Departamento do Tesouro é o lugar da Seita responsável por gerenciar as Pedras Espirituais. A maioria das Missões emitidas aqui se relaciona a obter Pedras Espirituais."}
+{"id": "LocalText/SchoolTaskLobby_ClassDescSub", "revision": "d6da71771f7097068bc6b40a375432e2cb13f7518c62b19ef8810c5f61fd98f3", "ptbr": "<color=#262626>{0} é controlado por {1}.</color>"}
+{"id": "LocalText/SchoolTaskLobby_ClassName0", "revision": "492a7e7be6e1b9d54daeb4e890bcb48e1a9ad7d39646c84eefaa3b94c76e416a", "ptbr": "Todos"}
+{"id": "LocalText/SchoolTaskLobby_ClassName00", "revision": "124bdf2f8b55e99b5990870897497a9d3758f6aac4c4c0568ab55ae7e3244972", "ptbr": "Salão de Missões"}
+{"id": "LocalText/SchoolTaskLobby_ClassName1", "revision": "831017d682ceb700adce9dc0303dcce04e5e3dbcf2dc4887670044498a359e32", "ptbr": "Recrutamento"}
+{"id": "LocalText/SchoolTaskLobby_ClassName2", "revision": "647d2edad6f2b38261299b4996de04412acf3056a952c13cca5ca2efdf9206cc", "ptbr": "Patrulha"}
+{"id": "LocalText/SchoolTaskLobby_ClassName3", "revision": "e8ca7767d9f382dc08013fe6d35a9a1414ca219a7c65eda4aedb5fe2641b950a", "ptbr": "Assuntos Externos"}
+{"id": "LocalText/SchoolTaskLobby_ClassName4", "revision": "670ebcbae8e71e7c72592a7c64d40c752aa1d4a5ee36ad778e3fbf53f8f5cf8f", "ptbr": "Construção"}
+{"id": "LocalText/SchoolTaskLobby_ClassName5", "revision": "ba4fc3eb0c44208c03ee910daea991a767f396d2fd4d80b28cab8ee9e21cecc4", "ptbr": "Departamento do Tesouro"}
+{"id": "LocalText/SchoolTaskLobby_Elder", "revision": "ba52865bb72a97f83ca473d51932644f1959e7ede426f3f57ca4f3f279d004dd", "ptbr": "<color=#1a1a1a>{0} Ancião: </color><b>{1}</b>"}
+{"id": "LocalText/SchoolTaskLobby_ElderDo", "revision": "dbfc8bee47cca0d7cc61a91a6ca2828beb5374c067bc34af8905cfe8fec940f5", "ptbr": "Como {0}, você pode atribuir missões aqui."}
+{"id": "LocalText/SchoolTaskLobby_MainDesc0", "revision": "8fb4cebbc50bb399614b8775f611236affaf1d94ceaf29d744da9ab38e1f3942", "ptbr": "Os Discípulos podem aceitar missões aqui."}
+{"id": "LocalText/SchoolTaskLobby_MainDesc1", "revision": "495383ddc05e48d0cb235d4a8bf0408d06c942af8c2e6a7f2afae7e0ca609b44", "ptbr": "Anciões podem atribuir missões de departamento aqui."}
+{"id": "LocalText/SchoolTaskLobby_MainDesc2", "revision": "75841f91cde1c5c70aa7088461a4186985f8f1df7cb12bfe987dacd1f0576fe7", "ptbr": "Grandes Anciões podem atribuir todas as missões aqui."}
+{"id": "LocalText/SchoolTaskLobby_Report", "revision": "994df1377128342c3c5c1effd8d15d797c6f858d25af0eb2e92f2d12064d2ade", "ptbr": "Relatório de Missão"}
+{"id": "LocalText/SchoolTaskLobby_StudentDo", "revision": "c3ce567ee7d23bf1ae6a19187d6e56e61a4713b939a9cb12b6ff13d834cb3032", "ptbr": "Como {0}, você pode aceitar missões aqui."}
+{"id": "LocalText/TaoistHeartDescribe1", "revision": "f91edbb862b4af880b5bc35f30ef89df44163b6baf7e295373075a604a4ac047", "ptbr": "O mais puro dos Corações passado através das eras, capaz de alcançar poderes poderosos ao Romper para novos Reinos!"}
+{"id": "LocalText/TaoistHeartDescribe2", "revision": "085368ee040daf8e2432ffdf62fe42f6d8e664b9f1ed6f64138ab03ec8b29a9d", "ptbr": "Um coração que suspira pela Espada, fortalecendo-se diante da adversidade, capaz de adquirir percepções mais fortes do Caminho da Espada durante os Rompimentos!"}
+{"id": "LocalText/TaoistHeartDescribe3", "revision": "6fe76a98d556f644f98e5908c52ab7025b30089bf071598e92005c28d767867d", "ptbr": "Perceba os mistérios da vida longa e adquira o poder da Longevidade durante os Rompimentos!"}
+{"id": "LocalText/TaoistHeartDescribe4", "revision": "814877272caeb59d93492f82769cd33d0d5194efb6148798b72e232174a6d2eb", "ptbr": "Explore a essência do Caminho do Espírito e adquira técnicas poderosas durante os Rompimentos!"}
+{"id": "LocalText/TaoistHeartName1", "revision": "db2a2dda81f1d7caad8be8a7bcee6f14a530707b74cea82ea953ca38f00b31f2", "ptbr": "Coração da Essência"}
+{"id": "LocalText/TaoistHeartName2", "revision": "9cbd842c095183deeac1e6ef4eb1e473461131f660ee769b8bfcc63f4e5fafe2", "ptbr": "Coração da Espada"}
+{"id": "LocalText/TaoistHeartName3", "revision": "0ac9e674d8270466e8630d96322cb34dabc2caa657b42a4574396db0065159d9", "ptbr": "Caminho da Longevidade"}
+{"id": "LocalText/TaoistHeartName4", "revision": "161f01125fc00e1d005ead7bb482b4251e325673ca4df04c5c16330f8555c6bf", "ptbr": "Coração do Espírito"}
+{"id": "LocalText/TaoistSeedDescribe1", "revision": "d574550908a27422b1820227a0d99f2bc17affc012aaab129d35d67ef70fc32c", "ptbr": "O mais puro dos Corações passado através das eras, capaz de transformar-se em todos os caminhos iluminados possíveis, e amadurecer em muitos Corações de Dao diferentes!"}
+{"id": "LocalText/TaoistSeedDescribe2", "revision": "c9015c476c4965535b5193c0253a8e87f7bdf106751ffd0e4ba7c762afa6a6fb", "ptbr": "Um Caminho passado através das eras que leva a percepções incomparáveis do Caminho da Espada!"}
+{"id": "LocalText/TaoistSeedDescribe3", "revision": "0fe88550884a4896089d994451666d74c489b8bcda07258b6484142e92eb7e86", "ptbr": "Abraçar o Caminho da Longevidade abre a mente para os mistérios da vida longa!"}
+{"id": "LocalText/TaoistSeedDescribe4", "revision": "bbe3f92607e9ae978777258042f64e393aa918aec7ef03b68e0f272dbde9a2d9", "ptbr": "Abraçar o Caminho do Espírito leva a Técnicas de Espírito cada vez mais poderosas!"}
+{"id": "LocalText/TaoistSeedName1", "revision": "ad0300c5807a223789976fe87f11a353ac0c3e184255ecfe9be135da20b45adc", "ptbr": "Semente da Essência"}
+{"id": "LocalText/TaoistSeedName2", "revision": "b809e59b611b544eef06fa7ccd18b89c72cf7be7ed8f3a17b4aa3cc7d4051215", "ptbr": "Semente da Espada"}
+{"id": "LocalText/TaoistSeedName3", "revision": "647a25ee07a8da38aa2312dcc12a19dbecaf9aa4404fa57fdd6bef19f1d935d4", "ptbr": "Semente da Longevidade"}
+{"id": "LocalText/TaoistSeedName4", "revision": "38feba5f054f767ed601035f972d8e86badfc2ba4b4686b8d4dc53250ef27ca1", "ptbr": "Semente do Espírito"}
+{"id": "LocalText/battle_EtoM1", "revision": "aaa9c403da4ebe04c45c8df192344ac96c676ff82870e51db91b0d0a1f59e0c3", "ptbr": "Humph! Tá bom, já que está sozinho aqui, vamos duelar!"}
+{"id": "LocalText/battle_EtoM2", "revision": "b5c29039e1ca6619cfe6faa6f7e8007a8d0b87681028132bdc877be3803a78b9", "ptbr": "Oh, é você!"}
+{"id": "LocalText/battle_EtoM3", "revision": "0cfde48b511b0455b022fe22615b233dd2dde926cd51ae0c8e40eee06bf14326", "ptbr": "Está sozinho? Sério?"}
+{"id": "LocalText/battle_EtoME1", "revision": "d2eb62744615643f4bcf9a10a4a3b18e8d415733d0f934fdfe53600a787c56e1", "ptbr": "Entendi. Você quer roubar o crédito de matar o inimigo!"}
+{"id": "LocalText/battle_EtoME2", "revision": "9af2a45458230aacebb379511bb41785b8d14a73fe2230101bc663475b034b49", "ptbr": "Ha! Vejo uma chance. Vamos unir forças e matá-lo!"}
+{"id": "LocalText/battle_EtoME3", "revision": "e64a5b9d7ae542c992dcf1c8e368656826adfa1903546dcb66d034a7ba7bedee", "ptbr": "Não se force. Você machucou as costas na Arena da Seita há 10 anos. Deixe que eu resolvo!"}
+{"id": "LocalText/battle_EtoMEtoE1", "revision": "6f136b17a21373d3a2fb23b5ff1af92921c07cedcc5b475ad61a5abda00d163c", "ptbr": "O inimigo é forte. Me ajudem!"}
+{"id": "LocalText/battle_EtoMEtoE2", "revision": "fa09d962c464d3cc9aa7ebdb896726f32a2eaf12b51ea812ab75c8518d7ba5ff", "ptbr": "Consigo lidar com ele sozinho facilmente. Não interfira. Espera, o oponente é forte. Me ajude!"}
+{"id": "LocalText/battle_EtoMEtoE3", "revision": "1396c4bdd10d0412cf35526812726808884a03e616d7bb60cfa7dca3276b746a", "ptbr": "O que está esperando? Me ajude!"}
+{"id": "LocalText/battle_EtoMF1", "revision": "aca42d30115f30e566d85e007747307c5f8343eef33cec9c948941e1088e1cb1", "ptbr": "Não é bom. É o reforço!"}
+{"id": "LocalText/battle_EtoMF2", "revision": "455a94c98dc846accb0f1d616f2c08b7be392b9cbe56fc6c1b4c79f3d59d0333", "ptbr": "Ah!"}
+{"id": "LocalText/battle_EtoMF3", "revision": "c8dab6390db863dab7a85b73694f754372a273102246663653ac846f57c054de", "ptbr": "Dois inimigos, e eu sozinho. Parece que vou morrer aqui!"}
+{"id": "LocalText/battle_EtoMFE1", "revision": "82e5daa7487e1395c2ac897f4c0ab5c0652687af15c7951baa4e61abc4ce0537", "ptbr": "Dois contra um é injusto. Deixe-me equilibrar os números!"}
+{"id": "LocalText/battle_EtoMFE2", "revision": "5e1cb8da13107f9bc49841d20ddde2da5986dca59946b13967f0094d679b8312", "ptbr": "Agora sim, muito melhor. Dois contra dois!"}
+{"id": "LocalText/battle_EtoMFE3", "revision": "a82eac6babe9d6b85d1daf5975a3985538c8758a9b79aadf9da8e7e1e92038c6", "ptbr": "Estão fazendo bullying do meu amigo?"}
+{"id": "LocalText/battle_EtoMFEtoF1", "revision": "c4b515ef68206aab7603a9bd0d011a834dd72954f23595ee32b189e7f49aa822", "ptbr": "Ótimo! Agora é uma luta justa, então não reclame se morrer!"}
+{"id": "LocalText/battle_EtoMFEtoF2", "revision": "0230e185d6e2daf5d412f2d12af83bd3c6712a1261c27ffd510b219af6c4586c", "ptbr": "Que aborrecimento! Eles têm ajuda!"}
+{"id": "LocalText/battle_EtoMFEtoF3", "revision": "28a1214f3eb727942f6efe35d01e110bb49ef18d5081a9cac2891683f74db9ca", "ptbr": "A ajuda do inimigo chegou. Vamos matar este solitário agora!"}
+{"id": "LocalText/battle_EtoMFtoF1", "revision": "de62ba18103f8fb250e3469f97ee7123f04fd996a5df65734ff145ff60ce7298", "ptbr": "A culpa de estar sozinho é sua! Vamos esmagá-lo!"}
+{"id": "LocalText/battle_EtoMFtoF2", "revision": "3010febdd176397f42aa668c849adb8b94046814eb6e502e6bc7ec57632a9976", "ptbr": "Você pediu por isso!"}
+{"id": "LocalText/battle_EtoMFtoF3", "revision": "0fc34f6199a32139868356ef2719f0cb3843b8932ae5b117504420509848776e", "ptbr": "Só um inimigo? Seu ou meu?"}
+{"id": "LocalText/battle_FleeFail1", "revision": "34b41fb153d0debf9a5d0b9c3622dfb6605f7c9306d0f66ecde0895d7a0dff96", "ptbr": "Isto está ruim. Não há esperança de escapar."}
+{"id": "LocalText/battle_FleeFail2", "revision": "3b5382a31b036daa4e003f10497125052b06da27c7228135231218b540c424f1", "ptbr": "Maldição. Posso morrer aqui hoje!"}
+{"id": "LocalText/battle_FleeFail3", "revision": "855d291474eb0004749621958ddfd27eef0d1f2d95e4f52c1bd59bc95138e18c", "ptbr": "Não esperava ser enterrado num lugar assim!"}
+{"id": "LocalText/battle_FtoM1", "revision": "03040a60c175f08d72287ea96bf3ac58f07c7ed9594ba90527ed52104e139a5a", "ptbr": "Estar sozinho é perigoso. Vou me juntar a você!"}
+{"id": "LocalText/battle_FtoM2", "revision": "7f5327a0f132870ebbd4653633381e1c99b7bef3bcba77c639b78843711c261d", "ptbr": "Este lugar é perigoso. Vamos cobrir umas as costas."}
+{"id": "LocalText/battle_FtoM3", "revision": "984503186c61e9c49b02967dabfa41384b0e353e4e9c200ca2b358ed5721bb54", "ptbr": "Onde estão os inimigos?"}
+{"id": "LocalText/battle_FtoME1", "revision": "1853e93a22a94e40282bee01a2b2565b146974cfa63b8e1a397027f133b03166", "ptbr": "Hã? Está lutando contra inimigos? Venho ajudar!"}
+{"id": "LocalText/battle_FtoME2", "revision": "13b12f1b7b51d19a198d5360c5e9bec18c65a0483ed31d43ca4d72c0261eb75e", "ptbr": "Não se preocupe, estou aqui para ajudar."}
+{"id": "LocalText/battle_FtoME3", "revision": "667de5f4c9180a7c980f636f72c4650b2ce7665719d614506862d9d55bfa1ece", "ptbr": "Só há um inimigo. Você dá conta, certo?"}
+{"id": "LocalText/battle_FtoMEtoE1", "revision": "7490f4fcfa51f38d17405b76b250c9a88c3ef3bb4d6c066b8e1352fd72921e84", "ptbr": "Mais ajuda? Todos vocês vão morrer aqui!"}
+{"id": "LocalText/battle_FtoMEtoE2", "revision": "bc2eb0d5e35f2a898faab8d4d8c99d9c60634d647c7d2e0fa21a6765e57520ee", "ptbr": "Ei, deixe de ajudar os seus colegas de seita!"}
+{"id": "LocalText/battle_FtoMEtoE3", "revision": "ccbd73384dce1960d6d040529f0045727804d94b3a17f77ff3b65860a3804c0a", "ptbr": "Estávamos tendo uma boa luta. O seu amigo não devia ter se metido!"}
+{"id": "LocalText/battle_FtoMF1", "revision": "5eb623bd3aa50bd24fe508fbf829b59648baa456f363a9c58c61958cfe61666b", "ptbr": "Hã? Vocês estão todos aqui! Perfeito, venho junto e me juno a vocês!"}
+{"id": "LocalText/battle_FtoMF2", "revision": "69d6c22348b71608776fe5388990282e1983fbd5b0acecb22fd3f6dff8b16ce6", "ptbr": "Muitas mãos fazem o trabalho leve!"}
+{"id": "LocalText/battle_FtoMF3", "revision": "0bc196d62de6c7f5519eb2bd7cac19a55dc60bc48db21f74fd93392b9c6eb628", "ptbr": "Se matarmos ou capturarmos inimigos, você não vai roubar o meu crédito, né?"}
+{"id": "LocalText/battle_FtoMFE1", "revision": "b718a35442d612b04e132ec7e4c304a60f0a6735ceb43efb51aa95340a5ae10a", "ptbr": "Encontrou inimigos? Precisa de uma mão?"}
+{"id": "LocalText/battle_FtoMFE2", "revision": "482f435d4199cc302be418ff8c5a0a21b61b6937b7a1142f271f1025abdc7a2f", "ptbr": "Você mira no torso, e ele ataca as pernas. Espera, e eu?"}
+{"id": "LocalText/battle_FtoMFE3", "revision": "fed2e3b581cbc34bf5041cba38433a34a3631c04d15f95d81d0c9a749c8e5271", "ptbr": "Deixem-me ajudar vocês!"}
+{"id": "LocalText/battle_FtoMFEtoE1", "revision": "af182ec775bd0b171ca5d9f60e49b472058c01ee0e2fabf2e61adfb36d1e0f18", "ptbr": "Mesmo que sejam três. Não tenho medo!"}
+{"id": "LocalText/battle_FtoMFEtoE2", "revision": "f58b284acd9ac8770e79c039cd1c50736ab2bbc00e8018128a30f03a0415c924", "ptbr": "Seus sem-vergonha! Vão me atacar todos de uma vez?"}
+{"id": "LocalText/battle_FtoMFEtoE3", "revision": "87cc25daf4da44e5163bc7f0c67ac77f219effd7bfbea9e893644ee7d522f6dd", "ptbr": "Atacando os em menor número. Que vergonha!"}
+{"id": "LocalText/battle_MtoEtoE1", "revision": "449d242aacaddcdea8af6c3bace239ac361fc74f2633618156347a34fd1e901f", "ptbr": "Olha, um peixe que escapou!"}
+{"id": "LocalText/battle_MtoEtoE2", "revision": "114a7ff80322758481b6a1e4966060d55aa65e2534d3681918f3951adeb38ecd", "ptbr": "... Está sozinho?"}
+{"id": "LocalText/battle_MtoEtoE3", "revision": "e341d5351a78809acfe9e2920d460c475ca69ad2adc9ff0069872744e596cae9", "ptbr": "Olha quem está atrás de você?!"}
+{"id": "LocalText/battle_MtoF1", "revision": "d1968d19a3c022cf55ee9c753c2a28b461d02b585401cd9586a630b40ed54e72", "ptbr": "Sinto-me muito menos nervoso agora que você está aqui!"}
+{"id": "LocalText/battle_MtoF2", "revision": "70a9bea227ac80ec6a8ad851dd2bea1e6293f5eef7605614abdc3fb620f0acd4", "ptbr": "É você? Excelente! Venha, você vai primeiro!"}
+{"id": "LocalText/battle_MtoF3", "revision": "51d58e284a66e3e956459c4441e8a95569978ef5b838dfac22304a49b6cd86ec", "ptbr": "Fiquei tão preocupado que era um inimigo!"}
+{"id": "LocalText/battle_MtoFE1", "revision": "aefb1d521305f517f50c59f9232979983293e7225279a1a92fd82ba4f1a1f9ea", "ptbr": "Oh, hora perfeita. Ajude-me a lidar com este desgraçado!"}
+{"id": "LocalText/battle_MtoFE2", "revision": "dffafedbb1db717f719d274d540782dcecf2ddb3bfd19df48d00f9347d98cff0", "ptbr": "Não me ajude. Consigo lidar com ele sozinho!"}
+{"id": "LocalText/battle_MtoFE3", "revision": "e95f5ea3290a1724ed7bad2ab4dfa005da0a15ce9556b5a33926b20da32b2707", "ptbr": "Por favor, ajudem! Sou da sua seita!"}
+{"id": "LocalText/battle_MtoFEtoE1", "revision": "23a6e84814c40ede469f03043e792b45a79598ea6c88a127cb9f2912e7bbcdd0", "ptbr": "Ousa lutar comigo um a um?!"}
+{"id": "LocalText/battle_MtoFEtoE2", "revision": "9a1fbd69039689b5e32e7abb9de11a556e2513aad3db4b814374da61124af379", "ptbr": "Seu lixo! Duele comigo um a um se tiver coragem!"}
+{"id": "LocalText/battle_MtoFEtoE3", "revision": "6fefa0ff19369929cc05452d10ce29898a914bf48683dd1298ba5fe36403a55d", "ptbr": "Mandem ver! Consigo eliminar dez de vocês de uma vez!"}
+{"id": "LocalText/battle_TryFlee1", "revision": "017ddb3aa916bc4987c109ebcd1b95b830d7bc45fc9ac0417a4ea013f0ea4c8f", "ptbr": "Isto está ficando feio. Recuemos e preparemos o nosso retorno!"}
+{"id": "LocalText/battle_TryFlee2", "revision": "8ef651c714c6bbee8df1979726482b1382235ce7b232cee18cca5c87082f241d", "ptbr": "Não há vergonha numa retirada estratégica. Vamos!"}
+{"id": "LocalText/battle_TryFlee3", "revision": "65008988881fbd3985d52b4266786c8f04a82eff92481a3f4bc78679e1371fe2", "ptbr": "Recuemos por ora e contra-ataquemos quando o ímpeto deles enfraquecer."}
+{"id": "LocalText/battle_gongfang", "revision": "01c1b46878b23f8190be1b4d49c3dd871a7790527790ee4f5112b33d250d6b46", "ptbr": "(Atacante)"}
+{"id": "LocalText/battle_jibai", "revision": "41ff13623f8a4712b31b807ebdd85519da95269dc5745e0a7fdd92387d5a3485", "ptbr": "Derrota"}
+{"id": "LocalText/battle_miao", "revision": "bf97e2761490b51663c4d73390150f0a370d3c2c9dbea4e15485254db1d61beb", "ptbr": "s"}
+{"id": "LocalText/battle_shoufang", "revision": "73bda008b37adc7e94d668f85497a68065f965bfc96e5fbff49157229d01f037", "ptbr": "(Defensor)"}
+{"id": "LocalText/battle_taopaochenggong", "revision": "9b88206e5107fb85828db77f01096f753f8ecc0c9738699804ef2c2076beeb60", "ptbr": "Escapou"}
+{"id": "LocalText/battle_taopaoshibai", "revision": "7780412eda7049685b00efc973dd18d8efc681e653af04c147b5dfdbe923d17a", "ptbr": "Falha em escapar"}
+{"id": "LocalText/battle_taopaoshijian", "revision": "793f42b77c2fdb5c09c8e0d9697420116a7f5b65084815b82d3b82259240880b", "ptbr": "s: você pode tentar escapar de novo"}
+{"id": "LocalText/battle_tishi1", "revision": "6cf7d4470e5a7fca6160ce2425af25a6ca10eb91c13b3c8a6514ab29c14b3791", "ptbr": "Destrua todos os Núcleos de Matriz antes de o reforço chegar"}
+{"id": "LocalText/battle_tishi2", "revision": "6aa375bc5ed8394249972cc4efcdd64f62a45667b6210e09ce09705e6b583e9c", "ptbr": "Se o reforço do defensor chegar, o ataque falha"}
+{"id": "LocalText/battle_tishi3", "revision": "24a57ddceeb38379bb760a2fa1426ae01e4c15a4945fd33d461f8b193bba3ae5", "ptbr": "Clique"}
+{"id": "LocalText/battle_tishi4", "revision": "c8058712957fe58b5c6b218e4b8c2177c427b4d30955e936b496f5ae61c1ff3f", "ptbr": "para ver as informações do campo de batalha"}
+{"id": "LocalText/battle_tishi5", "revision": "59c337de3396de0e5eb1cff83abaeeeafecf57b84149bce20b35001048f3c529", "ptbr": "Segure o Núcleo de Matriz até o apoio da equipe chegar."}
+{"id": "LocalText/battle_tishi6", "revision": "f7b9b9cb06882931bd89ae2352e5a358a5ae726048f7b36ecf656cd86ef5bfcf", "ptbr": "Depois de todos os Núcleos de Matriz serem rompidos, a defesa falha."}
+{"id": "LocalText/battle_unit_name7761", "revision": "b006a57965e282186081b3a69dd0578a586aa9e6b697e63a77856b890d9067b1", "ptbr": "Bingyi"}
+{"id": "LocalText/battle_unit_name7792", "revision": "6ef54476a6c0a6ca3d5c22fcc0da02af611de0151e1e40b8e2490b44bb907dfa", "ptbr": "Bingyi Gélida"}
+{"id": "LocalText/battle_unit_name9371", "revision": "ea27f38c31b2de669344321a6756ff51b8130f5c22e56515d0bdbe91a04ddcc4", "ptbr": "Guardião da Seita"}
+{"id": "LocalText/battle_wofang", "revision": "d0f59c8a6a7da6df5db013034d329bc778f726e8f9cf40475c839693dfb30ced", "ptbr": "(Equipe)"}
+{"id": "LocalText/battle_wufajinru", "revision": "000ed8388a729609c6d08e3a3b5eef29134e7585bed2ff9334f38cb9f28fa28b", "ptbr": "Uma barreira poderosa bloqueia o seu caminho!"}
+{"id": "LocalText/battle_yuji", "revision": "ea099c4700f443124dfad4beb164f57f05ee45f53497c622399a6ee9b73aebc4", "ptbr": "Estimativa"}
+{"id": "LocalText/battle_zhenyan", "revision": "5f1816d00221133f50c655bb610b12fbbbd3dd57ea5ba2b2507fb2c066ce23a7", "ptbr": "Núcleo de Matriz {0}"}
+{"id": "LocalText/battle_zhiyuan1", "revision": "deff6016e9c248b55488c54f85b401bc6448f17d73ea21163ba9c1fed71a39e9", "ptbr": "Reforço chega em"}
+{"id": "LocalText/battle_zhiyuan2", "revision": "ecf7688962199c163215b80d261026defee7f7d7d6b28e30ed8b9235d2c124df", "ptbr": "O reforço chegou"}
+{"id": "LocalText/drama_dialogue1004403", "revision": "95fab9ce72841dc78aaae98a339d1163ce0fe5118486c1fe5e61ad613f1d5904", "ptbr": "Ha, já tinha quase esquecido isto... Um coelho branco me deu como tributo muitos anos atrás. Não gosto de legumes, então pode ficar com ele."}
+{"id": "LocalText/drama_dialogue1005001", "revision": "1f2c243fc138396cecc73bb32b6b33fe645cbe414af4624827fe386541e678d2", "ptbr": "É só isso que você tem? Que desperdício do meu peixe."}
+{"id": "LocalText/drama_dialogue1006001", "revision": "589a961dee02637c257e637626ce619f5649aa4506a100f6e2bc562212e2eb41", "ptbr": "Hã? Veio me desafiar de novo?"}
+{"id": "LocalText/drama_dialogue1006002", "revision": "c291ad223753f060e306ae37e631c4d8c2944bffb73918802f6ab37f51c028ee", "ptbr": "Só para deixar claro: quanto mais poder eu invocar, mais rápido você perde..."}
+{"id": "LocalText/drama_dialogue1006003", "revision": "88a6ca80fa45a1a84252474745b658a6375f1d8f87042c7402ef9372f91dda3c", "ptbr": "Não será tão fácil desta vez! Prepare-se para morrer!"}
+{"id": "LocalText/drama_dialogue1006004", "revision": "c11c96a54dc19a7d2477cfcb6b69b2bbbfd64e201a89c8d907ba264ccbd6e6b4", "ptbr": "Não será tão fácil desta vez! Prepare-se para morrer!"}
+{"id": "LocalText/drama_dialogue1006005", "revision": "5f769f9871ac7909bdc599f41e8577f64588af77e6a37c47031cef998d8d584b", "ptbr": "Não será tão fácil desta vez! Prepare-se para morrer!"}
+{"id": "LocalText/drama_dialogue1007001", "revision": "355b383c1c2cd621c7c75b9cef7ebb942cacf74ec3b5658649dd40adfaf565a6", "ptbr": "Ugh..."}
+{"id": "LocalText/drama_dialogue1007002", "revision": "f3d17ac1159d14cbbd7e4d2a802f49fd8e04b69ad0ebf5d551518f555f01aaf1", "ptbr": "Hahahahaha!"}
+{"id": "LocalText/drama_dialogue1007003", "revision": "eb3ad2fcbebcc72843cda7a6b1d347b9bf95ece5aa7c902c1dcc57470d3ae19d", "ptbr": "..."}
+{"id": "LocalText/drama_dialogue1007004", "revision": "937599db4bbf5cef62a7fd933bb3bca8dcd39007230e5479b2cf547b5c956dbc", "ptbr": "Faz tempo que não encontro um oponente assim..."}
+{"id": "LocalText/drama_dialogue1007005", "revision": "9d322929eca364b91f25c4ac3336a5733e3ca280bde66e58a8d3cb7d95d0f9c9", "ptbr": "Vou encerrá-lo no gelo e fazer um prato quando terminar o meu cultivo!"}
+{"id": "LocalText/drama_dialogue1007006", "revision": "f1e757165fc8fbe75ee30df82afeff94ecdcd30744f1995214bea3ff9939d143", "ptbr": "(<b>Bingyi</b> libera uma luz ofuscante; a aura dela é 10 vezes mais forte que antes)"}
+{"id": "LocalText/drama_dialogue1008004", "revision": "33f944f82bec817450ddc202f87798bca79d59957c66bae8ab2142fe346dbca6", "ptbr": "Destruir o Núcleo de Matriz inimigo?"}
+{"id": "LocalText/drama_dialogue1200001", "revision": "991093a2a761ec17355c67a2501237b8b7c38c885c18fa351b9bccb32edbeaa3", "ptbr": "É dia, o tempo está bom, e toda a Seita embarca na Canoa Voadora, liderada pelo Líder da Seita."}
+{"id": "LocalText/drama_dialogue1200002", "revision": "5c64c8c5b9505996581789d9b70b7c68c823175eefd2b70d7b6326ecacb7f02f", "ptbr": "Um estrondo alto soa, e a Canoa Voadora sobe devagar para o céu. Ela viaja entre as nuvens, como se tivesse sido inspirada pelo Caminho Celestial."}
+{"id": "LocalText/drama_dialogue1200011", "revision": "bcdb40c500ce19e55246eefb62bcf49c7a5fb1070dcf6c41b689e9501a205ccb", "ptbr": "Um tempo depois, a Canoa Voadora chega ao destino. Os membros da Seita usam os recursos que carregaram para estabelecer uma nova Seita."}
+{"id": "LocalText/drama_dialogue1200021", "revision": "6e391c7e35306b1aae7bc152c42b1131f89f994999f46a44417e4e9cdbbe9536", "ptbr": "Sob as ordens do Líder da Seita, todos os discípulos concentram os esforços em construir uma Canoa Voadora majestosa no curto espaço de alguns dias."}
+{"id": "LocalText/drama_monthLog20467", "revision": "2bb5d9256484274db6618ee328b1538a7c7c7a8618156120535ef9774613928e", "ptbr": "A chuva cai em Mu Xian e a água do <b>Wei</b> sobe. Alguém extraordinário parece ter aparecido."}
+{"id": "LocalText/drama_option10010011", "revision": "6b386021aceb6d2a45c8c33bf118d8abe4ca3e06ae6cdc3455319a788aff356b", "ptbr": "Ir"}
+{"id": "LocalText/drama_option10010012", "revision": "3e5429a94d458e7b0ebc71e8ba66da29271b9f8a011750ef53953209404b0037", "ptbr": "Não vá"}
+{"id": "LocalText/drama_option10020011", "revision": "f1754c69e20ce9a3666af0780697911db51dab2f254a20d08cfba5c4605f4f47", "ptbr": "Ir"}
+{"id": "LocalText/drama_option10030071", "revision": "ca610a9468f5450bd9a013956d5ec3aee967ddd4ef45b0ff1e405d1c71929dab", "ptbr": "Isso mesmo. Sou eu."}
+{"id": "LocalText/drama_option10030072", "revision": "d9e08e37558298a19947257c15032c666b09d6f3fdd1ee803ed5a690a2da7bcb", "ptbr": "Não fui eu. Foi Jingwei."}
+{"id": "LocalText/drama_option10031051", "revision": "c5b30b41dfaf2584ec87e800d5f55626fd86bc2dd9de99144d0a16be9d4072cb", "ptbr": "Aceitar"}
+{"id": "LocalText/drama_option10031052", "revision": "41adb590e75e5a135ec8933c4128bf2598959c7977115f1e06400e0ad9cf2b2f", "ptbr": "Preparar-se primeiro"}
+{"id": "LocalText/drama_option10060021", "revision": "21ffb0091dd8f098d261eda6101d2fd8fc7a7b34fec56297379dd46125363a5f", "ptbr": "30% de poder"}
+{"id": "LocalText/drama_option10060022", "revision": "58345ec2163fa05f17ff605dba3ab0bdc31efe519d125b55b4fb5d6ba2ae8cc5", "ptbr": "50% de poder"}
+{"id": "LocalText/drama_option10060023", "revision": "7a12a03b6a9f0345d3eb31a97ff7942ba8264d4b4a3fc2ca661159f7698369aa", "ptbr": "100% de poder"}
+{"id": "LocalText/drama_option10060024", "revision": "c9260fd6b3d49692beb4fea1040b5dd871825d01abcdc6f7c1e786d8fc3fc3c7", "ptbr": "<r>120% de poder!?</r>"}
+{"id": "LocalText/drama_option10060025", "revision": "57549bf2cb2ba47b2f21d3280ca69c5e63668b4adcecd71123c463ae26776f3e", "ptbr": "Preparar-se primeiro"}
+{"id": "LocalText/drama_option10080051", "revision": "6d30c425496637eff4aba55ab05c87067a0bbce94a47e0cdc42e048677f76cab", "ptbr": "OK"}
+{"id": "LocalText/drama_option10080061", "revision": "dbf23bf189b59af14a11c130d3fb990c179d31277983a9e78a15ead2a4e869fd", "ptbr": "Completamente aniquilados."}
+{"id": "LocalText/drama_option10080062", "revision": "4ead9f7469154274c306b6531ded5c0be3f3f35c8e1628b5b344a7008636ecaa", "ptbr": "Deixar incenso aceso e saquear recursos."}
+{"id": "LocalText/fortuitous_event_name90001", "revision": "1e5780aca1967c58476146860af989f8bff0aa0e12ba99d8a5c4be4529c241bd", "ptbr": "Bingyi"}
+{"id": "LocalText/item_desc1081001", "revision": "b72ce4884ec204e94e602043f9831ea9e76a62546869b06e0506c6c2c17e1839", "ptbr": "Dura &1081001_cxsj&s, e o dano causado enquanto ativa aumenta em &1081001_shts&%."}
+{"id": "LocalText/item_desc1081002", "revision": "5a2489f192d7a3662109188c7294cbb67b251dc3e02a86827b07570dbabc7587", "ptbr": "Dura &1081002_cxsj&s, e o dano recebido enquanto ativa é reduzido em &1081002_shjd&%."}
+{"id": "LocalText/item_desc1081003", "revision": "10a48b0aaa4a6d95ff5939eeb02eab112e457919134f5dae93b206f95995266a", "ptbr": "Restaura &1081003_smhf&% da Vida máxima.\\nRemove <#791515>Gravemente Ferido</color>."}
+{"id": "LocalText/item_desc1081004", "revision": "6600ab3a2b42a1185d7749491baaefb18edaa3968de5daef7412b7651f2577c8", "ptbr": "Dura &1081004_cxsj&s, e todas as recargas de técnicas enquanto ativa são reduzidas em &1081004_jnlq&%."}
+{"id": "LocalText/item_desc1081005", "revision": "5c97d707124e5a681b76159c774d7be49cdfc74dfff987ea6a8f286da6358dbd", "ptbr": "Dura &1081005_cxsj&s; o dano recebido enquanto ativa não excede &1081005_xzsh&. O limite de dano muda conforme o Reino aumenta."}
+{"id": "LocalText/item_desc1081006", "revision": "649ce4f963a0f0153f3f2444040158892ef4591c8dd8ad0c89f07d1f8b5b6075", "ptbr": "Dura &1081006_cxsj&s; enquanto ativa, &1081006_xxbl&% da Vida do Discípulo inimigo é sugado a cada &1081006_jgsj&s. Quando a sucção termina, a Vida tomada é usada para restaurar a Vida dos Discípulos da equipe."}
+{"id": "LocalText/item_desc1081007", "revision": "cc0d42abb388d1c1daf1db14661fb9be0cc0ee275e374fff0178c31b4d024417", "ptbr": "O boneco resiste a golpes e só pode executar ataques normais e técnicas de pisão. Ele pisa a cada 5s, atordoando todos os alvos por &1081007_yxsj&s."}
+{"id": "LocalText/item_desc1081008", "revision": "b8ce469cc899f2659fc23b0487d8a23928522e8df198f3da429aa21a79b032a5", "ptbr": "Invoca uma Espada Voadora que dura &1081008_cxsj&s. A Espada Voadora faz um ataque em área de alcance &1081008_jsfw& nos alvos próximos a cada segundo."}
+{"id": "LocalText/item_desc1081009", "revision": "d232b8450cea84364db4b3d9ad58c7d55c303d4edd20833546a6925ae2676612", "ptbr": "Restaura &1081009_hfbl&% do status e, nos seguintes &1081009_cxsj&s, restaura &1081009_jgbl&% do status máximo a cada &1081009_jgsj&s."}
+{"id": "LocalText/item_desc1081010", "revision": "6c8be9b7ce562781137d6e5b16099331fcbbad3dc00de62c7d5b8c6c69a4b4e9", "ptbr": "Dura &1081010_cxsj&s; enquanto ativa, ganha força sobrenatural. Todo o dano causado aumenta em &1081010_shts&% e todo o dano recebido é reduzido em &1081010_shjd&%."}
+{"id": "LocalText/item_desc1081011", "revision": "aa3ba5568aa80af3fb711061a93b4be4bcb0c43619fabe00b7769d2b77d74256", "ptbr": "Cancela à força a Técnica de Movimento do inimigo e o atordoa por &1081011_yxsj&s."}
+{"id": "LocalText/item_desc1081012", "revision": "a3fff97ad30224001766160f73f8bf7f0759bbbb7f0633f74d3330b8d5480393", "ptbr": "Destrói todas as unidades invocadas no campo de batalha."}
+{"id": "LocalText/item_desc1081013", "revision": "239e3737d8955304b6a8148db540f9b0b684aeee183daddf56fc45313c480920", "ptbr": "Um tijolo atordoa o inimigo por &1081013_yxsj&s."}
+{"id": "LocalText/item_desc1081014", "revision": "dade79b7182768e186f04be5c2cd1b68a21c36d205fcc39cbcabfd35510629ba", "ptbr": "O personagem da equipe é protegido por um escudo, e &1081014_fsbl&% do dano recebido é refletido ao conjurador por &1081014_cxsj&s."}
+{"id": "LocalText/item_desc1081015", "revision": "74db0c4ecdcdb53bdd1de5d414ad60132e77bf0cff32f67fb852762ec66a4042", "ptbr": "O banco esmaga o inimigo, selando as Técnicas de Movimento dele. Dura &1081015_fysj&s."}
+{"id": "LocalText/item_desc1081016", "revision": "c1aecb828d402169f33011d66745e97844ae09b94fef9bba28f7e3678c4b421a", "ptbr": "O dano da próxima Técnica de Movimento aumenta em &1081016_shts&%."}
+{"id": "LocalText/item_desc1081017", "revision": "59e18625ccbbd407e20a2b2d115cfcb5256f7abdb91b0091473271d4fe4b126e", "ptbr": "Conjura um feitiço de encantamento no inimigo, causando dano direto de &1081017_blsh&% da Vida máxima."}
+{"id": "LocalText/item_desc1081018", "revision": "666b183920fe6da058143d1fd1ce09fce787a54943ca873974865a62fa65e71f", "ptbr": "Todas as unidades inimigas viram um porco que corre por aí por &1081018_bzsj&s."}
+{"id": "LocalText/item_desc1081019", "revision": "a6253565191f7c8e2e1b02f8c8ddd8d45a0206902a3c21cfef06527ad628ebd1", "ptbr": "Dispara contra todas as unidades dentro de &1081019_jtfw& e coloca essas unidades num status de técnicas bloqueadas que dura &1081019_fjsj&s."}
+{"id": "LocalText/item_desc7000201", "revision": "be435bbbed812de4952961a0623754acc32ce6504824d7d8f9508e0e5df1fa65", "ptbr": "Uma cenoura que exala um aroma de elixires. Talvez colocá-la na fornalha dê sabor de cenoura a todos os elixires que você preparar!"}
+{"id": "LocalText/item_desc7000202", "revision": "c1c9801de57d84da07ce3133c10c9bacc8e10283087853ad61a3a4cc31a97628", "ptbr": "Uma cenoura que emite calor. Parece ter sido martelada milhares de vezes, mas se recusa a ser esmagada."}
+{"id": "LocalText/item_desc7000203", "revision": "3d8d5139922c3aadaa1cad71a5597a809afa362f454f5b324352eaf9d52dd9f2", "ptbr": "Uma cenoura que tem uma aura ao redor. Continua girando na sua palma como se estivesse viva."}
+{"id": "LocalText/item_desc7000204", "revision": "765c1b81d6138c32234f0705efae4465a5305ef0a4b0d966f7a4563f0b3cb2ef", "ptbr": "Uma cenoura que exala aroma de ervas. É um ingrediente alimentar natural que pode melhorar a saúde."}
+{"id": "LocalText/item_desc7000205", "revision": "1605f46e1e20e4700a23620687a8c343cac53e47cfd576e54d193d1d4cec6cfc", "ptbr": "Uma cenoura coberta de terra. Apesar da aparência, é uma cenoura decente e completa por dentro."}
+{"id": "LocalText/item_desc7000206", "revision": "af7c9e4fd771ad1f507b7b0ff12c2ef8f9679894711a3aa4459d00f07118f80e", "ptbr": "Uma cenoura entalhada com glifos escritos numa linguagem antiga e arcana."}
+{"id": "LocalText/item_name1081001", "revision": "8bf570c94e0d55401a774cee5dd87fc8348939fecf823640312299dcfe2624bc", "ptbr": "Flor Ensanguentada"}
+{"id": "LocalText/item_name1081002", "revision": "350162a8376c665a247f607374abac03458e3650232554a57f152ab560e36f8f", "ptbr": "Erva de Gelo Polido"}
+{"id": "LocalText/item_name1081003", "revision": "50e6143a7961eee8c05ae3c89bc675989a6f6c4cd95c9de451151fd023869492", "ptbr": "Folha de Formação de Alma"}
+{"id": "LocalText/item_name1081004", "revision": "d38f84b330c4110688a64ca9bb4f8cb52167b77b7527008b43caf144697e9ae8", "ptbr": "Raiz de Nirvana"}
+{"id": "LocalText/item_name1081005", "revision": "ed6dd2b81aaa173ad52d669e06e1292d0faae1d058867f03895f89f0c67817e1", "ptbr": "Talismã de Escudo"}
+{"id": "LocalText/item_name1081006", "revision": "44bfed62ca1fffec673b4a97638e3cde1e4b0fae200bc4004496ebfcce2f201d", "ptbr": "Demônio Sugador de Espírito"}
+{"id": "LocalText/item_name1081007", "revision": "225cadf292e402470baa1bd34c10826c49de1b3210a09dd9ed1350fd80310d89", "ptbr": "Rocha Quebra-Colina"}
+{"id": "LocalText/item_name1081008", "revision": "33f3dce804605b82ff479ed899b7f9d280aee7ef562bc3bdbd725b26acddd59d", "ptbr": "Espada Voadora Quebra-Alma"}
+{"id": "LocalText/item_name1081009", "revision": "6625b6d56e3e970380994787163c85b0a84185f12579f1374a0991b0be16cd56", "ptbr": "Árvore Divina"}
+{"id": "LocalText/item_name1081010", "revision": "53c0cb4b9c4420e8e1ad65ce5c14301b9525b89bcd6bf3c563801e4219fd08ae", "ptbr": "Flor Fantasma Carmesim"}
+{"id": "LocalText/item_name1081011", "revision": "453586cad60259142370f628ec7f6ddd10649a09515d04020966449028a011f7", "ptbr": "Faca Domadora de Espíritos"}
+{"id": "LocalText/item_name1081012", "revision": "2135b72deabc1a7af242a778314f0d1ee09e9211e16eb196506d6f958f8a45cd", "ptbr": "Talismã de Quebra de Barreira"}
+{"id": "LocalText/item_name1081013", "revision": "f5daf5e6a4d071de231cde1b21710e78a1d4937ee4f469f7982a119e9b86ccb7", "ptbr": "Tijolo"}
+{"id": "LocalText/item_name1081014", "revision": "c272ecedc2480957658738c858b64fe7d67de522b043c5459b0decbd271bcad1", "ptbr": "Talismã de Reversão"}
+{"id": "LocalText/item_name1081015", "revision": "027fe54c96384191c72ba7999dd8aff61efe38d3745d72dc0bec6e00ee9a8b8d", "ptbr": "Banco de Madeira"}
+{"id": "LocalText/item_name1081016", "revision": "5517bb135e81bf6144a74008afa0b4b7da1ca08a8e1814d3cd93247863816a01", "ptbr": "Pimenta do Deus do Fogo"}
+{"id": "LocalText/item_name1081017", "revision": "e437409ff378ce989d8736de1756383817a313d407f0cdfa780f2b49764ba29e", "ptbr": "Talismã de Extermínio de Almas"}
+{"id": "LocalText/item_name1081018", "revision": "8a738234e411dbe1941094a0df28d4ab5e174ea113ed9b097d05cb58e46ed921", "ptbr": "Chifre de Dangkang"}
+{"id": "LocalText/item_name1081019", "revision": "14cbdb5429cd29f61928d803cd186dc6eb15b1d4545a1f3bc87c91f4724a4da0", "ptbr": "Talismã de Quebra de Alma"}
+{"id": "LocalText/item_name7000201", "revision": "c0d26f209eb281cd04874fb58e3dc1df892eae5de9ad1c65e4aa0ca7e0633165", "ptbr": "Cenoura de Elixir"}
+{"id": "LocalText/item_name7000202", "revision": "67e3a7aac2130324fef3074c2e424b6ee16beee2c24f4ffe3dc63f7df7dc8e4d", "ptbr": "Cenoura do Vento"}
+{"id": "LocalText/item_name7000203", "revision": "02d83056fe2b4dcb83fb4994766cce41f84bae3c71b6f7a9d940d04074ff6822", "ptbr": "Cenoura da Terra"}
+{"id": "LocalText/item_name7000204", "revision": "203d3127a6afe22cf5e9480635bab1c643b1a5c9bb48b7ccaf38913ef8d99a64", "ptbr": "Cenoura de Vigor"}
+{"id": "LocalText/item_name7000205", "revision": "d09ff36ef8e8c213ce7b99fbcf6edd5e163efff80077b77363b493f4c25b422c", "ptbr": "Cenoura de Gangue"}
+{"id": "LocalText/item_name7000206", "revision": "648348f1d7cbec0147cc071a912e8a58434f82cf569edccf100ffada926dfdb3", "ptbr": "Cenoura de Glifos"}
+{"id": "LocalText/npc_name8021", "revision": "fd9ee54f6370d1ac2e25dd518a278e5f7eb0c60df00afdea848326b7154d5480", "ptbr": "Bingyi"}
+{"id": "LocalText/npcinfo_chuanshou", "revision": "8f5b53e340f7062bbf25932d9fb6509d17d833f168b023113e89dd602188209e", "ptbr": "Ensinar Semente de Dao"}
+{"id": "LocalText/npcinfo_naijiu", "revision": "f222d48db2394be8511c674c0819bc5db274b9d4f5ee97849ae3e7688ff17f42", "ptbr": "Dedicação"}
+{"id": "LocalText/npcinfo_qchenggongchuanshou", "revision": "c96c1309ccd4181c97908850f17f0c59a274626f6eca08f7a09d5ded7ee3e69b", "ptbr": "Passou {0} a {1} com sucesso"}
+{"id": "LocalText/npcinfo_querenchuanshou", "revision": "6eb7e705d262aab3489167e6c68c1d80a0c99c5f07886cfbfd497bc49b32d230", "ptbr": "Passar a Semente de Dao a {0}?"}
+{"id": "LocalText/npcinfo_tupohou", "revision": "8d1a3bf0e965b08c43176890432f85d90557d29979aea2fa49140a0f9d1fa265", "ptbr": "Pode adquirir Reescrever o Destino após um Rompimento."}
+{"id": "LocalText/npcinfo_tupohou2", "revision": "0f15a5f83b27b229f0669a15a4d064dc3d11bb677db0dfc24069dbbfa1ad5bf8", "ptbr": "Reescrever o Destino deste Coração de Dao"}
+{"id": "LocalText/npcinfo_weiningjie", "revision": "088692cc9c5b3bd15970bacb3b43f900530204be55ec3b213fdcd8b8b55b571e", "ptbr": "Ainda não formou uma Semente de Dao."}
+{"id": "LocalText/npcinfo_wunitian", "revision": "d45160f69efe6e0774442a4ab9df1b5a1d344447cf985033e7465a9d5e413cd3", "ptbr": "Não possui Reescrever o Destino no momento."}
+{"id": "LocalText/npcinfo_xuanzechuanshou", "revision": "83c73ae00d626d7d45eee6e53ed39bb22acb62af0fd731ae357d0cf78e80d400", "ptbr": "Selecione a Semente de Dao a ser ensinada"}
+{"id": "LocalText/npcinfo_xuyaodaoxin", "revision": "041a7533769ca4634044ab6b5805b0863216808213518ca6b481acbfc5ade880", "ptbr": "Precisa possuir um Coração de Dao"}
+{"id": "LocalText/role_feature_congenital_name9175", "revision": "7edf7f7cadb656005e04aae163d6c1e4a58a078f5ccf1ce98d67e05c7391f4dc", "ptbr": "Seita Número Um"}
+{"id": "LocalText/role_feature_congenital_name9176", "revision": "f68edef046ac093558453d6dfaca8663f67321fe3db94122be7c44cf4bc276e6", "ptbr": "Seita Número Um"}
+{"id": "LocalText/role_feature_congenital_name9177", "revision": "c49db6933355af8f9dfdb60058ebb2e17ac7e8299f808402e8cd2525c76a140a", "ptbr": "Seita Número Um"}
+{"id": "LocalText/role_feature_congenital_name9178", "revision": "3d97e01669599f04c028f900a05a642c7452211705667ff01b49ae4d1ecd129e", "ptbr": "Seita Número Um"}
+{"id": "LocalText/role_feature_congenital_name9179", "revision": "c78645afbc8ebc528c435035677419459e5c4a68252662f149b8b1801b2d8e3d", "ptbr": "Discípulo Mais Poderoso em Hua Feng"}
+{"id": "LocalText/role_feature_congenital_name9180", "revision": "30fb813aa2c7523d12c25ece2cdf9ef8843da96f7a0b9fdd4835b89b5b9dbf01", "ptbr": "Discípulo Mais Poderoso em Yun Mo"}
+{"id": "LocalText/role_feature_congenital_name9181", "revision": "bb1186d9cc0a23f3505fd72a2fdcb88a78280d3df871604336f509bebae10b23", "ptbr": "Discípulo Mais Poderoso em Mu Xian"}
+{"id": "LocalText/role_feature_congenital_name9182", "revision": "522a451f1cd4aaeff2aac8c26a7dc49228e1d94943c15122e062746a61336d87", "ptbr": "Discípulo Mais Poderoso em Chi You"}
+{"id": "LocalText/role_feature_congenital_tips9175", "revision": "677057002c11a6ef70a5116769c6da33964a422ac5616308628b862351fa00a9", "ptbr": "Seita Número Um em Hua Feng"}
+{"id": "LocalText/role_feature_congenital_tips9176", "revision": "435f201f741ac75e735bebd4dfcd5832a1d4b9ef2cafda4211b40c843e2f53e5", "ptbr": "Seita Número Um"}
+{"id": "LocalText/role_feature_congenital_tips9177", "revision": "a8f8882ae5a32f2dd1ef6b76128d17b8af72db5298acb71e0be260dc87e8295c", "ptbr": "Seita Número Um"}
+{"id": "LocalText/role_feature_congenital_tips9178", "revision": "9881c051757df3956ec39148d97211d2889a59e364f0af396689f2a92ff22ce9", "ptbr": "Seita Número Um"}
+{"id": "LocalText/role_feature_congenital_tips9179", "revision": "ed647bf2007ec76efab19314dba6f1bbddb21fd400a7beed6c274151cdc0d2fa", "ptbr": "Discípulo Mais Poderoso em Hua Feng"}
+{"id": "LocalText/role_feature_congenital_tips9180", "revision": "28993ba0b4d45aa4a91dfbf228a7d617494b82c22b322f902ebbf732a77320a6", "ptbr": "Discípulo Mais Poderoso em Yun Mo"}
+{"id": "LocalText/role_feature_congenital_tips9181", "revision": "6bef53a5f5586dace5f6545d17b75306a717b804687c8f656fb7329dd8477c12", "ptbr": "Discípulo Mais Poderoso em Mu Xian"}
+{"id": "LocalText/role_feature_congenital_tips9182", "revision": "8f78cba39feb10c560ffd9a2c81150f2dbc44e595aafc56141cb926dad5499a6", "ptbr": "Discípulo Mais Poderoso em Chi You"}
+{"id": "LocalText/role_feature_postnatal_name142", "revision": "3da1daa27c9ff7b41b5040361800b145e5976a073c272596f8511482ad5a2ed6", "ptbr": "Confinamento"}
+{"id": "LocalText/role_feature_postnatal_name9183", "revision": "645b3329e26591d98c1af516d9fcb84f82ea2013a5f28e18c7a48389e88d97ab", "ptbr": "Retribuição"}
+{"id": "LocalText/role_feature_postnatal_tips142", "revision": "2724a6e604d3f15ca977c721587bd1e0caff4a8250e2b25b6a5e81dc0183316e", "ptbr": "Você falhou numa Missão de Seita e está de castigo pelo ancião."}
+{"id": "LocalText/role_feature_postnatal_tips9183", "revision": "782a323c138e6510b8d45520ebe02f5cfeb7834999e1cd729b001397b1ba340a", "ptbr": "As mágoas dos mortos se acumulam no fim da vida, mais de um ano mas menos de um mês. Os mortos precisam se reunir à carne, e buscam você para vingança..."}
+{"id": "LocalText/schoolBuildingName1009", "revision": "1f56427f2b3565ac8b003dd266c26ce80a361612df9032e6cb0d8584bc5a44c2", "ptbr": "Arena de Artes Marciais"}
+{"id": "LocalText/schoolBuildingName1010", "revision": "4ebf8429cbc6f8de778231df3f7c4dbb5a3c3bbcb1f1d52c7405d47928bf331d", "ptbr": "Tradicional"}
+{"id": "LocalText/schoolGodBeast_baofu", "revision": "6fecd4de36ec229dcd625874a2dd99d1c2294236ef7e28d1cb08ce3cd4e18a77", "ptbr": "Cheio"}
+{"id": "LocalText/schoolGodBeast_jiaoe", "revision": "4d135aafa2fd75460cfe8a4af4a538cecca1ffdaf88e2ea9b36e80695aeef5e7", "ptbr": "Com fome"}
+{"id": "LocalText/schoolGodBeast_jie", "revision": "3f59d06058f156921c302e013558e4dc9abb0a59dc08654ebc85767dc6617e12", "ptbr": "Faminto"}
+{"id": "LocalText/schoolGodBeast_manzu", "revision": "e8312addf8c19827f71d2af0ae168e9146b4eeb037064b7e4f128353ffa6339d", "ptbr": "Satisfeito"}
+{"id": "LocalText/schoolGodBeast_name1", "revision": "12aca1ede5628fb5d4f887a20e6acb3b111d18b16e7ce08ffe3dfbc5de97fc4e", "ptbr": "Gui"}
+{"id": "LocalText/schoolGodBeast_name2", "revision": "b56c849c3fcca9dbfdba6ccca8515e3385b327eb70e35a938bb765a21f1a8fd1", "ptbr": "Gui"}
+{"id": "LocalText/schoolGodBeast_name3", "revision": "3e0b0ec79026dae1b84cd34a54dde1f69cde03eaf4b5b583cfc1c4c73c5df0f3", "ptbr": "Gui"}
+{"id": "LocalText/schoolLogMain1001", "revision": "a078a449fc6820b3ffc3bf199ca686f7c99d9f99b14867329d53b4fdc29ca9c8", "ptbr": "A seita usou {0} Pedras Espirituais para substituir um lote de manuais na Biblioteca de Manuais."}
+{"id": "LocalText/schoolLogMain1101", "revision": "2dd0c68f2e7dfc421345c9c6f23d1d785fe62cc6b06eb1091642f4a2bff2b27a", "ptbr": "A seita usou {0} ervas para substituir um lote de itens por novos no Pavilhão do Tesouro da seita."}
+{"id": "LocalText/schoolLogMain1102", "revision": "b6e714f8861f7aa470d9d63e2727b69fe04ed4acf610967c843f120da4cce201", "ptbr": "A seita usou {0} minérios para substituir um lote de itens por novos no Pavilhão do Tesouro da seita."}
+{"id": "LocalText/schoolLogMain1201", "revision": "a8607dbceaddd3484679bb722ff66f90ecea0ffaa994bee231966fc5a8983fc9", "ptbr": "No processo de grande desenvolvimento, a seita foi inevitavelmente assolada por críticas silenciosas. O prestígio da seita caiu em {0}."}
+{"id": "LocalText/schoolLogMain1301", "revision": "fdeecf5ec2cec0e149601db834f265a9d7657fe4b214f3409eabcb28114f49c6", "ptbr": "No processo de grande desenvolvimento, os discípulos da seita foram inevitavelmente tentados e aliciados por forasteiros. A lealdade da seita caiu em {0}."}
+{"id": "LocalText/schoolLogMain1401", "revision": "4c56f7c51741ddea367487a73aec4d74556f2a8214af01bc36dac17f6d0270a2", "ptbr": "O território da seita exige a proteção de uma matriz. Para cobrir o território inteiro, a durabilidade da matriz da seita caiu em {0}."}
+{"id": "LocalText/schoolLogMain1501", "revision": "a5bc8261c038d3e24fc6396e470a5e4fdaa3bb7f1c55a95e1abfe6a857feca40", "ptbr": "No processo de grande desenvolvimento, a seita foi inevitavelmente assolada por disputas e invasões de monstros. A estabilidade da seita caiu em {0}."}
+{"id": "LocalText/schoolLogMain1601", "revision": "359e846c53b2da72e465ea9560dbd0df8383e7bf58c96a2fdb53c92818f904a4", "ptbr": "Vários discípulos já não eram leais à seita e escolheram partir. A população da seita caiu em {0}."}
+{"id": "LocalText/schoolLogMain1701", "revision": "040de763767b46a05d79b843fc73539e75a3f29a0bbbb96bd5c8589c3b6feb12", "ptbr": "Vários discípulos se perderam ao cumprir as missões. A população da seita caiu em {0}."}
+{"id": "LocalText/schoolLogMain1801", "revision": "39ccd25b08e279870b987416320d43248740930e3b4f7b2ffa18d53a2e52d5ef", "ptbr": "{0} foi promovido a {1}."}
+{"id": "LocalText/schoolLogMain1901", "revision": "4ac7612db4d2d0a452668dcae4186daf4095e8ff783385742f3d325129667719", "ptbr": "{0} foi rebaixado a {1}."}
+{"id": "LocalText/schoolLogMain2001", "revision": "2687f756edc347ed41153c0efde885ef7c952f6054ea483f1f05c050316b6425", "ptbr": "{0} foi promovido a {1}."}
+{"id": "LocalText/schoolLogMain2101", "revision": "21f8757f2a63a8c7d3a5f849bdd61562c7784c605bb4f1a06bb9f02db22d090c", "ptbr": "{0} foi rebaixado a {1}."}
+{"id": "LocalText/schoolLogMain2102", "revision": "56a2bb22baa9da74997bc4c9970e174eb17bd046d4bcb7d5a91b31840d871753", "ptbr": "O Ancião {0} foi promovido a {2}, então você é rebaixado a {1}."}
+{"id": "LocalText/schoolLogMain2201", "revision": "25aa9d4ccbf7950873f23b535f4d1470cdf7c13d87850410129f885442a668c3", "ptbr": "{0} foi reconhecido pela Tradição da Seita e agraciado com a posição de Líder da Seita {1}."}
+{"id": "LocalText/schoolLogMain2301", "revision": "01ac1ac829bfca4a41b7a93f9067f9445bb24f014971b8fa8b9fa68750f643fc", "ptbr": "Por causa da queda do Ancião {0}, você é rebaixado de {1} para Discípulo."}
+{"id": "LocalText/schoolLogMain2501", "revision": "22ee5f46f7d8e27c1aecc2a42c7c28389fee429418bea829ead7bd6d8da04bd7", "ptbr": "{0} foi bem na Seletiva da Seita {1} e virou o Novato da {1}."}
+{"id": "LocalText/schoolLogMain2601", "revision": "b71b553996df0217328c1ad933772257198f94cf47997d272d5ced907590166e", "ptbr": "{0}{1} caiu tragicamente em batalha em {2} e está no <r>Último Suspiro</r>!"}
+{"id": "LocalText/schoolLogMain2602", "revision": "295b4691417ca040df0ccf8f4951aa80f86afde88144bd7faee44c488c2d9bde", "ptbr": "{0}{1} caiu tragicamente em batalha em {2} e está no <r>Último Suspiro</r>!"}
+{"id": "LocalText/schoolLogMain2603", "revision": "348cdabf9a4623feef3cd71ad3c721419fd3f314b5f85743c939574eee34c5a1", "ptbr": "{0}{1} foi atacado por {2} e está no <r>Último Suspiro</r>!"}
+{"id": "LocalText/schoolLogMain2604", "revision": "308570d388e04a8f0c08e63411058cc6db74243162511d536fc128d1db8f9c13", "ptbr": "O <r>tempo de {0}{1} se esgotou</r>!"}
+{"id": "LocalText/schoolLogMain2605", "revision": "90864053a70ab0be232a75d9043ab0827d070394283318cb0c4cdb515f733cd8", "ptbr": "A <r>alma imortal de {0}{1} se dissipou</r>!"}
+{"id": "LocalText/schoolLogMain2606", "revision": "05d221ac95d1cd5ed59d5bf64fe8acc143231aef4b66474c902adf93313f11f0", "ptbr": "{0}{1} lutou com todas as forças contra a invasão em {2} para defender a seita, mas acabou derrotado pelo inimigo e caiu em batalha!"}
+{"id": "LocalText/schoolLogMain2607", "revision": "3afe1a8f452d841470b19c23f3d89f6435e027da837f8e832d62165fd303f22d", "ptbr": "{0}{1} caiu em {2}!"}
+{"id": "LocalText/schoolLogMain2608", "revision": "86582357ffa407651ab4f3c8d19ed498c257ea2963dc431c9b6ccfeeaefe565d", "ptbr": "{0}{1} caiu em batalha em {2}!"}
+{"id": "LocalText/schoolLogMain2609", "revision": "3729e716fe203ed835df42ee9f75cd550dd69357f651249acdcfe582a1e4cc3e", "ptbr": "{0}{1} foram atacados por {2} e brutalmente mortos!"}
+{"id": "LocalText/schoolLogMain2610", "revision": "9897b38f90f00d115cf4fafbb6a1b177b81a17eb505c4e2d79d0588f3cf5f0f0", "ptbr": "Quem foi apoiar {0}, {1}{2}, caiu em {3}!"}
+{"id": "LocalText/schoolLogMain2611", "revision": "c12faa0e298a1b47c39acaab1f88241258b0ca1a8bffc4fc8f4120322e99a2a1", "ptbr": "Quem foi apoiar {0}, {1}{2}, foi morto em {3}!"}
+{"id": "LocalText/schoolLogMain2612", "revision": "0d00b877936ccaf7a4e0ee3814c10396e6bf5844820c63cf1a667e4096df90f9", "ptbr": "Quem foi apoiar {0}, {1}{2}, foi morto em {3}, restando só um traço das almas deles!"}
+{"id": "LocalText/schoolLogMain2701", "revision": "32d53f2d649dc33892c22400de11512a1fa1092b2f0435c3a4b19f59dd1be32b", "ptbr": "A seita não tem Pedras Espirituais suficientes. Nenhum salário foi distribuído este mês, e a lealdade dos discípulos caiu em {0}."}
+{"id": "LocalText/schoolLogMain2702", "revision": "9c77c860bbfcc2983f8cd9579c3e312d9fc49e1eb394fc2de780d83bc409121d", "ptbr": "A seita distribuiu salário extra este mês, ao custo de {0} Pedras Espirituais. A lealdade dos discípulos aumentou em {1}."}
+{"id": "LocalText/schoolLogMain3301", "revision": "c7cca8bd3a616161833f1a205a9939fa1773068072b6e1dd787034a0e2613037", "ptbr": "{0}{1}{2} foi enviado a {3} como {4}."}
+{"id": "LocalText/schoolLogMain401", "revision": "e043238260efb08dbac512d65dffaf48c020312196fb125e85c9c2fde279884e", "ptbr": "A Seita organizou uma <color=#9A5703>{0}</color>, na qual <color=#9A5703>{1}</color> discípulos se saíram com brilho na competição e foram promovidos a <color=#9A5703>{2}</color>!"}
+{"id": "LocalText/schoolLogMain402", "revision": "76f457c23869f4b110da14823299e572b161301691e99dfd258deabc3856b811", "ptbr": "A Seita organizou uma <color=#9A5703>{0}</color>, mas infelizmente nenhum discípulo mereceu promoção a <color=#9A5703>{1}</color>!"}
+{"id": "LocalText/schoolLogMain501", "revision": "8d27def518ce92fd947186a6ece5438eb29e8b54efbb8de3c81ddacdbad5cfd7", "ptbr": "<color=#E5AF24>{0}</color> {1} pereceu numa Missão de Seita!"}
+{"id": "LocalText/schoolLogMain502", "revision": "e08af71caad6102e692347a2ad8ff5cf1cb2383e6af185b92e49f84b6db0f53d", "ptbr": "<color=#E5AF24>{0}</color> {1} ficou insatisfeito com a Seita e decidiu partir."}
+{"id": "LocalText/schoolLogMain503", "revision": "5f4370a236506010198e1a230a51cce198dcd72c71d21b1fdb0f4ee16e0851e1", "ptbr": "<color=#E5AF24>{0}</color> {1} rompeu com outros Discípulos e deixou a Seita!"}
+{"id": "LocalText/schoolLogMain504", "revision": "8ac2ecefec4d752ec74d2dac9468081ca299f78013bbe956958879c457f747ff", "ptbr": "<color=#E5AF24>{0}</color> {1} quebrou as regras da Seita e foi expulso!"}
+{"id": "LocalText/schoolLogMain505", "revision": "af2693ebd85c8f4a5c22a7c52c5e505a7361f47c2ed33e15316de970073f823a", "ptbr": "<color=#E5AF24>{0}</color> {1} desobedeceu à ordem de despacho e deixou a Seita!"}
+{"id": "LocalText/schoolLogMain506", "revision": "9806a0ece9804d534bd389fc85fc5cf3e8d0231bcf8bcca923fd769125d53485", "ptbr": "<color=#E5AF24>{0}</color>{1} pereceu numa Missão de Seita!"}
+{"id": "LocalText/schoolLogMain507", "revision": "430761f3484973c5377e97fb3f9d49b3faa7e92277385095e077305ec0ea206e", "ptbr": "A minha Seita tem um grande número de Disciplinas reservas e não pode aceitar mais."}
+{"id": "LocalText/schoolLogMain508", "revision": "4fb0b91020f8052f6d0882428f3e4dd539e5cc881d9db1c2512e908289827ca0", "ptbr": "{0}{1} viu a perspectiva de promoção sombria por nepotismo na Seita e deixou {2}."}
+{"id": "LocalText/schoolLogMain509", "revision": "94c536f66c9e8c9e4fe2d2ddbdbf97ffcb4ab99a0b69c89aa7693d6464c62065", "ptbr": "{0}{1} viu a perspectiva de promoção sombria pelo número excessivo de Discípulos na Seita e deixou {2}."}
+{"id": "LocalText/schoolLogMain510", "revision": "9b1957683c4fbfdc7438999ede756da08f1c8bd675d4815248eefd9838c170c3", "ptbr": "{0}{1} ficou decepcionado com a Seita pela Lealdade baixa dos Discípulos e deixou {2}."}
+{"id": "LocalText/schoolLogMain511", "revision": "53b72c6af4c02f12a2735be897c650c1d3b27cf0e1beb9e89d06515d9733e6d1", "ptbr": "{0} {1} saiu de {2}."}
+{"id": "LocalText/schoolLogMain601", "revision": "7d78e528ebb23dd68075853f8384895a6113099424f0d638d4b3a4c106a3cc82", "ptbr": "{0} ficou descontente depois de ser rebaixado a {1}, e deixa {2}."}
+{"id": "LocalText/schoolLogMain701", "revision": "3e5ddb58030955a6c3e80a7f54aeb98d7fcb0a4cf0ae2658de0afadfbf786873", "ptbr": "{0} foi expulso da Seita por {1}{2}."}
+{"id": "LocalText/schoolLogMain801", "revision": "3586eb34a3613f9d27ea6d3d23b5059eaa11c513518e08df97649cd8fe4e1325", "ptbr": "{0} saqueou {1}{2} e a Seita obteve {3}."}
+{"id": "LocalText/schoolLogMain802", "revision": "8909b2e0032ad9ac8b9e4ba991c70899154e94a31268cdb13775a8bdc510201a", "ptbr": "{0} tenta saquear {1}{2} e falha, e {3} fica gravemente ferido."}
+{"id": "LocalText/schoolLogMain901", "revision": "692dd95c07c6892ceb5937b832395aaa3e17156946cb4779eca1345679c23141", "ptbr": "{0} liderou um grupo de discípulos para atacar o {2} de {1}. A nossa seita repeliu com sucesso os discípulos de guarnição de {1} e ocupou o {2}."}
+{"id": "LocalText/schoolLogMain902", "revision": "8fefc1bd2b8632c6a079c96166487a4dabf86d1a10106fae14cb750a155613b7", "ptbr": "{0} liderou um grupo de discípulos para atacar o {2} de {1}. Eles foram derrotados na luta contra os discípulos de guarnição de {1} e o ataque falhou."}
+{"id": "LocalText/schoolLogMain903", "revision": "d53593ae4b33c530d238cade2f0be770bbc2d22a9c82529d20428bfc5a148ed8", "ptbr": "{0} atacou o {1} da nossa seita. Os nossos discípulos lutaram com firmeza e repeliram com sucesso os discípulos de {0}."}
+{"id": "LocalText/schoolLogMain904", "revision": "e6991f1980f3f31e56ed3ff321f7b351de313f290a5f60dafb590b8d53fd79d2", "ptbr": "{0} atacou o {1} da nossa seita. Os nossos discípulos não foram páreo para o inimigo, e o {1} foi ocupado por {0}."}
+{"id": "LocalText/schoolLogMain905", "revision": "e9e9b3793c173add42492b95005d9c6453629c6c41a19183c0a1b484848b39b1", "ptbr": "{0} liderou um grupo de discípulos para atacar {1} e ocupou {1} com sucesso."}
+{"id": "LocalText/schoolLoyal_benyueyifa", "revision": "ab0a38874cad2486ea2418eb32eeb36624cb6bd1661b42a4decd7eb943c4e863", "ptbr": "O salário extra já foi distribuído à seita neste mês!"}
+{"id": "LocalText/schoolLoyal_fafangfenglu", "revision": "985618bd2910532a575934f7d373c41382e2cb49667e75f76590c950a95e1652", "ptbr": "Usar {0} Pedras Espirituais para distribuir salário extra à seita? A lealdade dos discípulos da seita vai aumentar se você o fizer."}
+{"id": "LocalText/schoolSlogan141", "revision": "d0de4742b6f8ce4c26785b4b2adb4b498eb3532ed60aa88a53813949198b4da6", "ptbr": "Ascensão Celeste"}
+{"id": "LocalText/schoolSlogan142", "revision": "fd018a91e185a4b7271bd1e4ff1b5cddea1a52b9bf75663972a421aea9d5ad8c", "ptbr": "Poder Profundo"}
+{"id": "LocalText/schoolSlogan143", "revision": "8fa1f8b0319c2c93a19ad92f757fd292852bf6dad6e0281735254c83d26df7d4", "ptbr": "Desencadeando Tempestades"}
+{"id": "LocalText/schoolSlogan144", "revision": "de09686d13b76102f2c787b1e6ffaa07b010269c4d8004920c31fdfe00e50b95", "ptbr": "Fixar Céu e Terra"}
+{"id": "LocalText/schoolSlogan211", "revision": "0a6e116ec20190fc7f75602f620172445437d814de820a120f7efc891464f27f", "ptbr": "Afastado do Mundo"}
+{"id": "LocalText/schoolSlogan212", "revision": "f07eb4ac9a3a5a085f741de1b62ab2d09934d18f17521036a37781c273c160b7", "ptbr": "Conhece o Teu Lugar"}
+{"id": "LocalText/schoolSlogan213", "revision": "1f2b92366d6966e3dd15d729810c0d07b4b7b3a1efe1bf44b0d92ac30be669c1", "ptbr": "Impregnável"}
+{"id": "LocalText/schoolSlogan214", "revision": "20d5e120b6bc0bf2c7c8a40f8d6376d67d1475ca2eaa274f0b650ab0caee69e4", "ptbr": "Segurar as Fronteiras"}
+{"id": "LocalText/schoolSlogan215", "revision": "4a350e5d0387c5844739d46726dc24d66f2c7086a41eb72c3f62d5b04759e01f", "ptbr": "Justo e Reto"}
+{"id": "LocalText/schoolSlogan216", "revision": "ad6f2ed19336bf5c0acc9c10bd54434dfface099d15a4e3a474496db2f945730", "ptbr": "Conhece a Tua Força"}
+{"id": "LocalText/schoolSlogan217", "revision": "ce66a27c09210e5cc927a82956c75eb11bc37ab666d56b466bf7f17d66150dfa", "ptbr": "Autopreservação"}
+{"id": "LocalText/schoolSlogan218", "revision": "29dda281c9d662d259a440630a5d1b7c76bb0d2bd86b422f7790c721145943a3", "ptbr": "De Tocaia"}
+{"id": "LocalText/schoolSlogan221", "revision": "04301986c340f238458fa76d13ea8f6b0820147fae097a413ff0c68cc3f22914", "ptbr": "Moral e Robusto"}
+{"id": "LocalText/schoolSlogan222", "revision": "bf8cfa7946ada3ae474ba71c19510354860277b5bed4a02d0ae2f692d5a75e71", "ptbr": "Nutrir a Terra"}
+{"id": "LocalText/schoolSlogan223", "revision": "96f8b00d9a6ed309a6af794009d183daa60f3fb2204d7e7835ef1feaf1d44e4a", "ptbr": "Conhecimento pelo Debate"}
+{"id": "LocalText/schoolSlogan224", "revision": "a142fa1fad48921f9531fd8df855dd9cc312256f275d6091baa18e30efb57c3c", "ptbr": "Bem Viajado"}
+{"id": "LocalText/schoolSlogan225", "revision": "e98c3ed8417fe2ac002edba97b96d92fc9974e8301b96550339344ec8e7d02cf", "ptbr": "Autodisciplinado"}
+{"id": "LocalText/schoolSlogan226", "revision": "4050c357cbb2436b67c1d2956f9f170e9a67d559079d931751b29513ab0a61f4", "ptbr": "Todos São Um"}
+{"id": "LocalText/schoolSlogan227", "revision": "7947a6bb92206a898a10168b4e1d59934ab6d167274b96796ed41202ace88c5c", "ptbr": "Um Toque Gentil"}
+{"id": "LocalText/schoolSlogan228", "revision": "ef17ab31c8f4c0b4e56fab400acaf597b4d6d4997a9534a34f6249805a29c4c7", "ptbr": "Firme ao Meu Caminho"}
+{"id": "LocalText/schoolSlogan311", "revision": "df99a379aae9d452f3b974bcda305a4a3264fb21d69f310068a4bdf28c95645e", "ptbr": "Como o Destino Quiser"}
+{"id": "LocalText/schoolSlogan312", "revision": "14431878d92f9345dd9533aa5ce24f284da015756ba9c32f35dd5c6d7de4136f", "ptbr": "Calmo e Firme"}
+{"id": "LocalText/schoolSlogan313", "revision": "663336503a9c94673be42b34856e8a5948830def09d76b663eb1f3fbb786ea20", "ptbr": "Elegância sob Pressão"}
+{"id": "LocalText/schoolSlogan314", "revision": "8ac5718660950d83faf2bcb6d71f894007acddf2e433800632bc2c7f219dd086", "ptbr": "Improvisado e Adaptável"}
+{"id": "LocalText/schoolSlogan315", "revision": "3501300017745801a702c0823f5e73d116ecb10f6262b899be2d7bebe3316ab7", "ptbr": "Humilde na Palavra e no Ato"}
+{"id": "LocalText/schoolSlogan316", "revision": "3966c4a8f3d3b1055fc5d554e59209a3d6ebdd8978978f00d2f30d35afd1b65f", "ptbr": "Coragem e Ousadia"}
+{"id": "LocalText/schoolSlogan317", "revision": "89c612d86da9df21fbd62c683785c4a14f8ef3595da0b5973d60acce24db2768", "ptbr": "Portas Abertas"}
+{"id": "LocalText/schoolSlogan318", "revision": "62df21051cf2f09afd237ff6cf1ee1ffd4f7623df8b6afa2c818b8a70ea4ec70", "ptbr": "Espalhar o Cultivo do Karma Comum"}
+{"id": "LocalText/schoolSlogan321", "revision": "9675b42687ed752f5e8fbd1cd7abff705b67dc027c01f44dbdb290591d9191fe", "ptbr": "Honra e Integridade"}
+{"id": "LocalText/schoolSlogan322", "revision": "2957d18c5e20cbea80aadca09acb72063e4f40e888d23638ea0c9512e3f8360e", "ptbr": "Sempre Fluindo"}
+{"id": "LocalText/schoolSlogan323", "revision": "eaac44888683f0e057d03415e2437cd70845caa96127b4e3dc82d5b933bba461", "ptbr": "Na Chama"}
+{"id": "LocalText/schoolSlogan324", "revision": "211ba0e152abb79bcd44358bbfe5a59f701fa21bdc3a47dc135b9e5173d3d178", "ptbr": "Coração do Paraíso"}
+{"id": "LocalText/schoolSlogan325", "revision": "200abb39c919b8e6a432e081b5e845d356ee94f627d4acfb1f5664518d8bd681", "ptbr": "Ascetismo"}
+{"id": "LocalText/schoolSlogan326", "revision": "bcc6b59e777c085b59b9280d0e6feedf1d32e7298c98d2ed1acd779006a6b91f", "ptbr": "De Guarda"}
+{"id": "LocalText/schoolSlogan327", "revision": "ca3f11b1f38c6799e7735abf264fe0db58811cd2b224dddfaba9da0045647cd4", "ptbr": "Cauteloso e Afiado"}
+{"id": "LocalText/schoolSlogan328", "revision": "b3060431894508451c5dadbaf2eafe1bb1615b67ee8e9467d0642d61db94db5a", "ptbr": "Puro de Coração"}
+{"id": "LocalText/schoolSlogan411", "revision": "be4ba87cab8cfa4a7b1abee3aaf0bb6dafd69992bcfe2eda3677c39eacbdb17c", "ptbr": "Reverência aos Anciãos"}
+{"id": "LocalText/schoolSlogan412", "revision": "d0221aa9444bf824519db983f830f38eb76f998316e7b08e3c5d7f11c823a372", "ptbr": "Perceptivo e Sempre em Mudança"}
+{"id": "LocalText/schoolSlogan413", "revision": "7b97e250517d4a9a5636af29f95d065dabee8ce399d185a1056b5a7794dc9d39", "ptbr": "Perseverante no Desafio"}
+{"id": "LocalText/schoolSlogan414", "revision": "918f0e931dee53beb1b9302b3bf5a346da624cc3ccdf9791b610f85d5fed80df", "ptbr": "Virtuoso e Empreendedor"}
+{"id": "LocalText/schoolSlogan415", "revision": "42c4e6f6e1ecee1903393b1b0a4a857789d987c8eeeb683feb8ef85e0074cbf6", "ptbr": "Purista do Dao"}
+{"id": "LocalText/schoolSlogan416", "revision": "96cd6d23b15e60ae9c06570c1dc360699580c62c1e7e9d695162fd3811fe0057", "ptbr": "Sempre em Frente"}
+{"id": "LocalText/schoolSlogan417", "revision": "a2309c806eed4f143594d2be836a23a5076aeae4f471e1a5746ba3c34cf85746", "ptbr": "Força e Retidão"}
+{"id": "LocalText/schoolSlogan418", "revision": "f751977bd08cca104712339b24ffbd16812cf3229162209ec09795020ad35229", "ptbr": "Leal, Filial, Moral, Justo"}
+{"id": "LocalText/schoolSlogan421", "revision": "e5ac13e11596b967dda0e30e2dc277cb7782ba571bc32ee8ff9d9e33166da154", "ptbr": "Destemido e Ousado"}
+{"id": "LocalText/schoolSlogan422", "revision": "85ae904c762bf5ba00788214c5fd8b315574a74dc9149c8728127004a397c223", "ptbr": "Rejuvenescido"}
+{"id": "LocalText/schoolSlogan423", "revision": "e42c6019d6258633b43c8aeb41f982fd79cb52fd07fa48fa35476bfbabe3ef03", "ptbr": "Começo e Fim"}
+{"id": "LocalText/schoolSlogan424", "revision": "c9e475065171f66182c4b99c77f77a67e204d54449bac0b3d91e08f3432604c9", "ptbr": "Perseverante e Íntegro"}
+{"id": "LocalText/schoolSlogan425", "revision": "148bbfcce35c832250fef37e5cb4719d1f588630373c99757a0475712b86ff28", "ptbr": "Sempre Preparado"}
+{"id": "LocalText/schoolSlogan426", "revision": "f4cfb65b534ca040b81273b3c9a5d561c0d2800bbdc0c53a3582ae8ccff3590c", "ptbr": "Vigilante na Paz"}
+{"id": "LocalText/schoolSlogan427", "revision": "c852bf55a5cc8a9583e944cc5fa4ca46842f74774b12aa5ee204bc29b2b419fe", "ptbr": "Um Só Pensamento"}
+{"id": "LocalText/schoolSlogan428", "revision": "08d732d4d02823dd454e4c6484a9c2a2b5e412a64a741b34ef65eedc8054c273", "ptbr": "Sem Arrependimentos"}
+{"id": "LocalText/schoolSlogan431", "revision": "5b29f7279f07bff60669376514d0e5a4f1047077b513e20d40d4d2631049e2fd", "ptbr": "Sem Medo"}
+{"id": "LocalText/schoolSlogan432", "revision": "32d0ad0bef5ccf8a98e9324602779741a9dfb01374455d09f9cd72f6cdd8c389", "ptbr": "Mente e Corpo"}
+{"id": "LocalText/schoolSlogan433", "revision": "4a84de212f488bc03015325bb2abda788ecfb092c2c66e1ac8a7cedb13c2a961", "ptbr": "Força pela Gentileza"}
+{"id": "LocalText/schoolSlogan434", "revision": "30d1e66fd02291759d36ad32614246bb3c47b3946e3a221b0176a94f5ea683bb", "ptbr": "Virtude e Aceitação"}
+{"id": "LocalText/schoolSlogan435", "revision": "c528f2a8af0b974168edf576d1305f859dd0ca18037999b6d599bee305c38c77", "ptbr": "Corações Serenos, Mentes Calmas"}
+{"id": "LocalText/schoolSlogan436", "revision": "a63fd884e58277134b349b5ffdec1f8fc2241c066a899b829b0c5b7c6f533edd", "ptbr": "Passando a Tocha"}
+{"id": "LocalText/schoolSlogan437", "revision": "1024a930e1e23a96ecff3493ea288e03613e760ac3c360dc288a010e8f20b448", "ptbr": "Enviado dos Céus"}
+{"id": "LocalText/schoolSlogan438", "revision": "3d2f65a4cb43ecd81d8027d380d1b1bae34ca174cf47211d014969386f0001cf", "ptbr": "Sem Remorsos"}
+{"id": "LocalText/schoolSlogan441", "revision": "67bbf02225d32cd88a41f20491b5a6ee48e74a6980b62baa9e8cc3e1b0daf317", "ptbr": "Bem-vindo a Todos"}
+{"id": "LocalText/schoolSlogan442", "revision": "d764222db5e0e027bfdfca1c5e64c4b7cff3ad20b6f19d8aa2fc9d58df1b2e52", "ptbr": "Sem Restrições"}
+{"id": "LocalText/schoolSlogan443", "revision": "7026c5a783b46eae9b8e30cf0ae5f75640c15668dec4b1e6f63649aa64c5248f", "ptbr": "Com Espírito Rugidor"}
+{"id": "LocalText/schoolSlogan444", "revision": "40ded48722571cc8ed3725bf224a8b7ada3ae67c72c3155bc4b40fc985ee8f1a", "ptbr": "Avançando com Força"}
+{"id": "LocalText/schoolSlogan445", "revision": "5226748c8c20d870228ce0e43d529065a08a567df5c52d0472eab4cd57d30e57", "ptbr": "Evitar o Mal"}
+{"id": "LocalText/schoolSlogan446", "revision": "bfb445a672cf00b1cc97c89c63db77ae9eee20824d5a59427656fc3d588d2f7b", "ptbr": "Seguir o Coração"}
+{"id": "LocalText/schoolSlogan447", "revision": "59a5d3ac74a2025f13307d3fc038a1eef661a8ab99a1dea16fb2822f508cc6b5", "ptbr": "Firme e Progressista"}
+{"id": "LocalText/schoolSlogan448", "revision": "090fe7f4528d4ef7bbd1c65d5e63eea79f2c0ddf85a7842fa5e43071978a3e5c", "ptbr": "Sincero e Transparente"}
+{"id": "LocalText/schoolSloganDesc211", "revision": "05bcf06fc25103c4199f35511d61d40a8dba6e62a605e22f77f926acf45e95b8", "ptbr": "A Estabilidade da Seita diminui mais devagar"}
+{"id": "LocalText/schoolSloganDesc212", "revision": "0e9cc854d6f4b0552eb583dcb32d7d5fa69ecddf6df680cb1e761128af391f87", "ptbr": "Detectar pessoas de seitas inimigas mais facilmente dentro da Seita"}
+{"id": "LocalText/schoolSloganDesc213", "revision": "f020acc490ab834f208c5f9bd71b76161a26c96e78a3c349d224f2ac9afe38ab", "ptbr": "Menores perdas da matriz da Seita"}
+{"id": "LocalText/schoolSloganDesc214", "revision": "92f239aa6b5ff468ba51edfb02b0268b6a9ddfbd8ae69ab102d359a2452a1b95", "ptbr": "Duelos entre Discípulos da Seita dão recompensas maiores"}
+{"id": "LocalText/schoolSloganDesc215", "revision": "50d0e7d0145e442562fcca0a308eae12e06cd7f096fbb229a4a5862c5a8238f9", "ptbr": "Proibido: Cultivo Duplo fora de Cônjuges ou Parceiros"}
+{"id": "LocalText/schoolSloganDesc216", "revision": "a154857d878c5551729319eb9397d411573ab5fe024861bfc596fac847e2f505", "ptbr": "Proibido: fofocar sobre inimigos com outras seitas"}
+{"id": "LocalText/schoolSloganDesc217", "revision": "1f063d44c3324c000cb1a3b8159a2338830eb9bfe78b5e71779fc37116381f15", "ptbr": "Proibido: atacar membros de seitas amigas"}
+{"id": "LocalText/schoolSloganDesc218", "revision": "1d9eb5e72222cf2bc491acc97839fba9d9c56a58e10c355a41127b3019b960e8", "ptbr": "Proibido: Geomancia em territórios de seitas inimigas"}
+{"id": "LocalText/schoolSloganDesc221", "revision": "7430a49f9ec810e3a174e060186157488a20bcd3ac4325848fe75c47067a3142", "ptbr": "Prestígio da Seita aumenta mais rápido"}
+{"id": "LocalText/schoolSloganDesc222", "revision": "8ea16d7ce559c548528fb7db333d6ae457851ffdd8c8f1ac58ba0c5a14a2a63c", "ptbr": "Maior chance de sair em segurança em território de seita inimiga"}
+{"id": "LocalText/schoolSloganDesc223", "revision": "1290ce311174169b97c033503a14b35d9b2adcd96cc13ff4010cce48aba841c0", "ptbr": "Mais recompensas dos Debates entre Discípulos"}
+{"id": "LocalText/schoolSloganDesc224", "revision": "ab18b27c8d65805e6b4dbee671d0f5c68641a680df0de700dcc7857cebc4b1e6", "ptbr": "Recompensas mais generosas das Missões do Quadro de Recompensas"}
+{"id": "LocalText/schoolSloganDesc225", "revision": "d9724be645d9ff62c1c9a2b493839e55de3620c8736b4da180b8d791a7f4042c", "ptbr": "Proibido: duelar com pessoa da posição hostil"}
+{"id": "LocalText/schoolSloganDesc226", "revision": "7877586c6007fef285994ab003ae6dc5d611a527cbca97c6950d48c997c433b9", "ptbr": "Proibido: fofocar sobre inimigos com outras seitas"}
+{"id": "LocalText/schoolSloganDesc227", "revision": "8072097f0d4af410f70424ca974dd939cf6a0777f6fc4d9bcaca37ae21300e8f", "ptbr": "Proibido: roubar de pessoas em posições semelhantes."}
+{"id": "LocalText/schoolSloganDesc228", "revision": "b816e83c04d7855e4e628b5d6e6358a7576b050a1cd84ed9e9c7746be177d96b", "ptbr": "Proibido: atacar personagens com Afinidade positiva"}
+{"id": "LocalText/schoolSloganDesc311", "revision": "352fbf3d2b9a31566c573947e8b969dc800fcd6e0874c57d044a061c87a6f365", "ptbr": "O cultivo é mais rápido no Pavilhão Espiritual da Seita"}
+{"id": "LocalText/schoolSloganDesc312", "revision": "2dea8a210a37f5dea2015bfeea556e3dd1ba6e0eb6c651513fb3a7eaf9ec21b8", "ptbr": "Maior chance de sair em segurança em território de seita inimiga"}
+{"id": "LocalText/schoolSloganDesc313", "revision": "f2e7f0faace159dd47adcd28daaa148335c71beeb6c0520c9765e732554841eb", "ptbr": "Mais fácil aprofundar relações com seitas hostis"}
+{"id": "LocalText/schoolSloganDesc314", "revision": "6413f69beae79a09220218910db0abafd87c28672c5d041bfffa22267c081c9e", "ptbr": "Menos perdas quando pontos de recursos são saqueados"}
+{"id": "LocalText/schoolSloganDesc315", "revision": "c80b6037ddfc4f7b8e803fdba2ec53ba99547c6cc3bb9d801801cc06838d7aa4", "ptbr": "Proibido: fofocar com seitas hostis sobre a Seita"}
+{"id": "LocalText/schoolSloganDesc316", "revision": "b175c155eeef0f54e02dcd6a8798f6ae018cefe908787a6a32b76600565ce37f", "ptbr": "Proibido: estabelecer relações familiares com membros de seitas hostis"}
+{"id": "LocalText/schoolSloganDesc317", "revision": "7c6d0b732d583317cc5307820623d8248900b1a5ed0471f26cdf06e233bc4b06", "ptbr": "Proibido: furto no próprio território da Seita"}
+{"id": "LocalText/schoolSloganDesc318", "revision": "cb7b90bec2c2eff24e365c1d1c17235b533545d33d1ab5545d141795dbde353c", "ptbr": "Proibido: fofocar sobre inimigos com outras seitas"}
+{"id": "LocalText/schoolSloganDesc321", "revision": "b44c73bb8d2916c6cf6be42fae136ea864af16ea9ed8a46d9e2e316da7fc9f12", "ptbr": "Outras seitas têm Afinidade com a Seita mais facilmente"}
+{"id": "LocalText/schoolSloganDesc322", "revision": "3fed34d93d6f00596e719da767af9a2972c7dce6c089f50262aef802bfba18b2", "ptbr": "Mais fácil aprofundar relações com seitas hostis"}
+{"id": "LocalText/schoolSloganDesc323", "revision": "dc7ff99b5a3a2265f8ce48abe6ed550dccc6d1c306da03451a3fb972c67bc309", "ptbr": "Chance de Discípulos morrerem nas Missões reduzida"}
+{"id": "LocalText/schoolSloganDesc324", "revision": "b2755a03848e6d81e40fe11a41ea7b159bc104f60012e2de27047f21432974a2", "ptbr": "Mais recompensas dos Debates entre Discípulos de Seita"}
+{"id": "LocalText/schoolSloganDesc325", "revision": "6252ba92f7b80b97f55e8fb60b5b4282d9e2cddf8d7c1222c0f7a0391a2005e9", "ptbr": "Proibido: furto no próprio território da Seita"}
+{"id": "LocalText/schoolSloganDesc326", "revision": "e18632eef245aa86675ea5b332e672dee0e81e1c73f5850a2a5e8c1617383bdb", "ptbr": "Proibido: estabelecer relações familiares com membros de seitas hostis"}
+{"id": "LocalText/schoolSloganDesc327", "revision": "8ca684e7c7df2ce48d8ba5de6548ae36c1aedf7ce354b38ff808482053e4443b", "ptbr": "Proibido: conversar com posições hostis sobre a Seita"}
+{"id": "LocalText/schoolSloganDesc328", "revision": "74a9c75c3492505135c96ac1baa7095b14adbed5565d89d652273ecb78ae508d", "ptbr": "Proibido: pedir itens a posições hostis"}
+{"id": "LocalText/schoolSloganDesc411", "revision": "1d9969f9e1643d41dc3a4d1fb8e1930cea576b35a913ae48414820bbc199c7a9", "ptbr": "Maior taxa de sucesso nas Missões de Seita dos Discípulos"}
+{"id": "LocalText/schoolSloganDesc412", "revision": "ad5f4dfaa89f7db8003b563ac953ec5de8286cf146e84c6e84832eba5fcf7090", "ptbr": "Mais Missões renovadas por mês"}
+{"id": "LocalText/schoolSloganDesc413", "revision": "13205fce3d898df4451b76f350bc9fc25bc1f5a65d1d750f3219aa07d146f99e", "ptbr": "Menor taxa de mortalidade nas Missões dos Discípulos"}
+{"id": "LocalText/schoolSloganDesc414", "revision": "c93f36c580717f336cddd73bf1354d76d204f3f6b0e54149fce184a58e492415", "ptbr": "Recompensas das Missões de Seita mais generosas"}
+{"id": "LocalText/schoolSloganDesc415", "revision": "98d7e5ae5fc2a36d24fcd164720b6ba6b2c899bb51090242ef2aa97b86ef66e1", "ptbr": "Proibido: dar itens à posição hostil"}
+{"id": "LocalText/schoolSloganDesc416", "revision": "7e34dd6511b211afecf5b7f2a0fe73f16d25a9c8a0e26e3f5809f4759becb0b4", "ptbr": "Proibido: Cultivo Duplo em território de seita inimiga"}
+{"id": "LocalText/schoolSloganDesc417", "revision": "09b1f8ca7fcb35eabb7e98e409181aa94320c04c3bd4485af6a8f069bf38e8e4", "ptbr": "Proibido: roubar de pessoas da mesma posição"}
+{"id": "LocalText/schoolSloganDesc418", "revision": "c37d6b35ab48506070c99ac8f3976629f5ca135e6d65e30199474efe03a52a1a", "ptbr": "Proibido: atacar personagens com Afinidade positiva"}
+{"id": "LocalText/schoolSloganDesc421", "revision": "0797bada061a695931151b3e44eb9648c43b205126720f2b8ab207d098f86270", "ptbr": "Maior eficiência em ganhar recursos dos pontos de recursos"}
+{"id": "LocalText/schoolSloganDesc422", "revision": "5e76e352d1d8aa5c445dfa5a2a495b9efe007e89d4309c33535e5909906b76d4", "ptbr": "Vigor dos Discípulos da Seita aumentado"}
+{"id": "LocalText/schoolSloganDesc423", "revision": "3b7d4a0fb6dcc665f8adf6532a8f631994de6498f7b8b3ea9a3c6521ca63afbb", "ptbr": "Ficar mais próximo das seitas amigas"}
+{"id": "LocalText/schoolSloganDesc424", "revision": "41732e159aa4f61cff808a90ab272b5f77bb02fada6d8770d925b3095bb094c6", "ptbr": "Mais recompensas dos Debates entre Discípulos de Seita"}
+{"id": "LocalText/schoolSloganDesc425", "revision": "c63868dbc39c655af29d8747cda52935b919c6f2ae61cf2d38929fce09ed34cd", "ptbr": "Proibido: Cultivo Duplo com seita inimiga"}
+{"id": "LocalText/schoolSloganDesc426", "revision": "f47ada63192d56cbea4d40a83ab2753ed1ce23db0de59e7fd89ca903176e6522", "ptbr": "Proibido: dar itens à posição hostil"}
+{"id": "LocalText/schoolSloganDesc427", "revision": "280d2c02fab0b4933a1f45cba52d52d34e5c530aa1f2b6a043a2389f09a615e6", "ptbr": "Proibido: pedir itens a posições hostis"}
+{"id": "LocalText/schoolSloganDesc428", "revision": "b4ad1891fcca71d67a5fc444953e4910dd970292135028023eda0e202c089d8b", "ptbr": "Proibido: estabelecer relações familiares com membros de seitas hostis"}
+{"id": "LocalText/schoolSloganDesc431", "revision": "01c92487ff820cf3627212f646fccee9da1170f545fd7103c45836fb33b817d3", "ptbr": "Duelos entre Discípulos da Seita dão recompensas maiores"}
+{"id": "LocalText/schoolSloganDesc432", "revision": "a4498c3f26ce8081495d04cf504824c3c8c7426cb4f1594b252c8923ee5cfa80", "ptbr": "Mais Manuais produzidos pela Biblioteca de Manuais"}
+{"id": "LocalText/schoolSloganDesc433", "revision": "ec1509c2862fd9f6629dd03960a65c23ca717c51c65c0ed2852de0855262a9c9", "ptbr": "Menor chance de Discípulos se ferirem nas Missões"}
+{"id": "LocalText/schoolSloganDesc434", "revision": "3fcea6f1afad7151746e37d055c2040def696970cd8995f4b38956be67a33387", "ptbr": "Territórios podem ser expandidos com mais facilidade"}
+{"id": "LocalText/schoolSloganDesc435", "revision": "5f3b95750d775fbb5d32cd27136256a08f9954694b0596ea61f33e67abebfd7c", "ptbr": "Proibido: Cultivo Duplo com pessoa da posição hostil"}
+{"id": "LocalText/schoolSloganDesc436", "revision": "9b29919f23d85ec25d5e552e1461139d8d3fca1cb3e306bc69a9414474271600", "ptbr": "Proibido: atacar Discípulos de seitas amigas"}
+{"id": "LocalText/schoolSloganDesc437", "revision": "bef0ac6f27058336caa7730088e7315ba40efdd3ee98086990ad2975e558a480", "ptbr": "Proibido: pedir itens a posições hostis"}
+{"id": "LocalText/schoolSloganDesc438", "revision": "a29feecbaf3ce1f4c2aaf4d8602f2b41388d7ea5c2c40b9c6fa2ce9ef29cb37f", "ptbr": "Proibido: roubar de pessoas em posições semelhantes."}
+{"id": "LocalText/schoolSloganDesc441", "revision": "61218f03af0b39d98c550ea02e19510dbcb8960926854d32c5fbda9fed27f9e3", "ptbr": "Menos contribuição necessária para trocar itens na Seita"}
+{"id": "LocalText/schoolSloganDesc442", "revision": "20d677e0ddfe5ba3fe10a954a0b874dcaad49bfafb3357454527b1677763f360", "ptbr": "Maior chance de sair em segurança em território de outra seita"}
+{"id": "LocalText/schoolSloganDesc443", "revision": "ea679f7bbba86de6b2cb7e3851ba81212b1c643d4924faa77d6e70bb20e53ee8", "ptbr": "Duelos entre Discípulos da Seita dão recompensas maiores"}
+{"id": "LocalText/schoolSloganDesc444", "revision": "1b0dfc26762607a71f440af1c3464da4e1ded748c02d95b1b2a61fd7df15a8e2", "ptbr": "Maior ganho de impostos em território da Seita"}
+{"id": "LocalText/schoolSloganDesc445", "revision": "460957b3c15132bac66a90a8ed9b8a70a68291e0543f01d13e15d5f45bce3cb0", "ptbr": "Proibido: cavar túmulos em território da Seita"}
+{"id": "LocalText/schoolSloganDesc446", "revision": "9f20b9cad2ffac6ca3101bbfa6b1ef0c36fcbf717c4ea9a5bdb88c435a1f2c2d", "ptbr": "Proibido: furto no próprio território da Seita"}
+{"id": "LocalText/schoolSloganDesc447", "revision": "801266a34d97533f3e4cae9ce6b0e015fbef758edf395235f656997a09e2c39d", "ptbr": "Proibido: pedidos a seitas inimigas"}
+{"id": "LocalText/schoolSloganDesc448", "revision": "6b57e268e2a360a30aef6bbaf88e237be48136efdd1da8f25a40be55f48352ce", "ptbr": "Proibido: convidar pessoa da posição hostil"}
+{"id": "LocalText/schoolTaskLobby_allotStudent", "revision": "ee6ee1958fb4baefad9a95ce9a55152963e1d79f2d404b47099e620f861b956e", "ptbr": "Alocar Discípulos"}
+{"id": "LocalText/schoolTaskLobby_andingdu", "revision": "533807ac2a68a2cb49aa3894a87eafb00506c1a925438ba1ba81a2d86e9a7754", "ptbr": "Estabilidade"}
+{"id": "LocalText/schoolTaskLobby_bigElderClassDescTitle", "revision": "f9d77e244937a719b283d5f4618c2dce25d7556799be9b6b6c27d70aed6b9afb", "ptbr": "Relatório de missões do último mês de {0}:"}
+{"id": "LocalText/schoolTaskLobby_bigElderDesc", "revision": "8ba8cd138729b723311e74dd4ed09664cacb19117b1992b4123584e227269211", "ptbr": "No total, {0} missões atribuídas e {1} concluídas."}
+{"id": "LocalText/schoolTaskLobby_bigElderDescTitle", "revision": "604cf9455b2b38a004e3e8a14ca6afba8f7c95be1dd9e4e7b399f26622239686", "ptbr": "Relatório total de missões de {0}:"}
+{"id": "LocalText/schoolTaskLobby_canAllotNum", "revision": "63a09e456f4508c59461a0a7b7ef90b4327a2714ae2b665ad78c67623365f438", "ptbr": "Discípulos disponíveis:"}
+{"id": "LocalText/schoolTaskLobby_mingyu", "revision": "88e61c89f2358cdee27bedcf9e4b062c76efae4bcce5ad55c591a6b353b44600", "ptbr": "Prestígio da Seita"}
+{"id": "LocalText/schoolTaskLobby_normalLogDesc", "revision": "66f3891183bf4b9f4c366954861c654e0bba3abb863245fbce68ecc229c921e5", "ptbr": "{0}: {1} missões comuns atribuídas, {2} concluídas."}
+{"id": "LocalText/schoolTaskLobby_qingbao", "revision": "d392751a781bd813f8de42b68aba355cf68fa675977122cd39634ba7641212ff", "ptbr": "Informações"}
+{"id": "LocalText/schoolTaskLobby_renkou", "revision": "d3e04cff0029c3d95e3224e4be503b29ede70398b5cf2693806be7171f6c3a74", "ptbr": "População"}
+{"id": "LocalText/schoolTaskLobby_schoolAdd", "revision": "305bea2bd08d15ca1e464b300ed94d0ff8fddd99e33de1702f956a14a13969b0", "ptbr": "Benefício da Seita:"}
+{"id": "LocalText/schoolTaskLobby_schoolGet", "revision": "2c93c34619e1b59f0291259a691b9b4e9e41ccb94ea25264262210efc301d57c", "ptbr": "Ganho da Seita:"}
+{"id": "LocalText/schoolTaskLobby_specialLogDesc", "revision": "f2b3fda98305f688f93697e1cbbdc1447cfb8f209617a7dabf63fa2f9e23e94e", "ptbr": "{0} missões especiais atribuídas, {1} concluídas."}
+{"id": "LocalText/schoolTaskLobby_studentAllot", "revision": "8e86a7867ba2bb503d48b42b89976da9f00f55e345984cfd36cde12bd40a63d1", "ptbr": "Alocação de Discípulos:"}
+{"id": "LocalText/schoolTaskLobby_wasAllot", "revision": "7fa645d96ee0635f1997dd2bace8374caf6fbed084c78b35c3cf6fbe3ee9f084", "ptbr": "Alocados: {0}/{1}"}
+{"id": "LocalText/schoolTaskLobby_willGet", "revision": "15fa9bd678f9633746ef7584f76463308c798635da74d5751e6669e7f5bb968f", "ptbr": "Benefício estimado:"}
+{"id": "LocalText/schoolTaskLobby_zhongchengdu", "revision": "6f3a7aff7289e8d8b6541c7b3be186913ddaeace69a1b778029b7fb01948547e", "ptbr": "Lealdade"}
+{"id": "LocalText/schoolWar_dazhenmingzi", "revision": "2244a0f14f80e38234ad3ef81e06d74ae903352b386db8ed23eb353532abcb4b", "ptbr": "Durabilidade da Matriz da Seita"}
+{"id": "LocalText/schoolWar_eye_1", "revision": "0c26437cb64c0edf80ec50397944a53898c7a244af4fc9a620e5ba62a3380a70", "ptbr": "Núcleo de Matriz: Li"}
+{"id": "LocalText/schoolWar_eye_2", "revision": "a909eefebd43ea00a5281a5d0d668c552a742b545b4b2a02bd7b3d720bfe665d", "ptbr": "Núcleo de Matriz: Dui"}
+{"id": "LocalText/schoolWar_eye_3", "revision": "d07e09071f6c41614f9358ebe12084c3d6b954c5e9c886b548e0115c40ea33b5", "ptbr": "Núcleo de Matriz: Zhen"}
+{"id": "LocalText/schoolWar_eye_4", "revision": "b8a5750a187c3a9b3b8c87fce4d4901e1b6cd12331edc6ed907f8dee3113e45b", "ptbr": "Núcleo de Matriz: Qian"}
+{"id": "LocalText/schoolWar_eye_5", "revision": "b462808cdb601128cbd004a0b2713e3c5ffa0adef4823568d263ead2217434f8", "ptbr": "Núcleo de Matriz: Kun"}
+{"id": "LocalText/schoolWar_tip", "revision": "8bd8639b50d16780128112db29672b7a1ba5b8a869689eab56bd8fda757bea2e", "ptbr": "<color=red>{0}</color> está ativo. Todos os discípulos, concentrem os ataques nele!"}
+{"id": "LocalText/schoolWar_tip1", "revision": "b0e7dd91ce2119a85a2d017f78682d11d145d2cc8f94fc5d8b03204777db54cd", "ptbr": "Derrotem os Guardiões rápido, ou a matriz do inimigo aniquilará todos os invasores"}
+{"id": "LocalText/school_fenduoming", "revision": "e20bb9457649246956f026c0bac3b69e6bbe62f60c33a6ace2c00b7f9e09ee8d", "ptbr": "Ramo {0}"}
+{"id": "LocalText/school_level_1", "revision": "78e01f6a928964f23e05517fa1a324583836e23805730630efbb514027411d00", "ptbr": "D"}
+{"id": "LocalText/school_level_2", "revision": "2bd0830a524958b1616fccf4fa5e3fc745bb80837603c6c09c6dd29c118cb779", "ptbr": "C"}
+{"id": "LocalText/school_level_3", "revision": "0f2c8e4c03784c75932dfb8a8ea5c875c9956964434564c40d691756cae931e9", "ptbr": "B"}
+{"id": "LocalText/school_level_4", "revision": "7de57d4baafc8b7bc9e57c7f9bd346fc7df0dc1041303ce722f2e52b93b94e51", "ptbr": "A"}
+{"id": "LocalText/school_meikong", "revision": "2cd5d74bbb5c21e2fee2405c4ddb749d65d079c44a9faad8ca751b637700d112", "ptbr": "Já atacando outra Seita."}
+{"id": "LocalText/school_meiqian", "revision": "da9cca4fcc02c554c4562a45a82392930f65b02857b18e8785c4d6862292e1e8", "ptbr": "Recursos insuficientes."}
+{"id": "LocalText/school_meiren", "revision": "7fe3f4f25c49e14e2c384c35cc1ad9fd9961f32a9f82fb53956b36d48c42db48", "ptbr": "Unidades prontas para batalha insuficientes."}
+{"id": "LocalText/school_shapan", "revision": "4a9690b496c0a658c34b52274a5a7913892f1035205a4f72fde0d9b19c9f31bd", "ptbr": "Sandbox da Seita"}
+{"id": "LocalText/taskDesc2110521", "revision": "fd381d937d60c4a41ee925ea35d370ff8b5eb53aca6984b36513f51d9c01481d", "ptbr": "A senhora do Leviatã, <b>Bingyi</b>, apareceu perto do Rio Wei. Vá e confira."}
+{"id": "LocalText/taskDesc2110522", "revision": "112cb3c7ea747f681df0f5205d3a86dd7cbc00e708028426f61658d8e9fac94d", "ptbr": "Uma aura poderosa surge de repente perto do <b>Rio Wei</b> de Mu Xian. Você quer investigar?"}
+{"id": "LocalText/taskName2110521", "revision": "cd871127c009b60890a0bce4372bd26e9b40934cf4ba281a4fb40a6cbc817d67", "ptbr": "Bingyi do Wei"}
+{"id": "LocalText/taskName2110522", "revision": "1950cb05312e9364d2547fecc82a2426548a31b8d1fb30a0c20c79cbab822415", "ptbr": "Poder do Wei"}
+{"id": "LocalText/troubleDesc10101", "revision": "ea979f7e1b1b7d5baed17331d34ab650d1487abd5682c282ac016df5e49d8164", "ptbr": "{1}"}
+{"id": "LocalText/troubleDesc10201", "revision": "e072fd2f1e2b593edda3475c1c69bc4938683cca259add1e0260380aee8bb439", "ptbr": "{1}"}
+{"id": "LocalText/troubleDesc10301", "revision": "a45c0c25d784889bacd40db68074d71d08dcace5833383d917cd818afd29ed38", "ptbr": "Um Artefato {0}."}
+{"id": "LocalText/troubleDesc10401", "revision": "447627feeae83301015b43b54b6a0509a74b1147ba126c637318cd0f6c4ead35", "ptbr": "Uma Montaria {0}."}
+{"id": "LocalText/troubleDesc10501", "revision": "e267c2ae26002b67d73a0ce0585577cc56519baa20c0ffa284c999a7a28d6ef2", "ptbr": "Um Anel {0}."}
+{"id": "LocalText/troubleDesc10601", "revision": "42eb6832482aa466a42ebef79dec215933f8f6d79e1d4bcce5ec0fdc855847d4", "ptbr": "{2} {3} {1}"}
+{"id": "LocalText/troubleDesc10701", "revision": "939c039e750465404486c5bb0f4fc9634d40a269b50e43275ebcc0ee3edbc526", "ptbr": "{0}"}
+{"id": "LocalText/troubleDesc10801", "revision": "1ff7fc03abb6126c1c29fa47342104727a14d57b683e567d2b39e3c99d6accf2", "ptbr": "{1}"}
+{"id": "LocalText/zengsong_biaoti", "revision": "cc9fbb42a44ceffe8b65c6a3097e73c3961cd2d4de0e0643dc7ba0f1419f8dbc", "ptbr": "Item de {0}"}
+{"id": "LocalText/zengsong_jujue", "revision": "566e81934b5dbe6604941dfbb3e555f11900e271b4335fc2b9293ccd089bb4bd", "ptbr": "Recusar"}
+{"id": "LocalText/zengsong_shouxia", "revision": "93490be66f4a58981c1345acea57f15a095afe951b7860be84787422fae8d341", "ptbr": "Aceitar"}

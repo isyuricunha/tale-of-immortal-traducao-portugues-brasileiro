@@ -845,3 +845,21 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Create Branch / Full Relocation | Criar Ramo / Realocação Completa | — |
 | Small Dragon Vein / Small Herb Garden / Small Ore Deposit / Small Ruins | Pequena Veia do Dragão / Pequeno Jardim de Ervas / Pequeno Depósito de Minério / Pequenas Ruínas | eventos fortuitos |
 | Backup Disciple | Disciplina reserva | escola |
+
+### Lote 0065 (Sistema de seita: departamentos, missões, lemas, guerra de seitas, Corações de Dao)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Mission Hall / Recruitment / Patrol / External Affairs / Construction / Treasure Department | Salão de Missões / Recrutamento / Patrulha / Assuntos Externos / Construção / Departamento do Tesouro | departamentos da seita |
+| Sect Tryouts / Initiate | Seletiva da Seita / Novato | — |
+| Sect Array / Array Core | Matriz da Seita / Núcleo de Matriz | guerra de seitas (Li, Dui, Zhen, Qian, Kun mantidos) |
+| Sect Prestige / Loyalty / Stability / Population | Prestígio da Seita / Lealdade / Estabilidade / População | atributos da seita |
+| Last Breath | Último Suspiro | tag <r> preservada |
+| Taoist Seed / Taoist Mind | Semente de Dao / Coração de Dao | transmissão entre cultivadores |
+| Essence/Sword/Longevity/Spirit Seed & Heart | Semente/Coração da Essência, da Espada, da Longevidade, do Espírito | Caminho da Longevidade (heart 3) |
+| Rewrite Destiny | Reescrever o Destino | pós-rompimento |
+| Dual Cultivation prohibitions (slogans) | Proibido: Cultivo Duplo … | 68 lemas de seita traduzidos |
+| Sect Sandbox | Sandbox da Seita | — |
+| Bingyi (unidade/unidad gélida) | Bingyi / Bingyi Gélida | — |
+| cenouras (Elixir/Wind/Earth/Vigor/Gangue/Glyph Carrot) | Cenoura de Elixir / do Vento / da Terra / de Vigor / de Gangue / de Glifos | presentes da Bingyi |
+| Flying Canoe | Canoa Voadora | realocação da seita |
