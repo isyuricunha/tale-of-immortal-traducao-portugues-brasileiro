@@ -1020,3 +1020,22 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Secret Letter / Mysterious Letter / Mysterious Object | Carta Secreta / Carta Misteriosa / Objeto Misterioso | — |
 | Divine Tale of the Heavenly Wyvern (do lote 74) | Conto Divino da Serpente Alada Celestial | — |
 | Técnicas de fera (~100 nomes) | Vento de Salgueiro, Folhas e Pétalas, Broto de Bambu, Fungo Relâmpago, Explosão de Lava, Chuva de Areias, Inferno Ígneo, Lápide Letal, Maldição do Trovão, Chuva Corrosiva, Caldeirão do Dragão de Água, Mil Globos Oculares etc. | tokens &...& preservados |
+
+### Lote 0076 (Tribo Feng e as Montanhas do Submundo, resgate de Feng Pingmo, Dangkang e Nether Crystal)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Nether Mountains / Nether Air / Nether Crystal | Montanhas do Submundo / Ar do Submundo / Cristal do Submundo | cadeia principal da tribo Feng |
+| Nether Aired (congenital trait) | Ar do Submundo | traço congênito negativo |
+| Feng tribe / Feng Yunchuo / Feng Pingmo / Feng Lixi / Feng Xiaomeng / Feng Jiujiu | tribo Feng / Feng Yunchuo / Feng Pingmo / Feng Lixi / Feng Xiaomeng / Feng Jiujiu | personagens |
+| Mystery Man Jo / Immortal Jo | Homem Misterioso Jo / Imortal Jo | — |
+| Aether Breath Manual | Manual do Hálito do Éter | técnica de retenção de respiração |
+| Brocade Silk | Seda de Brocado | comunicação por escrito |
+| Cold Flame / Everfrost | Chama Fria / Gelo Eterno | — |
+| Hundred Thousand Hills | Cem Mil Colinas | — |
+| Nether Beast / Monster / Demon | Fera do Submundo / Monstro / Demônio | inimigo selado |
+| Dangkang / Blighted Tree | Dangkang / Árvore Mirrada | — |
+| Nether Crystals (skill) | Cristais do Submundo | técnica de fera |
+| Soulbone Shackle / Bone Shield / Wrath of Tiangang | Corrente de Osso de Alma / Escudo de Ossos / Ira de Tiangang | técnicas 794188/788188 |
+| Jimeng Cauldron | Caldeirão Jimeng | — |
+| golden barrier (ming shou fa zhen) | barreira dourada | aviso de batalha de feras |
