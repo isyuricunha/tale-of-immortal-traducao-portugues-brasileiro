@@ -1653,3 +1653,17 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | {call|B|A} / {relation|C|A} / {gender|C} / {post|A} / {school|A} / {grade|A} | tokens intactos | templates de chat |
 | Cut from the same cloth | feitos da mesma faz | expressão |
 | Chicken Leader / Commander / Marshal / Deity | Líder / Comandante / Marechal / Divindade das Galinhas | títulos de galinha |
+
+### Lote 0113 (Chats de opinião, vingança e emboscadas de mente enfraquecida)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| chalk and cheese | queijo e requeijão | equivalente de expressão, não literal |
+| a sight for sore eyes | um alívio para os olhos | equivalente |
+| class act | fino como ninguém | equivalente |
+| shady, sanctimonious, lowdown SOB | hipócrita sombrio e canalha de marca maior | insulto recorrente |
+| narrow-minded and vengeful | de mente estreita e vingativo | recorrente |
+| Righteous ones / Demonic ones | os justos / os demoníacos | facções 正/魔 |
+| meet your maker | encontrar o seu criador | recorrente |
+| draw steel / Draw steel! | desembainhe o aço | recorrente |
+| {relation|X|B} / {gender2|X} / {item} | tokens intactos | vingança por terceiros |
