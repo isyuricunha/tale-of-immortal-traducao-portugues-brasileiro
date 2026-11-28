@@ -985,3 +985,22 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Heavenly Ranking / Rookie-Hero-Philosopher-Saint-Master Board | Ranking Celestial / Painel de Novatos/Heróis/Filósofos/Santos/Mestres | painéis por região |
 | Freeze titles (12) | Congelamento de Lâmina/Lança/… | contra o N.º 1 |
 | Realm pairs (descs de obtenção) | Reino de Refinamento de Qi e Fundação; Condensação de Qi e Núcleo Dourado; Espírito Original e Alma Nascente; Formação de Alma e Iluminação; Renascido e Transcendente | — |
+
+### Lote 0074 (Aldeia da Montanha das Feras, Bambuki e a Escama de Dragão Esmeralda, Pavilhão do Coração de Dao vs Templo da Mente Fulminante)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Divine Tale of the Heavenly Wyvern (4 vol.) | Conto Divino da Serpente Alada Celestial Vol. 1-4 | livro de lore completo traduzido (Primeiro Encontro, A Provação, Onda de Monstros, Assumir a Forma de Dragão) |
+| Beast Mountain Hamlet | Aldeia da Montanha das Feras | nome antigo da Aldeia da Montanha do Dragão |
+| Mang / Zao / Qian / Han / Mao / Wayfarer | Mang / Zao / Qian / Han / Mao / Andarilho | personagens do livro |
+| Earthshaking Cauldron | Caldeirão que Abala a Terra | artefato do falecido Senhor Dragão |
+| Emerald Dragon Scale / Dragon Saliva Gully | Escama de Dragão Esmeralda / Desfiladeiro da Saliva do Dragão | tesouro da aldeia |
+| Sword Bambuki | Bambuki de Espada | — |
+| Taoist Mind Pavilion / Mindsnap Temple | Pavilhão do Coração de Dao / Templo da Mente Fulminante | facções rivais |
+| Bitterfly / Left Protector / Priestess | Bitterfly / Protetor da Esquerda / Sacerdotisa | Templo da Mente Fulminante |
+| Holy/Unique Taoist Seed | Semente de Dao Sagrada / Única | — |
+| Taoist Devine Tree / Ward Pool | Árvore Divina do Dao / Piscina de Proteções | tesouros das facções |
+| Danghu (ave) / mythical Fox / Crab King | Danghu / Raposa mítica / Rei Caranguejo | presentes das facções |
+| Eye of Providence | Olho da Providência | proteção do save |
+| Mirage Pot / Mythical Gourd / Imp | Pote Miragem / Cabaça Mítica / Imp | talentos de elixir |
+| High Dragon Birth / Fine Dragon Gathering / Abyss Dragon / Dragon Roar | Nascimento de Dragão Superior / Reunião de Dragão Fino / Dragão do Abismo / Rugido do Dragão | destinos do Dragão Seguidor |
