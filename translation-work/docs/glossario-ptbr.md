@@ -1228,3 +1228,14 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Damage test dummy (damgeTest) | boneco de teste de dano (Praticar) | Reino de Pau de Madeira |
 | Mod framework prompts | estrutura de mods (version.dll) | — |
 | Save file issue helpers | auxiliares de arquivo de save e backups | — |
+
+### Lote 0088 (Hálitos de monstro, perícias de vida dos Imps e o Imp trapaceiro)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| ...'s / ...s' Breath (36 nomes + 36 dicas) | Hálito de [monstro] condensado. [Atributo] [+/-x%] | destinos da Cabaça Mítica; possessivo singular e plural |
+| potmonSkillLifeDesc (241) | Chance de obter [item] ao aventurar pelo mundo | padrões: chance/mais/raridade/equipe; itens com tag <o> |
+| Imp narrative (8100xxx) | Sábio Tianbao e o Imp, peritos roubados, Desvio de Qi, caroços de fruta | histórias de aventura do Imp |
+| Form-changing / Mythical Gourd -- Teaming -- Adventure Log | Mudança de Forma / Cabaça Mítica -- Equipe -- Registro de Aventura | — |
+| Qi Deviation | Desvio de Qi | — |
+| Stat Book | Livro de Atributos | — |
