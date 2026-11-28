@@ -2211,3 +2211,28 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | appreciative eyes | olhos apreciadores | frase do pássaro |
 | Three-legged Crow | Corvo de Três Pernas | lote 135 |
 | kaox: 1510xxx | mantidos verbatim | lote 75 |
+
+### Lote 0138 (Vinganças, pedidos de item e debates de caminho)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Body Reconstruction | Reconstrução de Corpo | ressurreição |
+| your life is forfeit | a vida sua está perdida | ameaça |
+| beat you bloody | espaná-lo-ei até sangrar | ameaça |
+| pay in blood | pagamento em sangue | vingança |
+| cut you into pieces | partir em pedaços | ameaça |
+| grudges, old and new | rancores, velhos e novos | vingança |
+| do-good phoneys | bondosos falsos | desprezo dos demoníacos |
+| birds of a feather | dois dedos de mão | idiomática (lote 133) |
+| hit the nail on the head | acertou na mosca | idiomática |
+| distance yourself | distanciar-se | conselho |
+| draw a line | traçar uma linha | conselho |
+| crazy talk | conversa louca | rejeição |
+| branch school | escola de ramo | seita |
+| a far cry from | está a léguas de | idiomática |
+| token of your esteem | sinal de sua estima | pedido |
+| let go of grudges | largar os rancores | reconciliação |
+| committed theft | cometeu furto | acusação |
+| disregarding the Sect's friendship | desprezando a amizade da Seita | emboscada |
+| {garde} token | typo do EN mantido verbatim | 21502 |
+| {gradeV|1|B} token | token de reino seguinte mantido | pedidos |
