@@ -1737,3 +1737,12 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | No hard feelings | Sem ressentimentos | recorrente |
 | caravan | caravana | alvo de roubo |
 | Great Path | Grande Senda | cultivo em casal |
+
+### Lote 0119 (Vinganças contra os próprios Mestres e Discípulos)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| both be my Masters | ambos os meus Mestres | lealdade dividida |
+| both be my Disciples | ambos os meus Discípulos | lealdade dividida |
+| Don't expect any mercy | Não espere misericórdia alguma | recorrente |
+| You should not have wounded/killed | Não devia ter ferido/matar | recorrente |
