@@ -2346,3 +2346,28 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | spineless | sem espinha dorsal | fofoca |
 | {getUnitProp|A} tokens | tokens de item dinâmico mantidos | extorsão |
 | {appellationName|101|A} / {appellationLossVal|101|lossType_1|A} | tokens de título mantidos | desafios de appellation |
+
+### Lote 0143 (Demônios do Submundo e o exército do imperador)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| color-changing Nether Demon | Demônio do Submundo mutante | raça lendária |
+| mortal enemies | inimigos mortais | lore |
+| ghostly sneer | sorriso espectral | descrição |
+| rasping voice | voz rouca | descrição |
+| frightened out of their wits | apavorado | descrição |
+| Cultivator Alliance member | membro da Aliança dos Cultivadores | vítima |
+| demonic patterns | padrões demoníacos | transformação |
+| Breakthrough Realm | Reino de Ruptura | monstro |
+| bottleneck | gargalo | devoração |
+| chasm | abismo | visão do submundo |
+| Underworld passage | passagem do Submundo | lore |
+| pawn | peão | submissão |
+| my emperor's edict | o edito do imperador meu | guerra |
+| traitor | traidor | duelo entre demônios |
+| retake territory | retomar o território | facções |
+| taboo | tabu | punição tribal |
+| die for sin | morrer pelo pecado | punição tribal |
+| life-and-death duel | duelo de vida ou morte | recorrente |
+| demonic patterns flicker like breathing | cintilam como se respirassem | transformação |
+| colour-changing demon lore | demônios devoram os seus para se fortalecerem | lote 143 |
