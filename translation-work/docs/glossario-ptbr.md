@@ -925,3 +925,17 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Steamed Chicken With Mushrooms / Spicy Bamboo Soup / Sweet Soup / sour plum soup | Frango no Vapor com Cogumelos / Sopa Picante de Bambu / Sopa Doce / sopa de ameixa azeda | pratos do drama 1600 |
 | Sect Arena | Arena de Seitas | consolidado do lote 63 |
 | Charge | Investida | batalha 61 |
+
+### Lote 0070 (Dramas de visita aos prédios da seita, realocação de discípulos, baús G1-G5)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Redeploy Disciples / Expel Disciples | Redispor Discípulos / Expulsar Discípulos | administração da seita |
+| True Disciples | Discípulos Diretas | consolidado do lote 67 |
+| Downpour Pool | Poça de Chuva Torrencial | Reescrever o Destino especial da Júnior |
+| Junior's Care / Acting Sect Leader etc. | Cuidado do Júnior / Líder de Seita Interino | cargos interinos |
+| G5 Agarwood/Fine Gold/Dark Crystal Chest | Baú de Pau-rosa/Ouro Fino/Cristal Sombrio G5-G1 | itens |
+| Eight Trigram Skills | Técnicas dos Oito Trigramas | tarefa de palestra |
+| Council Hall | Salão do Conselho | consolidado do lote 66 |
+| Hospital (seita) | Hospital da Seita | — |
+| Champion (torneio) | Campeão | — |

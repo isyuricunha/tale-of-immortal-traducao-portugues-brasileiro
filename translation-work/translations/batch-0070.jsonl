@@ -1,0 +1,500 @@
+{"id": "LocalText/UISchoolHononr_member", "revision": "eaa418ae63fec3dd7320c8cd43e8b6757b4492ef17f228cde4ede6a0e8ad705a", "ptbr": "Participante"}
+{"id": "LocalText/UISchoolHononr_schoolRank", "revision": "ae70184933f179f01dd7cef186c28e708d2765e92d243005e01f8998791f1d50", "ptbr": "Classificação da partida:"}
+{"id": "LocalText/UISchoolHononr_schoolRank1", "revision": "0ebbce939d33a117c0909ead32dafaf16dbd076d4d32cdb6326e8d4af7984536", "ptbr": "Primeiro Lugar"}
+{"id": "LocalText/UISchoolHononr_schoolRank2", "revision": "6150f273fac1772d3d6c6f07e1750b99f468860c02b15502d72de19175eed286", "ptbr": "Segundo Lugar"}
+{"id": "LocalText/UISchoolHononr_schoolRank3", "revision": "82c2c7937a4da754a1df5107ee015536ad62d46560ce4d2f66bf5ba0802d4138", "ptbr": "Último Lugar"}
+{"id": "LocalText/UISchoolHononr_schoolRewardTip", "revision": "4c8ec31c5ceafa12ca391c968306db8db0e6c9af291124b081b256152207a42f", "ptbr": "Resultados excelentes que alcançamos no Torneio de Seitas, deixando todos em êxtase. O Líder da Seita decidiu recompensar todos os Discípulos."}
+{"id": "LocalText/UISchoolHononr_schoolScore", "revision": "13d54bdf953b8c035617f18bcba54039bfa06a349f5c481d4fec0a8011b8dc90", "ptbr": "Placar da Seita:"}
+{"id": "LocalText/UI_jifensaibeizhan_tips", "revision": "24f5ca40c6415cafe9a6d9c48d0f792bb6345d16b6b7122761e3c3600f862e40", "ptbr": "O Líder da Seita vai selecionar os Discípulos que lutam nas partidas. O lado derrotado entra num estado de gravemente ferido e não pode ser despachado."}
+{"id": "LocalText/UI_jifensaimianban_tips", "revision": "acc17a9b2f0d2dcdbaa882a17cfac7964787d4b630db48949c56527d1694cba8", "ptbr": "Depois de cada rodada da Corrida de Pontos, todos os Discípulos que não estão gravemente feridos recuperam 20% da Vida perdida. Depois da Corrida de Pontos, e antes de entrar na"}
+{"id": "LocalText/UI_leitaisai_rule", "revision": "109ac475354e33b0a932b837866aeef37d03244620106a4c33c304afa0ecacad", "ptbr": "1. A <#e92828>Partida de Desafio Aberto</color> termina quando todos os Discípulos participaram dela, ou quando nenhum outro Discípulo da Seita pode participar, e o grande certame da Seita termina.\\n2. As classificações finais do <#e92828>Torneio de Seitas</color> são baseadas na soma do placar da Corrida de Pontos e do placar da Partida de Desafio Aberto para decidir os <#e6ac0e>três primeiros lugares</color>.\\n3. O Discípulo que <#e6ac0e>conquistar mais pontos pessoais</color> será o <#ff7800>Campeão</color>."}
+{"id": "LocalText/UI_leitaisai_tips", "revision": "7c19b509c487f16a9070c1346789e3acf047dc4e6f2088068896f503ba535760", "ptbr": "Durante a Partida de Desafio Aberto, toque no botão em cima para <#791515>subir ao palco</color>. Não é permitido desafiar <#791515>outros membros da sua própria seita</color>."}
+{"id": "LocalText/UI_mibaofenpei_textZhongShang", "revision": "b99337a5336912c939d8cf70e901d21c58b4729be60c43986fd39374cd867af9", "ptbr": "Gravemente Ferido\\nNão Pode Lutar"}
+{"id": "LocalText/UI_mibaofenpei_tips", "revision": "31ae4211cb8891c7bcdc46a4288aed8c82ab69bfe531440561e376510b1b4f75", "ptbr": "Arraste o Tesouro ao Discípulo selecionado para lhe dar. Se o Discípulo estiver gravemente ferido, dê-lhe o Tesouro para se recuperar desse estado."}
+{"id": "LocalText/UI_mibaoge_tips", "revision": "f7051d02f9d1510ee36f6db217e81f65d30b4b40385842f415f3dd18ef190528", "ptbr": "Os Tesouros podem ser concedidos ao Discípulo supervisor na interface de Designação depois que o Cofre termina. Enquanto supervisiona a batalha, você pode ordenar que o Discípulo use o Tesouro."}
+{"id": "LocalText/UI_zhongshangbiaozhi_tips", "revision": "78b3d29e6196af8ba06a2009af3ec40caf9d1da4406738dee98f2eee6c771c2b", "ptbr": "<#791515>Não é possível participar</color> estando <#791515>Gravemente Ferido</color>."}
+{"id": "LocalText/battle_dungeon_name1002111", "revision": "1561b6ad53e9391c2b0125ebbb1c18411b2c7234b49bde3d2517ecebaa3f25ee", "ptbr": "Pequena Veia do Dragão"}
+{"id": "LocalText/battle_dungeon_name1002112", "revision": "a6e7e620e868c992f6158c60496f3a9f7e46860d12d8eb79706e4e2ae05d6247", "ptbr": "Veia do Dragão Média"}
+{"id": "LocalText/battle_dungeon_name1002113", "revision": "4325644fe84d306b9cedcb1df8de34ff43e2609aee217d42ed16984c445a05d0", "ptbr": "Veia do Dragão Grande"}
+{"id": "LocalText/battle_dungeon_name1002114", "revision": "5266b89e60ccc246e6c2bbbb01fe24494e1c160a8baf36c6a4ded6c07dd325a0", "ptbr": "Veia do Dragão Enorme"}
+{"id": "LocalText/battle_dungeon_name1002121", "revision": "b37719778d19d243d379e30c04265ca83dcb3ae59f3dd3bd42d98f9433d7bd27", "ptbr": "Pequeno Jardim de Ervas"}
+{"id": "LocalText/battle_dungeon_name1002122", "revision": "7974047099c2fa604ddd21ca06f835e376d5e893fce5bef8f95cf0a0507cd215", "ptbr": "Jardim de Ervas Médio"}
+{"id": "LocalText/battle_dungeon_name1002123", "revision": "965967f168d1d08cf5895a90c663d12439e47364bc387c8ead2ffb882bd0996c", "ptbr": "Jardim de Ervas Grande"}
+{"id": "LocalText/battle_dungeon_name1002124", "revision": "9b97469fada354d0f6daef075fc4027c5b0c625ab48b3e9b5f545ad06929549d", "ptbr": "Jardim de Ervas Enorme"}
+{"id": "LocalText/battle_dungeon_name1002131", "revision": "a0797eb382c0c083f7637f90a9e794aac7d593589f17be82f507c46125fef756", "ptbr": "Pequeno Depósito de Minério"}
+{"id": "LocalText/battle_dungeon_name1002132", "revision": "9bc94a43c36dc8244dce950e0c8228d17a6a847ffa7031454004aac63d6205f6", "ptbr": "Depósito de Minério Médio"}
+{"id": "LocalText/battle_dungeon_name1002133", "revision": "bce28b1e8b7f5eb2a574cd70ef8b26193f1d0aadc01346ed4bf82321a124f05f", "ptbr": "Depósito de Minério Grande"}
+{"id": "LocalText/battle_dungeon_name1002134", "revision": "08746f0cbc606b28cc02baae757fff72d8d5fb1a3515a93130848bb4bce0deec", "ptbr": "Depósito de Minério Enorme"}
+{"id": "LocalText/battle_dungeon_name1002141", "revision": "aab1e752da8487775a30f390f16f6c28bc726de9d2736b643b67d61c18b21e32", "ptbr": "Pequenas Ruínas"}
+{"id": "LocalText/battle_dungeon_name1002142", "revision": "da200c5f1c157d937f35ad1fc73a26703034efefa263f09166b3d359e0246e45", "ptbr": "Ruínas Médias"}
+{"id": "LocalText/battle_dungeon_name1002143", "revision": "201e7ae9fd7c2c1d979e848b03eb9575577fff4daec4fa1978553109f4078198", "ptbr": "Ruínas Grandes"}
+{"id": "LocalText/battle_dungeon_name1002144", "revision": "eb0f3a02346fda2f90470fcc426f16b7167b003a4b521ed698ba80cddb481d4a", "ptbr": "Ruínas Enormes"}
+{"id": "LocalText/battle_dungeon_name1002211", "revision": "1639d79520c8b3df3a800bb89acbf8b4bc55ce0e78ff133fab05246a4873ac0a", "ptbr": "Pequena Veia do Dragão"}
+{"id": "LocalText/battle_dungeon_name1002212", "revision": "260a07f8362db40c26e2d79938b96f18c45b07c029d000c449829b80bd1f5c26", "ptbr": "Veia do Dragão Média"}
+{"id": "LocalText/battle_dungeon_name1002213", "revision": "cff50dbf2bb1622d343a96f6e2326702b815f1f5fb4918f62875336bfa0e4882", "ptbr": "Veia do Dragão Grande"}
+{"id": "LocalText/battle_dungeon_name1002214", "revision": "42583e066ebfb79988cfa5a60b5eb4b2ddf13935f500b988b0bd1f813355a43c", "ptbr": "Veia do Dragão Enorme"}
+{"id": "LocalText/battle_dungeon_name1002221", "revision": "392a7febbe41a8bbbb8cc45db07041a5dcc0ea888c63af36925c0cebd18575a6", "ptbr": "Pequeno Jardim de Ervas"}
+{"id": "LocalText/battle_dungeon_name1002222", "revision": "47621fa3a531d3a5ea646071e2187edeb9f0b41cfb420020756a54e19127cae3", "ptbr": "Jardim de Ervas Médio"}
+{"id": "LocalText/battle_dungeon_name1002223", "revision": "34f7ed311b17eef506224bd923b31cb9a37f1e71ea1de0da229c31e97dd3199b", "ptbr": "Jardim de Ervas Grande"}
+{"id": "LocalText/battle_dungeon_name1002224", "revision": "a0796b96464580382a52aba904a6eeaef5f22a8ee24fff00e4d9b72825c89d9e", "ptbr": "Jardim de Ervas Enorme"}
+{"id": "LocalText/battle_dungeon_name1002231", "revision": "ca9442ecad9b0344bb13a18fe1a6d22eb409969328d3a9c6c225589487938887", "ptbr": "Pequeno Depósito de Minério"}
+{"id": "LocalText/battle_dungeon_name1002232", "revision": "7b191ac3bc4ca5ada8efac7ab843ea7d45002f0a6ceef66ebac65cc2cdf99f72", "ptbr": "Depósito de Minério Médio"}
+{"id": "LocalText/battle_dungeon_name1002233", "revision": "5062f07e4b5bc3724681f86e259fbfb299aeea962600010a6d894b1f36689990", "ptbr": "Depósito de Minério Grande"}
+{"id": "LocalText/battle_dungeon_name1002234", "revision": "c881ac47780b79aa0ab3d2bfe9bc908b2c036bb7439776b2cb2dd4b89cafea17", "ptbr": "Depósito de Minério Enorme"}
+{"id": "LocalText/battle_dungeon_name1002241", "revision": "1d26eae94c5bf1e67de826bf33b5d91785b0fd2c7454ef4c69bf9b8d9c8f7c55", "ptbr": "Pequenas Ruínas"}
+{"id": "LocalText/battle_dungeon_name1002242", "revision": "aff1b1a5787da3624012e7b71dc3e2ae4efbd2080d80db4455392dba161849a4", "ptbr": "Ruínas Médias"}
+{"id": "LocalText/battle_dungeon_name1002243", "revision": "caf5958976e0097bee13be24842b678ea2fbb9782a8da7da8542c17295c96b32", "ptbr": "Ruínas Grandes"}
+{"id": "LocalText/battle_dungeon_name1002244", "revision": "58ed5dc31f39373405515e777a6dc75e51e662c5449a3a8677694c341319653b", "ptbr": "Ruínas Enormes"}
+{"id": "LocalText/battle_dungeon_name1002311", "revision": "9b0f37a9a973ab55e29524b9b36aa4756ef58e6f6c0c2f0b9726b7cce364820a", "ptbr": "Pequena Veia do Dragão"}
+{"id": "LocalText/battle_dungeon_name1002312", "revision": "1cbf2c00f476cfe046567566e3d573041912cd89dc774c2b83581f56e1596552", "ptbr": "Veia do Dragão Média"}
+{"id": "LocalText/battle_dungeon_name1002313", "revision": "6b95b12d2b88d7f183dc9c7dea3c92e102b6cf3b8b5d58df722e63594d40a3a4", "ptbr": "Veia do Dragão Grande"}
+{"id": "LocalText/battle_dungeon_name1002314", "revision": "107d39ccae4a89ee3d8ee578225af3e3c55efd8745f43dcfb7d1ea41935053d4", "ptbr": "Veia do Dragão Enorme"}
+{"id": "LocalText/battle_dungeon_name1002321", "revision": "34f10c54528a9a99cbd8b1b30c64ec27c74b53a67ae073356ae36941323cdc8c", "ptbr": "Pequeno Jardim de Ervas"}
+{"id": "LocalText/battle_dungeon_name1002322", "revision": "8fd70a297c9f63a7f367bf1f19528de107e8d75266586ef31cd70c9a3242d0d2", "ptbr": "Jardim de Ervas Médio"}
+{"id": "LocalText/battle_dungeon_name1002323", "revision": "c2007900c2b196f225c03f4dcd74f854d2d196111c1668b8bb579d660aa46872", "ptbr": "Jardim de Ervas Grande"}
+{"id": "LocalText/battle_dungeon_name1002324", "revision": "551f0e95f46507cf06f44effc4f7b73e951f17c25e71aa862835efacd3923b09", "ptbr": "Jardim de Ervas Enorme"}
+{"id": "LocalText/battle_dungeon_name1002331", "revision": "38fef0a8c6716359a09610a7d152e4e88d4c16f8fe1619faf925ab833abfc652", "ptbr": "Pequeno Depósito de Minério"}
+{"id": "LocalText/battle_dungeon_name1002332", "revision": "fb923a42156b1cc1540ad768185264856856255d0b520767ef485fabba41f63e", "ptbr": "Depósito de Minério Médio"}
+{"id": "LocalText/battle_dungeon_name1002333", "revision": "667cdfb48b9f3a5871dfd2fe5f051a8bfb2c2612b01002c7c63d1b676a420c5c", "ptbr": "Depósito de Minério Grande"}
+{"id": "LocalText/battle_dungeon_name1002334", "revision": "d0ad26d543fee7d8b35be544051b10db9f1cb8b3258b5875f8660ccb4c1b8ca7", "ptbr": "Depósito de Minério Enorme"}
+{"id": "LocalText/battle_dungeon_name1002341", "revision": "8f155d101afd98cbb77278690fb1140eb269b7c896ccbc8895ef0b0a1bb002a4", "ptbr": "Pequenas Ruínas"}
+{"id": "LocalText/battle_dungeon_name1002342", "revision": "174bea69037c348049462b00555754db3557667382faad63301861a6961198bc", "ptbr": "Ruínas Médias"}
+{"id": "LocalText/battle_dungeon_name1002343", "revision": "fe2fed46485d51775b32ff2b9bd915aec1c8a4b17c7922f7df6935e63e259743", "ptbr": "Ruínas Grandes"}
+{"id": "LocalText/battle_dungeon_name1002344", "revision": "1f307ed07b4c53e9f6192574df4f39841b7ecb36d150fa2df478e83ad6a15af5", "ptbr": "Ruínas Enormes"}
+{"id": "LocalText/battle_dungeon_name1002411", "revision": "610ed640b53b4cb7204a00743fd6671b12f61c9735f8f38f09fa45340fcdaa41", "ptbr": "Pequena Veia do Dragão"}
+{"id": "LocalText/battle_dungeon_name1002412", "revision": "cc523e6f37300198ab71b22affa361471b18d300e6ac09fa4eaa4f6389098670", "ptbr": "Veia do Dragão Média"}
+{"id": "LocalText/battle_dungeon_name1002413", "revision": "ec495602b116ffc6c6b0c4e19a0336707cf75852e479fe264e4bc482777739d9", "ptbr": "Veia do Dragão Grande"}
+{"id": "LocalText/battle_dungeon_name1002414", "revision": "cbd6dc4e786aead877b4bfab4de7a70fa49146c803333b686a1da264c3d19f15", "ptbr": "Veia do Dragão Enorme"}
+{"id": "LocalText/battle_dungeon_name1002421", "revision": "8bd053ae00013183fe585e566ba920d00d98a54cf489dd7427ea208d954e7c90", "ptbr": "Pequeno Jardim de Ervas"}
+{"id": "LocalText/battle_dungeon_name1002422", "revision": "580dd3a51f7ff424eacf7bec4a37b554d5280740796c3dad016778b7a689e75b", "ptbr": "Jardim de Ervas Médio"}
+{"id": "LocalText/battle_dungeon_name1002423", "revision": "ba635aeb7210cfcae46b6f5b231a5839387665fcb1942f1b6b5b047a72c1bd5b", "ptbr": "Jardim de Ervas Grande"}
+{"id": "LocalText/battle_dungeon_name1002424", "revision": "871c781b0edc6f6c37e8a3b285d0bee3d10545f3a23cf3f12bf8e22b53772d0c", "ptbr": "Jardim de Ervas Enorme"}
+{"id": "LocalText/battle_dungeon_name1002431", "revision": "ae10e21b246534bc44c4d3f4b410991fd7ecad853bbdf8f3ff8329d7911f3684", "ptbr": "Pequeno Depósito de Minério"}
+{"id": "LocalText/battle_dungeon_name1002432", "revision": "347dcaee2bd8ef02341165ae340180669f233a7c430d7d3a1b0b2ef2f25542a4", "ptbr": "Depósito de Minério Médio"}
+{"id": "LocalText/battle_dungeon_name1002433", "revision": "905b5105a337c9e86f9d8b3d7c221c9a0e2420c718f204168f87de8f92057769", "ptbr": "Depósito de Minério Grande"}
+{"id": "LocalText/battle_dungeon_name1002434", "revision": "8597a4afa9ab34fea9f2cb581a09c19fbca63ea82f5f5c288750056cd0d8f145", "ptbr": "Depósito de Minério Enorme"}
+{"id": "LocalText/battle_dungeon_name1002441", "revision": "421f6a7a05cbd20fc868a291addf84b20310bcbb23876b147066ad5b2fae0716", "ptbr": "Pequenas Ruínas"}
+{"id": "LocalText/battle_dungeon_name1002442", "revision": "03d9bf8df8743497b55fa998c627178fd3f3baa2c712808752427a21c23c9292", "ptbr": "Ruínas Médias"}
+{"id": "LocalText/battle_dungeon_name1002443", "revision": "0320a6da34400f1e69e3cd5a1027983726738567263dd035f7909a342d0b03a4", "ptbr": "Ruínas Grandes"}
+{"id": "LocalText/battle_dungeon_name1002444", "revision": "0c7bd10388e599ec5d8d3843857a62848294cbdc5cd8983a897aa4cbf27701fd", "ptbr": "Ruínas Enormes"}
+{"id": "LocalText/battle_dungeon_name1002511", "revision": "b3434fa1d8f97f501e35d6ff53b23cb8f481267185ff6e9d25fd6984bf862c1c", "ptbr": "Pequena Veia do Dragão"}
+{"id": "LocalText/battle_dungeon_name1002512", "revision": "649289b6d11097fd5131b6ca01ee8e4501ec4585fbd3cf6043d505eea1a6c072", "ptbr": "Veia do Dragão Média"}
+{"id": "LocalText/battle_dungeon_name1002513", "revision": "566a6cad3ddf23e1358e31fa8c9e79acee2ad51c97d908feb3bcc50684a49924", "ptbr": "Veia do Dragão Grande"}
+{"id": "LocalText/battle_dungeon_name1002514", "revision": "5472674799c207024d83e10a24ef99b89172b018cca6071c62c1ebb1b5441ecb", "ptbr": "Veia do Dragão Enorme"}
+{"id": "LocalText/battle_dungeon_name1002521", "revision": "f04478e81eab727b21930725c5a578f6a8f4d49430bba5929c8cd3679948f5df", "ptbr": "Pequeno Jardim de Ervas"}
+{"id": "LocalText/battle_dungeon_name1002522", "revision": "0882507e5346fe742a0fa39af2fbb0226b9c7ed178d22286d87c89cb32453a40", "ptbr": "Jardim de Ervas Médio"}
+{"id": "LocalText/battle_dungeon_name1002523", "revision": "a1fd7fb8994908ec4e8f094e359cb254a09d86b791e60cfc387e967ac675ccba", "ptbr": "Jardim de Ervas Grande"}
+{"id": "LocalText/battle_dungeon_name1002524", "revision": "19737b323d075a08df7d8a17f8984a67dd67cea1ea0640acbeef0eccea78113f", "ptbr": "Jardim de Ervas Enorme"}
+{"id": "LocalText/battle_dungeon_name1002531", "revision": "a2356685100efbdee6cba82f50ceafbff73f6180b5c950319eb3347a6eec2ee1", "ptbr": "Pequeno Depósito de Minério"}
+{"id": "LocalText/battle_dungeon_name1002532", "revision": "7d6c8e3ed8204269c129eea5f80b9682c3398a48df993fc3e1eb86287c17ff93", "ptbr": "Depósito de Minério Médio"}
+{"id": "LocalText/battle_dungeon_name1002533", "revision": "a56efe2ccd0eb32e32123dc9ec095978995dbfd552eca095312276cfbe5c39aa", "ptbr": "Depósito de Minério Grande"}
+{"id": "LocalText/battle_dungeon_name1002534", "revision": "d15f80eb7d134ff42aa361ad70de3369ac1f677f14f70a4d9be59de079c6235a", "ptbr": "Depósito de Minério Enorme"}
+{"id": "LocalText/battle_dungeon_name1002541", "revision": "a77421fd64ab7cb83d2293a258b8d78bc798122d0e8f6c5e8e1b01534869f4b2", "ptbr": "Pequenas Ruínas"}
+{"id": "LocalText/battle_dungeon_name1002542", "revision": "3ff9cf03bd3d419eed0edd7de1fdf7fd7809874628a892e7d33e02745632dc47", "ptbr": "Ruínas Médias"}
+{"id": "LocalText/battle_dungeon_name1002543", "revision": "e7e2206eb754d5ad95cfea89ce57ea7c5513b2d0be9e9c1c3f8c7e2f7e11dc0d", "ptbr": "Ruínas Grandes"}
+{"id": "LocalText/battle_dungeon_name1002544", "revision": "c0dcad52d3e431ac20a92cd228856c96e26e1e653dec4e0d41d6d6d9849a617a", "ptbr": "Ruínas Enormes"}
+{"id": "LocalText/battle_dungeon_name1003111", "revision": "2280cb5f0872342790a4acd53a83a6483a934db454be46739807191271c112c6", "ptbr": "Pequena Veia do Dragão"}
+{"id": "LocalText/battle_dungeon_name1003112", "revision": "3fe49086171d67d1c3825011bc8432efbc0e0923043b1a1a5b6cc30cbd189c5c", "ptbr": "Veia do Dragão Média"}
+{"id": "LocalText/battle_dungeon_name1003113", "revision": "be930c9210e5ee6228e4cc7201afd2de211c46ab186268c13ffcab47a051b61c", "ptbr": "Veia do Dragão Grande"}
+{"id": "LocalText/battle_dungeon_name1003114", "revision": "4f229a80a2fe295cedf9379f006439d0d59d97415ba2e57ea5a105fa211d6767", "ptbr": "Veia do Dragão Enorme"}
+{"id": "LocalText/battle_dungeon_name1003121", "revision": "840ea6bb66697b423860874837fa7ba4f021fe501f640a30504d9425b388a1ef", "ptbr": "Pequeno Jardim de Ervas"}
+{"id": "LocalText/battle_dungeon_name1003122", "revision": "9f9f9163c32b18fcc389451f0c71a97aef84c8b42520df71b4b55d8f6b85d4bc", "ptbr": "Jardim de Ervas Médio"}
+{"id": "LocalText/battle_dungeon_name1003123", "revision": "e415725b76bdb8883128700a5b861cefabe8282a937de53050158260f71483b4", "ptbr": "Jardim de Ervas Grande"}
+{"id": "LocalText/battle_dungeon_name1003124", "revision": "57e9abd4a4ebba4f607f4eef43ac0daf40f908fb1d4a0a7c59adf7be1369a2f2", "ptbr": "Jardim de Ervas Enorme"}
+{"id": "LocalText/battle_dungeon_name1003131", "revision": "50be5e00c8fc24894ff0ec6a27e0f18cc17ecb658fa179719880a09f04154dfe", "ptbr": "Pequeno Depósito de Minério"}
+{"id": "LocalText/battle_dungeon_name1003132", "revision": "9336961c3ea934d3ea972540b00b9a5a03cb3a5678d868f4aaef3d5d5c2dec12", "ptbr": "Depósito de Minério Médio"}
+{"id": "LocalText/battle_dungeon_name1003133", "revision": "bb858d5c732b49bb19d00983b9a14e6a4add500f206b00133a16bfd17ba82607", "ptbr": "Depósito de Minério Grande"}
+{"id": "LocalText/battle_dungeon_name1003134", "revision": "1e4a850790dd9cf45e8f23e759a2d02a53ea35819b7cdcc9365740eabe334f0f", "ptbr": "Depósito de Minério Enorme"}
+{"id": "LocalText/battle_dungeon_name1003141", "revision": "1fed1c066d7b7d05012442d1554ca526cc2a2ced3371054c6484d77b75d07b46", "ptbr": "Pequenas Ruínas"}
+{"id": "LocalText/battle_dungeon_name1003142", "revision": "87708343c49198fecf66391851656a93fb062f96da28e2c60665e187c6ef2de9", "ptbr": "Ruínas Médias"}
+{"id": "LocalText/battle_dungeon_name1003143", "revision": "391aafd164637fc11bbd8f2345966fcaabf6f94f76d5cf2f7fd2fb73432dc64f", "ptbr": "Ruínas Grandes"}
+{"id": "LocalText/battle_dungeon_name1003144", "revision": "67397dee5faeb3ecc372e86a9271dff463c7e2d4bb2530732ac824310d4e42c6", "ptbr": "Ruínas Enormes"}
+{"id": "LocalText/battle_dungeon_name1003211", "revision": "ecddb5ca737105d7b5ae0bfd5f38b9c09d0720143b74ee9d755ec31f450d0efc", "ptbr": "Pequena Veia do Dragão"}
+{"id": "LocalText/battle_dungeon_name1003212", "revision": "ba3f2c1389cf92423df8e7e3463d24e59778457353af9f44080ef9245e1e1319", "ptbr": "Veia do Dragão Média"}
+{"id": "LocalText/battle_dungeon_name1003213", "revision": "ebdfdf0b9050701c36aaed4e15a7d27d3ece719664a58cf14e1246bed8cd37db", "ptbr": "Veia do Dragão Grande"}
+{"id": "LocalText/battle_dungeon_name1003214", "revision": "137cf7d41e0bee36226ac377f0ce843f20e0ee06f6e6006ab6159a233a5317f2", "ptbr": "Veia do Dragão Enorme"}
+{"id": "LocalText/battle_dungeon_name1003221", "revision": "5bcbb4a84d2bb74717e07738de3eb00f0e672b35b9d6b60c78cbc1f61b958c45", "ptbr": "Pequeno Jardim de Ervas"}
+{"id": "LocalText/battle_dungeon_name1003222", "revision": "b0655566f6a6b47f4a1ec4a7a7193410671210d42057d2ed5ef30235de8faf90", "ptbr": "Jardim de Ervas Médio"}
+{"id": "LocalText/battle_dungeon_name1003223", "revision": "4b8406475198c878eb4d6aa44b6cf09bcce52da9104fe917038fc743b57ef483", "ptbr": "Jardim de Ervas Grande"}
+{"id": "LocalText/battle_dungeon_name1003224", "revision": "35c3b02e91fe2fd222b797af8ad4b6d96fb2deb82fdbf235362cfe50a75f607e", "ptbr": "Jardim de Ervas Enorme"}
+{"id": "LocalText/battle_dungeon_name1003231", "revision": "66e89f3f711bf6bb3ddc82e38b1d17d9b16555467758f3abb7b21339998eeef4", "ptbr": "Pequeno Depósito de Minério"}
+{"id": "LocalText/battle_dungeon_name1003232", "revision": "977699f621242e231e95a5f1696068135700af9d004803f94a9ec54e2001dec3", "ptbr": "Depósito de Minério Médio"}
+{"id": "LocalText/battle_dungeon_name1003233", "revision": "32138438431e8aa20903b4c43c7bac5eece16cdc890de281ae3037e7fd2bfa19", "ptbr": "Depósito de Minério Grande"}
+{"id": "LocalText/battle_dungeon_name1003234", "revision": "abd8f5635d313e2db3ef2edf53110d7b6a1da7617a3a733d0cb97f11c8e67770", "ptbr": "Depósito de Minério Enorme"}
+{"id": "LocalText/battle_dungeon_name1003241", "revision": "b713ed125bf526f53bb881d4ae1da49cd434dfff41540ae6fbeb90599514aa7c", "ptbr": "Pequenas Ruínas"}
+{"id": "LocalText/battle_dungeon_name1003242", "revision": "37c86d93c023dda43e5594b5220b1fb6a143bd355c5884abeb34fb1b28730582", "ptbr": "Ruínas Médias"}
+{"id": "LocalText/battle_dungeon_name1003243", "revision": "f2f2325fc70c97ffab3653bec7f8f174d855666870259810ee3455db845bd556", "ptbr": "Ruínas Grandes"}
+{"id": "LocalText/battle_dungeon_name1003244", "revision": "c5ad92aad854748574562189e47b76a941757f6880ab3886c6c60f2681b6994b", "ptbr": "Ruínas Enormes"}
+{"id": "LocalText/battle_dungeon_name1003311", "revision": "529207758b4134e144e3d8924f615fb4b9a6fb736dd9e3f74ef0ff0feac01650", "ptbr": "Pequena Veia do Dragão"}
+{"id": "LocalText/battle_dungeon_name1003312", "revision": "a739e660180c9d5d40f25a3883691f29191bb24af46ac83034270f25e623fbf0", "ptbr": "Veia do Dragão Média"}
+{"id": "LocalText/battle_dungeon_name1003313", "revision": "6a4d4cea28ed09be6c4a8ddccddfb5c5982887b1bd750ee1fcc84deed0a15e0f", "ptbr": "Veia do Dragão Grande"}
+{"id": "LocalText/battle_dungeon_name1003314", "revision": "0096c50cac62ba08edde9428b74b282d770034c8f9993e6d366469094876d7bf", "ptbr": "Veia do Dragão Enorme"}
+{"id": "LocalText/battle_dungeon_name1003321", "revision": "8ce4003191b5dcf2b2710f4b6fb1b8b5c5d510072bc8f87f4a2c4a3524016049", "ptbr": "Pequeno Jardim de Ervas"}
+{"id": "LocalText/battle_dungeon_name1003322", "revision": "c40ce6b6857e6b8848f8f487880fa1020ee41759e5b81170c506ffd1df42c491", "ptbr": "Jardim de Ervas Médio"}
+{"id": "LocalText/battle_dungeon_name1003323", "revision": "73e99b819b978e3e4866b3c10e7937e2932dbd48f72e6d0b5b465df3ab90e8f3", "ptbr": "Jardim de Ervas Grande"}
+{"id": "LocalText/battle_dungeon_name1003324", "revision": "4ed1beb7efad4952838266ee38ab561de290402c332c47f57c23b62dca9779ee", "ptbr": "Jardim de Ervas Enorme"}
+{"id": "LocalText/battle_dungeon_name1003331", "revision": "51e963f81d067676badcb807e87e29a4412fdf51a1ac4c527f26a17d4fb23086", "ptbr": "Pequeno Depósito de Minério"}
+{"id": "LocalText/battle_dungeon_name1003332", "revision": "6c6b7430b1ad70db03264332efd854c260281879bab610655eee27a564bf2fbd", "ptbr": "Depósito de Minério Médio"}
+{"id": "LocalText/battle_dungeon_name1003333", "revision": "c4eddb9be5ec94cefac7c3c5726a352bedafc0b2d98a3d12acf10ca45da5b9ef", "ptbr": "Depósito de Minério Grande"}
+{"id": "LocalText/battle_dungeon_name1003334", "revision": "bbf06017a47a1d8cc701a6575837655f34b4b348e217481eb24936197b5b30c3", "ptbr": "Depósito de Minério Enorme"}
+{"id": "LocalText/battle_dungeon_name1003341", "revision": "21bef3212fb6abf6fff467fcdf79f8965e4309c9d0502d31977a9b1cc888db51", "ptbr": "Pequenas Ruínas"}
+{"id": "LocalText/battle_dungeon_name1003342", "revision": "3ce655e5a51496d484b47623f5919c1f906796f11382b616f3af06ad3e146679", "ptbr": "Ruínas Médias"}
+{"id": "LocalText/battle_dungeon_name1003343", "revision": "7bb982c14d92450fd66c79ad24a8030fad5f7547a1d7e29bb1c945decf95b68d", "ptbr": "Ruínas Grandes"}
+{"id": "LocalText/battle_dungeon_name1003344", "revision": "435f0d9d5589913a47137d1e09e818561050d58806f3f3a8f242432bd2259023", "ptbr": "Ruínas Enormes"}
+{"id": "LocalText/battle_dungeon_name1003411", "revision": "cb50f3b01e92819bd2ed16eb1aefac4c053ace8d028448867323267c0f481c71", "ptbr": "Pequena Veia do Dragão"}
+{"id": "LocalText/battle_dungeon_name1003412", "revision": "d7e3d20963e68083ee0d9c2113489e9feb4c9f1a99ce12726f6d64b48fc2d41b", "ptbr": "Veia do Dragão Média"}
+{"id": "LocalText/battle_dungeon_name1003413", "revision": "81a45f4b926e4e99fcc058efda49cb4ffb5ba91be08b4a55f8585c7688c745eb", "ptbr": "Veia do Dragão Grande"}
+{"id": "LocalText/battle_dungeon_name1003414", "revision": "479bff814d6a55db5a02fad26cbd4b2b20690f7d18e655ee72e3402569988e35", "ptbr": "Veia do Dragão Enorme"}
+{"id": "LocalText/battle_dungeon_name1003421", "revision": "14c8767e75766d9669a33cde91c1a888e60e4b51a3936969442a6e15b0b9142c", "ptbr": "Pequeno Jardim de Ervas"}
+{"id": "LocalText/battle_dungeon_name1003422", "revision": "f92754b10f6e0c3068802082e610187c434d9c8c93212289d7c792e82d26ce6c", "ptbr": "Jardim de Ervas Médio"}
+{"id": "LocalText/battle_dungeon_name1003423", "revision": "67308d366bc2657125dcb4e36d583d3420f3375e2bbfb6f83a9a4fb2101c3d3f", "ptbr": "Jardim de Ervas Grande"}
+{"id": "LocalText/battle_dungeon_name1003424", "revision": "7e32e3d664b8eb320a3f7d6dd0f97b2188111afc144610b3838e2412e28f63b9", "ptbr": "Jardim de Ervas Enorme"}
+{"id": "LocalText/battle_dungeon_name1003431", "revision": "f67e5386c9c698f3b1a971be41ae4c34ed413317034e10adb16c122801166760", "ptbr": "Pequeno Depósito de Minério"}
+{"id": "LocalText/battle_dungeon_name1003432", "revision": "39b42ec0f2fdb740a697b191c364a871fe615b0cd411827b80cd6c048323f416", "ptbr": "Depósito de Minério Médio"}
+{"id": "LocalText/battle_dungeon_name1003433", "revision": "b608dbf341790b007495cc2f7dd60739b796c6eb2260c954ab5bac92e858ec8e", "ptbr": "Depósito de Minério Grande"}
+{"id": "LocalText/battle_dungeon_name1003434", "revision": "df13aad568d8191f178613f9ff6c04271ce45008c06ab29dd173a81e5502c62f", "ptbr": "Depósito de Minério Enorme"}
+{"id": "LocalText/battle_dungeon_name1003441", "revision": "5ed4a6c07d337f46fd715b0edbbbdbefaef7cd0a36fa3703cb54d90727545b8b", "ptbr": "Pequenas Ruínas"}
+{"id": "LocalText/battle_dungeon_name1003442", "revision": "6cae8c86e1a7bf25e41e85d073ea064feed3cfa53ffe4e604e87ab84a054ee51", "ptbr": "Ruínas Médias"}
+{"id": "LocalText/battle_dungeon_name1003443", "revision": "43bed9d2d9a727e16ed8973141b791410eea96d0a0f85a29aae5f8b16209752d", "ptbr": "Ruínas Grandes"}
+{"id": "LocalText/battle_dungeon_name1003444", "revision": "70c38c628107b76ee5a5be53b0c8a4da2ed0cca70655878a0bb13e23a9300a56", "ptbr": "Ruínas Enormes"}
+{"id": "LocalText/battle_dungeon_name1003511", "revision": "fb7e9257cbdf63c98657851b86a3752e34baeda16015af81adef68eff9ef416e", "ptbr": "Pequena Veia do Dragão"}
+{"id": "LocalText/battle_dungeon_name1003512", "revision": "c849fc71241c6325df93d0602ccc0d9726ac7ed981f2bd2586f1c06beaad8f41", "ptbr": "Veia do Dragão Média"}
+{"id": "LocalText/battle_dungeon_name1003513", "revision": "79df2d52ecea8fa8017c7277f105ba92da188ae28f879fc8254fd32c92ead6b1", "ptbr": "Veia do Dragão Grande"}
+{"id": "LocalText/battle_dungeon_name1003514", "revision": "3862e089e48cf3ee0f74775b487995ae44700d4233b93d24a51070f5ea20c61f", "ptbr": "Veia do Dragão Enorme"}
+{"id": "LocalText/battle_dungeon_name1003521", "revision": "5a7137ec6c38b565ce8ade1b0c9499f37f1a6eedf6b294bfb2f091e96f114dd9", "ptbr": "Pequeno Jardim de Ervas"}
+{"id": "LocalText/battle_dungeon_name1003522", "revision": "26bd2d2a81655ec48f352a7c69f0224c87902fb17d2040193dea518cec494b71", "ptbr": "Jardim de Ervas Médio"}
+{"id": "LocalText/battle_dungeon_name1003523", "revision": "5a94750888678d159f51eff4013ccb5f38487a74baf691ef3a21b5993cf7d3e3", "ptbr": "Jardim de Ervas Grande"}
+{"id": "LocalText/battle_dungeon_name1003524", "revision": "0f5eef9b214a65bb68f37accc2b4b638b9202d381fad62c03f8702fc20aa093b", "ptbr": "Jardim de Ervas Enorme"}
+{"id": "LocalText/battle_dungeon_name1003531", "revision": "a1b06fb3173e6e1fd203c560e080de9c060a3f45e69c5af914ec576d934d7b87", "ptbr": "Pequeno Depósito de Minério"}
+{"id": "LocalText/battle_dungeon_name1003532", "revision": "2cb89ed1cbe8ae1698092ea4e6402751950713952e7df0f09e1cd22ff8cf2ced", "ptbr": "Depósito de Minério Médio"}
+{"id": "LocalText/battle_dungeon_name1003533", "revision": "75c477bed7c589c2036b5fc666dbfd459943a3919356f930c788bf90c34fe3c4", "ptbr": "Depósito de Minério Grande"}
+{"id": "LocalText/battle_dungeon_name1003534", "revision": "6eb34ecb145f8306e899da8fa5a4a15a9915a1793bb86350179c9006aef9ea21", "ptbr": "Depósito de Minério Enorme"}
+{"id": "LocalText/battle_dungeon_name1003541", "revision": "79acc8e17deb7987125bb68af5d2cd2fb4e6f473c8a98a12e1768d1fb92333c2", "ptbr": "Pequenas Ruínas"}
+{"id": "LocalText/battle_dungeon_name1003542", "revision": "cdf9faa0aae975b8e6c82f860e0c7cc9d40790e357a41f21cafbf0c45725cbf5", "ptbr": "Ruínas Médias"}
+{"id": "LocalText/battle_dungeon_name1003543", "revision": "ddec5df99bacb52fa1a21862c54942559661ffe04598d00755f8a11a3c95b74c", "ptbr": "Ruínas Grandes"}
+{"id": "LocalText/battle_dungeon_name1003544", "revision": "03a62f7a80dd80791d56068cc5a8ecac52675f5d3636a266ca340f52d9c8fc1b", "ptbr": "Ruínas Enormes"}
+{"id": "LocalText/callSchool_shijie", "revision": "e7af3c29d51f9979769d0b94d6ed3a0333ec94580993175b811b0c34bd35c950", "ptbr": "{name|A}"}
+{"id": "LocalText/callSchool_shixiong", "revision": "099278b4a6c7f0cc6e7aa87575b017c930eb08bca164c1de216fa3f20a7c684a", "ptbr": "{name|A}"}
+{"id": "LocalText/drama_dialogue1009014sign", "revision": "d2f6690e6e5a14f78f5a12ce36aac7622fa824306fa3c5890b20d7f5103d08f1", "ptbr": ","}
+{"id": "LocalText/drama_dialogue1300324", "revision": "219b45e7a6b31014d8ac1befc2b6caaca040863864c4c17766e1e19567daaff7", "ptbr": "Você derrota o monstro e acha umas coisas nele. O discípulo cumpre a promessa e volta com você."}
+{"id": "LocalText/drama_dialogue1300325", "revision": "5b3f15175dc42b7b8c5b42f62b5bf7de023e551158d143fcbac72e5d0dfe48ed", "ptbr": "Você derrota o monstro e acha umas coisas nele. O discípulo cumpre a promessa e volta com você."}
+{"id": "LocalText/drama_dialogue1302000", "revision": "886491b94fb46d90b00a42819c7361ff9ce5f0205b84440dd82f4b23fe7c6332", "ptbr": "Aqui é onde a Seita emite Missões. Você pode aceitar Missões aqui e trabalhar para a Seita para obter Reputação e Contribuição de Seita."}
+{"id": "LocalText/drama_dialogue1302001", "revision": "0ab2068816cdc4ba882b60dbba0a9cfebee981157b7c52685f5ffb4cf6ccb859", "ptbr": "O Líder da Seita quer que eu confie isto a você. As coisas nem sempre vão correr bem quando você realizar a Missão, então cuidado! Aqui vão alguns Elixires. Podem ajudar você a sobreviver se encontrar perigo, então tome."}
+{"id": "LocalText/drama_dialogue1302010", "revision": "b785557f24d89bb1e459a0105da6385c5dc87bc1833f4d45c8310b9998e9eee8", "ptbr": "Eu sabia que você passaria por aqui. Diante de você está o Guardião da Seita. A Seita vai emitir as informações pertinentes aos discípulos para cuidar do Guardião juntos. Se tiver interesse, pode anotar as Missões relacionadas ao Guardião no Salão de Missões."}
+{"id": "LocalText/drama_dialogue1302011", "revision": "0e9d096de92ee3e2a6c2b34f5a61364008e468425fe1838e9756fb1867b8dd9e", "ptbr": "A Seita sofreu muitos desastres, mas conseguiu superá-los graças à ajuda do Guardião. É por isso que cuidar do Guardião é uma responsabilidade partilhada entre os discípulos."}
+{"id": "LocalText/drama_dialogue1302020", "revision": "c7af509aadf1b6db8e867ec24fa5c3f2d2f9686d00ea0ca80b5bff1344131849", "ptbr": "A maioria dos Manuais da Seita está na Biblioteca de Manuais. Trabalhe com afinco para a Seita e contribua com ela, e a Seita será generosa com o conhecimento secreto dela. Tudo pode ser ensinado e transmitido."}
+{"id": "LocalText/drama_dialogue1302021", "revision": "49d706bd28117582a98a59775ec4168e99981a235c17ddc33c26e7f90b3aff91", "ptbr": "Já que está aqui, que tal escolher alguns Manuais adequados? Os veteranos da Seita têm apreço por você e deram instruções especiais para você aproveitar alguns privilégios ao comprar Manuais na Biblioteca de Manuais."}
+{"id": "LocalText/drama_dialogue1302030", "revision": "fa02ff7a0a21ecda790dcf18738a0a6e3e5315b8789f37a1e610ced85e19cf7c", "ptbr": "Está aqui porque não se sente bem? Este é o Hospital da Seita. Você pode recuperar a Vitalidade e a Energia aqui, e também remover Destinos negativos."}
+{"id": "LocalText/drama_dialogue1302031", "revision": "e29d716f6dfe2b23c809bd93807a657df0b31284f6d4566289ebb6e5688a8ec5", "ptbr": "Vir aqui hoje é uma oportunidade. Vou recuperar um pouco de Vitalidade e Energia para você. É preciso estar bem descansado para superar facilmente as dificuldades que aparecem no caminho."}
+{"id": "LocalText/drama_dialogue1302040", "revision": "3e77f167917ca2330f8913719855044aeb8a5dbfa312750ad0ac706545ef5f51", "ptbr": "Você abriu o Pavilhão Espiritual! Não esperava ver que o mestre deste lugar é você, Júnior!"}
+{"id": "LocalText/drama_dialogue1302041", "revision": "4b07ee9c29b92560a9dd159ecb27e41819a8818976e0b912efc062a9e8a9ecbb", "ptbr": "A Júnior descobre a sua presença e se move depressa para trás de você para bloquear a saída. Ela empurra você para dentro do Pavilhão Espiritual e fecha você lá dentro por um curto período. A sua Júnior cuida bem de você, e você obteve cultivo extra no Pavilhão!"}
+{"id": "LocalText/drama_dialogue1302042", "revision": "8c5e36e78f0d5cc8837c4d91aa63d956407341053e8a78183607ba2ef9e1b60d", "ptbr": "O Ancião mandou que eu supervisionasse o Pavilhão Espiritual. Se você quer cultivar na Seita e melhorar o cultivo, pode vir ao Pavilhão Espiritual!"}
+{"id": "LocalText/drama_dialogue1302050", "revision": "8b4de9e8afaf01e63472d557b67f4a1175620ab914265257abc293054d7efd1c", "ptbr": "Este é o Pavilhão Espiritual da Seita. Você pode passar pelo Rompimento de Reino aqui. Os Rompimentos na Seita podem gerar um Reescrever o Destino especial. Assim:"}
+{"id": "LocalText/drama_dialogue1302051", "revision": "a925d412e5b1b52f4a424f953fbd62dddd44921dbd8e4e2157cb565b1035bca0", "ptbr": "A Júnior agita a mão e você sente o Vigor aumentando."}
+{"id": "LocalText/drama_dialogue1302052", "revision": "4dff74f31ed83d4da644578a5d876b8f08afafbe5c3db6a554a8d288e43b2e98", "ptbr": "Este é o Reescrever o Destino especial que obtive no meu Rompimento, a Poça de Chuva Torrencial. Do mesmo jeito, você também pode obter vários efeitos únicos de Reescrever o Destino da Seita quando tiver um Rompimento aqui."}
+{"id": "LocalText/drama_dialogue1302060", "revision": "4a09118f3072680fd541205ed7cee69fd38f4e80a2f759871c4a78f74b622d71", "ptbr": "Você veio. O Salão do Conselho da Seita é onde os Anciões da Seita tratam os assuntos importantes da Seita. Novatos nunca foram autorizados a entrar e participar das decisões."}
+{"id": "LocalText/drama_dialogue1302061", "revision": "0c6764574fbb9e95c790fd855f42f642b4e1fa3e1442b272e3ad5aad2eaf50a6", "ptbr": "Mas vejo que você tem boas qualificações. Acredito que vai conseguir subir a uma posição importante na Seita a tempo, e entrar no Salão do Conselho para tratar de assuntos importantes."}
+{"id": "LocalText/drama_dialogue1302062", "revision": "75e542d741b297d48aef2c8a8d8a15009e6602003999898ec4644e8a3327b476", "ptbr": "Esta é a minha técnica de uma percepção nova. Não é nada para se gabar, mas é útil para você e espero que possa ajudar no futuro."}
+{"id": "LocalText/drama_dialogue1302070", "revision": "16baf700048e0d5ebcfb87978a7732e0fbfd43dab6ce9b52886b14ff60ff8b3b", "ptbr": "Este é o Pavilhão do Tesouro da Seita. Todos os Elixires lá dentro são preciosos, então não pode usá-los como quiser. Claro, se você contribuir com a Seita, ela será generosa com estes Elixires."}
+{"id": "LocalText/drama_dialogue1302071", "revision": "b04274472bc14906966358a45deb66072c0a7827d875512545cb25e3481980e5", "ptbr": "Falando nisso, pedi recentemente ao mordomo do Pavilhão que me ensinasse, e fiz alguns Elixires. Pode ficar com este."}
+{"id": "LocalText/drama_dialogue1302080", "revision": "150c0468107916eec1d97233859d0f290b9fafcc3dc1e63b4781012de25d4bb2", "ptbr": "Ancião, o Líder da Seita mandou eu dizer que você deve atribuir Discípulos às várias Missões do Salão de Missões hoje."}
+{"id": "LocalText/drama_dialogue1302090", "revision": "0d246c7948ee4bda89f2a419016c40c19b1cccf58a68aecec50eb92db033f8b2", "ptbr": "Parabéns pela promoção a Ancião. O Salão do Conselho permite que Líderes de Seita Anciões entrem e gerenciem vários assuntos da Seita. Você pode ver a situação geral da Seita, eventos da Seita, redispor Discípulos, reparar a Matriz e outros assuntos de gestão."}
+{"id": "LocalText/drama_dialogue1302091", "revision": "d7da9de921d750b4940a5f91a6088b07bcc6e838e23cd762a3f213d74c3829b7", "ptbr": "Claro, muitas decisões importantes também são tomadas no Salão do Conselho, incluindo todos os assuntos de território, bem como a realocação da Seita."}
+{"id": "LocalText/drama_dialogue23105", "revision": "39ce5d7b17bf2efd9d82e1651030544f45520bacc37ec5b565ee428cf0e5d82f", "ptbr": "Em um mês, {0} vai lançar uma guerra de aniquilação contra {1}. Os membros da Seita precisam estar preparados para a batalha. Vamos invadir os territórios deles e destruí-los sem cerimônia!"}
+{"id": "LocalText/drama_dialogue23106", "revision": "55620492f87ecbdbb9a7d7f6a3849b2b976ad5c91310b7230e167edca086ce34", "ptbr": "Aqueles canalhas de {0} têm muita cara de pau, atacando {1} no mês que vem! Todos os membros da Seita precisam trabalhar juntos para derrotar esta ameaça. Digam a todos em {0}: não há volta!"}
+{"id": "LocalText/drama_dialogue23107", "revision": "18d2df5ed9df7db1f96c1e8dc03160ebcc14e08d998d80630bec9f789bff0fbb", "ptbr": "Em um mês, {0} vai lançar uma guerra de aniquilação contra {1}. Porém, o nosso inimigo não é só a seita oponente. Os boatos dizem que os ratos de {2} vão nos atrapalhar. A nossa Seita precisa estar preparada para invadir a seita oponente com toda a força, e exterminar {1} junto com aquelas malditas formigas!"}
+{"id": "LocalText/drama_dialogue23108", "revision": "1e3eeda019488e176eebe68536a5059f4231b7fafb7102507ef26b19604c2560", "ptbr": "Aqueles canalhas de {0} têm muita cara de pau, atacando {1} no mês que vem! Eles nem suspeitam que a nossa Seita é poderosa, e temos o apoio total de {2}. Não importa quantos mandem, todos vão morrer!"}
+{"id": "LocalText/drama_option10090071", "revision": "55eb312b495bb98aef486339a58c10113b5ccc5bf4968e3a073e0ca396453bde", "ptbr": "Sair agora! (Custa 1 mês)"}
+{"id": "LocalText/drama_option10090072", "revision": "02e73576ed42c8de4004ea4f94f6de9804502b2314306bbe302ca07a5ab27c5f", "ptbr": "Você tem outras coisas a fazer e não pode participar."}
+{"id": "LocalText/drama_option12201611", "revision": "2d7b39c0ad487b925eeadb64313ae104d2fd46d06e0aecf21c333629ef6e2415", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option12201711", "revision": "b0fdd26dcdb53760946349012566b71d2a451fd3c9b561a906538c15819737dc", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option12201811", "revision": "27e71ee077a4ae7f3f25473d24101b17e344003eb2e3622dcfc6c3cdd6f49e53", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option12201911", "revision": "0b48ecea2c41d3ac3ea320eb66c27ad97f5c064973c9c58e9f4df28e49101926", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option12202011", "revision": "accac362e5215bcdc7918ca337274f6c5fa98695dc913726414f6b1d166cd16c", "ptbr": "Colher"}
+{"id": "LocalText/drama_option12202012", "revision": "eb91cc4cefdbd40eb60e9109879388de657ed66755a85863154afcc9e4943142", "ptbr": "Golpear"}
+{"id": "LocalText/drama_option12202013", "revision": "a0402e684de2affb5577d40e143375a7df85116d7ae16d1247f5d1f3f11ea5b6", "ptbr": "Pensar melhor"}
+{"id": "LocalText/drama_option12202111", "revision": "97c6b384a185b9369d67ff9f60c26544d936ae08d51ecea4c92f2da1ff3e7d10", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option12202211", "revision": "3c13b367a121d4da6e05bf0c03987c60e5c03876c08ef8515c0bd067e88af3c7", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option12202311", "revision": "ce9d21d1ed2955ac80862ada2e26717b1f66df8979b233e92e6dbbf5994b53d0", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option12202411", "revision": "7c7fb5df1bc9a0bc50642b2cb1cb15d3bf95dca0c18517d07d0af27c27c8e778", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option12202511", "revision": "b773e753053c517e5d0c6754c3b80bf5431fef4139e5db3f4b65b4f900069d53", "ptbr": "Colher"}
+{"id": "LocalText/drama_option12202512", "revision": "658b279eaccf7aa4e70a44a22a28b19787ffa2436349eaac2ad162cbde994327", "ptbr": "Golpear"}
+{"id": "LocalText/drama_option12202513", "revision": "2730e637274b7ae618846972560129dd64e8352b75d880daecdd6b1e191ab900", "ptbr": "Pensar melhor"}
+{"id": "LocalText/drama_option12202611", "revision": "e6371946382335401a52f1ceb5ad3f4df3eceb45d2bdf5516fd1f588e288ab3e", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option12202711", "revision": "2446689caf7fd996ac0b1509dabc4b13015c708917cd55fd15588a69f0ba2361", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option12202811", "revision": "12480503f5ae6d1ba61ad05dab4b493332ea08a03a38626235ff8849b7b8f720", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option12202911", "revision": "eccb0fd7a785bd3cb9d6c7f2dfaddd4830bda5eaf69d30f5696a201fbf289922", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option12203011", "revision": "6603c5ac7339ccf7b0f99fe428fdeb8ed5e583585df45733e610e3b1c0738edc", "ptbr": "Colher"}
+{"id": "LocalText/drama_option12203012", "revision": "d2a0ea1c3857dfa253a5971a373d563fa9d941ec4182a231cd6605acc2eb2899", "ptbr": "Golpear"}
+{"id": "LocalText/drama_option12203013", "revision": "ac4d31a76213b2d000009bb3aa5baa18a286b5e81089e708f597e34fb935d969", "ptbr": "Pensar melhor"}
+{"id": "LocalText/drama_option12203111", "revision": "aa51925e98c2346136231d47e13bba26e82ffc82122bc91e190a45775502bf1e", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option12203211", "revision": "2a70fc88cb4aaf419499e12a4f1263911e69a1ee54b6459e938fbbc06182a1c5", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option12203311", "revision": "4518e94d9faab05df2fa63dfc827203a18508d34dd948c5ed834712acf536f4e", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option12203411", "revision": "0f6dc0be1757f904909324dd2fed400d302ca9e78a5734a42ba53431fd5bc880", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option12203511", "revision": "cdd016ea1a1b5d404e53c82d079e805c947c243606bbeaa90f536372a0abc080", "ptbr": "Colher"}
+{"id": "LocalText/drama_option12203512", "revision": "85cd4813183d9490826baae5bcabd49d2e470068c86e6ff0897211df837b1387", "ptbr": "Golpear"}
+{"id": "LocalText/drama_option12203513", "revision": "e0989708a9450bf3a1a5e29bbe0102a03641a9033b8a1af01f5372dadce13f7e", "ptbr": "Pensar melhor"}
+{"id": "LocalText/drama_option12203611", "revision": "ef99fe5856783468efdc293a25357eb7444e8819814049f96f8005b3215cd249", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option12203711", "revision": "63ba7ee6f1d0ca132d9fd10657b5d13c5aa87bc34ed405fb164e0e21a675cc25", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option12203811", "revision": "39287cf1b72f553af4dc69f5816647bf866b542176c02c5db90918292783da04", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option12203911", "revision": "77cb9d76f38c8fbc69fddfcd977905556ac6ded0cf88bcc723a73377a893bab0", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option12204011", "revision": "4208de07f6ead51b6d934793992f1c357a7059198c5496a737f05806228c5ca6", "ptbr": "Adicionar mel para doçura"}
+{"id": "LocalText/drama_option12204012", "revision": "770d50f23f8dbf83720870fa456845010efaa9aa9b16d307274156628424636d", "ptbr": "Adicionar sal marinho para salgado"}
+{"id": "LocalText/drama_option12204013", "revision": "ef773e93867f65e35aebbd4476fef050a2aa5130a8b7cb8175bf27d7df8fa2bf", "ptbr": "Adicionar ameixas verdes para acidez"}
+{"id": "LocalText/drama_option12204014", "revision": "2070b4d3bf7a30383be8003977d2c18a9d4a90c5d1c063ad2bedcb0a61c030cd", "ptbr": "Adicionar pimenta para picância"}
+{"id": "LocalText/drama_option12204015", "revision": "67f53369c796d47a646db488f6c156589e837ad7eeb11128ab82427d51628844", "ptbr": "Pensar melhor"}
+{"id": "LocalText/drama_option12204111", "revision": "1c4e7e084bdb558dacc390f428f4b4091bf4401caff01bba8e16241cd342080f", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option12204211", "revision": "8ba21ef582f638f7833aae47fcb5157d90cb3ac3b757326ea2dd63f76d45e9cc", "ptbr": "OK"}
+{"id": "LocalText/drama_option12204311", "revision": "c1f915e1fcc3f3af699d3ac2324e9212e1ab0f7dcb254e41236ac4cb229ee138", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option12204411", "revision": "529c603394d1f09a03a4945936f58f64d36536a6dcdae37b36d992a18858287f", "ptbr": "OK"}
+{"id": "LocalText/drama_option12204511", "revision": "a6c47e3149dc0038196691efebe53c86c0105dc6d87bc2ebf8363db0c0dc1433", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option12204611", "revision": "49fae6559ab136fdb6fc68d9c7b081aecf880d842e649dfee41b9e1ddf1eeabf", "ptbr": "OK"}
+{"id": "LocalText/drama_option12204711", "revision": "7d1f5ff40658c9af16c6c967c2376484db0a7f3446b27e8c6f153aea214c9849", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option12204811", "revision": "cf8fcf93559c2776a442f50aaa9890eeef4590e5ba1b6c2482c7a5f9412f068a", "ptbr": "OK"}
+{"id": "LocalText/drama_option12300031", "revision": "bb3343b5d943d059ee4bf220116fa5c2396eb928c2989de15a7d8970d0235aa3", "ptbr": "Confirmar"}
+{"id": "LocalText/drama_option12300131", "revision": "086f1c4b2b2a1f4adb112900b04da041c5bb68fa5d30d1d242d822db26faef37", "ptbr": "Confirmar"}
+{"id": "LocalText/drama_option12300221", "revision": "cbad1c249e4c6c30f84479f1bfd06ee92bc081551412627df784374d2c4e6522", "ptbr": "Confirmar"}
+{"id": "LocalText/drama_option12300321", "revision": "32d5b8a31e12ade349d92105abd1cdb5347b8d94810dd9f0642bc5f73900511a", "ptbr": "Confirmar"}
+{"id": "LocalText/drama_option12300421", "revision": "073cdc7de6a757a5b08f09ace438a2074357a9705c02219ebe60130904cdd7ae", "ptbr": "Confirmar"}
+{"id": "LocalText/drama_option12300531", "revision": "97a5df4130f774f5c133be9b3c498b03118a8df6461208446ca6c10103cf35a1", "ptbr": "Confirmar"}
+{"id": "LocalText/drama_option12300621", "revision": "1f449e69c8ba6f841adafcfc83e4981a826180dcd609d0f6899d7bc29226daa6", "ptbr": "Confirmar"}
+{"id": "LocalText/drama_option12300741", "revision": "b54384340f029dd63dc27f51ac32006b9217830c54472859c10cca33728c39b9", "ptbr": "Confirmar"}
+{"id": "LocalText/drama_option12300811", "revision": "1d2abf7daf7f8c6f637a9219efea5493659897e126d8bead9fe3233f36483a63", "ptbr": "Confirmar"}
+{"id": "LocalText/drama_option12300911", "revision": "dfbdd91518bb8ee548d43e82d1453862e027fcae3cae2071351a44f75cbc41e1", "ptbr": "Confirmar"}
+{"id": "LocalText/drama_option12301031", "revision": "8d4733db820ef3032e1b6c9a14dacbd50450a7e72ef689c3ded18b7b5f4280b7", "ptbr": "Confirmar"}
+{"id": "LocalText/drama_option12301131", "revision": "6d51d7fad7e669025b227a0541b88f19e42ded46bc083b8bab05dc76fb54d585", "ptbr": "Confirmar"}
+{"id": "LocalText/drama_option12301221", "revision": "62d9d0eceb521bd5d2fd1e511f02b5da85fd8496f7ad2e10b7b2a46daa9f9abd", "ptbr": "Confirmar"}
+{"id": "LocalText/drama_option12301311", "revision": "a2a7ccc230e78c99d401a622aad38f5f98d4400ecdee109ecdf1a6e9cb9fa363", "ptbr": "Confirmar"}
+{"id": "LocalText/drama_option12301421", "revision": "844d09e30776a815ee46f518dbb16064027d2083e10c004bbe4c41dbf9a6546c", "ptbr": "Confirmar"}
+{"id": "LocalText/drama_option12301521", "revision": "b9cf48ab565ba51efbdccf9f22b1d86fe611cc42d16a011d5b8a12323f38d8d8", "ptbr": "Confirmar"}
+{"id": "LocalText/drama_option12301611", "revision": "fa613cd6dab790fd0208cb643904d6a7b94af76a28903bd4a733190562ebeafd", "ptbr": "Confirmar"}
+{"id": "LocalText/dungeon_victory_desc_62", "revision": "362f526e0460aefcff8c68ec5bff9cad1b69ca14f9bf287ce6da9f27dd69a699", "ptbr": "A sua Seita fica entre os três primeiros em pontos."}
+{"id": "LocalText/dungeon_victory_desc_63", "revision": "b043e0ea330fe2b8f6be8fbe04faaa6cfa3f212c31090be80293ed641621cc4c", "ptbr": "A sua Seita fica em primeiro no número de vitórias."}
+{"id": "LocalText/dungeon_victory_desc_64", "revision": "8b6a0dcfdd7712c236d991cac3014c6b62eb8d216e1ec9a342f1f477269268e8", "ptbr": "Rompa o Núcleo de Matriz."}
+{"id": "LocalText/dungeon_victory_desc_65", "revision": "3bc4723ddc1771c61c706d1a4292f3bb0a329186f4032c77e20cef5a00b752aa", "ptbr": "Derrote a seita oponente."}
+{"id": "LocalText/dungeon_victory_desc_66", "revision": "371daaf8d52cf5dc0413e3a674806723c4bbd9d9718cf1d6805f8394cfed10a7", "ptbr": "Derrote o inimigo."}
+{"id": "LocalText/dungeon_victory_desc_67", "revision": "73587866c70ed043b3ffd1c681dc5c5ee07e634c6a4a05a98858ba5389413341", "ptbr": "Derrote o Guardião da Seita."}
+{"id": "LocalText/dungeon_victory_desc_68", "revision": "3ac644fc995493983442ccb5c8bde01197976cc2c84a46c75c87e68fbec4368c", "ptbr": "Termine o torneio de premiação."}
+{"id": "LocalText/item_desc6440014", "revision": "fa9983f22588e97b84aaa6d0436a70448f72d1dabe3f2beece34624ada47fdc1", "ptbr": "Um baú feito de madeira comum, mas quem sabe há itens valiosos dentro."}
+{"id": "LocalText/item_desc6440015", "revision": "f8b56a94780f32e84849902d1b03813e9f87402145c33686cc88fb3a9537e1f2", "ptbr": "Um baú feito de minério raro e ouro fino, cintilando de luxo. O que está dentro deve ser caro."}
+{"id": "LocalText/item_name6440014", "revision": "d7fc2e37df2c2dece638767f7669a95a2da1734be27369ed665f7843c6b08808", "ptbr": "Baú de Pau-rosa G5"}
+{"id": "LocalText/item_name6440015", "revision": "3df8bd8974c17b69f6c79f4c1fb111477ce2723adfd6d98fc7ce91a75ec0d8e3", "ptbr": "Baú de Ouro Fino G5"}
+{"id": "LocalText/item_name6440016", "revision": "553b21cd8c54fa5d57316edaeca27bb2e4380d3b62d8fb443cd214993691289c", "ptbr": "Baú de Cristal Sombrio G5"}
+{"id": "LocalText/item_name6440034", "revision": "1b40d4889af8ccbd9d7214f85c3622a0c4a79f739ab6c4b4275789d69380d5a0", "ptbr": "Baú de Pau-rosa G4"}
+{"id": "LocalText/item_name6440035", "revision": "db810a6728abdb76368358d809d7a77418e62e5184e7c992f94a810cd2f044d7", "ptbr": "Baú de Ouro Fino G4"}
+{"id": "LocalText/item_name6440036", "revision": "61016f88096bb271b43d6a2076a6c0451926641333fdd12cc1ddb3742cb5b4d9", "ptbr": "Baú de Cristal Sombrio G4"}
+{"id": "LocalText/item_name6440054", "revision": "39b023c34e91660720b79f95d3659bc63abb580ff0f7eb1a03bcc4ce1f4132f5", "ptbr": "Baú de Pau-rosa G3"}
+{"id": "LocalText/item_name6440055", "revision": "2d1aa3a3c9bdf84bf26cf20f4921aefc9def4e98708a5584d18b3c3bea0182e6", "ptbr": "Baú de Ouro Fino G3"}
+{"id": "LocalText/item_name6440056", "revision": "aefc4aba2cf5d1cffc9596dc6df2af962d1b57566bf78287ce31dc97ab35fc25", "ptbr": "Baú de Cristal Sombrio G3"}
+{"id": "LocalText/item_name6440074", "revision": "145b350dbfe54b7df09865af569ed2225e671a976841484e8fff256e217229fe", "ptbr": "Baú de Pau-rosa G2"}
+{"id": "LocalText/item_name6440075", "revision": "32c10d4a5e6984f57f16523af59cd7c4dfeb4233caba8c2ebbedf56c07caddce", "ptbr": "Baú de Ouro Fino G2"}
+{"id": "LocalText/item_name6440076", "revision": "f24742f4db4da27db4ed52282581210443eae8601c58e1a8aeb65b3e522a7510", "ptbr": "Baú de Cristal Sombrio G2"}
+{"id": "LocalText/item_name6440094", "revision": "70bff52ac7e7f918dacd4a7e822392e4ebfa5ed54b291a0b9c476dd7c1eea828", "ptbr": "Baú de Pau-rosa G1"}
+{"id": "LocalText/item_name6440095", "revision": "93ea2b9d32ac3448880bb0b66a09583683075f839fe6d70697cab9cc028ea5c2", "ptbr": "Baú de Ouro Fino G1"}
+{"id": "LocalText/item_name6440096", "revision": "6f64d9140970e988b210770c84d623f86f1df92cda7c8a21493a57d647e5b5c3", "ptbr": "Baú de Cristal Sombrio G1"}
+{"id": "LocalText/role_feature_postnatal_name8805213", "revision": "94bc5064f9b3392c16c6659ad75e246a1ad2f6b230ba6a45bbff694b31017f35", "ptbr": "Poça de Chuva Torrencial"}
+{"id": "LocalText/role_feature_postnatal_name8805214", "revision": "007ab642f091e689af31ac9e3d6d5cc67b8de665dacb90a48aefaf09b1896a09", "ptbr": "Cuidado do Júnior"}
+{"id": "LocalText/role_feature_postnatal_name8805215", "revision": "92dfdc2510fd306e183bebc21c504fe9946a0d31f299c4689bd252af96577c27", "ptbr": "Efeitos de Remédio Libertos"}
+{"id": "LocalText/role_feature_postnatal_name8805216", "revision": "812c67f074bda680256e68bb88afd1507d8ab363e9e7bc621d1cb1f8d73d61ea", "ptbr": "Espelho Sombrio"}
+{"id": "LocalText/role_feature_postnatal_name8805217", "revision": "9b2bc354656daa70bdbe7fb0bd98f8f32d5d93b32dbbddf40b09cdb8df242931", "ptbr": "Humor Elevado"}
+{"id": "LocalText/role_feature_postnatal_name8805218", "revision": "b2f1dc477fc99d02880f6945bc5d055875095a7ecd633a71d628e1b22573842b", "ptbr": "Bebidinha Agradável"}
+{"id": "LocalText/role_feature_postnatal_name8805219", "revision": "cf82c05ce873eccdbc465e1ee9e4889fad878416d09faf1e17652416cca5b0bf", "ptbr": "Beber com Prazer"}
+{"id": "LocalText/role_feature_postnatal_name8805220", "revision": "cfa3811df09351b3408048d0e5b2303e226f6638b11cd32236b0b67612432cb8", "ptbr": "Bêbado Sem Fundo"}
+{"id": "LocalText/role_feature_postnatal_tips8805213", "revision": "05495e4bfae5e432e82852d58dd0342dc61433605b711d87fd7db188745f2e37", "ptbr": "Você ganha benefícios do efeito especial de Rompimento do seu sênior júnior, e forma um Destino que aumenta a sua energia. A sua Vitalidade, Energia e Foco Máximo aumentam."}
+{"id": "LocalText/role_feature_postnatal_tips8805214", "revision": "1e502332d680e929056e2fcf15aa62c52de273d85c3701b31873e0fcd8b172e8", "ptbr": "Ganha 20% de desconto nas compras nesta Seita."}
+{"id": "LocalText/role_feature_postnatal_tips8805215", "revision": "68a065e7484a58d91f73bdc653f17c9c4602e5835843327b1ab63a14324fc068", "ptbr": "É inesperado, mas o remédio secreto do sênior pode fortalecer o corpo. O Hálito circula bem no seu corpo. Vitalidade Máxima +100."}
+{"id": "LocalText/role_feature_postnatal_tips8805216", "revision": "0be5a7e05ef35177e35f82df1d1227393d32adb539b9571f01599ae350ac6859", "ptbr": "Inversão da Plataforma Espiritual, revirando os problemas, o espelho espreita o coração, repousa as dúvidas e clareia as preocupações. Entre no Reino da autorreflexão"}
+{"id": "LocalText/role_feature_postnatal_tips8805217", "revision": "7c7cfad1e1a46812a201a75f6f0b2d602ec0bd454ffb1b6e443f15412a4b1ae7", "ptbr": "Você recebe o respeito dos discípulos e o seu ânimo é impulsionado. Você mexe braços e pernas com confiança. Humor Máximo +50, +5 de recuperação de Humor por mês"}
+{"id": "LocalText/role_feature_postnatal_tips8805218", "revision": "d800eadbc265fb5411bb446e82b5fc18c983f36c38642bffa88e5b9bd412d8cc", "ptbr": "Aumenta a Vitalidade Máxima em 5%, o Foco Máximo em 5%"}
+{"id": "LocalText/role_feature_postnatal_tips8805219", "revision": "236c33d684dac01922d52482f6b2fc55e8fceb6577331d9b0a7a6f60b93994c4", "ptbr": "Aumenta a Vitalidade Máxima em 10%, o Foco Máximo em 10%"}
+{"id": "LocalText/role_feature_postnatal_tips8805220", "revision": "9ba93521e48d78c03a75dbd65b8b10ad320f80a4506f9be184af7324e52988d2", "ptbr": "Aumenta a Vitalidade Máxima em 15%, o Foco Máximo em 15%"}
+{"id": "LocalText/schoolAdmin_change", "revision": "2a32154d6c4ec947f29aef0c4cf69ce4c4034812356eba24ce5c0829f2520c09", "ptbr": "Colocar cada um no comando da divisão do outro?"}
+{"id": "LocalText/schoolAdmin_change1", "revision": "2fb861c4cdf58e3ce80e26ee3cfb7bbb4aceb574e3fc21b13f2d7bcfaaab9a07", "ptbr": "Redispor dois Discípulos?"}
+{"id": "LocalText/schoolAdmin_doState", "revision": "ab17f0fc06b01ff9b9c19e8683a877caac8a8d36cc2c01398d5fc4a50edfdf96", "ptbr": "Redispor Discípulos"}
+{"id": "LocalText/schoolAdmin_doTip", "revision": "6a3fbf013dc505d7d204274f3c2c2f981ab5d35b6c9410931092222a33baa2c4", "ptbr": "Clique com o botão esquerdo e arraste para redispor Discípulos"}
+{"id": "LocalText/schoolAdmin_exitState", "revision": "531f6d96b8379ce4d67e6f5a66c5d7ad1022e35dd58bd2a1442ad66012582b4b", "ptbr": "Expulsar Discípulos"}
+{"id": "LocalText/schoolAdmin_expel", "revision": "2ea90918337cb3454bcdc3092d9ba21ceacba90f22c3bd47a05048e609f7870c", "ptbr": "Expulsar este Discípulo?\\nUm Discípulo expulso <r>não pode</r> entrar na nossa Seita por um certo período."}
+{"id": "LocalText/schoolAdmin_move", "revision": "861f83f018f41c6a8d41cbafb4aedb6c6c7c4ec3208bc6c0c585d9970fad6159", "ptbr": "Alocar {0} a {1}?"}
+{"id": "LocalText/schoolAdmin_moveTip", "revision": "f5d1b11ee81afa122057573ac79ab80e5deb7a4eb38bf1d911e247f0062443cc", "ptbr": "　　Mova um discípulo selecionado para atribuí-lo à posição desejada.\\n　　Discípulos rebaixados vão ficar descontentes e têm chance de sair da seita no fim do mês.\\n　　Você só pode mover discípulos nas posições pelas quais é responsável."}
+{"id": "LocalText/schoolAdmin_noteacher", "revision": "d548e26f36c03db88e87aaaa978ca3470f310a27295fe64c806441dba3b99edb", "ptbr": "Esta divisão não tem Ancião; não é possível redispor posições de Discípulos Diretos"}
+{"id": "LocalText/schoolAdmin_unhappy", "revision": "d41640527fe9968cd147b6e75a1c47b75f2d2a81ed2031455334282fc325e1c1", "ptbr": "Redispor {0} a {1} vai deixar {0} descontente. Continuar mesmo assim?"}
+{"id": "LocalText/schoolAdmin_unhappy1", "revision": "e51488e70942cd14ddfaec644e8b2d077f738952b593bd1d0ef2eea0a386ef38", "ptbr": "{0} e {1} realmente não se entendem. Redispor {0} a {2} vai deixar {3} descontente. Continuar mesmo assim?"}
+{"id": "LocalText/schoolAdmin_willLeave", "revision": "1960822ab836e3982b51cbde1115bd0b89dc199386bdb35c00228191944d69b6", "ptbr": "Redispor {0} a {1} pode deixar {0} descontente! {0} pode sair da Seita por causa disso!"}
+{"id": "LocalText/schoolAgentPostName1", "revision": "2db45e53c9c9ead879fad85dd7668beca9ce5c149e78170414773b6be1cc8c50", "ptbr": "Líder de Seita Interino"}
+{"id": "LocalText/schoolAgentPostName2", "revision": "8315a649408ec639155704cc082fce00cec47dd215f3cc083d34be1a58b9d22d", "ptbr": "Grande Ancião Interino"}
+{"id": "LocalText/schoolAgentPostName3", "revision": "9711abd3c56c8fe09e36c0b32f92415cd74ea3c303a6c3d2bfc832cfcf2dcf64", "ptbr": "Ancião Interino"}
+{"id": "LocalText/schoolMainLobby_OpenAdmin", "revision": "e71a9996699a052b59feb1c51531aaf10b723c35ac80abf2c8240a5ba6d51973", "ptbr": "Redispor Discípulos"}
+{"id": "LocalText/schoolMainLobby_OpenAdminFail", "revision": "6b79d0dd32b2abd44f3bc3d01c1117496918f8ef12024f9822b964e3d1460f36", "ptbr": "Você não tem a autoridade para redispor Discípulos nesta Seita"}
+{"id": "LocalText/schoolMainLobby_andingtip", "revision": "3a6e562f666e3ca5c8f6007e42b244ce5bff556682c337b0b0b61890abdfa544", "ptbr": "Quando a Estabilidade está alta, a Prosperidade da Seita aumenta firmemente. Quando a Estabilidade está baixa, a Prosperidade diminui.\\nA Estabilidade pode ser elevada completando Missões de Seita ligadas à Estabilidade."}
+{"id": "LocalText/schoolMainLobby_fangrongtip", "revision": "e22c701b7cf85f037a50bbf9c3787b277434b5e513511862aa1cb8ced144b571", "ptbr": "Quanto maior a Prosperidade, maior o imposto mensal recebido pela Seita.\\nA Prosperidade pode ser aumentada com Estabilidade mais alta."}
+{"id": "LocalText/schoolMainLobby_kuangcaitip", "revision": "0f4cf057bf8937d78d5a5bdb17ad4ecc9c4737f01a28969462d5ad059eb53046", "ptbr": "Os Minérios da Seita servem principalmente para substituir os materiais no Pavilhão do Tesouro para troca pelos Discípulos da Seita. Quanto mais Minérios, maior a quantidade e a qualidade dos materiais que podem ser adicionados a cada vez.\\nMinérios podem ser obtidos completando Missões de Seita ligadas a Minérios. Também podem ser obtidos com constância ocupando pontos de recursos de minério."}
+{"id": "LocalText/schoolMainLobby_lingditip", "revision": "78122898a0d244434c142373020a84b016d92ef84b23a49065c1e33a2bfc37f3", "ptbr": "Quanto maior o número de territórios possuídos pela Seita, maior o limite de Prosperidade da Seita.\\nOs territórios precisam cumprir as condições e usar recursos da Seita para serem melhorados."}
+{"id": "LocalText/schoolMainLobby_lingshitip", "revision": "10d807e03fbb0769cf230717e6333189aa71461bcadc99207139021f22e183ee", "ptbr": "As Pedras Espirituais da Seita servem principalmente para pagar salários aos Discípulos e para o Custo de algumas atividades da Seita.\\nPedras Espirituais podem ser obtidas completando Missões de Seita ligadas às Pedras Espirituais."}
+{"id": "LocalText/schoolMainLobby_renshutip", "revision": "5d1891785315f655f1075b9918bc13ffbb87ffa86be7410a6af7a61eb920f8e1", "ptbr": "O número total de todos os Discípulos da Seita. Quanto maior o número de Discípulos, mais Missões de Seita concluídas por mês e mais recursos a Seita pode obter.\\nOs Discípulos da Seita podem ser aumentados realizando Missões de Seita que podem convidar outros. Quem tem posição de Ancião ou mais alta pode convidar outros a entrar na Seita."}
+{"id": "LocalText/schoolMainLobby_weiwangtip", "revision": "8c26e926760a0253289afb88ef65d1ddc4d35d02a2eb2966e12942b1144cadff", "ptbr": "O Prestígio da Seita serve principalmente para a produção de Manuais na Biblioteca de Manuais. Quanto maior o Prestígio, maior a quantidade e a qualidade produzidas.\\nO Prestígio da Seita pode ser aumentado completando Missões de Seita ligadas ao Prestígio, e por algumas atividades da Seita (como o Torneio de Seitas)."}
+{"id": "LocalText/schoolMainLobby_yaocaitip", "revision": "3c567a0c79c396ca39b11579ddde279eb91ce4ab2f0748e01c1a7d93be1b5a0b", "ptbr": "As Ervas da Seita servem principalmente para substituir os materiais no Pavilhão do Tesouro para troca pelos Discípulos da Seita. Quanto mais Ervas, maior a quantidade e a qualidade dos materiais que podem ser adicionados a cada vez.\\nErvas podem ser obtidas completando Missões de Seita ligadas a Ervas. Também podem ser obtidas com constância ocupando pontos de recursos de ervas."}
+{"id": "LocalText/schoolMainLobby_zhongchengtip", "revision": "90c303b3a81a2bde7d827eb1d9d76c3d8d78a4b09f7d5c3f3e1d721b9f52c402", "ptbr": "A Lealdade dos Discípulos afeta a probabilidade de Discípulos saírem da Seita todo mês.\\nA Lealdade dos Discípulos pode ser elevada distribuindo Pedras Espirituais aos Discípulos."}
+{"id": "LocalText/schoolPostElder_BecomeElderTip", "revision": "f52d250a3253355344d5c278fa2787df83489b141c81bed1e14fe94e481841ba", "ptbr": "A promoção foi cancelada porque você foi promovido a Ancião."}
+{"id": "LocalText/schoolPost_isMain", "revision": "1dc9f3a029e8b5b119ddc39ca744e929225a0a26540fb93bf1a9dd2c75f1be68", "ptbr": "Você já conquistou a aprovação da Tradição da Seita. Não precisa desafiar de novo."}
+{"id": "LocalText/schoolPost_notUp", "revision": "25d545b7abb73a79a390ef38c10ffa6f86e2dcc98a101dd4bf3910e8a7d593f6", "ptbr": "<r>Este Ramo já tem um Ancião, então a promoção não pode continuar. Mais promoções só são possíveis na Sede da Seita.</r>"}
+{"id": "LocalText/schoolPost_selectBigElder", "revision": "e0b3a9e6acdf2bf5789531de0635d244fe8fe4cd0acb095e8795df2e043947d1", "ptbr": "Selecione um Grande Ancião para realizar o Desafio"}
+{"id": "LocalText/schoolPost_selectElder", "revision": "9bb5d7ade313343e18ff5cc3718ffebf1950d11b0a65fd0a94a93e9d53174c36", "ptbr": "Selecione uma divisão e repita o Desafio"}
+{"id": "LocalText/schoolPost_selectTeacher", "revision": "42e28fc9c3ca59ca3f32a5ca6a451bf659b3a1fecab8986a63f2b81c06464d60", "ptbr": "Selecione um Mestre e repita o Desafio"}
+{"id": "LocalText/schoolShop_updateTip1", "revision": "c995922428d2f0d6fda2dff4326c81b7295675d9df69a6849d8cb3707b189f0b", "ptbr": "　　Quanto maior o Prestígio da Seita, melhores e mais Manuais a Biblioteca de Manuais produz!"}
+{"id": "LocalText/schoolShop_updateTip2", "revision": "25c2d2b984d407dcd63a50bbaafd63318c47ad5da67ffeb71649f8a46194adcf", "ptbr": "　　Quanto maior o número de Ervas e Minério usado pela Seita, maior o número de tesouros que aparecem ao trocar no Pavilhão do Tesouro, e m"}
+{"id": "LocalText/schoolTaskDesc11601", "revision": "b8e79f7c51da07a5e7987d836b192263dae3ea1b61fd0338317a4d2445d303f9", "ptbr": "Há muitos templos taoístas na Seita e dá muito trabalho limpá-los todo dia. Por favor, prossiga para limpar e manter estes lugares."}
+{"id": "LocalText/schoolTaskDesc11602", "revision": "ae8d434414ddbb5a20183f82f19c3eb4e827853ac3ddc349ccf23927d15a57f5", "ptbr": "Há muitos templos taoístas na Seita e dá muito trabalho limpá-los todo dia. Por favor, prossiga para limpar e manter estes lugares."}
+{"id": "LocalText/schoolTaskDesc11603", "revision": "88978693f206f439392b4b7a79e67fc1e51695d7a4f6c6ff818f18d89bb05527", "ptbr": "Há muitos templos taoístas na Seita e dá muito trabalho limpá-los todo dia. Por favor, prossiga para limpar e manter estes lugares."}
+{"id": "LocalText/schoolTaskDesc11604", "revision": "539d1e530c41c1ed1826923f6cc3f90a57fc07fe01c2b533b504811f88339bfc", "ptbr": "Há muitos templos taoístas na Seita e dá muito trabalho limpá-los todo dia. Por favor, prossiga para limpar e manter estes lugares."}
+{"id": "LocalText/schoolTaskDesc11605", "revision": "c088570ea3d11f66f637d3def7a4e399812e7039ae6f8b0f5c78ef593afd884f", "ptbr": "Há muitos templos taoístas na Seita e dá muito trabalho limpá-los todo dia. Por favor, prossiga para limpar e manter estes lugares."}
+{"id": "LocalText/schoolTaskDesc11606", "revision": "e7ddd1b7ba78a581ba6096d288073a3adc0ed48776475872a24396c8a92c0603", "ptbr": "O Recrutamento precisa usar a Fonte Sagrada para limpar a poeira dos novatos. Pedimos a quem tem cultivo alto que se aproxime da Fonte Sagrada e tire água com o concha imortal para trazê-la de volta à Seita."}
+{"id": "LocalText/schoolTaskDesc11607", "revision": "df54f6a302efd601ea2b92e05ef1cf1edb6673938af41e03cdb1cdb7317f1556", "ptbr": "O Recrutamento precisa usar a Fonte Sagrada para limpar a poeira dos novatos. Pedimos a quem tem cultivo alto que se aproxime da Fonte Sagrada e tire água com o concha imortal para trazê-la de volta à Seita."}
+{"id": "LocalText/schoolTaskDesc11608", "revision": "b77502e074063fd9ab7c76ec5efecd60b96e6fcb0119458da267d64324452428", "ptbr": "O Recrutamento precisa usar a Fonte Sagrada para limpar a poeira dos novatos. Pedimos a quem tem cultivo alto que se aproxime da Fonte Sagrada e tire água com o concha imortal para trazê-la de volta à Seita."}
+{"id": "LocalText/schoolTaskDesc11609", "revision": "e7c66e17697d7ee70f6f95bda88a21fb856314a1b1e872d4833a78e6e9957766", "ptbr": "O Recrutamento precisa usar a Fonte Sagrada para limpar a poeira dos novatos. Pedimos a quem tem cultivo alto que se aproxime da Fonte Sagrada e tire água com o concha imortal para trazê-la de volta à Seita."}
+{"id": "LocalText/schoolTaskDesc11610", "revision": "7b1e30d50f5c394d018cca6f773758dd7765024d4fa20f42016fb55445640557", "ptbr": "O Recrutamento precisa usar a Fonte Sagrada para limpar a poeira dos novatos. Pedimos a quem tem cultivo alto que se aproxime da Fonte Sagrada e tire água com o concha imortal para trazê-la de volta à Seita."}
+{"id": "LocalText/schoolTaskDesc11611", "revision": "554254d9b3d4e30a82d041d66155e232ce7cf85f0399eec4695e3f26d95d2d1a", "ptbr": "A Seita sempre recebeu convidados ilustres, e convidamos pessoas de grande renome a visitar a Seita por um período. Por favor, vá receber um senhor idoso e convidá-lo à Seita."}
+{"id": "LocalText/schoolTaskDesc11612", "revision": "4d27bf6b8d595d1cd3182a1628cb6f3a29856c77c7ee30dba5cf9b29224211f5", "ptbr": "A Seita sempre recebeu convidados ilustres, e convidamos pessoas de grande renome a visitar a Seita por um período. Por favor, vá receber um senhor idoso e convidá-lo à Seita."}
+{"id": "LocalText/schoolTaskDesc11613", "revision": "7d7ecf5038298ad99dffa55499c5459ced98744d3db3a2dbf0f7125139d92083", "ptbr": "A Seita sempre recebeu convidados ilustres, e convidamos pessoas de grande renome a visitar a Seita por um período. Por favor, vá receber um senhor idoso e convidá-lo à Seita."}
+{"id": "LocalText/schoolTaskDesc11614", "revision": "ea42e75090767f6d37c8fbbc0a1dbbfd0c532501956a64596ff8c8321cbb97fb", "ptbr": "A Seita sempre recebeu convidados ilustres, e convidamos pessoas de grande renome a visitar a Seita por um período. Por favor, vá receber um senhor idoso e convidá-lo à Seita."}
+{"id": "LocalText/schoolTaskDesc11615", "revision": "ce31486f8d4f20597ca5798316637a2128cdf26c898fdcc2071c19edc9ed4bd9", "ptbr": "A Seita sempre recebeu convidados ilustres, e convidamos pessoas de grande renome a visitar a Seita por um período. Por favor, vá receber um senhor idoso e convidá-lo à Seita."}
+{"id": "LocalText/schoolTaskDesc11616", "revision": "06751fcbe70ee475046aa788a83b2723f5006f5dd19278fe4513e774b56323bc", "ptbr": "Há muitas Ruínas abandonadas na Seita, e os Discípulos precisam conferi-las e mantê-las de tempos em tempos. Você foi designado para cuidar de um templo taoísta deserto. Veja se há algo a descobrir."}
+{"id": "LocalText/schoolTaskDesc11617", "revision": "470feb60e5ea7c65a144b3d9df0b636245fe0dddac12645cff7d6604459ab6dc", "ptbr": "Há muitas Ruínas abandonadas na Seita, e os Discípulos precisam conferi-las e mantê-las de tempos em tempos. Você foi designado para cuidar de um templo taoísta deserto. Veja se há algo a descobrir."}
+{"id": "LocalText/schoolTaskDesc11618", "revision": "84367be46f41557ddec20db014a68015910d14022300df276a6868b2ad1148bf", "ptbr": "Há muitas Ruínas abandonadas na Seita, e os Discípulos precisam conferi-las e mantê-las de tempos em tempos. Você foi designado para cuidar de um templo taoísta deserto. Veja se há algo a descobrir."}
+{"id": "LocalText/schoolTaskDesc11619", "revision": "ddd0384f2e6d84362e733b34c3ccce5fddc5e24226a03fb8a2482541f2cacf36", "ptbr": "Há muitas Ruínas abandonadas na Seita, e os Discípulos precisam conferi-las e mantê-las de tempos em tempos. Você foi designado para cuidar de um templo taoísta deserto. Veja se há algo a descobrir."}
+{"id": "LocalText/schoolTaskDesc11620", "revision": "d0fcc3acd02f4d82f4fd1e35e36185f60aded0e878080db503aa0b535c903680", "ptbr": "Há muitas Ruínas abandonadas na Seita, e os Discípulos precisam conferi-las e mantê-las de tempos em tempos. Você foi designado para cuidar de um templo taoísta deserto. Veja se há algo a descobrir."}
+{"id": "LocalText/schoolTaskDesc11621", "revision": "32819394c0a32063c116cf1b20792502f013ff2af682f424433bd3632dffa7c1", "ptbr": "A Seita detectou um tesouro de Feng Shui numa vila por perto. Você está sendo enviado para verificar e investigar."}
+{"id": "LocalText/schoolTaskDesc11622", "revision": "3275198b63932232c8508011ea803b280c5e27385b67c2f4b780091047ab1085", "ptbr": "A Seita detectou um tesouro de Feng Shui numa vila por perto. Você está sendo enviado para verificar e investigar."}
+{"id": "LocalText/schoolTaskDesc11623", "revision": "a86c92d7c6d41004c0ff09559b3f5cdaea2f72e863fd546b7c42479f7effcb0a", "ptbr": "A Seita detectou um tesouro de Feng Shui numa vila por perto. Você está sendo enviado para verificar e investigar."}
+{"id": "LocalText/schoolTaskDesc11624", "revision": "551e1909f17dac1a6a726ed2bc66ba0e056f87a7628b55ab715d4d5e13360b31", "ptbr": "A Seita detectou um tesouro de Feng Shui numa vila por perto. Você está sendo enviado para verificar e investigar."}
+{"id": "LocalText/schoolTaskDesc11625", "revision": "0db6953dae10bf19ce0515d6e81c3092a2282372d44c130e7f6909b644228966", "ptbr": "A Seita detectou um tesouro de Feng Shui numa vila por perto. Você está sendo enviado para verificar e investigar."}
+{"id": "LocalText/schoolTaskDesc11626", "revision": "3da5705623a94bd6640619151cd724ff30129de88f34d8e27ee23c1361038dc7", "ptbr": "Para evitar que monstros se escondam em vilas mortais e matam mortais, você é enviado às vilas para distribuir Talismãs. E eliminar aqueles monstros também."}
+{"id": "LocalText/schoolTaskDesc11627", "revision": "f24eee36e443db32ef7fae1a01ad38fc05533f6d85a824e8e266e7ff3dce982c", "ptbr": "Para evitar que monstros se escondam em vilas mortais e matam mortais, você é enviado às vilas para distribuir Talismãs. E eliminar aqueles monstros também."}
+{"id": "LocalText/schoolTaskDesc11628", "revision": "6285be585f2f4a36375ce8046aa5b70f082973f6706d5ddeab7a95262594578d", "ptbr": "Para evitar que monstros se escondam em vilas mortais e matam mortais, você é enviado às vilas para distribuir Talismãs. E eliminar aqueles monstros também."}
+{"id": "LocalText/schoolTaskDesc11629", "revision": "256c57168aa09946687556c881de1f7aea16b04f428f2216dd0b460ab3e3cb0e", "ptbr": "Para evitar que monstros se escondam em vilas mortais e matam mortais, você é enviado às vilas para distribuir Talismãs. E eliminar aqueles monstros também."}
+{"id": "LocalText/schoolTaskDesc11630", "revision": "cc5a47f4e753bdc86eaf3ab5e7d7a94a269c1151daf4f8d1a11889630b66a147", "ptbr": "Para evitar que monstros se escondam em vilas mortais e matam mortais, você é enviado às vilas para distribuir Talismãs. E eliminar aqueles monstros também."}
+{"id": "LocalText/schoolTaskDesc11631", "revision": "e7984b0b67f918325e6260c59b2346f59c7990f58b9cfbff3c0568edc44edf95", "ptbr": "Uma certa vila mortal no território da Seita não transferiu Pedras Espirituais faz bastante tempo. Por favor, descubra a causa disto."}
+{"id": "LocalText/schoolTaskDesc11632", "revision": "0e9bc7b843ab940ccf1d64c0ce77083da8f30be7ef6af3ed87da17d648ca31ed", "ptbr": "Uma certa vila mortal no território da Seita não transferiu Pedras Espirituais faz bastante tempo. Por favor, descubra a causa disto."}
+{"id": "LocalText/schoolTaskDesc11633", "revision": "e947ac24d578f41da86108de747d29826389bfe274e94b7d09f11433a62bb709", "ptbr": "Uma certa vila mortal no território da Seita não transferiu Pedras Espirituais faz bastante tempo. Por favor, descubra a causa disto."}
+{"id": "LocalText/schoolTaskDesc11634", "revision": "b8c7794c2bf5d1be239d1914349d577cf59d12cd020195a074b827e7fd73ddb4", "ptbr": "Uma certa vila mortal no território da Seita não transferiu Pedras Espirituais faz bastante tempo. Por favor, descubra a causa disto."}
+{"id": "LocalText/schoolTaskDesc11635", "revision": "678e1b32b2f89c6b5eec9f74e569b3835d21c70950699cca74a8c55ba718c555", "ptbr": "Uma certa vila mortal no território da Seita não transferiu Pedras Espirituais faz bastante tempo. Por favor, descubra a causa disto."}
+{"id": "LocalText/schoolTaskDesc11636", "revision": "651560118807bbb2a77e6ee116f1531bbd9655138875a0c43b884a645b51ea51", "ptbr": "Os boatos dizem que um grupo de pessoas fora da cidade formou um Mercado Negro particular e estão vendendo itens raros no mercado. Você foi enviado para investigar a verdade."}
+{"id": "LocalText/schoolTaskDesc11637", "revision": "c1ffb6688765b5a49048b1b50bad90b3cbb41c63f2ea002b95242f562e0eeb6e", "ptbr": "Os boatos dizem que um grupo de pessoas fora da cidade formou um Mercado Negro particular e estão vendendo itens raros no mercado. Você foi enviado para investigar a verdade."}
+{"id": "LocalText/schoolTaskDesc11638", "revision": "819e072f25d3837aeca23d137b088bc92d37593b7c43b825761d11a4c403339a", "ptbr": "Os boatos dizem que um grupo de pessoas fora da cidade formou um Mercado Negro particular e estão vendendo itens raros no mercado. Você foi enviado para investigar a verdade."}
+{"id": "LocalText/schoolTaskDesc11639", "revision": "ade72dc43c143c0b67596d2def6cdf8a61956533e540b1f9982b58c915877bc6", "ptbr": "Os boatos dizem que um grupo de pessoas fora da cidade formou um Mercado Negro particular e estão vendendo itens raros no mercado. Você foi enviado para investigar a verdade."}
+{"id": "LocalText/schoolTaskDesc11640", "revision": "09df58e3fdb085f725bffbe779cc39d1e20cf8cd694a14ae998e083f59b5d31b", "ptbr": "Os boatos dizem que um grupo de pessoas fora da cidade formou um Mercado Negro particular e estão vendendo itens raros no mercado. Você foi enviado para investigar a verdade."}
+{"id": "LocalText/schoolTaskDesc11641", "revision": "702f375895ec5b11d781976c429ea2420ac38a5858205ca4d2890f9c794e7373", "ptbr": "Fuxi, o lendário imperador chinês, olhou para cima a astronomia e para baixo examinou a geografia, e então desenhou os Oito Trigramas. Agora, a Seita vai ensinar a você a essência dos Oito Trigramas. Esperamos que você consiga explicar e discutir isto com outros Discípulos depois de estudar."}
+{"id": "LocalText/schoolTaskDesc11642", "revision": "3792d6be1ad5d2cc4e2b390000189d7980b21a05ede0542fbc41931665da8941", "ptbr": "Fuxi, o lendário imperador chinês, olhou para cima a astronomia e para baixo examinou a geografia, e então desenhou os Oito Trigramas. Agora, a Seita vai ensinar a você a essência dos Oito Trigramas. Esperamos que você consiga explicar e discutir isto com outros Discípulos depois de estudar."}
+{"id": "LocalText/schoolTaskDesc11643", "revision": "bc2f38b28d40adc583e33a8ad62889df3288860e84635c601482a5ea60e7a4d3", "ptbr": "Fuxi, o lendário imperador chinês, olhou para cima a astronomia e para baixo examinou a geografia, e então desenhou os Oito Trigramas. Agora, a Seita vai ensinar a você a essência dos Oito Trigramas. Esperamos que você consiga explicar e discutir isto com outros Discípulos depois de estudar."}
+{"id": "LocalText/schoolTaskDesc11644", "revision": "a369fbbdb0773f33f570a14d6095e88a54fbf7b7dc6d0c7539bccb6a0db71082", "ptbr": "Fuxi, o lendário imperador chinês, olhou para cima a astronomia e para baixo examinou a geografia, e então desenhou os Oito Trigramas. Agora, a Seita vai ensinar a você a essência dos Oito Trigramas. Esperamos que você consiga explicar e discutir isto com outros Discípulos depois de estudar."}
+{"id": "LocalText/schoolTaskDesc11645", "revision": "66d0ba00bab577c731e18083173f4ed233a935ca91ca28fb175236d9fb91d9a2", "ptbr": "Fuxi, o lendário imperador chinês, olhou para cima a astronomia e para baixo examinou a geografia, e então desenhou os Oito Trigramas. Agora, a Seita vai ensinar a você a essência dos Oito Trigramas. Esperamos que você consiga explicar e discutir isto com outros Discípulos depois de estudar."}
+{"id": "LocalText/schoolTaskDesc11646", "revision": "f95f394e8ee7ee8deec1965259f15bd4431de971a740f9ebf729aa2697f5caf4", "ptbr": "A Matriz de Proteção da Seita tem sempre Discípulos inspecionando-a e mantendo-a, mas Discípulos normais não podem se aproximar dos três Núcleos de Matriz. Você foi enviado para patrulhar a área."}
+{"id": "LocalText/schoolTaskDesc11647", "revision": "e7cc329d69f62eeec2f8fa1499227c2088dffe9b18b8cdcdc72a3c5a508d0c1c", "ptbr": "A Matriz de Proteção da Seita tem sempre Discípulos inspecionando-a e mantendo-a, mas Discípulos normais não podem se aproximar dos três Núcleos de Matriz. Você foi enviado para patrulhar a área."}
+{"id": "LocalText/schoolTaskDesc11648", "revision": "00d9dcd79fad173d0d53c36062e588e65233daab8c16993afddfebede125958c", "ptbr": "A Matriz de Proteção da Seita tem sempre Discípulos inspecionando-a e mantendo-a, mas Discípulos normais não podem se aproximar dos três Núcleos de Matriz. Você foi enviado para patrulhar a área."}
+{"id": "LocalText/schoolTaskDesc11649", "revision": "44b2079a50b1e17a2cfd606a77dfc6471cd17bc24204aba3bb788d0bb8265463", "ptbr": "A Matriz de Proteção da Seita tem sempre Discípulos inspecionando-a e mantendo-a, mas Discípulos normais não podem se aproximar dos três Núcleos de Matriz. Você foi enviado para patrulhar a área."}
+{"id": "LocalText/schoolTaskDesc11650", "revision": "8786ec5191ebaeb0053510b7df02d227f80beaf79f735f029ca6c99bf1c0affd", "ptbr": "A Matriz de Proteção da Seita tem sempre Discípulos inspecionando-a e mantendo-a, mas Discípulos normais não podem se aproximar dos três Núcleos de Matriz. Você foi enviado para patrulhar a área."}
+{"id": "LocalText/schoolTaskDesc11651", "revision": "b4f0f39c8d7d930ed8d885fcea71f423cef0c4a4e28e58be407c61dff9b3bb02", "ptbr": "Há vários membros secretos nas Seitas que se contactam furtivamente. Você agora precisa ir a outra Seita e transmitir uma mensagem secreta."}
+{"id": "LocalText/schoolTaskDesc11652", "revision": "06fa6892abd6e3449d4a10fe0b4a3a470b651d7b0ca105b403fd710652d59a7c", "ptbr": "Há vários membros secretos nas Seitas que se contactam furtivamente. Você agora precisa ir a outra Seita e transmitir uma mensagem secreta."}
+{"id": "LocalText/schoolTaskDesc11653", "revision": "42206b24a40b4e136df05fb0843afcc0ac1f7c91162238ce6e22d349b048d8f2", "ptbr": "Há vários membros secretos nas Seitas que se contactam furtivamente. Você agora precisa ir a outra Seita e transmitir uma mensagem secreta."}
+{"id": "LocalText/schoolTaskDesc11654", "revision": "46a5c7cf4cb66e326121140cf6f4aeeefec5ce5fbed272d568072f5766d28633", "ptbr": "Há vários membros secretos nas Seitas que se contactam furtivamente. Você agora precisa ir a outra Seita e transmitir uma mensagem secreta."}
+{"id": "LocalText/schoolTaskDesc11655", "revision": "4bdbd538d9eb5532aee98a836ffd4fcfe1ea105139483f0631382a6e1d699ff8", "ptbr": "Há vários membros secretos nas Seitas que se contactam furtivamente. Você agora precisa ir a outra Seita e transmitir uma mensagem secreta."}
+{"id": "LocalText/schoolTaskDesc11656", "revision": "4d6cb7ab031c376eaedd4ba9ede0c6f2cd916785128894739ad38a3faa6502be", "ptbr": "Uma carta pedindo ajuda veio de um Prefeito por perto. Diz que fantasmas estão aprontando perto da cidade. Você foi enviado para resolver este problema."}
+{"id": "LocalText/schoolTaskDesc11657", "revision": "2b4c579537e49237e2d4e2e5927cc3f70eff8c96cd3584b5a582d18be5ba57a6", "ptbr": "Uma carta pedindo ajuda veio de um Prefeito por perto. Diz que fantasmas estão aprontando perto da cidade. Você foi enviado para resolver este problema."}
+{"id": "LocalText/schoolTaskDesc11658", "revision": "620e1541f1efcaac80d45ccc25466bee4eba1a3999fbb7637b9e09608501d95c", "ptbr": "Uma carta pedindo ajuda veio de um Prefeito por perto. Diz que fantasmas estão aprontando perto da cidade. Você foi enviado para resolver este problema."}
+{"id": "LocalText/schoolTaskDesc11659", "revision": "f7db86e5c0bc5c69f5b9a9650585cc3bf71ee0872f1437f12d8a8405d3fcd877", "ptbr": "Uma carta pedindo ajuda veio de um Prefeito por perto. Diz que fantasmas estão aprontando perto da cidade. Você foi enviado para resolver este problema."}
+{"id": "LocalText/schoolTaskDesc11660", "revision": "e1c6d3260feac20445357b6a9a125bc6f2b506ec64b68bf9d57eb4433808352a", "ptbr": "Uma carta pedindo ajuda veio de um Prefeito por perto. Diz que fantasmas estão aprontando perto da cidade. Você foi enviado para resolver este problema."}
+{"id": "LocalText/schoolTaskLobby_wasAllotCount", "revision": "f73a19a48bd48a6bb8d956b2902b82de829878216d34fad4e9b2b2b6eae501e5", "ptbr": "　　Grandes Anciões e o Líder da Seita podem alocar Discípulos de divisão a cada departamento para realizar Missões.\\n　　Neste mês, os Discípulos não alocados vão para a divisão deles e procuram Missões por conta própria."}
+{"id": "LocalText/schoolTaskLobby_wasAllotCount1", "revision": "23daf7d6d6bf07e5f4d25465a7803b4e80a348717e30a0f1c5f629fee370d527", "ptbr": "　　Neste salão, os Anciões podem alocar Discípulos para realizar Missões.\\nDurante o mês atual, se houver Discípulos na divisão que não foram alocados a Missões, estes Discípulos podem realizar as Missões conforme as preferências deles."}
+{"id": "LocalText/schoolTaskName11601", "revision": "c821cd1f00f3943d848318522c2b17267e7390b4e06db6f5ecb7ee3b57f70622", "ptbr": "Manutenção dos Prédios da Seita"}
+{"id": "LocalText/schoolTaskName11602", "revision": "28080247621dcb4e71ede4e9a1685dcf347e9beec389911d6d9a0f5de0910c0d", "ptbr": "Manutenção dos Prédios da Seita"}
+{"id": "LocalText/schoolTaskName11603", "revision": "3350bcf1a0d9baf54b673540e6f231f35f79b3fa5d06c9e237d7fe05d860be70", "ptbr": "Manutenção dos Prédios da Seita"}
+{"id": "LocalText/schoolTaskName11604", "revision": "dd7b8a5e0d645202a58a3690fba64f9a14e03d3b64bdd662bab26fbe5e23d672", "ptbr": "Manutenção dos Prédios da Seita"}
+{"id": "LocalText/schoolTaskName11605", "revision": "0f12f5f5d5e94fc23630360ca5040f76556430b6c7682a3e347fe2fa6dc0092e", "ptbr": "Manutenção dos Prédios da Seita"}
+{"id": "LocalText/schoolTaskName11606", "revision": "36edaf6d7f6982311d8fd2f05fd62ca03062f39a835c613fc2ee9941c90e80da", "ptbr": "A Fonte Sagrada do Recrutamento"}
+{"id": "LocalText/schoolTaskName11607", "revision": "c1f9e8f04c26a38773a2c918642d2c7182069ac831aaa8f2ebb32c464923345b", "ptbr": "A Fonte Sagrada do Recrutamento"}
+{"id": "LocalText/schoolTaskName11608", "revision": "fc94f7d6831c747e5b9ac8719dbff059ef72899f010e4c8b09073a5e57e5dccf", "ptbr": "A Fonte Sagrada do Recrutamento"}
+{"id": "LocalText/schoolTaskName11609", "revision": "fe01fa24bd5215138530c7ca592438faa1c0264cbaf85ed2631addece1b2c93d", "ptbr": "A Fonte Sagrada do Recrutamento"}
+{"id": "LocalText/schoolTaskName11610", "revision": "ad9757ff3e993705594f39743118859a89b997a669dfdec5940ba3948cbd47fe", "ptbr": "A Fonte Sagrada do Recrutamento"}
+{"id": "LocalText/schoolTaskName11611", "revision": "f7dbba615258a2720b15c0860605cf4737924fa4b6c920cfe82c708d0f72a96f", "ptbr": "Receber Convidados"}
+{"id": "LocalText/schoolTaskName11612", "revision": "b3ca190bf03ca1cbbe8a7b0ec05bae5d93b53043cdccb7ceb41481940fd11696", "ptbr": "Receber Convidados"}
+{"id": "LocalText/schoolTaskName11613", "revision": "fa24a00103524db6a11352f274f97fbeb7fe16f0689d181d4ea4a984cd277601", "ptbr": "Receber Convidados"}
+{"id": "LocalText/schoolTaskName11614", "revision": "b9b2044c6427672cd82c98f9a007e01b63772598d7a80447e2025d0dc09ca994", "ptbr": "Receber Convidados"}
+{"id": "LocalText/schoolTaskName11615", "revision": "b7dba4a93c545bc0cec794a1365bb423191d0c96b7057875ecd26fc1ee05e1c8", "ptbr": "Receber Convidados"}
+{"id": "LocalText/schoolTaskName11616", "revision": "ab2092c96dcf5da018944dbca36f03c5c55650ba138a87be90dd8696236eb870", "ptbr": "Patrulhar a Área Deserta por Perto"}
+{"id": "LocalText/schoolTaskName11617", "revision": "4dfe96271633c0d0eee3995356987035cbab50b13da2746923c5bb7166b833bc", "ptbr": "Patrulhar a Área Deserta por Perto"}
+{"id": "LocalText/schoolTaskName11618", "revision": "4543c50e563475eaa50d454b698c95edb0cc3f977c624a890b09300470d643bb", "ptbr": "Patrulhar a Área Deserta por Perto"}
+{"id": "LocalText/schoolTaskName11619", "revision": "8f61534491cb1ddae642db74c2bb612e54372a47c1d775316298eed98f566ce4", "ptbr": "Patrulhar a Área Deserta por Perto"}
+{"id": "LocalText/schoolTaskName11620", "revision": "831a1306c6ecd036c9cb3632148850eebc52bdcaca51c03f0e14aefe27544c9b", "ptbr": "Patrulhar a Área Deserta por Perto"}
+{"id": "LocalText/schoolTaskName11621", "revision": "95e06592a81846bc2f4d1f32b6ce99e7241d18b373fb0b0923fd41dd5e460959", "ptbr": "Inspecionar o Feng Shui da Terra"}
+{"id": "LocalText/schoolTaskName11622", "revision": "976cc68a3d9cafbf1a756b22c544503c8e0d9da23787cb168137815e0f0b6637", "ptbr": "Inspecionar o Feng Shui da Terra"}
+{"id": "LocalText/schoolTaskName11623", "revision": "3434e53965b89ad2ccc9af0fd657b49c06ae03cc1388a070750c7b814c1c327d", "ptbr": "Inspecionar o Feng Shui da Terra"}
+{"id": "LocalText/schoolTaskName11624", "revision": "ecfe6ecb1f7df23cd179c21bd3991e8f8fd455d33c2c43b744ac73b69842e9b8", "ptbr": "Inspecionar o Feng Shui da Terra"}
+{"id": "LocalText/schoolTaskName11625", "revision": "e6f53b0baec68c9a9318a0fd8a28f7c97f8325d9e182fe3f3c00cc7745c70df2", "ptbr": "Inspecionar o Feng Shui da Terra"}
+{"id": "LocalText/schoolTaskName11626", "revision": "548c8e091ca51a7d078d4a4023e0441c0ce7aeaeba31b595d974f5a9d818ef18", "ptbr": "Talismãs para Expulsar Monstros"}
+{"id": "LocalText/schoolTaskName11627", "revision": "96fbd90080accc914e27627c7ab4f6f342db7f1c8874fdf4ca2809e2b58aa221", "ptbr": "Talismãs para Expulsar Monstros"}
+{"id": "LocalText/schoolTaskName11628", "revision": "402ce9a7321fecb1c09349c674476bcc5be84cd823f41fc6e041b07ce0c18f07", "ptbr": "Talismãs para Expulsar Monstros"}
+{"id": "LocalText/schoolTaskName11629", "revision": "f61969061bf9d2dc0ebc43cd607fa14a68099716ba78f3828b339479f8d14cb7", "ptbr": "Talismãs para Expulsar Monstros"}
+{"id": "LocalText/schoolTaskName11630", "revision": "077eb308d87fc3df4d5a476ee775661294b2467f6e5121face3f751e2050165b", "ptbr": "Talismãs para Expulsar Monstros"}
+{"id": "LocalText/schoolTaskName11631", "revision": "b2f196719b7ba266ab840c655747bf868bd9b0b995a009f9d8470c5e6f855da2", "ptbr": "Cobrar Impostos"}
+{"id": "LocalText/schoolTaskName11632", "revision": "a51a13719a411d7fac1b6718b8c1617295e76ec9aaa9bed41c2f83cdcd2e8332", "ptbr": "Cobrar Impostos"}
+{"id": "LocalText/schoolTaskName11633", "revision": "6fd7a01f94caf10df1041013e147272270987278a2605413297df429c2f16fe7", "ptbr": "Cobrar Impostos"}
+{"id": "LocalText/schoolTaskName11634", "revision": "43ac0d8955cd8aac9afc78c0307f9d5bc5737c5bb8b2c61e607e08faa45e7bd0", "ptbr": "Cobrar Impostos"}
+{"id": "LocalText/schoolTaskName11635", "revision": "55ca14a01f01f6070100c8a1fe8dbf8e36868eb847b7eb47037fc13a7f11ee53", "ptbr": "Cobrar Impostos"}
+{"id": "LocalText/schoolTaskName11636", "revision": "1f6efa96b0af537299583d47942bf7d266aaba033d69ca8eff3616c87cd685c3", "ptbr": "Mercador do Mercado Negro"}
+{"id": "LocalText/schoolTaskName11637", "revision": "d1a2400fab769202031837d57dbcc6731be03fd91e3a2230c81f982c8c39b798", "ptbr": "Mercador do Mercado Negro"}
+{"id": "LocalText/schoolTaskName11638", "revision": "fb6553ff5ce6b1e74550ca8c470be4845b7318d0e1d5f2715bba2557bb15850b", "ptbr": "Mercador do Mercado Negro"}
+{"id": "LocalText/schoolTaskName11639", "revision": "651f36f66c4a7e59c1b4f472e1a7c8b157d3947021c0fa21ba205ab83d3fc13a", "ptbr": "Mercador do Mercado Negro"}
+{"id": "LocalText/schoolTaskName11640", "revision": "d46b337febf011bb7edba113397035b504d69c5108393c168acf668b67dfe1c8", "ptbr": "Mercador do Mercado Negro"}
+{"id": "LocalText/schoolTaskName11641", "revision": "1ef366b8a2f63069f3b08021336ec3f42774d8694fc585f567015eb7cabaf6c2", "ptbr": "Palestra sobre as Técnicas dos Oito Trigramas"}
+{"id": "LocalText/schoolTaskName11642", "revision": "dcb79aefc757af67899837984beba2dd0238f10ac8206cbda1cc590232db691a", "ptbr": "Palestra sobre as Técnicas dos Oito Trigramas"}
+{"id": "LocalText/schoolTaskName11643", "revision": "d1e29c41fbddf708086f551c556a4c5ca0c1810e75aa5f8dddb9b0bccbc7502c", "ptbr": "Palestra sobre as Técnicas dos Oito Trigramas"}
+{"id": "LocalText/schoolTaskName11644", "revision": "9233e09f9105c9745bbd06657d385954a72c008931fe62b8377434b4e8e1bc65", "ptbr": "Palestra sobre as Técnicas dos Oito Trigramas"}
+{"id": "LocalText/schoolTaskName11645", "revision": "2c7ecd7d3a41cade746442676542f925db7b8eba939c9367d8fb9c7ef1cdaff8", "ptbr": "Palestra sobre as Técnicas dos Oito Trigramas"}
+{"id": "LocalText/schoolTaskName11646", "revision": "a948e319e06846bbffb0543832999bb8136972bcb4ab4bafd52f07c8116fb8de", "ptbr": "Patrulhar o Núcleo de Matriz"}
+{"id": "LocalText/schoolTaskName11647", "revision": "f16bcffad738c37304202b47122cf697b7dc8718a78cc63835011f01bddc90fa", "ptbr": "Patrulhar o Núcleo de Matriz"}
+{"id": "LocalText/schoolTaskName11648", "revision": "122c085c54711524c48355846ae4cf0335bebcf6cbaf143d13f0f254e1c753de", "ptbr": "Patrulhar o Núcleo de Matriz"}
+{"id": "LocalText/schoolTaskName11649", "revision": "0a58ace2b1b6b372394f139d8a3b4edaa87b3f596b88afbd9556322ba269cf4c", "ptbr": "Patrulhar o Núcleo de Matriz"}
+{"id": "LocalText/schoolTaskName11650", "revision": "5fee85f86599eb2a62ef5cb56420e7184cf4547fb36d23af21fc0a75732a0b14", "ptbr": "Patrulhar o Núcleo de Matriz"}
+{"id": "LocalText/schoolTaskName11651", "revision": "3c24f00385d4eeb9f29b2fe457f099d65c050753c41d8f014e5a2fb90b553999", "ptbr": "Entregar Mensagens Secretas"}
+{"id": "LocalText/schoolTaskName11652", "revision": "ad28f536cab5e5a1ce0525b6ead20d1bb42dfed27e20d8f0c5968496c35b5814", "ptbr": "Entregar Mensagens Secretas"}
+{"id": "LocalText/schoolTaskName11653", "revision": "0706e502a481fb98e69990e50893873311944716339ef079fd986205547eb1f8", "ptbr": "Entregar Mensagens Secretas"}
+{"id": "LocalText/schoolTaskName11654", "revision": "1b96e8f46ef04312434514c0ed9c545660cfaad260983440a119858e7080f73e", "ptbr": "Entregar Mensagens Secretas"}
+{"id": "LocalText/schoolTaskName11655", "revision": "66a1d0a16a766a2d40be31aa0b24e8b4fd5ec35d3d37aaff6d9d11d38365887b", "ptbr": "Entregar Mensagens Secretas"}
+{"id": "LocalText/schoolTaskName11656", "revision": "40fbdd5270c0a3f729e3d12ae57bba58bb6f3275e717223ed7eb9f6ab4c322a5", "ptbr": "Exorcismo e Caça a Monstros"}
+{"id": "LocalText/schoolTaskName11657", "revision": "151edd089d5114c7c02cc98be2c12fad49e212f922b3d681c72902b120d811fb", "ptbr": "Exorcismo e Caça a Monstros"}
+{"id": "LocalText/schoolTaskName11658", "revision": "010dace7b49c61b1efa93c98698dda8c5c1221548c0ea7d60185fb8a3bf6150d", "ptbr": "Exorcismo e Caça a Monstros"}
+{"id": "LocalText/schoolTaskName11659", "revision": "9c9c9b7ba402e7d896c3aefc7ccee1001142434ed1f8efbc134f001b4c02fbf9", "ptbr": "Exorcismo e Caça a Monstros"}
+{"id": "LocalText/schoolTaskName11660", "revision": "abed587a8619e6395c99f6abea330e507be3ea40fe308cbeb568fd798bbe3901", "ptbr": "Exorcismo e Caça a Monstros"}
+{"id": "LocalText/schoolUpPost_giveUp", "revision": "197ec196dd6f5a9920cc1cf0e0b31bd413b8953e754a891f7b0a74ce80e4fc8a", "ptbr": "Desistir do duelo?"}
+{"id": "LocalText/schoolUpPost_selectTip2", "revision": "7ac7b2126a4fc2d78e9f642cd130c7b63ccbf31855c11ef4846602d526cd722d", "ptbr": "Selecione um Grande Ancião para desafiar"}
+{"id": "LocalText/schoolUpPost_selectTip3", "revision": "15513fd4cdc41b392e1988e22c641af89c6caeabdacc70ede935a91ce7bb1438", "ptbr": "Selecione um Ancião para desafiar"}
+{"id": "LocalText/schoolUpPost_selectTip4", "revision": "094ca449383cd3339e777f74bb8fd584e97fc431f41bd6ec1111c3e18a48f6d5", "ptbr": "Selecione um Ancião para se inscrever"}
+{"id": "LocalText/schoolUpPost_selectTip4_1", "revision": "f5a34ff9128720fbc2b87788c211e49fbd2c3dbf77529dc87fc8531ae1e799fc", "ptbr": "Selecione um Discípulo Direto para desafiar"}
+{"id": "LocalText/school_benyuetishi", "revision": "94293a9230fc215664c6147fe62c02c2909d43a5554ef1c98f3fbbe611c881ce", "ptbr": "Você já participou do Duelo de Seitas deste mês!"}
+{"id": "LocalText/school_cansaitishi", "revision": "7b58f0f8e758c490a22315859e554cbacf05b42c649f266b2450d89114e076f3", "ptbr": "Gastar {0} de Contribuição para lutar no Duelo?"}
+{"id": "LocalText/school_cansaitishi2", "revision": "ec592a56522cbf34802b580c245eefc1c081fb73bb7943242997b6e2196673dc", "ptbr": "Desafiar o Ancião vai reduzir significativamente a simpatia do Ancião por você. Quer gastar {0} de Contribuição para Desafiar mesmo assim?"}
+{"id": "LocalText/school_chuanchengtishi", "revision": "ca7cd6993e7591304a64e23bc29540ee99b18c43ca8075ad447e71a37a0bfcb0", "ptbr": "Gastar {0} de Contribuição para desafiar a Tradição da Seita?"}
+{"id": "LocalText/school_dazhanglaotishi", "revision": "9f116f50cff82afa9275f7de6e6154ca5373dab953cb3862eddd34455a1e09b8", "ptbr": "Desafiar o Grande Ancião vai reduzir significativamente a simpatia do Grande Ancião por você. Quer gastar {0} de Contribuição para Desafiar mesmo assim?"}
+{"id": "LocalText/school_dazhanglaotishi2", "revision": "dabd1a9729aa2f6dba6b13f65b01def4c42853040573dd729f41666cfbc61d51", "ptbr": "Como você foi promovido a Grande Ancião, os seus Discípulos Diretas são rebaixados temporariamente a Discípulos. Quer redispor o pessoal da Seita?"}
+{"id": "LocalText/school_jinshengtishi1", "revision": "c04c15e4ce02189e95a69770998f44afa24f36a6fb3ff11ef3f7dd2d9d0c8c6b", "ptbr": "Qualquer atributo principal da Seita alcança {0}!"}
+{"id": "LocalText/school_jinshengtishi2", "revision": "8ea84709e178fbcb309ee717cb2a52cc26eab2617330b299c6802cfeebafc71d", "ptbr": "O Reino precisa alcançar {0}!"}
+{"id": "LocalText/school_kongque", "revision": "87f15161358222735043ea9be1c274f65316aa381933abde0d2fc5a0fde666e0", "ptbr": "Vago\\n"}
+{"id": "LocalText/school_xuanzezhenchuan", "revision": "067f8f85fb38d26cd5d8dfa589f5824f48ce41df8167ee91c0c8311d6fe86636", "ptbr": "Selecione um Discípulo Direto para desafiar"}
+{"id": "LocalText/school_zhiwutishi", "revision": "9a3a1e0c66b51bbae947006fa77016348d5e149bba26f122d8ff12da68b6c44b", "ptbr": "Agora que você é um Ancião, pode redispor as posições dos seus Discípulos. Quer selecionar alguns Discípulos para virarem os seus Discípulos Diretos? (Redisponha as posições dos seus subordinados na aba de Posições a qualquer momento)"}
+{"id": "LocalText/schoollibrary_bookUpdateTip1", "revision": "a9714db79c0b8a1be768d349086514775914f0d8b22e68ed5030f3fb559f8253", "ptbr": "　　Quanto maior o Prestígio da Seita, melhores e mais Manuais a Biblioteca de Manuais produz!"}
+{"id": "LocalText/schoollibrary_bookUpdateTip2", "revision": "34c478c90e07090e2d0f509df7cda7df5dae7ccb496165f6b61ab778a54ea657", "ptbr": "　　Quanto maior o número de Pedras Espirituais usadas pela Seita, maior o número de Manuais que aparecem ao trocar na Biblioteca de Manuais."}
+{"id": "LocalText/schoollibrary_nowStudyTip", "revision": "c61e4f0ba354fe3c0ae07db4bd27e2f7705f8d3ead0f4f751847c2c757239950", "ptbr": "Artes Marciais principais do Líder da Seita: {0}"}
+{"id": "LocalText/ui_mibaoge_textDescTitle", "revision": "cafbd1e29b1574fdba9035503499964744189b5fd92c72d1c7721cb8cb695b80", "ptbr": "Jogabilidade do Cofre:"}
+{"id": "LocalText/ui_mibaoge_textSliTips", "revision": "fcc87ae80296d628bfccfa97c68bcc0595888561aedaa57b7cde59b1501e283d", "ptbr": "Use Pedras Espirituais para Ativar o Trono de Lótus"}
+{"id": "LocalText/ui_zmdbjfs_battleTextBtnWatch", "revision": "c3c4b2a5161b5a6ca4efa0a914f4b59d7696227a2a5bdad746611a2d5f1dd372", "ptbr": "Conferir para assistir"}
+{"id": "LocalText/ui_zmdbjfs_battleTextRule", "revision": "c8eb8e23fbd1dea446aa150434acf837ea4aa133d99941324e4b56508399656a", "ptbr": "Condição de vitória: ganhar {1}/{0}"}
+{"id": "LocalText/ui_zmdbjfs_battleTextScore", "revision": "4f9342474916749724e60b592660ae0f55b2fdb7eecb20e17a05bdd14119a2d7", "ptbr": "Vitórias: {0}"}
+{"id": "LocalText/ui_zmdbjfs_opp", "revision": "cd93ed11775fcdc3b87f8c0b15d8ba5395f71390f033e50ba1e2eb85706378d8", "ptbr": "Oponente"}
+{"id": "LocalText/ui_zmdbjfs_own", "revision": "3e0c26ba122d3fd1526ef5a9d6babc2bb99d3949d4720334afedeae1edc6bfde", "ptbr": "Equipe"}
+{"id": "LocalText/ui_zmdbjfs_restHpRecovery", "revision": "9cb1e681f231fcc79a7e01bacca39830fca60c11d89a5aab6729bc0d902d81c6", "ptbr": "Descansar e recuperar Vitalidade."}
+{"id": "LocalText/ui_zmdbjfs_textOptRest", "revision": "d8aade294a75d1031117757e357e164e48093344950db2968a5d512a78dd6b01", "ptbr": "Descansar"}
+{"id": "LocalText/ui_zmdbjfs_textOptStartBattle", "revision": "b2c61f5b8264cac0ed6fa3e24991fa0d1ac41ba8028eae79cd74f4b693346117", "ptbr": "Começar"}
+{"id": "LocalText/ui_zmdbjfs_watchTextBtnOk", "revision": "afa36c64e5a9f8158e8601a4afd8f8890f8459e2bdd09eb88d289fbe71684aa9", "ptbr": "Confirmar"}
+{"id": "LocalText/ui_zmdbjfs_watchTextTglAll", "revision": "3ceb6eaa6c6e9c90c2b2eedc9e148d0d0a6239fc5a552c951630ca6a0f3c3251", "ptbr": "Selecionar Todos"}
+{"id": "LocalText/ui_zmdbjfs_watchTextTips", "revision": "60a260d5ff57b4a44209e00aea773497e0b3f188de3109395d3ab5f48ba6eddf", "ptbr": "Confira o Discípulo de interesse <#ad0000>para assistir à batalha</color>"}
+{"id": "LocalText/ui_zmdblts_givePropsRemainsContent", "revision": "5fab34e1d9e7801e2ae7259e0298dbb824f22a6309121723b84cdb5247d4fbdf", "ptbr": "Nem todo Tesouro foi entregue. Os Tesouros desaparecem quando a Partida de Desafio Aberto termina."}
+{"id": "LocalText/ui_zmdblts_givePropsRemainsTitle", "revision": "de1dd85bbccc7426a2939d84d669f62319fba3eb797646f357be8e2219b732de", "ptbr": "Dica"}
