@@ -1605,3 +1605,21 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Frost Lead | Chumbo Gélido | item do leilão |
 | Lovereaper Soul | Alma Ceifadora de Amores | alma nova (9318) |
 | Realm (nação do npcRelationCommand) | Reino | reuso dos reinos do lote 105 |
+
+### Lote 0110 (Cinco Flores: Lan You, Yin'er e a Ceifadora de Almas)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Five Blooms DLC | DLC Cinco Flores | nome da DLC |
+| Archive of the Realm | Arquivo do Reino | 八荒博物志, DLC/item book |
+| Lan You / Yin'er / Tianxiang | Lan You / Yin'er / Tianxiang | damas da DLC |
+| Imperial Bloom / Kunwu's Cut / Divine Eye Manifestation | Flor Imperial / Golpe de Kunwu / Manifestação do Olho Divino | eventos das cinco flores |
+| Ill-Fated / Seven Ruinous Destinies | Mal-fadada / Sete Destinos Ruinosos | traços |
+| Silken Knot (5) / Creation Elixir | Nó de Seda (5) / Elixir da Criação | itens da trama |
+| Frost Lead / Icy Soul | Chumbo Gélido / Alma Gélida | itens do leilão |
+| Jade Kun of the Wild Horn | Jade Kun do Chifre Selvagem | montaria mitológica |
+| Rainmaker / Battle Soul Shrines' Masters | Invocadora de Chuvas / Mestras dos Santuários | feridas de destino |
+| Soul Reaver Crystal / Yin Yang Orb | Cristal da Ceifadora de Almas / Orbe de Yin Yang | itens funcionais |
+| Tribulation builds (Thunderflash etc.) | Constituição do Relâmpago Fulminante etc. | 6 constituições de provação |
+| Reaving Wind / True Dragon Possession | Vento Saqueador / Possessão do Dragão Verdadeiro | técnicas específicas |
+| Origin Box | Caixa de Origem | item de cura (归元木匣) |
