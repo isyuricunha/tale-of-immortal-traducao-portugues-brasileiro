@@ -2371,3 +2371,34 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | life-and-death duel | duelo de vida ou morte | recorrente |
 | demonic patterns flicker like breathing | cintilam como se respirassem | transformação |
 | colour-changing demon lore | demônios devoram os seus para se fortalecerem | lote 143 |
+
+### Lote 0144 (Manual do Hálito Etéreo e a bruxa Ta1)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Aether Breath Manual | Manual do Hálito Etéreo | DLC, manual encantado |
+| Aether Breath | Hálito Etéreo | técnica |
+| little goofball | bobinho | apelido de <ta1> |
+| goof | bobo | distinção dela |
+| Venerable One | Venerável | mestre dos lacaios |
+| purple-robed woman | mulher de mantos púrpura | antagonista |
+| double pupils | pupilas duplas | descrição |
+| Purple Mist | Névoa Púrpura | técnica gritada |
+| Reborn (realm) | Renascido | consistente (lote 78) |
+| Body Reconstruction | Reconstrução de Corpo | consistente (lote 138) |
+| complete stillness | quietação completa | estado do moribundo |
+| Last Breath | Último Hálito | consistente (lote 133) |
+| embryonic soul | alma embrionária | proteção futura |
+| second Immortal Soul | segunda Alma Imortal | lore do Mentor |
+| Divine Consciousness | Consciência Divina | consistente (lote 133) |
+| karma (cause and effect) | carma (causa e efeito) | risco do pacto |
+| fallback plan | plano B | idiomática |
+| moth to a flame | mariposa à chama | consistente (lote 142) |
+| cut off the head and the body will fall | corte a cabeça e o corpo cairá | provérbio |
+| know yourself and your enemy | conheça a si e ao inimigo | provérbio de Sun Tzu |
+| win-win | ganha-ganha | consistente |
+| doing me a solid | me fazendo um favor | idiomática |
+| give her a taste of her own medicine | farei com ela o mesmo que ela faz | idiomática |
+| shed my shackles | despirmear as correntes | libertação |
+| <ta1> token | nome da bruxa mantido verbatim | 2820xxx |
+| {itemLink1011724} token | item de busca mantido | 50164xx |
