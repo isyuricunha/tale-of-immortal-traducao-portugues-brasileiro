@@ -1667,3 +1667,17 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | meet your maker | encontrar o seu criador | recorrente |
 | draw steel / Draw steel! | desembainhe o aço | recorrente |
 | {relation|X|B} / {gender2|X} / {item} | tokens intactos | vingança por terceiros |
+
+### Lote 0114 (Cobrança de itens, presentes e desafios de spar)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| I've got to have that {0} | preciso daquele {0} | cobrança por rompimento/força/elixires/artefatos |
+| It is indispensable! | É indispensável! | recorrente |
+| caught my eye | me chamou a atenção | cobiça |
+| help myself | pegar eu mesmo | cobiça |
+| part with it | dele se desfazer | pedido de item |
+| go a few rounds | trocar algumas porradas | convite de spar |
+| spar / sparring | spar / spars | mecânica (mantido) |
+| {gradeV|1|B} / {grade|B} / {item} | tokens intactos | cobranças e presentes |
+| Body Reconstruction | Reconstrução do Corpo | consistente com o lote 108 |
