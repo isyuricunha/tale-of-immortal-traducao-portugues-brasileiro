@@ -1784,3 +1784,22 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | will not tolerate you hurting | não vou tolerar você ferir | recorrente |
 | won't stop me avenging | não vai me impedir de vingar | recorrente |
 | Your doom is nigh | A sua condenação está próxima | recorrente |
+
+### Lote 0123 (Tomadas à força, presentes de fã e conversas de seitas)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| take it by force | tomar à força / pegar eu mesmo | cobranças |
+| help myself | pegar eu mesmo | recorrente |
+| Tightwad! | Pão-duro! | mestre sovina |
+| smooth things over | suavizar as coisas | reconciliação |
+| token of my good faith / esteem | sinal da minha boa fé / estima | presentes |
+| Don't be shy! | Não fique tímido! | presentes |
+| dual cultivation | cultivo duplo | convites de casal |
+| reach the peak | alcançar o pico | convites |
+| same ilk / birds of a feather / same cloth | da mesma laia / pássaros da mesma pena / cortados do mesmo pano | diálogos de seitas |
+| rogue cultivator | cultivador errante | identidade |
+| referral | indicação | recrutamento |
+| bottleneck | gargalo | cultivo |
+| members of same ilk expressions preserved | expressões idiomáticas adaptadas | diálogos de seitas |
+| servant debt of my friend lines | fraseamento formal estilo wuxia | dialogRoleChat1 |
