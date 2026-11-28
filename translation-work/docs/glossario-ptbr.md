@@ -1776,3 +1776,11 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | sparring partner | parceiro de spar | convites |
 | chicken out | ficar de molho | desafios |
 | being my {relation|A|B} won't save you | ser o meu {relation|A|B} não vai salvá-lo | recorrente |
+
+### Lote 0122 (Lealdades divididas contra Mestres e Discípulos)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| will not tolerate you hurting | não vou tolerar você ferir | recorrente |
+| won't stop me avenging | não vai me impedir de vingar | recorrente |
+| Your doom is nigh | A sua condenação está próxima | recorrente |
