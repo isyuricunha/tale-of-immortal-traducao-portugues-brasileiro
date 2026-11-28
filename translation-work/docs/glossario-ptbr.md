@@ -1746,3 +1746,18 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | both be my Disciples | ambos os meus Discípulos | lealdade dividida |
 | Don't expect any mercy | Não espere misericórdia alguma | recorrente |
 | You should not have wounded/killed | Não devia ter ferido/matar | recorrente |
+
+### Lote 0120 (Batalhas de lados opostos e furtos por sobrevivência)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| {stand|B} | o {stand|B} | lado/position token, masculino |
+| This battle was always going to happen | esta batalha sempre ia acontecer | recorrente |
+| We stand on different sides | Estamos em lados diferentes | recorrente |
+| Neither of us can escape it | Nenhum de nós pode escapar | recorrente |
+| You've only got yourself to blame | Só você tem a culpa | recorrente |
+| petty thievery | pequena furtividade | recorrente |
+| desperate times calls for desperate measures | tempos desesperados pedem medidas desesperadas | recorrente |
+| get me out of a tight spot | me tirar da enrascada | recorrente |
+| Don't take it personally | Não leve para o pessoal | recorrente |
+| without result | sem resultado | busca antiga |
