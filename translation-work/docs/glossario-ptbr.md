@@ -1877,3 +1877,31 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Mount / Artifact / Ring | Montaria / Artefato / Anel | pedidos de item |
 | eventLogFeedback: Target | O alvo | logs de feedback |
 | fengshui | fengshui | mantido |
+
+### Lote 0127 (Logs de objetivos, elixires de influência e fortunas de destino)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| motivationLog: For the sake of | Pelo bem de | motivações |
+| To become stronger | Para ficar mais forte | motivações |
+| goalStartLog / goalFailLog | logs de início/falha de objetivo | 3ª pessoa, passado |
+| bounty missions | missões de recompensa | recorrente |
+| Monster Lair | Guarida de Monstro | recorrente |
+| lost and found | achados e perdidos | recorrente |
+| Heavily Wounded | Gravemente Ferido | estado |
+| mentorship | mentoria | relações |
+| Affinity | Afinidade | stat |
+| take down | derrubar | planos |
+| Taoist Seed / Inner Demon | Semente Taoísta / Demônio Interior | lotes 97/66 |
+| Taoist Title | Título Taoísta | duelo de títulos |
+| Sect Mission / Sect Assignment | Missão de Seita / Designação de Seita | tarefas |
+| elixir influence logs | logs de influência de elixire | triggerLogKey |
+| character traits | traços de caráter | recorrente |
+| Dangkang | Dangkang | besta Shan Hai Jing |
+| Azure Dragon / White Tiger / Vermilion Bird / Black Tortoise | Dragão Azul / Tigre Branco / Pássaro Vermilhão / Tartaruga Negra | Quatro Símbolos |
+| Ancient Ruins | Ruínas Antigas | fortuitos |
+| Cloud Attic | Ático de Nuvem | fortuito |
+| Blessed Cave | Caverna Abençoada | fortuitos |
+| Trial of Lightning | Provação do Raio | fortuitos |
+| Holy Spring | Fonte Sagrada | fortuito |
+| mother lode | veio-mãe | mineração |

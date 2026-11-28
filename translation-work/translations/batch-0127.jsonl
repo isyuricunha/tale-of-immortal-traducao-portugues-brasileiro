@@ -1,0 +1,500 @@
+{"id": "RoleLogLocal/208300", "revision": "97958dc6d617c7a9dc42e8a3f8f675cde8479c911b7af0b0ceaa5c94ff4a56fa", "ptbr": "{0} está avaliando a relação entre vocês dois."}
+{"id": "RoleLogLocal/208400", "revision": "d0dc0ce217e989a769267a32bcc355354f80b2370f676763e1110f3ee5a28509", "ptbr": "{0} está avaliando o poder do inimigo."}
+{"id": "RoleLogLocal/208500", "revision": "d80e3a3cfcf9a57e347de6ac14a6265eb6a8e40e47edf118f3548861c2002a59", "ptbr": "O alvo aceita o pedido seu!"}
+{"id": "RoleLogLocal/208600", "revision": "83eee878850ff9e579c9022e40f0dd1c42dc38deba8dddb5449618b086653df0", "ptbr": "O alvo recusa o pedido seu!"}
+{"id": "RoleLogLocal/208700", "revision": "6ba5544492ba0c822fc5d5445a4d0b041cdd95755c9dcd24c30448833f603d84", "ptbr": "O alvo está avaliando a relação entre vocês dois."}
+{"id": "RoleLogLocal/208800", "revision": "b567aa9aa506716a77fbd222d3540eb1c804866d1073fc48012cd4f09915e984", "ptbr": "O alvo está avaliando a origem sua."}
+{"id": "RoleLogLocal/208900", "revision": "6c4908aacfd77ea449b324c07c764da3a94d4f7f20cd6ef38ab59397dc888f6f", "ptbr": "O alvo está avaliando o poder seu."}
+{"id": "RoleLogLocal/209000", "revision": "a6583802cde25455a9113e81d15498532e01329d6d768543f55f38c96a3dcf4d", "ptbr": "O alvo está avaliando a aparência sua."}
+{"id": "RoleLogLocal/209100", "revision": "6e022482f4c515449a314c5056791de8337e0fee4719d489a5bc205d25c92f62", "ptbr": "O alvo está avaliando a relação entre vocês dois."}
+{"id": "RoleLogLocal/209200", "revision": "98a53b956eed9b071b1c91a99f7f3215e171a8afc3cc02dba5755ce75b071cb9", "ptbr": "O alvo concorda em sair."}
+{"id": "RoleLogLocal/209300", "revision": "6f1e76fe90fd9c233b66c45538fcc61fd741ec9251786e10e6954ea1c597fb8e", "ptbr": "O alvo recusa sair."}
+{"id": "RoleLogLocal/209400", "revision": "7ebcd3f12b360f0d8287a767c3749bc3e4c1944753fd56232b59a449f7ebd696", "ptbr": "O alvo está avaliando a relação entre vocês dois."}
+{"id": "RoleLogLocal/209500", "revision": "2469052ba8b6639bbf82f43ef22bba08a8e37f14f0508e317ef133f6ad4a792b", "ptbr": "O alvo concorda em sair."}
+{"id": "RoleLogLocal/209600", "revision": "1c9a7aaa4fffc395f1ff5f013a220212d6b5c25ffd324c66ebdfb9b71dd73989", "ptbr": "O alvo recusa sair."}
+{"id": "RoleLogLocal/209700", "revision": "57c6ffe00db6d631f2fa318de57171c329747b3b4b55527fa08e8070c87f0544", "ptbr": "O alvo está avaliando a amizade entre vocês dois."}
+{"id": "RoleLogLocal/210000", "revision": "ee9f8ed136c9083d7fd5fb4d966e5aa071cdfeb186aa9c5401aa0af91962a6ca", "ptbr": "O alvo concorda em sair."}
+{"id": "RoleLogLocal/210100", "revision": "1db69bff85d56abae39d6495520254dd205f0f978be52bed6cf3524cdeade613", "ptbr": "O alvo recusa sair."}
+{"id": "RoleLogLocal/210200", "revision": "cbb49df6a79c79f495b980b55037149d16095b271539b94bf67b8dea189716f9", "ptbr": "O alvo está avaliando a amizade entre vocês dois."}
+{"id": "RoleLogLocal/210300", "revision": "b9284e5243c5bdd200cce0e51ef92e74f2c075190f9351fee7baab6df6dbdaa7", "ptbr": "O alvo aceita o pedido seu!"}
+{"id": "RoleLogLocal/210400", "revision": "304168155d03e27fabc51393ddb96995174dc56cbee63a27e60ff2fe73c3ddd7", "ptbr": "O alvo recusa o pedido seu!"}
+{"id": "RoleLogLocal/210500", "revision": "6db464d383eff215c86402cd66a1e496ed55a69b8d7858e195af8a40a19cb825", "ptbr": "O alvo está avaliando a amizade entre vocês dois."}
+{"id": "RoleLogLocal/210600", "revision": "cab7fa21084680a8696a471ffdead4f46fb4325f68444b820fe64aa5ffdd4b16", "ptbr": "O alvo aceita o pedido seu!"}
+{"id": "RoleLogLocal/210700", "revision": "54639a007133ab3021ff33b7ba1479108647ba2a4f56a23ac86de6d0c00f0554", "ptbr": "O alvo recusa o pedido seu!"}
+{"id": "RoleLogLocal/210800", "revision": "a5ac3afdd5a6b93aa60d10a1daab5b5980c9b5b84ce55217f91cf37a7b0474a3", "ptbr": "O alvo está avaliando a amizade entre vocês dois."}
+{"id": "RoleLogLocal/210900", "revision": "4a0b11a9ba748f11f910603b02ed7844c98dc5a6193b7bc990fd89e00b34c3df", "ptbr": "O alvo está avaliando a aparência sua..."}
+{"id": "RoleLogLocal/211000", "revision": "d81bfc565609527e9b400a72feac95b17a10885c1c011c66cdc67f154e4d0f25", "ptbr": "O alvo está avaliando a personalidade sua..."}
+{"id": "RoleLogLocal/211100", "revision": "a2fe54ea078f805a8a56cd3270df7219242ed14c9b15a46731c4c0a0938a8422", "ptbr": "O alvo está avaliando a relação entre vocês dois..."}
+{"id": "RoleLogLocal/211200", "revision": "aee722f52949d3fec9e88ad70898d2c44d840dfe88ce01917b492e370b6b4da5", "ptbr": "O alvo aceita o pedido seu!"}
+{"id": "RoleLogLocal/211300", "revision": "6f3abd5c44846dc399dffe121ac54d8add17ebaad76a144ec0a60d8f2c25b5da", "ptbr": "O alvo recusa o pedido seu!"}
+{"id": "RoleLogLocal/211400", "revision": "af670e9902729c12f91183e6c3912080c982d6200d76a7182920b8a49f99a2d1", "ptbr": "{0} está dando uma olhada na aparência de {1}..."}
+{"id": "RoleLogLocal/211500", "revision": "6796001178e65fab3048038963e28519f3808f9c5c2465e138fdb251dadddd69", "ptbr": "{0} está pensando na personalidade de {1}..."}
+{"id": "RoleLogLocal/211600", "revision": "01deb027cb97ea0ab16efa9ed701f25bc3552344b30f56518c7c7810f88a1ee8", "ptbr": "{0} está avaliando a relação com {1}..."}
+{"id": "RoleLogLocal/211700", "revision": "3bd32e4f2194252f84f772e21752a099d32cb058d6516d4b29016f8654278aa8", "ptbr": "{0} decide obedecer às ordens suas!"}
+{"id": "RoleLogLocal/211800", "revision": "46ab50c317e39640316bf6fe35f19f2070bcede2f0e4f532791c6247af284a72", "ptbr": "{0} objetiva a esta designação!"}
+{"id": "RoleLogLocal/212000", "revision": "dc957845b585879b20ac19cdd6d9d07f34d708151684dddbce2cfd650604ee4a", "ptbr": "{0} atende ao pedido seu!"}
+{"id": "RoleLogLocal/212100", "revision": "6b4d6ef6acd0b56363b9942e2c87d02e8b16086b84b92ff5462ace92e13657ff", "ptbr": "{0} recusa o pedido seu!"}
+{"id": "RoleLogLocal/212200", "revision": "4b72417654c32fa1f1125f5399bc3b4d6c8d783bb79cd6639a677352a6486d77", "ptbr": "{0} está avaliando a relação entre vocês dois"}
+{"id": "RoleLogLocal/212300", "revision": "97feba62b3af01aa5439c7a49cab52280856befb21394e2858864f63c092ae98", "ptbr": "{0} está avaliando o poder seu"}
+{"id": "RoleLogLocal/212400", "revision": "c7bc7e3125079cfa1d4eb251f2d7aaa5506f71c6f1ff79c910dedbea8b4c5548", "ptbr": "O alvo está examinando o status de energia seu..."}
+{"id": "RoleLogLocal/212500", "revision": "cc52ac908e2c147b2dbaec8d8bbc92b20ec3d2ebb75854cbdea329fc56a8dbf4", "ptbr": "O alvo está avaliando a relação entre vocês dois..."}
+{"id": "RoleLogLocal/212600", "revision": "3bd6de54354a591b818c61bf3550efca602b0c15b6ede8e3cfc3ed5cb4eb094d", "ptbr": "O alvo está medindo o status de energia seu..."}
+{"id": "RoleLogLocal/212700", "revision": "87230df724d678af9718bb2e6925e822be9e4759adee652fe225b1a253e22910", "ptbr": "O alvo atende ao pedido seu de sparrear!"}
+{"id": "RoleLogLocal/212800", "revision": "2fab69a34ccff4f6b012f377332fad6ab7ed90fa595582f3edb1a3d69fe7525c", "ptbr": "O alvo recusa o pedido seu de sparrear!"}
+{"id": "RoleLogLocal/213000", "revision": "8551ff965e3b7c7a83c336f2650b70d8b2756ce84c1dbfcffc618eba52530b33", "ptbr": "{0} atende ao pedido seu!"}
+{"id": "RoleLogLocal/213100", "revision": "61c93f6241bd0cb89c4261959a06beb9344b66d085a4c9d5d0c4f2b2a3641bdb", "ptbr": "{0} recusa o pedido seu!"}
+{"id": "RoleLogLocal/213200", "revision": "87dc83d056b626cabab35fd3240dcb3c5bdf8e513e4cddb0630c9f81495c727d", "ptbr": "{0} está avaliando a relação entre vocês dois"}
+{"id": "RoleLogLocal/214000", "revision": "da0e1871a7b5423a04a655a62862e1ff8b77fcbfa5e37f5c51e760a173a9e8fa", "ptbr": "{0} atende ao pedido seu!"}
+{"id": "RoleLogLocal/214100", "revision": "cb676681fc23bcd8fb63a4f4861f3e389a6a18cd2ed7b07b512ff7da4f2b3634", "ptbr": "{0} recusa o pedido seu!"}
+{"id": "RoleLogLocal/214200", "revision": "d38195c8561dd60592e73beb2e0a46bf75861c31d8cf0cd5c9fc479438cac77d", "ptbr": "{0} está avaliando a relação entre vocês dois"}
+{"id": "RoleLogLocal/301000", "revision": "b04632e5a520cee2e418ac8e70a74ac4dec3199f777cb7d933e6571a41e7d905", "ptbr": "Para ficar mais forte: "}
+{"id": "RoleLogLocal/301100", "revision": "73b728811edcfb2c8083460467758cf52883203ad068bd6bda34177589a50f1c", "ptbr": "Para ficar mais forte: "}
+{"id": "RoleLogLocal/301200", "revision": "0f871991957259542512568c0de68238efde0bb3c6582c508083dd13b2ac2fc6", "ptbr": "Pelo bem de um Filho: "}
+{"id": "RoleLogLocal/301300", "revision": "3b8407f1edb8a9288f95109468a7e4c117f1ae0333272b2e27696e121155e00a", "ptbr": "Pelo bem de um Parente: "}
+{"id": "RoleLogLocal/301400", "revision": "d46055e1869fbd0d49b1e1b823abf141c4ee21e167d05afd2f9cb3cb0b349d7a", "ptbr": "Pelo bem do amor: "}
+{"id": "RoleLogLocal/301500", "revision": "7d9a42381f541f8b2c6a9d6043d1b9f815c3316a8ce59f59e9d8571770907fbe", "ptbr": "Pelo bem do amor: "}
+{"id": "RoleLogLocal/301600", "revision": "6a28c38ab957294b4d760669be2241ec4da59d7e448a393096ef095844c428e2", "ptbr": "Pelo bem de um Irmão: "}
+{"id": "RoleLogLocal/301700", "revision": "eea4ac6ec21d4275d1a8a49792b1ddc698a0a453fc17b8ea2a1dae784d9f84d6", "ptbr": "Pelo bem de um Aprendiz: "}
+{"id": "RoleLogLocal/301800", "revision": "a7391748baecdf2f1f361b1f6e79d6239ebd0b29dfbb8e7dd6562f468d1b3ac3", "ptbr": "Pelo bem de um Mestre: "}
+{"id": "RoleLogLocal/301900", "revision": "44f3799c770bd8264faf1a48ff1b6f575543afe5be8379c7a837cc83cba60bb7", "ptbr": "Pelo bem da amizade: "}
+{"id": "RoleLogLocal/302000", "revision": "cdc31a7b11b74fa781ba3140de405418d00f87313f838a1fe1b9fea326476da3", "ptbr": "Pelo ódio a um Inimigo: "}
+{"id": "RoleLogLocal/302100", "revision": "78468dd10c733c8b394e332a08bba27ba42a6482af360238f264430c7d3490c1", "ptbr": "Para defender a honra do clã: "}
+{"id": "RoleLogLocal/302200", "revision": "799af6ac16bc056aeb2869d8e7edd090c69dfc6ed81a719af2473132a8ad4a5f", "ptbr": "Para defender a facção: "}
+{"id": "RoleLogLocal/302300", "revision": "89eb202d9ac8410d39148e93a083a01eab4c22d2c171e3a014a851ca0147c7c3", "ptbr": "Para ajudar o filho próprio a alcançar um Reino mais alto em breve"}
+{"id": "RoleLogLocal/302400", "revision": "6a1710a0c8c642640e862d27a38842d09f46ca4f29a345b0a69b54ed6036d349", "ptbr": "Para aumentar a força do filho próprio"}
+{"id": "RoleLogLocal/302500", "revision": "16141fbe91add4608a15111fc44bdaf3759a6963c99e3a46eeb358f2d08f45a4", "ptbr": "Para aumentar rapidamente a força do filho próprio após alcançar um novo Reino"}
+{"id": "RoleLogLocal/302600", "revision": "b0c632b18477e1902139fda186693012001f6e499f9940d101132be91fad48e1", "ptbr": "Para ajudar o amor a alcançar um Reino mais alto em breve."}
+{"id": "RoleLogLocal/302700", "revision": "98b27d8ba11fd633834ab6665471b8bd74066be1df5b9ce8c1089338c155da50", "ptbr": "Para aumentar a força do amor."}
+{"id": "RoleLogLocal/302800", "revision": "bbd8b57c847ed108da0ae5db343b46df7150a62bd2fb71d1de7127b56a7435e2", "ptbr": "Para ajudar o amor a alcançar um Reino mais alto em breve."}
+{"id": "RoleLogLocal/302900", "revision": "1d674c3b891ef79550934d5fe60f135f730fc54b8aa88447f62dace9d730a1d2", "ptbr": "Para aumentar a força do amor."}
+{"id": "RoleLogLocal/303000", "revision": "44a401e26d40a95ffb7f14b5759e8497275a4a1a694e433bc615a3903a79d013", "ptbr": "Para ajudar os irmãos a alcançar um Reino mais alto em breve."}
+{"id": "RoleLogLocal/303100", "revision": "a625f0e8c4246dd8a2c4819ba8fe2303719232f3257e5d32655a010355f314cf", "ptbr": "Para ajudar os irmãos a aumentar a força deles."}
+{"id": "RoleLogLocal/303200", "revision": "5e5d6e743243978c1daf0ec7d21717b56186c72902d159d975cad6331b860a50", "ptbr": "Para ajudar o aprendiz a alcançar um Reino mais alto em breve."}
+{"id": "RoleLogLocal/303300", "revision": "64563d6d386c3abc250e02c3670a9dfec99f4439d5afeb1b3416502fbf4a72a9", "ptbr": "Para ajudar a aumentar a força do estudante."}
+{"id": "RoleLogLocal/303400", "revision": "e9de64085a999d12151ac41dbd04720d0c95b4772453024a0aea6feb7b94b882", "ptbr": "Para aumentar rapidamente a força do estudante após alcançar um novo Reino."}
+{"id": "RoleLogLocal/310100", "revision": "f6b2cb7713de0afcd32245e9f792b45c9f65bc0d2887a5a1296225a6e883530a", "ptbr": "Procurou os materiais necessários para alcançar {0}."}
+{"id": "RoleLogLocal/310200", "revision": "aa867143e556a9c0234ed400d2060c19d8666b5e4317353f93dd8a635978b471", "ptbr": "Mas não achou materiais adequados apesar de ter procurado por muitos dias."}
+{"id": "RoleLogLocal/310300", "revision": "f1eb9bfc631aec8910083ac8ee592b019d8bee647be56bf3be3d29d9b05e68c2", "ptbr": "Queria alcançar {0}, mas teve de achar o antídoto primeiro por causa de {1} (Destino)."}
+{"id": "RoleLogLocal/310400", "revision": "e03b6ac44476cc346a041fe37524ef466d0424c397adf4a0b4bb87c3eb9cefb8", "ptbr": "Mas não achou o antídoto apesar de ter procurado por muitos dias."}
+{"id": "RoleLogLocal/310500", "revision": "b908f6a7058ff7eb40eddbfb0496cc3cf2f5d626774475a5a29a79977638af7f", "ptbr": "Pronto para romper até {0} após colecionar todos os materiais."}
+{"id": "RoleLogLocal/310600", "revision": "b1611a87f41fca2cbacbb4115ea456d91562f3f0b5a10549b377f229c7609c3e", "ptbr": "Mas teve de cancelar o plano por causa de um acidente."}
+{"id": "RoleLogLocal/310700", "revision": "cfe39dddd8afe420e75ba14c6db7ee356ad73057c465a16a7e32f8497ac4e4c3", "ptbr": "Queria achar Manuais mais poderosos."}
+{"id": "RoleLogLocal/310800", "revision": "2854681f46bab30faddc7f6823d3cc8740e7fa159962f259d3178fbbb1e11b84", "ptbr": "Viajou por muitos lugares mas ainda não conseguiu achar um Manual adequado."}
+{"id": "RoleLogLocal/310900", "revision": "fcf5491b3f0b8037655044b540130b7938e697e801eb36cc6d7d96b51a9c1f63", "ptbr": "Queria obter mais Elixires."}
+{"id": "RoleLogLocal/311000", "revision": "596fe9a489ea9e278b9bd0144bb9ae8edd3632ea5e8a98d4453b413505ada6d6", "ptbr": "Viajou por muitos lugares mas ainda não conseguiu achar Elixires adequados."}
+{"id": "RoleLogLocal/311100", "revision": "7d1fe6e664edcd7d4cd6d758dc1ff8f1712e19c01e6e04233445df3679fc8e1c", "ptbr": "Queria achar Artefatos mais poderosos."}
+{"id": "RoleLogLocal/311200", "revision": "089d5c8bd0afd68424871cf84659236c782050e89816e898fe67652598721c88", "ptbr": "Viajou por muitos lugares mas ainda não conseguiu achar Artefatos mais fortes."}
+{"id": "RoleLogLocal/311300", "revision": "8cac317bf52297b92243d967a00ff98182b3f67c52eb8e08b5071f28e46ee1af", "ptbr": "Queria cultivar na seita."}
+{"id": "RoleLogLocal/311400", "revision": "8cf0762542991134bce0e578f12d064892aefb0ea5537f7b9b54b5df29363c96", "ptbr": "Mas teve de cancelar o plano por causa de um acidente."}
+{"id": "RoleLogLocal/311500", "revision": "4645efdd48367d44ea9957024abe757e33f3d9f17714081bb1fa9f4c756bfaf1", "ptbr": "Queria cultivar em algum lugar com Qi mais rico."}
+{"id": "RoleLogLocal/311600", "revision": "4b49c1b6837ee176299981b208d7f45a2b923cdcf1bb885e3a3267e12f38c1aa", "ptbr": "Mas não achou um lugar adequado para cultivar por causa de um acidente."}
+{"id": "RoleLogLocal/311700", "revision": "030cf1e45c90c2efea80de5ccbfd5ce5527b4e9e2f4e97aa1f5c0a8453aec98c", "ptbr": "Queria aprender novas perícias."}
+{"id": "RoleLogLocal/311800", "revision": "3d46e124588378358b290ddf479016b1968e675c112a83904b71ea0276ffcf3f", "ptbr": "Mas teve de cancelar o plano por causa de um acidente."}
+{"id": "RoleLogLocal/311900", "revision": "73d339cb9c52a049257b2ac31f508244556112f3f4cc05d03f172888997c3a4e", "ptbr": "Queria ganhar mais Contribuição de Seita."}
+{"id": "RoleLogLocal/312000", "revision": "c02aecf39a8d59fde6c84efd6d337c5dfb51ff3542b5fc266c9cc50b62f4cf47", "ptbr": "Mas teve de cancelar o plano por causa de um acidente."}
+{"id": "RoleLogLocal/312100", "revision": "e2373e7141fcaeeddd0dcb81045859e51da289fc3e1ca017b1c94937b350aa47", "ptbr": "Queria matar inimigos para a seita."}
+{"id": "RoleLogLocal/312200", "revision": "352d835e2ab9ec6b556f056541f2b0daaa3ebd40c119c4335d1cd7afc1b6fe9a", "ptbr": "Mas não achou inimigos de seita apesar de ter procurado por muitos dias."}
+{"id": "RoleLogLocal/312300", "revision": "f0dbc29bbd4962a9c9cdd76716b9677a7cbba30b89be19837e5f0803ccbcfed1", "ptbr": "Queria fazer uma visita a {0}."}
+{"id": "RoleLogLocal/312400", "revision": "335380044ff5539f7cb8a09661129b35146fe990a13487531c26f4ee775de9a5", "ptbr": "Mas teve de cancelar o plano por causa de um acidente."}
+{"id": "RoleLogLocal/312500", "revision": "f25beeba51424fe5a0359735fb0d34c9978fb0a34838e1fe0094f54946faa236", "ptbr": "Queria vingar-se de {0}!"}
+{"id": "RoleLogLocal/312600", "revision": "97647ceef579642ffbe434cb681d315f637d8f9add2a633e3b323c7221537e7e", "ptbr": "Mas teve de cancelar o plano por causa de um acidente."}
+{"id": "RoleLogLocal/312700", "revision": "c67db5afaebeba5a5a5480424a12996288764dfd56ecf401a7f9c2ad48b14596", "ptbr": "Queria vingar-se do {1} {2} de {0}!"}
+{"id": "RoleLogLocal/312800", "revision": "1ce56c89c80acbf9596c909370e039bbe9fcd39bc6112f3fbb7cfd75da500f64", "ptbr": "Mas teve de cancelar o plano por causa de um acidente."}
+{"id": "RoleLogLocal/312900", "revision": "ec6645acd1b1cf335054bc12902384a9537a7ba32da9d2d4c35fe857359d4cfa", "ptbr": "Queria vingar-se de {1} por {0}!"}
+{"id": "RoleLogLocal/313000", "revision": "a830a36766b9bc83bf392e88ba67217c0425f9b6d18032ac553c49f6e6a7cca8", "ptbr": "Mas teve de cancelar o plano por causa de um acidente."}
+{"id": "RoleLogLocal/313100", "revision": "955520371ade1a81379fca75bdef73a98c233bc34ba34ec409e1b93281ecb522", "ptbr": "Queria eliminar Cultivadores da facção inimiga!"}
+{"id": "RoleLogLocal/313200", "revision": "3ea29ac238c84dfb90848eb1cb176e5f5bf7925a2e4fda372f3556e8019d7fb3", "ptbr": "Mas não achou Cultivadores da facção inimiga apesar de ter procurado por muitos dias."}
+{"id": "RoleLogLocal/313300", "revision": "3534019cf51e2636f869d8dd43858aa9369cbf2e725b43ea0ca34c790cb241f1", "ptbr": "Queria achar um Manual de Espada."}
+{"id": "RoleLogLocal/313400", "revision": "6f56c8bfb750e674b1a99de4a7a15adfb17370c663589d493fb0016ad6363f83", "ptbr": "Queria achar um Manual de Lâmina."}
+{"id": "RoleLogLocal/313500", "revision": "f2376db90b33541602a99bb73efaa30d24cf58e8ff440d7679d5257d865be74f", "ptbr": "Queria achar um Manual de Lança."}
+{"id": "RoleLogLocal/313600", "revision": "851bb2047aef8fa5b6542b4cc70dcf7eed4c9813c253c588eaff6a8825dd20c6", "ptbr": "Queria achar um Manual de Punho."}
+{"id": "RoleLogLocal/313700", "revision": "196f36e087306c78622720e8a08dca5ff5a53d95839fde895426b8b39790c6ca", "ptbr": "Queria achar um Manual de Palma."}
+{"id": "RoleLogLocal/313800", "revision": "f01ddf906b75cc81b732a5c0b6173048417bb0bea08df60410ac11f0f1f73dec", "ptbr": "Queria achar um Manual de Dedo."}
+{"id": "RoleLogLocal/313900", "revision": "ccea53d1ef821d497f5b7f947a5ff6f6d4f6376f1ef814aee57a1cf89c6bf81e", "ptbr": "Queria achar um Manual de Fogo."}
+{"id": "RoleLogLocal/314000", "revision": "a96e6f489c966de898e47bf62e849e7b8630d13853043752aef70a53e8a55759", "ptbr": "Queria achar um Manual de Água."}
+{"id": "RoleLogLocal/314100", "revision": "aeaf242afe5a84c3a0cd5c167207b765cf8dd6170bf85f43a1943573178070c0", "ptbr": "Queria achar um Manual de Raio."}
+{"id": "RoleLogLocal/314200", "revision": "f93def47892ed19c31af8f72af10b1f63f358cd7ded58a30886874130495d0b1", "ptbr": "Queria achar um Manual de Vento."}
+{"id": "RoleLogLocal/314300", "revision": "922846e9cb55f114ac8254f6aaada86fb39d3c02d55a47d8d2b584e091aad66d", "ptbr": "Queria achar um Manual de Terra."}
+{"id": "RoleLogLocal/314400", "revision": "594e2c92027f884e13b18e09c2fdd1dd6722ad2ed2c4bcc7a9c40fb4774f25f8", "ptbr": "Queria achar um Manual de Madeira."}
+{"id": "RoleLogLocal/314500", "revision": "68852591ecd8ada9512d8202e8661876626c9781f4d9d398713e820edb98396b", "ptbr": "Queria sparrear com alguém."}
+{"id": "RoleLogLocal/314600", "revision": "f92655fabebc749a72854923e3ffc65fa9c39ba7e5fd3a4efba014b3a3b610c9", "ptbr": "Queria aprender perícias de alguém."}
+{"id": "RoleLogLocal/314700", "revision": "d6e72b17d4c4ecf0fbcde45d95340a18d253cc8b8cfa7bae9a6dc80b93feb771", "ptbr": "Queria aprender dicas de alguém."}
+{"id": "RoleLogLocal/314800", "revision": "ace5938a5c58b1eb7e1a6d5ca7a31c08537185bbdb6d252257180f9542bff589", "ptbr": "Queria enviar itens a alguém."}
+{"id": "RoleLogLocal/314900", "revision": "f586a08762f1f1adf54edb8e9f66944a76e3d8592bfed52405b0262f0134bdb3", "ptbr": "Queria pedir itens a alguém."}
+{"id": "RoleLogLocal/315000", "revision": "83d52a359116c5fdff5f65df1f944b0ecd4d9021991e423ef16d0b006e7bf69a", "ptbr": "Queria furtar de alguém."}
+{"id": "RoleLogLocal/315100", "revision": "fb83dee00766b807aed795397ab165cb9955ddad83ddba7401d28f0748048c99", "ptbr": "Queria assaltar um túmulo."}
+{"id": "RoleLogLocal/315200", "revision": "10dfe4b3f506cfb7bf81a20e35d9cac5697f55c3fca997af15af9da4b9b46999", "ptbr": "0"}
+{"id": "RoleLogLocal/315300", "revision": "2a77ae37f78d537003f937e5e6d6833634c3e25d3c213f7adab086255bf1d841", "ptbr": "Queria matar alguém."}
+{"id": "RoleLogLocal/315400", "revision": "44d6c0a62d35cab91a7c1179dff15b5db22f0caaf39b0bfc23fb14fd20b52ae9", "ptbr": "Queria confeccionar Elixires."}
+{"id": "RoleLogLocal/315500", "revision": "7eded00408aff41ee157879245fc15591cae174085183c8b179707fbb74e6f78", "ptbr": "Queria forjar Artefatos."}
+{"id": "RoleLogLocal/315600", "revision": "8ce7cce0341b330f8a47084fcd2bd11e6833a6e9a7a8eaca559827980d542853", "ptbr": "Queria colecionar um Artefato."}
+{"id": "RoleLogLocal/315700", "revision": "42ff0f285923691bccfd5324bcabcbd39112d005e05361067b53db560dfb18d9", "ptbr": "Queria colecionar alguns Elixires."}
+{"id": "RoleLogLocal/315800", "revision": "304b0dac5428a619050f3ad74eb71d33e96f336ce2769f2c39a353b6e5b30099", "ptbr": "Queria colecionar alguns Venenos."}
+{"id": "RoleLogLocal/315900", "revision": "504c035e1a57ee6d18c012c9f4e88cf43df82cd7844c6b0133c7670fb93c5af6", "ptbr": "Queria interagir com Cultivadores homens."}
+{"id": "RoleLogLocal/316000", "revision": "f82b31a973c153ff383a5cf9d80cc92c2144b6af153431e8f7fbe32e4ca70d55", "ptbr": "Queria interagir com Cultivadoras mulheres."}
+{"id": "RoleLogLocal/316100", "revision": "1ff13d14dc5c84db0081e63df0df3ae3fc76b7e86580fb3fc3a5811e5845b6e5", "ptbr": "Queria cultivar em silêncio por um tempo."}
+{"id": "RoleLogLocal/316200", "revision": "b93c616e5b7933841981f711bc924cc3f176b8cc4a567022e1bd798dd00838b4", "ptbr": "Queria coletar algumas Ervas."}
+{"id": "RoleLogLocal/316300", "revision": "9ccc31efad9dbd430711e0dd52d804e8c98b6bb853f17b6bed779adab8be1862", "ptbr": "Queria minerar alguns Minérios."}
+{"id": "RoleLogLocal/316400", "revision": "0d381fb2945100411b762c894e1ad50db1687db565a1b65689277f6fdcb1c40f", "ptbr": "Queria furtar uma Caravana próxima."}
+{"id": "RoleLogLocal/316500", "revision": "166cee7d8d28f4bc5ee5df68794085b345009b474bd3a99ad8ea358a3815ad7a", "ptbr": "Queria vingar-se dos inimigos."}
+{"id": "RoleLogLocal/316600", "revision": "ec83e27780c13f83380f51d1ac4b442878e017e6823f9faee8a10cad9a3489fa", "ptbr": "Queria lutar contra monstros para praticar."}
+{"id": "RoleLogLocal/316700", "revision": "4f807cd9f03c29a0b04286b546885d7122fd66e43347bc38ab9569e3c19c3434", "ptbr": "Queria escoltar uma Caravana."}
+{"id": "RoleLogLocal/316800", "revision": "39e17194ab2666ea0dcf6877be77dace72b0c525ea7750e51606e7cc8c0f4cc5", "ptbr": "0"}
+{"id": "RoleLogLocal/316900", "revision": "3db3283d97c6c192ab4a8c0f2396d067bb31efae39590142cd1f0c50857d4ccc", "ptbr": "Viajou por muitos lugares mas ainda não conseguiu achar um Manual adequado."}
+{"id": "RoleLogLocal/317000", "revision": "9d4e832827a3f710ed6367d4d52891eca8eea2dc04d559fa27f2ad8ad1667c22", "ptbr": "Viajou por muitos lugares mas ainda não conseguiu achar um Manual adequado."}
+{"id": "RoleLogLocal/317100", "revision": "b977c4be44ddf37d4efbeff64ee6d3e9b0940c3d93bddb3e0dff8d73ff0f592c", "ptbr": "Viajou por muitos lugares mas ainda não conseguiu achar um Manual adequado."}
+{"id": "RoleLogLocal/317200", "revision": "8be3efc0231d6b967185188548955822c7d453a778564522b4fb6ac3bfe5afd6", "ptbr": "Viajou por muitos lugares mas ainda não conseguiu achar um Manual adequado."}
+{"id": "RoleLogLocal/317300", "revision": "58db0bee8920d38fab3040fd1ee31162f603559b99c0414dc986613747765f88", "ptbr": "Viajou por muitos lugares mas ainda não conseguiu achar um Manual adequado."}
+{"id": "RoleLogLocal/317400", "revision": "48d2b7ddd2725c28a1ab07cb773587ad49c334abe42d406611b4c02c4257a4d3", "ptbr": "Viajou por muitos lugares mas ainda não conseguiu achar um Manual adequado."}
+{"id": "RoleLogLocal/317500", "revision": "869b11dfbf74e419d67685802b05f5048ad7626a0f5c671f8453862e6bdf29b4", "ptbr": "Viajou por muitos lugares mas ainda não conseguiu achar um Manual adequado."}
+{"id": "RoleLogLocal/317600", "revision": "79c5e4aeffd7785232ebc6aef70dff884e0085064876c472e160319fef79b6e9", "ptbr": "Viajou por muitos lugares mas ainda não conseguiu achar um Manual adequado."}
+{"id": "RoleLogLocal/317700", "revision": "737b7cae75e28d8ca376eb3a64c9f72845a75c934f5885bbfb3c32f5f54a39df", "ptbr": "Viajou por muitos lugares mas ainda não conseguiu achar um Manual adequado."}
+{"id": "RoleLogLocal/317800", "revision": "7e9a53de2ebb429ab05db1ba73ee853491d81f1fc0069110d769683a78b5276e", "ptbr": "Viajou por muitos lugares mas ainda não conseguiu achar um Manual adequado."}
+{"id": "RoleLogLocal/317900", "revision": "bf09521ee6896eb1312f6b7b68ec54ab889178711af21b0b56e4c4ad5bb492f2", "ptbr": "Viajou por muitos lugares mas ainda não conseguiu achar um Manual adequado."}
+{"id": "RoleLogLocal/318000", "revision": "6d393979bc3636fa5366f5930924a5a24992ab811f53e72c970bd5f421e06b80", "ptbr": "Viajou por muitos lugares mas ainda não conseguiu achar um Manual adequado."}
+{"id": "RoleLogLocal/318100", "revision": "2048a2f95c6e7c04da8e1de81b7c89b2f4ab170793c1f4deaa598916590c8349", "ptbr": "Viajou por muitos lugares mas ainda não conseguiu achar ninguém para sparrear."}
+{"id": "RoleLogLocal/318200", "revision": "13801019d7ed15b9dc7ca1a4403cd2b19cfa440f97a0371e73d3770aa7dea491", "ptbr": "Viajou por muitos lugares mas ainda não conseguiu achar ninguém de quem aprender perícias."}
+{"id": "RoleLogLocal/318300", "revision": "c92be716947dce688192aea62de0263bb72c00eb405ac4baadef94baf298a32a", "ptbr": "Viajou por muitos lugares mas ainda não conseguiu achar ninguém de quem aprender dicas."}
+{"id": "RoleLogLocal/318400", "revision": "468259c14305bf4eeed909058fc2a29a02ffe2829b63c0c30570931da89dcbfc", "ptbr": "Viajou por muitos lugares mas ainda não conseguiu achar ninguém a quem enviar itens."}
+{"id": "RoleLogLocal/318500", "revision": "6767a80845c5f996e7ee53382aaa7b81b4cd2426c9def0a9746d3ff34e7a89c5", "ptbr": "Viajou por muitos lugares mas ainda não conseguiu achar ninguém de quem pedir itens."}
+{"id": "RoleLogLocal/318600", "revision": "35ec5e51624a74f58d78d32daae080800fa0eda848416f567e17162eeee65725", "ptbr": "Viajou por muitos lugares mas ainda não conseguiu achar ninguém de quem furtar."}
+{"id": "RoleLogLocal/318700", "revision": "72fec66369b2a4220786970434ba8ca9f37ec4c94e8e1e4a0e8b39253db37aaa", "ptbr": "Viajou por muitos lugares mas ainda não conseguiu achar um túmulo adequado."}
+{"id": "RoleLogLocal/318800", "revision": "2f4f0b4e077a8f13aed33d18afd451b38cc8ad2c880ca92b540c1a290771ef90", "ptbr": "0"}
+{"id": "RoleLogLocal/318900", "revision": "7ec864925bf394bcbf0b83691f707bd646865a18ec2ad4e23d47da33017b67c2", "ptbr": "Viajou por muitos lugares mas ainda não conseguiu achar alvos adequados."}
+{"id": "RoleLogLocal/319000", "revision": "b6f696ec9da1350ca0c0379fc19e3671d9fcb0de74c079f4ee1e99614d47ab2e", "ptbr": "Não achou todos os materiais necessários apesar de ter procurado por muitos dias."}
+{"id": "RoleLogLocal/319100", "revision": "6a99b7284695f519444469067e82d8356ca145de88fef8ec08516b4abb5865a0", "ptbr": "Não achou todos os materiais necessários apesar de ter procurado por muitos dias."}
+{"id": "RoleLogLocal/319200", "revision": "3df825158c47cd8a570bfa63b9c0d44a62bafd0ae01329d17b790c2a97b5067e", "ptbr": "Viajou por muitos lugares mas ainda não conseguiu achar Artefatos adequados."}
+{"id": "RoleLogLocal/319300", "revision": "6ae37ca7f2076e1565842ef2995ab62b611972f384c20690a9eacd2f405620bd", "ptbr": "Viajou por muitos lugares mas ainda não conseguiu achar Elixires adequados."}
+{"id": "RoleLogLocal/319400", "revision": "bf97eb3e921b70a40764a88f9465f125e8c7d6b6abc913cbe86d8c0215f359bf", "ptbr": "Viajou por muitos lugares mas ainda não conseguiu achar Elixires adequados."}
+{"id": "RoleLogLocal/319500", "revision": "40319035826e2bc21c56dbedab47e1cee72843566ed3f4d50f7b7f5cabf7511d", "ptbr": "Viajou por muitos lugares mas ainda não conseguiu achar ninguém adequado com quem interagir."}
+{"id": "RoleLogLocal/319600", "revision": "cc595aa3c8c6c5eba6b7e347a16a4ae7b599964155d0103791ea7d963beb4f86", "ptbr": "Viajou por muitos lugares mas ainda não conseguiu achar ninguém adequado com quem interagir."}
+{"id": "RoleLogLocal/319700", "revision": "748f1d956563cc3f8960eb071b2cb74443a3c6043669104cece40fb62303e60b", "ptbr": "Mas não achou um lugar adequado para cultivar por causa de um acidente."}
+{"id": "RoleLogLocal/319800", "revision": "bbb729f68c5ce33c5653addb034df90ff6ce5164507dcc2d891037191957e265", "ptbr": "Viajou por muitos lugares mas ainda não conseguiu achar um lugar adequado de onde coletar Ervas."}
+{"id": "RoleLogLocal/319900", "revision": "7747f8d86eb49900c543e4acec4dcb8030f14b1cb2e050cad6f4f39736a647e6", "ptbr": "Viajou por muitos lugares mas ainda não conseguiu achar um lugar adequado de onde minerar Minérios."}
+{"id": "RoleLogLocal/320000", "revision": "8c6d6afacdd40aafdb58a3cd247acd07260cad98e86d342f05ceefac0cc3e51b", "ptbr": "Viajou por muitos lugares mas ainda não conseguiu achar alvos adequados."}
+{"id": "RoleLogLocal/320100", "revision": "dcc414ef3f4387e37c559067f696834f47678760a8d8fbc05655f89762ff8528", "ptbr": "Mas não achou o inimigo apesar de ter procurado por muitos dias."}
+{"id": "RoleLogLocal/320200", "revision": "a5a502456279b83dcedda41a5e469984723c33b1a41cc451c27abca7be96d96c", "ptbr": "Mas teve de cancelar o plano por causa de um acidente."}
+{"id": "RoleLogLocal/320300", "revision": "7c17b16ed24325c5bd479c322c330b37877aee5ed31f15c9342fcc719cd6491b", "ptbr": "Mas a seita não tinha uma Caravana para escoltar."}
+{"id": "RoleLogLocal/320400", "revision": "79b4212011db4bd4356dfd254c2d3827dd42612b24ea37901cea8932a803eabc", "ptbr": "0"}
+{"id": "RoleLogLocal/320500", "revision": "1bf5872fa70d5b5f9774ed18aca99205215dba905c9b88548fbca4be97544100", "ptbr": "Pelo bem da Saúde: Precisava restaurar o Vigor."}
+{"id": "RoleLogLocal/320600", "revision": "5a496d5a8bfd55d9deab57df42b26f1e6b5b70004052a1aac9434775da42ce0a", "ptbr": "Mas teve de cancelar o plano por causa de um acidente."}
+{"id": "RoleLogLocal/320700", "revision": "bb2bfc274d48a58e31ad3068cac9653a9193c1adbd3fb6d5515636f175f89f70", "ptbr": "Pelo bem da sobrevivência: Precisava restaurar a Saúde."}
+{"id": "RoleLogLocal/320800", "revision": "386019ec0b7980c3ef232c02ae3191a71d528ff1f563e52d0a9dc3f81e8f0a59", "ptbr": "Mas teve de cancelar o plano por causa de um acidente."}
+{"id": "RoleLogLocal/320900", "revision": "2848040aa6a0a0304b65eaf12f044f2b202f21ac1bc6a12f785669fce8472fc5", "ptbr": "Pelo bem da Saúde: Precisava fazer algo divertido para aumentar o Humor."}
+{"id": "RoleLogLocal/321000", "revision": "ca974f0f228e1e03c3f40986616cf5fac582c3de9ab0e3005b4498e0a2d6305d", "ptbr": "Mas teve de cancelar o plano por causa de um acidente."}
+{"id": "RoleLogLocal/321100", "revision": "d58748984bc9254f51b1b3f15f0172964b90221255c5c2e69b326b0824f20ee6", "ptbr": "Pelo bem da sobrevivência: Precisava salvar-se."}
+{"id": "RoleLogLocal/321200", "revision": "f3737b22c21a713bb8a49980252feae29a87afa68e3b267108bc4175e0d05f21", "ptbr": "Mas não tinha nenhum Elixir de salvamento."}
+{"id": "RoleLogLocal/321300", "revision": "b2d71c241872ce3464070757156c9c20dd732ecfe769317473bb6c50e9d16fd5", "ptbr": "Pelo bem da sobrevivência: Queria enviar cartas a todos os amigos e parentes pedindo ajuda."}
+{"id": "RoleLogLocal/321400", "revision": "1652a20b6d96d9f496012a30e118f2fa1e8f9628f6cf4ad37de4043b4d3859df", "ptbr": "Mas teve de cancelar o plano por causa de um acidente."}
+{"id": "RoleLogLocal/321500", "revision": "5c5d48d0792dad3af4cb53bad46d5ae4b2f7d8b44289df6d36c58e3a8520f12e", "ptbr": "Queria conseguir mais Pedras de Alma."}
+{"id": "RoleLogLocal/321600", "revision": "d721b6a0804033504431ed277b39aa2f4cafc6c35839220ca7175095d368b76c", "ptbr": "Mas teve de cancelar o plano por causa de um acidente."}
+{"id": "RoleLogLocal/321700", "revision": "380e0393ce71101370b10060d51ab288d462ef6049e5dc81c5c54b91923d386a", "ptbr": "Queria arrumar o Inventário, liberando mais espaço para guardar itens novos."}
+{"id": "RoleLogLocal/321800", "revision": "454b29e5021efbe5c32a1ea6b181da61130e921eda2badd36c4a0b01b2fcac62", "ptbr": "Mas teve de cancelar o plano por causa de um acidente."}
+{"id": "RoleLogLocal/321900", "revision": "60fd78e585d30be18677d009f607b191011f9607b343b351b7c19c4fa1d413ab", "ptbr": "Queria se recuperar em algum lugar para remover Destinos negativos."}
+{"id": "RoleLogLocal/322000", "revision": "5541578c704c75d25daa91dde57c4c2dc84d3ead8c9f6d69b18ffaad1dfff8ff", "ptbr": "Mas teve de cancelar o plano por causa de um acidente."}
+{"id": "RoleLogLocal/322100", "revision": "a2eaa92d2acbfbd194dab3a5f967d063c8ee07559f04d1922be796d1335638bf", "ptbr": "Queria usar antídotos para remover Destinos negativos."}
+{"id": "RoleLogLocal/322200", "revision": "1902cfb020e9805bed364bfe8d5a6bfd923c39a0344830259cf32d80d715aadd", "ptbr": "Mas teve de cancelar o plano por causa de um acidente."}
+{"id": "RoleLogLocal/322300", "revision": "746c538f915f517496dd551b6917caffe7c62f59670802960ab2bf49b3db71ad", "ptbr": "Queria achar antídotos para remover Destinos negativos."}
+{"id": "RoleLogLocal/322400", "revision": "e21c9859d5ba6a709426429db0384617c74a3dd08518b161ac85984e17538dea", "ptbr": "Mas teve de cancelar o plano por causa de um acidente."}
+{"id": "RoleLogLocal/322500", "revision": "623986d2404fc8f0075f6246c29138467e80bf1404e8b365c800b62ff95ac0b8", "ptbr": "Usou {0} com sucesso para remover {1} (Destino)."}
+{"id": "RoleLogLocal/322600", "revision": "3de1e0b26bcb04715e97eaaafc7b6353d5dfedca0925e144faa03c339cf504d8", "ptbr": "Usou {0} mas falhou em remover {1} (Destino)."}
+{"id": "RoleLogLocal/322700", "revision": "21664bea8e24575b3da7a919825ca909e5150e430bd23d69bceaecde5f277ff7", "ptbr": "Queria achar Elixires que aumentam estatísticas."}
+{"id": "RoleLogLocal/322800", "revision": "111346a3bf44c75ce83fbc8e36efc29838bef4642a625cc5cd7926df5930a1d5", "ptbr": "Mas teve de cancelar o plano por causa de um acidente."}
+{"id": "RoleLogLocal/322900", "revision": "8487a3bf85ee10f1076c6a3581838b87beacc7333b93150593d2765a8f903c6a", "ptbr": "Queria vingar {0}."}
+{"id": "RoleLogLocal/323000", "revision": "a0bdd5467fbc165eb5a8525c4659af453edde75bdfd7e006c9954c832431146a", "ptbr": "Mas não achou o inimigo apesar de ter procurado por muitos dias."}
+{"id": "RoleLogLocal/323100", "revision": "4b9450d3f6d9182dea2e83d264a193851bfc6daa88b4dc4ec6e28e04c1d36b65", "ptbr": "Queria ganhar Pedras de Alma completando missões de recompensa."}
+{"id": "RoleLogLocal/323200", "revision": "5962a5bf9ef580f65dc5a275c58c2c3ee0b6b23908488a50bf2d0a252b8e6173", "ptbr": "Mas não achou missões adequadas."}
+{"id": "RoleLogLocal/323300", "revision": "2076e3937ee017d30b8dbcf3e9f2b683dcb5e96d2288bdd69dad06eb65efcb42", "ptbr": "Queria achar o antídoto para salvar o {0} moribundo."}
+{"id": "RoleLogLocal/323400", "revision": "fe270452a2712fd3fe7bb3bc0d60e4aeda3747c4ec092232c4ce27c8dbe1e20f", "ptbr": "Mas não o achou apesar de ter procurado por muitos dias."}
+{"id": "RoleLogLocal/323500", "revision": "b1897af1ed7728b7064e7c0a4ec875eb83ef52e0d0dadcb204d173031e325924", "ptbr": "Queria entregar o antídoto para salvar o {0} moribundo."}
+{"id": "RoleLogLocal/323600", "revision": "d3a366dbca1d5cb06cc475f164881ef7f2b4f4efaa3106c23a9803b65960c234", "ptbr": "Mas teve de cancelar o plano por causa de um acidente."}
+{"id": "RoleLogLocal/323700", "revision": "9714e3ee551b69ee90daf16cb8a3b7e700400beba1dd6555c0da57a3fff88bc5", "ptbr": "Queria ir a {2} e casar com {0} em {1} conforme prometido."}
+{"id": "RoleLogLocal/323800", "revision": "73829cb3dc1dba61dbccce818923fbf168917fa5c22e72984a20c38d6911d1af", "ptbr": "Mas teve de cancelar o plano por causa de um acidente."}
+{"id": "RoleLogLocal/323900", "revision": "a4fc81664486252008611f3d8f250a7a4ea0d166534251d513b0905ad4524f04", "ptbr": "Queria esperar em {2} e casar com {0} em {1} conforme prometido."}
+{"id": "RoleLogLocal/324000", "revision": "8bbc6e2340c157379df1e1854460696772f191fe6d654b51ce4e8a471c900020", "ptbr": "Mas teve de cancelar o plano por causa de um acidente."}
+{"id": "RoleLogLocal/324100", "revision": "54d7e45cdf58c77fe6bb018552d477e9223c1ada626d741eb148372e23599321", "ptbr": "Queria discutir {1} com {0}, esperando melhorar a relação entre {0} e {1}."}
+{"id": "RoleLogLocal/324200", "revision": "57d6db24c6121791f96bf96eda84b8b45b935eeda1f3951c60e39f26a9d08e80", "ptbr": "Mas não achou {0} apesar de ter procurado por muitos dias."}
+{"id": "RoleLogLocal/324300", "revision": "8301027e07c5728b0fc9a2e2b8bf6c8325477735d2e7c061945b0e5d91649c65", "ptbr": "Queria discutir {1} com {0}, esperando resolver as diferenças entre {0} e {1}."}
+{"id": "RoleLogLocal/324400", "revision": "bee330ddeb37ad454d18f8092b1eab646e845c38793e5c502bca3fa909258987", "ptbr": "Mas não achou {0} apesar de ter procurado por muitos dias."}
+{"id": "RoleLogLocal/324500", "revision": "00ebb2ae6a8986d7001488e9bc2762610ee169f1531c7e3a3994aeef0c656087", "ptbr": "Queria discutir {1} com {0}, esperando piorar a relação entre {0} e {1}."}
+{"id": "RoleLogLocal/324600", "revision": "db642bdaa122b3d5f805430eb32a9f6b62b0fcf66951a031c19405f4b6242c77", "ptbr": "Mas não achou {0} apesar de ter procurado por muitos dias."}
+{"id": "RoleLogLocal/324700", "revision": "cc228840aa74d7e8d1a77b7697e1123970df98e56fb3cef28d0056fe199b111c", "ptbr": "Queria discutir {1} com {0}, deixando saber o quão poderoso é {1}."}
+{"id": "RoleLogLocal/324800", "revision": "a5cc0b3d1c9953f24c2780322705ce8078766b33025557c079fa79dcb7f5669e", "ptbr": "Mas não achou {0} apesar de ter procurado por muitos dias."}
+{"id": "RoleLogLocal/324900", "revision": "8bf1ac38584efa82bc2bcdc2a803fca2108dd2c7a5b6728b044a7c0049d96d0b", "ptbr": "Queria discutir {1} com {0}, esperando que {0} pudesse desertar para a facção {1}."}
+{"id": "RoleLogLocal/324901", "revision": "6b496a65f81155db9c7ea5d556ea57074431b52c8024f21b3a7c1123fe21da38", "ptbr": "Queria falar com {0}."}
+{"id": "RoleLogLocal/324902", "revision": "a8cdde21e5c9d92eac4d4d9be18c5688785e733b520420ce39925dd989352c2d", "ptbr": "Mas não achou {0} apesar de ter procurado por muitos dias."}
+{"id": "RoleLogLocal/325000", "revision": "b3048eb83476d2faf5a09eeba57dd2d5e0252529520c3f79ffb5ad68f0549051", "ptbr": "Mas não achou {0} apesar de ter procurado por muitos dias."}
+{"id": "RoleLogLocal/325100", "revision": "a57a7d5cfb53dae7649706f6c4312e3f2c770ab75aeaec26e8a54f2f053c0a4f", "ptbr": "Queria achar uma montaria melhor."}
+{"id": "RoleLogLocal/325200", "revision": "3c4d892f9a93b3390beda96c05e5b50c00cfda121ca6672cb4fa1d6eb8f0e2c7", "ptbr": "Viajou por muitos lugares mas ainda não conseguiu achar montarias adequadas."}
+{"id": "RoleLogLocal/325300", "revision": "fd9bc4d825688e7db43fe4ed2af56e22fe9871f2af2daf33b34cf475015ef611", "ptbr": "Queria achar um anel melhor."}
+{"id": "RoleLogLocal/325400", "revision": "f1bde9bdbfd73593563078633e9df3c4d1293e9ecaae3c9702a07c5bee9f36fc", "ptbr": "Viajou por muitos lugares mas ainda não conseguiu achar anéis adequados."}
+{"id": "RoleLogLocal/325500", "revision": "c34ddd14eeec17d47a513a8a5501a6558518b280423d88b3d1750489233d3906", "ptbr": "Queria ficar mais forte aumentando as estatísticas de perícia."}
+{"id": "RoleLogLocal/325600", "revision": "2d4cb26f4d39ce94dd1953f90c91c30cd7788c65596d2a2348b7fa0908ff72f2", "ptbr": "Este plano falhou por causa da falta de materiais."}
+{"id": "RoleLogLocal/325700", "revision": "7d6f0fe3a8aee213b494d94a5763d63b71a6206d8f45c616e9b5b24afc1eb3af", "ptbr": "Queria ficar mais forte aprimorando os efeitos de perícia."}
+{"id": "RoleLogLocal/325800", "revision": "054ffbbae13ce15eee85eef5ee4b159be2c15efecf878b4c5db7c823063e23fc", "ptbr": "Este plano falhou por causa da falta de materiais."}
+{"id": "RoleLogLocal/325900", "revision": "7407e4dd4edf65ba52ab5ee76642eaec230303e7d287942ddd42480009f526c9", "ptbr": "Queria discutir {name|C} com {name|B}, esperando sabotar a relação entre {name|B} e {name|C}."}
+{"id": "RoleLogLocal/326000", "revision": "f472a36816b9f0a9b77e1b851de9ff4197fa6a50028a143c21f87e79c2c421fc", "ptbr": "Mas não achei {name|B} apesar de ter procurado por muitos dias."}
+{"id": "RoleLogLocal/326100", "revision": "5073e3586f4a301a56843d0d2e670c289c9b6fef4bb9840d74c67fdc8053db3b", "ptbr": "Queria discutir {name|C} com {name|B}, esperando piorar a relação entre {name|B} e {name|C}."}
+{"id": "RoleLogLocal/326200", "revision": "87df89d5bf6f5218b26df53388cb4af9e65ffac5f68c05bae8c30d403804ea4a", "ptbr": "Mas não achei {name|B} apesar de ter procurado por muitos dias."}
+{"id": "RoleLogLocal/326300", "revision": "87230d9089796dd59fd5d3c869a7dbbf5e7f6378fd75005288bd7248df6ee06a", "ptbr": "Queria discutir {name|C} com {name|B}, esperando piorar a relação entre {name|B} e {name|C}."}
+{"id": "RoleLogLocal/326400", "revision": "d100d631b5f50893567f37f4ed945cc4534af9e60a27ebd34011e36956292122", "ptbr": "Mas não achei {name|B} apesar de ter procurado por muitos dias."}
+{"id": "RoleLogLocal/326500", "revision": "523a575ff49a8b1c33592b214ed6d00016e024cc37bdd08d0d93fbe623458288", "ptbr": "Não quis nada com {0} com o Ódio por {0} crescendo a cada dia."}
+{"id": "RoleLogLocal/326600", "revision": "715673c442b21ea0de6cb9aec4f2bd46cbc41053e64cc703fbdbec797073cee7", "ptbr": "A relação com {0} mudou para: {1}."}
+{"id": "RoleLogLocal/326700", "revision": "602440978720c54e70f18debf6c708691d983f5d334491ca71db6bbc3c46ff2d", "ptbr": "Queria conseguir mais Pontos de Dao conversando com alguém poderoso."}
+{"id": "RoleLogLocal/326800", "revision": "17a63b59617e9278097ae7cb28b1616a26c94ae3a213b0894bd256102c8fd694", "ptbr": "Viajou por muitos lugares mas ainda não conseguiu achar ninguém adequado."}
+{"id": "RoleLogLocal/326900", "revision": "bc061d89f07ead60838646821fe12c52afc8afa44545db9383577c1f2cbff680", "ptbr": "{0} foi morto por {1} e eu quero vingança!"}
+{"id": "RoleLogLocal/327000", "revision": "3298f9378493ac901a467078671f08f21e1f9bf4990ee8f95b19740efbb8fb2e", "ptbr": "Pelo ódio a um inimigo, {0} foi morto por {1} e eu quero vingança!"}
+{"id": "RoleLogLocal/327100", "revision": "c9c334be5b131dc3ed70160842a69fdcd74e0d09eda77c88f8c3e44f88e267f3", "ptbr": "Queria agradecer a {0} por me enviar roupas."}
+{"id": "RoleLogLocal/327200", "revision": "55f44d7f2d52c601a7d50d4b454033a8d80c07de40de6be81702b3cbc10c3a61", "ptbr": "Você não acha a outra pessoa depois de procurar por toda parte."}
+{"id": "RoleLogLocal/327300", "revision": "8cacbac85fb2e286e07ba603172727632134049ae613d96b8b6035804b6efabb", "ptbr": "A durabilidade de um artefato está baixa, e você quer repará-lo."}
+{"id": "RoleLogLocal/327400", "revision": "dcd35bec6ddce2a866779a0d2abe9ce4ed8ba22a508e07f606abfb9ea87e16b6", "ptbr": "0"}
+{"id": "RoleLogLocal/327500", "revision": "7690f2603b2939a7f93f7a48c64594b8ebfd467b3824d7b28592a0666802e486", "ptbr": "Pereceu durante uma Missão de Seita!"}
+{"id": "RoleLogLocal/327600", "revision": "86e6cacff5ff8ed83ea999b99e225a995f7a0c63265e3330024b87068b557221", "ptbr": "Ficou insatisfeito com a Seita e decidiu sair."}
+{"id": "RoleLogLocal/327601", "revision": "70b89abbd3d55b3572d7288703e16e23a25db248911290ca13b90e309786695a", "ptbr": "Você não se dá bem com os outros Discípulos e sai da Seita."}
+{"id": "RoleLogLocal/327602", "revision": "844fd8a4604b697ec01c0e1fcaff52bebeb766b775efb675ec69448af3d4aae9", "ptbr": "Você é expulso da Seita por violação de regras."}
+{"id": "RoleLogLocal/327603", "revision": "168e9b125d4a23ee9f48da64f0fbfef6d1adc5974007bb682cfa2912d7d9a392", "ptbr": "Você não obteve recursos de cultivo bastante e sai da Seita."}
+{"id": "RoleLogLocal/327700", "revision": "3f6a976152a55472171ad4a9f481c7c91ee862330ad98e69b7455b90de11b2fb", "ptbr": "Foi a um encontro com {0} e perdeu o teste de Discípulo Verdadeiro."}
+{"id": "RoleLogLocal/327800", "revision": "160e3a5ac572446e1c27a99536b7b23b4098824f94ef21aac48a53e5a540db14", "ptbr": "Submeteu um pedido a {0}{1} para redistribuir o pessoal entre os diferentes departamentos da Seita."}
+{"id": "RoleLogLocal/327801", "revision": "ed5cd626c7f6c63311fd1d12aee192f67718dfdd2e00d04ac96657e124d15c6b", "ptbr": "{0}{1} atendeu ao pedido!"}
+{"id": "RoleLogLocal/327802", "revision": "f560cdea6461aaa536a63f328710a3a3528ced1c369e1170283e9bc0ffb31bcc", "ptbr": "{0}{1} recusou o pedido!"}
+{"id": "RoleLogLocal/327901", "revision": "8fb9ec69568f4d51c9e2cce5e9891d6beb923f1ba8fb936000ac0f1fcf35d6f4", "ptbr": "Sente-se inadequado e deseja melhorar {0}."}
+{"id": "RoleLogLocal/327902", "revision": "97ef1bc1735857a748cf1ef19f52253623b5835950bc658eaa4f00ff1b529774", "ptbr": "Após dias de treino, não conseguiu melhorar."}
+{"id": "RoleLogLocal/327903", "revision": "b9392fb4bf087ba881742393af1d48fb67c48e99508db02114d9617c30df145c", "ptbr": "Sente-se inadequado e deseja melhorar as perícias próprias."}
+{"id": "RoleLogLocal/327904", "revision": "99302bf13937605a6240523e2637285a1e973b3831487260c747360e728aaada", "ptbr": "Após dias de treino, não conseguiu melhorar."}
+{"id": "RoleLogLocal/327905", "revision": "603d32ec4dac52b6bfce1150b3986882326d82dbc84654e558a1350f8104eb5d", "ptbr": "Queria desafiar o {1} {2} em busca de {0}."}
+{"id": "RoleLogLocal/328000", "revision": "abc7f024043359b3d37a37d81aed48a8dc3a97e6adca13fdad474c795b3cc3e8", "ptbr": "Deseja achar um lutador de {0} afim, em busca de {0}."}
+{"id": "RoleLogLocal/328100", "revision": "21ebea3b8b1c9d88911efb154234945e4157d990f3d460183cfdb6ebab46b4ed", "ptbr": "Você se distanciou de {0}. Não está mais em uma mentoria com {0}."}
+{"id": "RoleLogLocal/328200", "revision": "a18df8cb7f5558e9fb1da6d3030f998ccf8339b2a5afd6fd9ca65b8683db0fed", "ptbr": "Você se distanciou de {0}. {0} não quer mais estar em uma mentoria com você."}
+{"id": "RoleLogLocal/328300", "revision": "5f139b6ad8badcbb1106407953da0053833b427c1c35e9b0736493583e95afc5", "ptbr": "Você completou a Missão de Seita <b>{0}</b>"}
+{"id": "RoleLogLocal/328301", "revision": "54db619fdf33fe2cb91390ead989d063d344a302065414462e41b2b8efa32cfa", "ptbr": "Você completou a Designação de Seita <b>{0}</b>"}
+{"id": "RoleLogLocal/328302", "revision": "e8033d337e37e9fff93b8c287923ef89bb8d63b3e036fe9eef7a368f010223cc", "ptbr": "A execução da Missão de Seita <b>{0}</b> falhou."}
+{"id": "RoleLogLocal/328303", "revision": "439b0c0a1a27091eb76bb73ada2477609ebc426c4a9cf53408ea7094ea9d4943", "ptbr": "A execução da Designação de Seita <b>{0}</b> falhou."}
+{"id": "RoleLogLocal/331101", "revision": "9f8067ac8c762d0f915a15c423b97e75ce240e1c79da255996615fa9eb2e53ce", "ptbr": "Publicou uma recompensa de achados e perdidos em {0}."}
+{"id": "RoleLogLocal/331102", "revision": "e5d8bf433f664d4980a5d322a19925030424d5ad889e00668def912ef0960374", "ptbr": "Recuperou {1} graças à ajuda de {0}."}
+{"id": "RoleLogLocal/331103", "revision": "64609c7425871cf30782ccd353a038b912d5c555d25f2c3eb6c6ef5a3d35393c", "ptbr": "Ajudou {0} a recuperar {1}."}
+{"id": "RoleLogLocal/331104", "revision": "f0e72bd1d64965d0226a5666e1b89cfb3e8a1f1941133c83df29309aad8560c9", "ptbr": "Queria recuperar um item perdido."}
+{"id": "RoleLogLocal/331105", "revision": "deb1f4c3b84248bfe55c544b5427058c329fd81b359659189aab67a077fda267", "ptbr": "Publicou uma recompensa em {0} pedindo ajuda."}
+{"id": "RoleLogLocal/331106", "revision": "3f4491282e28779eef25b0213d9f588342888901d21d05b9626fe215f77046bb", "ptbr": "Furtado por {0}."}
+{"id": "RoleLogLocal/331107", "revision": "be5878857437dcc6cddd03b179f18d61c9c451dd40fc3623c5b7806fda76b082", "ptbr": "Furtado por {0}."}
+{"id": "RoleLogLocal/331108", "revision": "e43fd1c55299862d95b795d8a5699cefa4f2d2109fc5f64cc4c15fc1dd371bf2", "ptbr": "Limpou com sucesso uma Guarida de Monstro graças à ajuda de {0}."}
+{"id": "RoleLogLocal/331109", "revision": "dc220289cdbd56e01ff0e97085d2b1fb66603f59e961ce693edb2c237698c666", "ptbr": "Ajudou {0} a limpar uma Guarida de Monstro."}
+{"id": "RoleLogLocal/331110", "revision": "d616db325e3f4b51e86e5cff1a8b49d7b94999e617acb378d4aad26948fc7577", "ptbr": "Publicou uma recompensa em {0} pedindo ajuda."}
+{"id": "RoleLogLocal/331111", "revision": "7ce211313a0d5ca374405573eaf4d43defeb866543f7ac7cc35ec9825465137c", "ptbr": "Furtado por {0}."}
+{"id": "RoleLogLocal/331112", "revision": "737deabea20a1972f907d301a3115ccb326785a5dfb5f00115c01d0c6a0ae3c4", "ptbr": "Furtado por {0}."}
+{"id": "RoleLogLocal/331113", "revision": "dd200ea77313f90414f118d22b0d59f5ba676547d8549b79a21b714f82afa8fc", "ptbr": "Limpou com sucesso uma Guarida de Monstro graças à ajuda de {0}."}
+{"id": "RoleLogLocal/331114", "revision": "ffc07bed7fdfa84b1e8311e8a0c9073be912fee9e5ce2ec771879f497f569a21", "ptbr": "Ajudou {0} a limpar uma Guarida de Monstro."}
+{"id": "RoleLogLocal/331115", "revision": "48d962f458f5d8c2902f91474b262a6ae9edb0f7b31a960481b931eee920b309", "ptbr": "Publicou uma recompensa em {1} pedindo que alguém resgatasse {0}, pois {0} estava em grande perigo."}
+{"id": "RoleLogLocal/331116", "revision": "479a2aef6f4b4b2448e3bf76c216aac68ed3e2f4c900dee0f69e213dcfb806b0", "ptbr": "Preso dentro de uma Guarida de Monstro e em grande perigo."}
+{"id": "RoleLogLocal/331117", "revision": "081528a87cca22b550c9a5faf92292ec8c4c309f5b92d57979e7ef0e1e49f9f7", "ptbr": "Resgatou com sucesso {1} da Guarida de Monstro com a ajuda de {0}."}
+{"id": "RoleLogLocal/331118", "revision": "421e3abcf542d9d686290a34c7a71f4ee2c41a05fdd8972bb49f056c4831ee95", "ptbr": "Ajudou {0} a resgatar {1} da Guarida de Monstro."}
+{"id": "RoleLogLocal/331119", "revision": "ea6b8774d0e27a81ca9332d9c0d95d15f410c7d78a2a34140bd1aff27fae6064", "ptbr": "Escapou da Guarida de Monstro com a ajuda de {0}."}
+{"id": "RoleLogLocal/331120", "revision": "186ce7c3001288b26c7dfe2906693464aa8fcbb755c7b131d1d863e55e9173c1", "ptbr": "Finalmente escapou da Guarida de Monstro após estar preso por dias."}
+{"id": "RoleLogLocal/331121", "revision": "cad240ffefbbe8e826eca77d68c302d0983e52be244a5a0416f0ffa078dbb905", "ptbr": "Finalmente resgatado por {0} da Guarida de Monstro após estar preso por dias."}
+{"id": "RoleLogLocal/331122", "revision": "7a1748207a530d154f69436e01ee239ea6e19159da4d1c233cce787418cde9de", "ptbr": "Publicou uma recompensa em {0} pedindo para matar {1}."}
+{"id": "RoleLogLocal/331123", "revision": "148449c35644d425aa3539078f1770f6b786756a51851bdca2e9e52f92e2b15b", "ptbr": "Ajudou {0} a matar {1}."}
+{"id": "RoleLogLocal/331124", "revision": "88a5b0c8c18811d90fe8512072c27c1f8da6207b56fe62111e9b247221adbf15", "ptbr": "Recuperou o {1} de {0} e completou a missão de seita."}
+{"id": "RoleLogLocal/331125", "revision": "e7db59772563a8b4d3aef0a58fd0b59a913a0c0b0008b9598fb2eea4dca1b65b", "ptbr": "Completou a missão de seita matando o inimigo."}
+{"id": "RoleLogLocal/331126", "revision": "7897824ec429f1f9bedd2ca3bb9163f4ce8772eb98bb49e0d3d6c03b34d4b0c2", "ptbr": "Pediu ajuda a {0}. {0} atendeu."}
+{"id": "RoleLogLocal/331127", "revision": "8de30c088b285c5c225003e2a45f9a14f650b02e7b389d00392ae3251c1390b6", "ptbr": "Pediu ajuda a {0}. {0} recusou."}
+{"id": "RoleLogLocal/331128", "revision": "d8dae5ae86ca6298c7bbd10b7d66e33fff0df5644df5bcdbbdb13c3739e483ba", "ptbr": "Atendeu ajudar {0} a achar o item perdido dele."}
+{"id": "RoleLogLocal/331129", "revision": "67f9718710e5ef82bc015385c862dee134a51850f30373d2b57d71819dfde82a", "ptbr": "Recusou ajudar {0} a achar o item perdido dele."}
+{"id": "RoleLogLocal/331130", "revision": "01fc3a1b59f3689480a860321885d5bc7bea2d2f1e23f2636d39b8e00c189e2b", "ptbr": "Teve um debate significativo com {0}. Ambos ganharam Conhecimento e ficaram mais próximos!"}
+{"id": "RoleLogLocal/331131", "revision": "c7af51ce48009ea98d23058b3bc5aec17de059e2b013e05fa84b3d47b4e5d120", "ptbr": "Teve uma briga com {0} durante um debate. Ambos ganharam Conhecimento, mas a relação piorou."}
+{"id": "RoleLogLocal/331132", "revision": "2bbbdc3100841392fd14d0c1a1bcdd0ed8cc930aae874c38110de181fbcbccd2", "ptbr": "O pedido de debate foi recusado por {0}."}
+{"id": "RoleLogLocal/331133", "revision": "3d573b8abee5b44d8fc9f9a37617d4689d7624f05c817b8802e7119a1e5752ed", "ptbr": "{0} e eu tivemos um debate significativo. Ambos ganharam Conhecimento, e ficamos mais próximos!"}
+{"id": "RoleLogLocal/331134", "revision": "d70a3f3f0d942c431523c27be960f59e7ef723d142388d76c5042583c28df9c4", "ptbr": "{0} e eu tivemos uma briga durante o debate nosso. Ambos ganhamos Conhecimento, mas a relação nossa piorou."}
+{"id": "RoleLogLocal/331135", "revision": "6ab82e806372549a939ce1b30f49d792915b458360c1a5b88b232333291bb5d7", "ptbr": "Recusei o pedido de debate de {0}."}
+{"id": "RoleLogLocal/331136", "revision": "f0950cb8ac8eca1f25c9139c773433d193427a1fa357d2321a1fd79179c825d4", "ptbr": "Pediu a {0} para ir a uma viagem perto de {1}. O alvo aceitou este convite."}
+{"id": "RoleLogLocal/331137", "revision": "7f3b4f56dcc172cdc259f4438d286707e45ec3ef528bb326343ffbf684582c76", "ptbr": "Pediu a {0} para ir a uma viagem perto de {1}. O alvo recusou este convite."}
+{"id": "RoleLogLocal/331138", "revision": "feacd25423cde4354ad484c805c75e43e61d1531429a9bae64b3b6e82c44fcdf", "ptbr": "Foi a um encontro com {0} perto de {1}."}
+{"id": "RoleLogLocal/331139", "revision": "96fc079d075cd204cdf0ecf73c4e2065d40549443297abb3a6ac58271fb72cbb", "ptbr": "{0} me pediu para ir a uma viagem perto de {1}. Recusei este convite."}
+{"id": "RoleLogLocal/331140", "revision": "a66c7c445bd97852cc8eff1a86b27e024199746c31e0a644c854280ef33e3bb0", "ptbr": "Foi a um encontro com {0} perto de {1}. Foi tão bom que a Afinidade entre ambos aumentou depois."}
+{"id": "RoleLogLocal/331141", "revision": "94fe7a064e087aaa87c480e6cc6bf40441dfb6926ed84a5c1fc53cfdf01402c3", "ptbr": "Teve de cancelar o encontro com {0} perto de {1} por causa de um acidente."}
+{"id": "RoleLogLocal/331142", "revision": "6bd9e7535cedf4ed641f717eb89f8cae8e1a86bfd2daaf71a9e29fd7a620e0ac", "ptbr": "Foi a um encontro com {0} perto de {1}. Foi tão bom que a Afinidade entre ambos aumentou depois."}
+{"id": "RoleLogLocal/331143", "revision": "a9d722139601b0fcb768c24ca5f323b7dd9933a89c8efb3504f2b8e165cc88a6", "ptbr": "Teve de cancelar o encontro com {0} perto de {1} por causa de um acidente."}
+{"id": "RoleLogLocal/331144", "revision": "f78d67fa241be7f77fbfc405c07d97c57f7474a7f4f7f8a43ebb395403a00482", "ptbr": "Teve de cancelar o encontro com {0} perto de {1} porque a outra parte não apareceu."}
+{"id": "RoleLogLocal/331145", "revision": "19dc904b0409794369c77ce668067825ab85da3bd93c9caee4323cd957c6c3ec", "ptbr": "Encontrou {1} a caminho de encontrar {0} e acabou lutando com {1}."}
+{"id": "RoleLogLocal/331146", "revision": "31747a0d0a9c6bca4e9fb091719b51c87bf36527da3a73bc289ea1e60df64a67", "ptbr": "Derrotou {0} e poupou a vida do alvo!"}
+{"id": "RoleLogLocal/331147", "revision": "a01c794facedf6d912a84431430514f121c53986be73611f7c161acd552f826c", "ptbr": "Derrotou {0} e matou o alvo!"}
+{"id": "RoleLogLocal/331148", "revision": "1f9271ab8f4929ea01b05f106f1c2c5e9f95ad706948393346c8b772e704d95a", "ptbr": "Lutou com {0}. O alvo foi Gravemente Ferido mas conseguiu escapar!"}
+{"id": "RoleLogLocal/331149", "revision": "e2036b96df05f1391b0fbfac81f180ef76a683bf03aee5179ae30ad44cdc8909", "ptbr": "Derrotado por {0} mas foi poupado."}
+{"id": "RoleLogLocal/331150", "revision": "db3fd912a9579416c9d4b7ea345ab46d54bd1b69cf594bcf58fd87aa5889f853", "ptbr": "Derrotado e morto por {0}!"}
+{"id": "RoleLogLocal/331151", "revision": "d3e53247fcc1d20ac2932536cac47083b55d9bc8f397e19f755a8bae76a71bb8", "ptbr": "Lutou com {0} e foi Gravemente Ferido. Conseguiu escapar quando o alvo não estava prestando atenção!"}
+{"id": "RoleLogLocal/331152", "revision": "1d20de6f585a71bc12dbf866c27d1755d966c4f20f24982f1d2c1d64e478d9bb", "ptbr": "Encontrou {1} a caminho de encontrar {0}. {0} e {1} acabaram tendo uma briga."}
+{"id": "RoleLogLocal/331153", "revision": "affd69ca036c427e80d01a0ef4fe0e3cc4824b2fb8480b694df6c7a79495564d", "ptbr": "Ajudou {0} a lutar contra {1}."}
+{"id": "RoleLogLocal/331154", "revision": "91c707c4730540a7c8f51987e1a159164641d364f5d73d10166503f535c9c148", "ptbr": "{0} e {1} tiveram uma briga. {0} derrotou {1}. {0} mostrou misericórdia e deixou {1} ir."}
+{"id": "RoleLogLocal/331155", "revision": "7228d04364a88bdcd27a6bd7f700efa1b848a118839e75240776619a611c12f8", "ptbr": "{0} e {1} tiveram uma briga. {0} derrotou {1} e matou {1}!"}
+{"id": "RoleLogLocal/331156", "revision": "601e2b304f9ae962f2dc8048b168fa598937390fb39b55be2c4a68e67f2cba79", "ptbr": "{0} e {1} tiveram uma briga. {0} foi Gravemente Ferido por {1}. {1} conseguiu escapar!"}
+{"id": "RoleLogLocal/331157", "revision": "145b561d0e3921c54d35b3111d2d579b3c41ddc300b18cb06aaa563bd1907ff8", "ptbr": "{0} e {1} tiveram uma briga. {0} foi derrotado mas poupado por {1}."}
+{"id": "RoleLogLocal/331158", "revision": "c1a7344e51a2fd109bc8b6dfdc44d63b46f182beb0de97c9418bccb5bd8e8dfe", "ptbr": "{0} e {1} tiveram uma briga. {0} foi derrotado por {1} e morto por {1}!"}
+{"id": "RoleLogLocal/331159", "revision": "14598e0a840c3ceaf7d60b3f09ed3a14b8784c56bf996996249a7f4c66f42256", "ptbr": "{0} lutou com {1} e foi Gravemente Ferido. {0} conseguiu escapar quando {1} não estava prestando atenção!"}
+{"id": "RoleLogLocal/331160", "revision": "f98eaf11f3c204c244475092399ecd5712f1786f38804ab18482399a44db6f23", "ptbr": "Teve uma briga com {0} enquanto viajava perto de {mapData126}."}
+{"id": "RoleLogLocal/331161", "revision": "be0aaa36a627258274ce2476ba02bd204cc8816305935e81db52ab791fe158f5", "ptbr": "Derrotou {0} e poupou a vida do alvo!"}
+{"id": "RoleLogLocal/331162", "revision": "ebce1222652dbef01196c287c4dc2aa69b57333c1a9f9301fd0006ff66e4846c", "ptbr": "Derrotou {0} e matou o alvo!"}
+{"id": "RoleLogLocal/331163", "revision": "c4f40ba64b0c3a37c563003f375faf723363ff17e413d6ab887e9da0e05dfd41", "ptbr": "Lutou com {0}. O alvo ficou {1} mas conseguiu escapar!"}
+{"id": "RoleLogLocal/331164", "revision": "22108fee74b9bc36d3918b4521ce5b78af7776f58e4e574689014467bfecfdac", "ptbr": "Derrotado por {0} mas foi poupado."}
+{"id": "RoleLogLocal/331165", "revision": "a41c9112400b99f81f4494f349fd6b89f03f44b2d9a751d6716d0f4829a58a1d", "ptbr": "Derrotado e morto por {0}!"}
+{"id": "RoleLogLocal/331166", "revision": "4a18e2a189d492198925fe9fa22002458614fa7c1be447ae885542aadceca0bb", "ptbr": "Lutou com {0} e foi Gravemente Ferido. Conseguiu escapar quando o alvo não estava prestando atenção!"}
+{"id": "RoleLogLocal/331167", "revision": "309036befeaa7f848e044e629b6f1f790a59a11fff769be9b83a572b47552c11", "ptbr": "Encontrou {1} a caminho de encontrar {0}. {0} e {1} tiveram uma briga. {0} derrotou {1}. {0} mostrou misericórdia e deixou {1} ir."}
+{"id": "RoleLogLocal/331168", "revision": "8fd5ec2780e38c93275f07fa9c6a7f91e178526a752e1bbf559fe42e2d72a2ac", "ptbr": "Encontrou {1} a caminho de encontrar {0}. {0} e {1} tiveram uma briga. {1} derrotou {0}. {1} mostrou misericórdia e deixou {0} ir."}
+{"id": "RoleLogLocal/331169", "revision": "e3e82cd4c86712a54f57c4731a84e574fd0768b8ecf6e362d79f5c5555ab7f6f", "ptbr": "Encontrou {1} a caminho de encontrar {0}. {1} e {0} tiveram uma briga. {0} derrotou {1}. {0} mostrou misericórdia e deixou {1} ir."}
+{"id": "RoleLogLocal/331170", "revision": "dd9d933eb9648c7411c1d194de17349f6b4b5b0fdff83d770050edebc808b6f2", "ptbr": "Encontrou {1} a caminho de encontrar {0}. {1} e {0} tiveram uma briga. {1} derrotou {0}. {1} mostrou misericórdia e deixou {0} ir."}
+{"id": "RoleLogLocal/331171", "revision": "615597dc6f051cb2fad788d94dd9a2b43aac2f4a4d650c49042ff46b194b15fb", "ptbr": "Encontrou {1} a caminho de encontrar {0}. Escapei rapidamente."}
+{"id": "RoleLogLocal/331172", "revision": "281c7a4718d002a21ff57de4c048561e4664217cccd32367f96e104d83e8d5e7", "ptbr": "Encontrou {1} a caminho de encontrar {0}. {1} foi persuadido a sair."}
+{"id": "RoleLogLocal/331173", "revision": "d3bb76fabd711427c4f1cf31c49bd2de368d8c5caa3393c253b3674695d58b99", "ptbr": "Encontrou {1} a caminho de encontrar {0} e teve de lutar com {1}. Mostrou misericórdia e deixou {1} ir após derrotar {1}."}
+{"id": "RoleLogLocal/331174", "revision": "db2cbde7e01e0b56785b6d991ceebdb925ac277a3937684a1afa10f5675862d0", "ptbr": "Encontrou {1} a caminho de encontrar {0} e teve de lutar com {1}. Foi mostrada misericórdia após ser derrotado."}
+{"id": "RoleLogLocal/331175", "revision": "d6e48dadae599c1cd6aa6d341ac951839e5a3b9c75acfa3c4fc5697b85ff2a64", "ptbr": "Encontrou {1} a caminho de encontrar {0}. {0} escapou rapidamente."}
+{"id": "RoleLogLocal/331176", "revision": "8ac7045bb04ea6534738835797b7f49fe75d5ee8e87a0a5dc8bae4cfcf6220ff", "ptbr": "Encontrou {1} a caminho de encontrar {0}. {1} foi persuadido por {0} a sair."}
+{"id": "RoleLogLocal/331177", "revision": "30e60d311aade0f5810a6dbd8f1e974df13edcee5d54d04ef51d4e66ae060328", "ptbr": "Encontrou {0} a caminho de encontrar {mapData126}."}
+{"id": "RoleLogLocal/331178", "revision": "17b268027c273e0ac8a7af870a24fae826696368e6f6315263baa5d6f5e1b172", "ptbr": "Derrotou {0} e poupou a vida do alvo!"}
+{"id": "RoleLogLocal/331179", "revision": "ee87ca4e5a2c57decc1f65ade15bcc415f386e0e9f500051f8688c1093f3fa59", "ptbr": "Derrotado por {0} mas foi poupado."}
+{"id": "RoleLogLocal/331180", "revision": "23fc032a46fcb9305bba60205ca615752728a4468438024c1d29841a73a0bf28", "ptbr": "{0} escapou."}
+{"id": "RoleLogLocal/331181", "revision": "d36698aac70fb61491ba9cdc41f31524b8ad559030762195c780f967b00a7ceb", "ptbr": "Fui persuadido por {0} a sair."}
+{"id": "RoleLogLocal/331182", "revision": "3701481f0cfd46765e1b0f629ec838ecf6b2e1fc71f5902b747dba117c650864", "ptbr": "Encontrou {1} a caminho de encontrar {0} e acabou lutando com {1}."}
+{"id": "RoleLogLocal/331183", "revision": "57c2392bc19c6ea6aed6cc153a5dd875a93b0bc75cdde75f13379f0759a63c11", "ptbr": "Derrotou {0} e poupou a vida do alvo!"}
+{"id": "RoleLogLocal/331184", "revision": "07da256312a4dde8cf0123bf7b67ff8bf2228e9c867b0db7535d418df01865e4", "ptbr": "Derrotou {0} e matou o alvo!"}
+{"id": "RoleLogLocal/331185", "revision": "e39cfbcc7fb136fb09bdf5541ca77f6ec0bbcabc95c62f32d57468492da7c1d3", "ptbr": "Lutou com {0}. O alvo foi Gravemente Ferido mas conseguiu escapar!"}
+{"id": "RoleLogLocal/331186", "revision": "2bf690becaf14647d25d9fa273a8e83248020a42f30dab7b775a25c21d57c34f", "ptbr": "Derrotado por {0} mas foi poupado."}
+{"id": "RoleLogLocal/331187", "revision": "78f47fed730259a78e9aeb4e2a5624d0d9838039d18a7658bb9cead066539760", "ptbr": "Derrotado e morto por {0}!"}
+{"id": "RoleLogLocal/331188", "revision": "6a701db4acdf88fc41eabd52a2b9a1702d279ae1ab8a43894844ec1cef9783d4", "ptbr": "Lutou com {0} e foi Gravemente Ferido. Conseguiu escapar quando o alvo não estava prestando atenção!"}
+{"id": "RoleLogLocal/331189", "revision": "103073a5ab5153dee81755123fef834372dac62b412cf1b66d9fc63de2bfd5a9", "ptbr": "Encontrou {1} a caminho de encontrar {0}. {0} e {1} acabaram tendo uma briga."}
+{"id": "RoleLogLocal/331190", "revision": "3e4805fdd6b212b979432f83e2a710fe8a75c2df50de1ec538989978a7cc4be4", "ptbr": "Ajudou {0} a lutar contra {1}."}
+{"id": "RoleLogLocal/331191", "revision": "8b6dca969f68d51c85cf16c7edef5a57b0903f95e7ff5b2ea5f2b936f3cb9c38", "ptbr": "{0} e {1} tiveram uma briga. {0} derrotou {1}. {0} mostrou misericórdia e deixou {1} ir."}
+{"id": "RoleLogLocal/331192", "revision": "ac805de8a3318bfcb9a02dd2f95b8ca6fb587e466b3d2f235b660ddbafc600f6", "ptbr": "{0} e {1} tiveram uma briga. {0} derrotou {1} e matou {1}!"}
+{"id": "RoleLogLocal/331193", "revision": "c618ce7e48c7319aa8f8df2940f46014e5e436d54a3a77201770ffec95b79816", "ptbr": "{0} e {1} tiveram uma briga. {0} foi Gravemente Ferido por {1}. {1} conseguiu escapar!"}
+{"id": "RoleLogLocal/331194", "revision": "8d87c75fcf6e34889ae3e7de8bc8c3af1435eb1f92817d584aa77e25f70f181b", "ptbr": "{0} e {1} tiveram uma briga. {0} foi derrotado mas poupado por {1}."}
+{"id": "RoleLogLocal/331195", "revision": "5cdbdf283c1a3f31234603ff6eeccf850c9da35b52a085ff8655365c031d5484", "ptbr": "{0} e {1} tiveram uma briga. {0} foi derrotado por {1} e morto por {1}!"}
+{"id": "RoleLogLocal/331196", "revision": "91efcf710b7aecbd7731f6037073961e900c45dc4d0856c847b6a8fcd22d82be", "ptbr": "{0} lutou com {1} e foi Gravemente Ferido. {0} conseguiu escapar quando {1} não estava prestando atenção!"}
+{"id": "RoleLogLocal/331197", "revision": "cb44b88208a775b1c52ccb77a6b14eacb7220c31549103a8b0eda2dc36653064", "ptbr": "Teve uma briga com {0} enquanto viajava perto de {mapData126}."}
+{"id": "RoleLogLocal/331198", "revision": "78e350a2b9202dc03018962b92dbfc991d981792914ea3474662065d1359ebe8", "ptbr": "Derrotou {0} e poupou a vida do alvo!"}
+{"id": "RoleLogLocal/331199", "revision": "e4b9ef8c4888a8b4ab88e457c65e79c2477adb80f92bbf4a52d603e3a3a59d88", "ptbr": "Derrotou {0} e matou o alvo!"}
+{"id": "RoleLogLocal/331200", "revision": "0006216133af483652dbb4a1c90c5b2a3c271a466657a8ac69fed57659b025f3", "ptbr": "Lutou com {0}. O alvo ficou {1} mas conseguiu escapar!"}
+{"id": "RoleLogLocal/331201", "revision": "88f15db849505cc5f30416dcedff5bbab7e6285df238aafbfe85acf6a6273920", "ptbr": "Derrotado por {0} mas foi poupado."}
+{"id": "RoleLogLocal/331202", "revision": "272d1a66c075022fee69b484d7f82961fe5c44c645f1eeda1303eb2ecf39a810", "ptbr": "Derrotado e morto por {0}!"}
+{"id": "RoleLogLocal/331203", "revision": "2a21d6145873efcdff702ed6f420ca70a9500efa48254c7c6eeedb14bcd6926e", "ptbr": "Lutou com {0} e foi Gravemente Ferido. Conseguiu escapar quando o alvo não estava prestando atenção!"}
+{"id": "RoleLogLocal/331300", "revision": "8ea9585d94e5de1dfcfc4069a52e5898d944be741b8fdd25865633b4d7662d92", "ptbr": "Você pediu a {0} para ajudar a derrubar {1}, e o jogador atendeu."}
+{"id": "RoleLogLocal/331400", "revision": "756783146629966ed2137e3fc493ba3cfe9d57cb23f1d110e006e22d6e67cca5", "ptbr": "Você pediu a {0} para ajudar a derrubar {1}, e o jogador recusou."}
+{"id": "RoleLogLocal/331500", "revision": "311a2ee0404e3a1bd2d002f89610f53f4c8d55dc6b151fcd4281cb9e60b2d3d5", "ptbr": "Aceitou o convite de {0} para derrubar {1}."}
+{"id": "RoleLogLocal/331600", "revision": "440bcea94a7eb06501c2a2e3f3fdf22a43690906c8dcf198ab55b73cd95b8e43", "ptbr": "Recusou o convite de {0} para derrubar {1}."}
+{"id": "RoleLogLocal/331700", "revision": "777470dc2945d7712bab4a0607364121aad52e26169ba46063aef372cb3dea19", "ptbr": "Adorei as roupas que {0} me enviou, então agradeci a {0}."}
+{"id": "RoleLogLocal/331800", "revision": "14f4299c5e981dcc695f514794feb085c755c60b40229a818b1df7e843117747", "ptbr": "{0} gostou muito das roupas que dei a ele, então {0} me agradeceu."}
+{"id": "RoleLogLocal/331900", "revision": "a7b35f692da604b73bfef7fd0d8b1d4e64830a599b79facb4bfd62d70a1ab052", "ptbr": "Forjou {1} em {0}."}
+{"id": "RoleLogLocal/332000", "revision": "ab7b9d9195762f35612911db4634468acf7ca7c8e25a77f87dd72f6d68e1b8a0", "ptbr": "Obteve Espírito de Artefato: {0} enquanto passava pelas Montanhas do Submundo!"}
+{"id": "RoleLogLocal/332100", "revision": "0c87cb74c8918daf466046c64924b2e678a5e5ca318de7678215d74e960275d6", "ptbr": "Desbloqueou {0}talent{1}."}
+{"id": "RoleLogLocal/332200", "revision": "e5257ac7087f59a7d7222a70654663a9ab6dba763097ea8815df115610bff755", "ptbr": "Subiu {0} para {1}."}
+{"id": "RoleLogLocal/332300", "revision": "c7db447823b173dfecff2b8f951ffe1121e0bc32965147ab2ffb9404b07176c0", "ptbr": "{0} foi danificado em batalha, mas {0} agora está reparado."}
+{"id": "RoleLogLocal/332400", "revision": "d81c003172dc725ba94bcff83809b83eea892873e029c7e15e6d177a42ce9f10", "ptbr": "Queria procurar alguns materiais de rompimento adequados para {0}, mas falhou após grande esforço."}
+{"id": "RoleLogLocal/332500", "revision": "c593a8307bae4356014b3e10646f78050f4b6c164d9fb470418dafe6faa8584b", "ptbr": "Queria procurar o material de rompimento {1} para {0}, e finalmente achou {1} após grande esforço."}
+{"id": "RoleLogLocal/332600", "revision": "737c40ba2b1beabb4d8152a2513c7d28c8fadcfc2a9c43df8baecf8d45066954", "ptbr": "Queria procurar o material de rompimento {1} para {0}, mas falhou em achar {1}."}
+{"id": "RoleLogLocal/332700", "revision": "f92456b585632999aa779f183991eac6b05e3a11e0c04157dc89d35a9b1a783b", "ptbr": "Queria procurar um manual adequado para {0}, e finalmente achou {1} após grande esforço."}
+{"id": "RoleLogLocal/332800", "revision": "524842b3379084a1fa065eaa23d60894aa4be43061c74405a3e69b66fe7e66e8", "ptbr": "Queria procurar um manual adequado para {0}, mas falhou após grande esforço."}
+{"id": "RoleLogLocal/332900", "revision": "fcc06de887446c0b61c3d3d4c014db2e393188911a5faf3464508baec7bfd701", "ptbr": "Melhorou em força após dias de treino!"}
+{"id": "RoleLogLocal/333000", "revision": "3ba2be15dd26f3430163453e13b8f484cb74ad33ecef8d8a8a60f83e77ef2099", "ptbr": "Obteve discernimento de {0} após dias de treino."}
+{"id": "RoleLogLocal/333100", "revision": "b7aff0df0d26086d008f1c65119d0b60e5679921be68334fcae4affbef0180b2", "ptbr": "O Demônio Interior foi derrotado! A Semente Taoísta se torna mais tangível."}
+{"id": "RoleLogLocal/333200", "revision": "25bc8fa02d529ee5ceb6455a54e57a20c63c38186d2cc256b8a18851aba5e1f5", "ptbr": "Derrotado pelo Demônio Interior. A Semente Taoísta parece mais tênue."}
+{"id": "RoleLogLocal/333300", "revision": "f2c5f9a2f841c213e9bb272e87007df1fbb9a6bed1507a415ce4ea77a09e3c9a", "ptbr": "Após muitas agruras, você usa a recém-adquirida Mente Taoísta de {0} para saltar à frente e virar Escolhido do Céu!"}
+{"id": "RoleLogLocal/333400", "revision": "99cbdcd9d944e9b9f1b904bfdecf72ae5c1fdba932640c286362c5fda8f5d734", "ptbr": "A Mente Taoísta se desintegra, sumindo sem deixar traço. O título de Escolhido do Céu é perdido."}
+{"id": "RoleLogLocal/333500", "revision": "fcccad3ea9d071052b139b3d5aa05fbb6dd4037f39e1c2d78e2d00d6c4a7c329", "ptbr": "Transmite a Semente Taoísta de {0} a {1}."}
+{"id": "RoleLogLocal/333600", "revision": "3aade7db4c7f4b0e36c0ca81713804de5a7269ee1312f11f49a4de4689f87fd4", "ptbr": "Transmite a Semente Taoísta de {0} a {1}."}
+{"id": "RoleLogLocal/333700", "revision": "14f5a228f7020ec017926d05fadedca4405f6e04bb533094f0addafa9d1e0d26", "ptbr": "Obteve a Semente Taoísta de {1} de {0}."}
+{"id": "RoleLogLocal/333800", "revision": "8d964886e58ab4947be0b4be7531b74f2cfe045cffe12f3e2a2bb70b972a7af2", "ptbr": "Desafiou e derrotou {0} {1}, arrebatando o Título Taoísta de {0}."}
+{"id": "RoleLogLocal/333900", "revision": "3c45694d67310689dc909b0781772a4c1b647bf95b4f10c1786dda25efd52f8b", "ptbr": "Perdeu o Título Taoísta de {1} quando {0} desafiou e me derrotou."}
+{"id": "RoleLogLocal/334000", "revision": "2a5566e31a2fb21c094d802f184dc282d082891a314cbbddbf76c918eccdbb66", "ptbr": "Desafiou e derrotou {0} {1}, arrebatando o Título Taoísta de {0}."}
+{"id": "RoleLogLocal/334100", "revision": "5649052971273bcce0a36036ac8ba03bfb7d236637bfdb8259d7b811b0d7b757", "ptbr": "Desafiou {0} {1}, mas foi derrotado."}
+{"id": "RoleLogLocal/334200", "revision": "42d6d4280fa430f6a32a9e9b3393e70f5b85c5c71b15cd0e3af8d3a3494e7107", "ptbr": "Perdeu o Título Taoísta de {1} quando {0} desafiou e me derrotou."}
+{"id": "RoleLogLocal/334300", "revision": "024345d6e871a454e5d5271bcda9ff82b5550cc1c85368a28acc56ff977b3c20", "ptbr": "Defendeu o Título Taoísta de {1} quando {0} me desafiou mas foi derrotado."}
+{"id": "RoleLogLocal/340100", "revision": "aaa0c55d9548eddb05aceb14bd83d90c528721bfb7c8e15705b50b8d36ca061a", "ptbr": "Pela influência de {0}, pretendi divorciar-me de {1}. Mas não consegui."}
+{"id": "RoleLogLocal/340200", "revision": "2758581b9f2c9cd9406ebdb2207e732137acdb5a535705f193f13028254a1e8d", "ptbr": "Pela influência de {0}, pretendi romper a relação minha com {1}. Mas abandonei a ideia por causa de algumas preocupações."}
+{"id": "RoleLogLocal/340300", "revision": "bb959808a42c5ac57d197afd947c374cf3075f76ed63647f64632aad760ceb03", "ptbr": "{0} parece não funcionar e o corpo meu está bem hoje!"}
+{"id": "RoleLogLocal/340400", "revision": "e88ec8af0f8287ec5596b592940aad7b91c04754617452c12c033d7db29728d9", "ptbr": "Pela influência de {0}, pretendi romper a relação minha com {1}. Mas voltei por alguma razão."}
+{"id": "RoleLogLocal/340500", "revision": "8f822f7c1611b4817428d8beaf45d92e11b764c52fa274f0e9f926f4a4365c47", "ptbr": "Tentei tanto resistir à influência de {0} que desmaiei."}
+{"id": "RoleLogLocal/340600", "revision": "4ff60c33709ebc31ed8354c4834eccdb4c17ed063c36423279aad56d08982d09", "ptbr": "Ignorei os efeitos de {0} por causa dos traços de caráter meus."}
+{"id": "RoleLogLocal/340700", "revision": "4f5cb6244668eb03bf51d3b47cd41efe7ae4681d4b6359e09b6e3574a2f091b9", "ptbr": "Pela influência de {0}, pretendi romper a relação minha com {1}. Mas não tive coragem de dizer por causa dos traços de caráter meus."}
+{"id": "RoleLogLocal/340800", "revision": "e17c9bfff4f39ec80b9d4168a6a20b01c5fed89f416a4972129d3baf6b2af80e", "ptbr": "Pela influência de {0}, fui romper a relação minha com {1}."}
+{"id": "RoleLogLocal/340900", "revision": "95ed64763f22e73cea310632d7dcaa8820dfe53d3c29adc5f8c75615ab883e8f", "ptbr": "{0} teve zero efeito em mim."}
+{"id": "RoleLogLocal/341000", "revision": "6f1c81a932e88febd7d97f4d030f80ee06055efd5ded80969def1ea9606ddf13", "ptbr": "Não senti nada diferente após tomar {0}."}
+{"id": "RoleLogLocal/341100", "revision": "aaf1503cd7338e84ac04c6b05a931adb313aeb978ebdb25f8add7fddea13dbbc", "ptbr": "Após tomar {0}, saí por toda parte procurando um Parceiro e acabei formando uma relação com {1}."}
+{"id": "RoleLogLocal/341200", "revision": "dd92209ae3e6af9654a538a40ad7d4e9c5bb9268abf095b8d76ba6536b07ea5f", "ptbr": "Pela influência de {0}, fui procurar {1} e formei uma relação familiar."}
+{"id": "RoleLogLocal/341300", "revision": "649808bc5ac5a0db04baffece8ab4e646308572129eff3614891cdb4e016e07e", "ptbr": "Pela influência de {0}, fui procurar {1}. {1}Esta pessoa também gostou de mim e formamos uma relação de mentoria."}
+{"id": "RoleLogLocal/341400", "revision": "5d0e3dfdadd36e004f527172fc7e1d0e05e297fa421f7a1d362d067c146ba4fe", "ptbr": "Pela influência de {0}, fui procurar {1} e expressei o meu carinho. {1}Gostamos um do outro e formamos uma relação."}
+{"id": "RoleLogLocal/341500", "revision": "f19dd2d67e817e4742963efb96b09a4c5bd6e16ba81dcccaea58a44ea0413ddb", "ptbr": "Pela influência de {0}, pedi a {1} para ser da família minha. E então concordamos em formar uma relação."}
+{"id": "RoleLogLocal/341600", "revision": "a9bfe79f0690aa84b79179209bce2175477620f304e56c00f053ec0b358c1c9a", "ptbr": "Pela influência de {0}, fui procurar {1}, que gostou de mim e {1}atendeu formar uma relação."}
+{"id": "RoleLogLocal/341700", "revision": "03bf3a2abf9350f82fef515bb74f13bea6cfd71ee82dae96b0a9fe7c7449e93e", "ptbr": "Pela influência de {0}, fiquei completamente abatido."}
+{"id": "RoleLogLocal/341800", "revision": "12746cbb6620e29c94a269509dfeb425b6e720124aec1b740334f87be2d138b1", "ptbr": "Pela influência de {0}, fui procurar {1} {1}e expressei a minha admiração. Concordamos em formar uma relação de mentoria."}
+{"id": "RoleLogLocal/341900", "revision": "dd353273f2a5d86174c366a863fc4fb9e6096a8cc9600a1ec2a0419823210e02", "ptbr": "{0} cansou e falhou em me atrair para atacar os outros, porque permaneci firme e não afetado."}
+{"id": "RoleLogLocal/342000", "revision": "5fac33281124e484e5d59a6d0e09babeb791c5df12a2343c16492b8dfeb92e21", "ptbr": "Pela influência de {0}, não pude deixar de atacar {1}."}
+{"id": "RoleLogLocal/342100", "revision": "67caf537ef2ed949bfe8cff708d15aef3d75ed630bca44fcefbfdecda80db02e", "ptbr": "O poder de Elixir de {0} só perturbou a mente minha."}
+{"id": "RoleLogLocal/342200", "revision": "a036d309f94b0b1ca333c99dceb4ab26cfde22512dd8130c75ca4fc27f394a04", "ptbr": "Pela influência de {0}, furei algo de {1}."}
+{"id": "RoleLogLocal/342300", "revision": "d586e4315ebf938f02c9d51b5239030184f50b54bc5a6ee42f973222b09fbfb3", "ptbr": "O poder de Elixir de {0} não funcionou em mim."}
+{"id": "RoleLogLocal/342400", "revision": "58b91487b85aac5fe19afb77f6956ce956ed52088b06e939457e862d4f16cef2", "ptbr": "Pela influência de {0}, decidi dar todas as coisas minhas a {1}."}
+{"id": "RoleLogLocal/342500", "revision": "8facb1b3e40756b62457cc036c7daa14f796c72dd1539079e286a8c468425545", "ptbr": "O veneno de {0} era tão forte que só conseguia pensar numa Dangkang fêmea. Caso fizesse algo de que me arrependeria, não tive escolha senão me nocautea."}
+{"id": "RoleLogLocal/342600", "revision": "a92cb86589249113719e595d797afcb046a0a993a4343a302f19616a1a5f7945", "ptbr": "O veneno de {0} foi super eficaz. Queria achar a guarida da Dangkang!"}
+{"id": "RoleLogLocal/342700", "revision": "f6351798136da130e0ce78e71c4ebc315f0bafcad3da7bfa5ece313459b22dff", "ptbr": "Pelos traços de caráter meus, {0} não funcionou."}
+{"id": "RoleLogLocal/342800", "revision": "fc443aa593657ad7b8efb7b86471fd74c3b6ade4fcb0d07dd939c878f1da1e01", "ptbr": "Motivado por {0}, senti-me justo e golpeei os homens demoníacos que vi."}
+{"id": "RoleLogLocal/342900", "revision": "fa095c5048791216a22e8a8535a2e2ce6f25c17a543a07eea05310f206088abd", "ptbr": "Pelos traços de caráter meus, não fui enganado por {0}."}
+{"id": "RoleLogLocal/343000", "revision": "14c5ef87dd9558756b64c1004f3301b9006684fe3929179412ed16cd87f8cd2d", "ptbr": "Motivado por {0}, senti-me demoníaco e golpeei os homens justos que vi."}
+{"id": "RoleLogLocal/350100", "revision": "feb86b8bef557c4540ae9ca40627851de30a365c37611c09ceba3b969401392a", "ptbr": "O poder de Elixir de {0} estava enlouquecendo no corpo meu."}
+{"id": "RoleLogLocal/350200", "revision": "1e1ce8b99119c4541fa025ee7f96122bd8ad9df8639f3b9ec1a2a13a1130c07c", "ptbr": "O poder de Elixir de {0} estava enlouquecendo no corpo meu."}
+{"id": "RoleLogLocal/350300", "revision": "a99d5de8a31fac20e91ff9f3c88ee72ed980c92cb858fed031a73b35d4d5bab3", "ptbr": "O poder de Elixir de {0} estava enlouquecendo no corpo meu."}
+{"id": "RoleLogLocal/350400", "revision": "785ac82c024a2c39fc9ba72fe8d5de7c0f5a8952d18187cfcb30b5757592f0a8", "ptbr": "O poder de Elixir de {0} estava enlouquecendo no corpo meu."}
+{"id": "RoleLogLocal/350500", "revision": "bf775600809c7aea2de96800c967086d50ce58e3d879b792e534e9a0fcb3b051", "ptbr": "O poder de Elixir de {0} estava enlouquecendo no corpo meu."}
+{"id": "RoleLogLocal/350600", "revision": "748bbf3357c017db716054d74952eadacf5766d3c6dcd6841f1d9f97165c4688", "ptbr": "O poder de Elixir de {0} estava enlouquecendo no corpo meu."}
+{"id": "RoleLogLocal/350700", "revision": "8ca5c39a543e60aaf84086f7710b9277bc43f420eefaad146fc16cb32b0415d7", "ptbr": "O poder de Elixir de {0} estava enlouquecendo no corpo meu."}
+{"id": "RoleLogLocal/350800", "revision": "9e1e51d6ef3f2692d4c89b720e43ea9fd9f6f4107fe0e6a3e6b2f2761e5820e6", "ptbr": "O poder de Elixir de {0} estava enlouquecendo no corpo meu."}
+{"id": "RoleLogLocal/350900", "revision": "17de92c7f563d7d44138922d53a3a218cee44080f02ecfb9ef40a591737626c0", "ptbr": "O poder de Elixir de {0} estava enlouquecendo no corpo meu."}
+{"id": "RoleLogLocal/351000", "revision": "35fe0d32d0ec903bf9c4142fc7bd2937995257e6ea9729b3e5eec9e3638a8919", "ptbr": "O poder de Elixir de {0} estava enlouquecendo no corpo meu."}
+{"id": "RoleLogLocal/351100", "revision": "72e691fdbbb74d96d5e478a3172eb3c54f787f8ce04366df462241b96f25fe1e", "ptbr": "Após ser alimentado com {0}, saí por toda parte procurando um Parceiro e acabei formando uma relação com {1}."}
+{"id": "RoleLogLocal/351200", "revision": "ad516059f9bf1d32265e02858de579e53453c6aa3241b821e3fdc8dec2b05396", "ptbr": "Pela influência de {0}, achei {1} e formei uma relação familiar."}
+{"id": "RoleLogLocal/351300", "revision": "20885bdabe3f9c2a71d42bedd88d114ab7b677a76a4e5c7965bfe8b4615c29b1", "ptbr": "Pela influência de {0}, fui procurar {1}. {1}Esta pessoa também gostou de mim e formamos uma relação de mentoria."}
+{"id": "RoleLogLocal/351400", "revision": "75bdf2bd67870012811aad52e6bc78569cc0f2384488ca5f797c5e1001ff7980", "ptbr": "Pela influência de {0}, fui procurar {1} e expressei o meu carinho. {1}Gostamos um do outro e formamos uma relação."}
+{"id": "RoleLogLocal/351500", "revision": "edad4d81f5a1993812b2cae4fd572b06ace130308536252d7f366f76363d5b2d", "ptbr": "Pela influência de {0}, pedi a {1} para ser da família minha. E então concordamos em formar uma relação."}
+{"id": "RoleLogLocal/351600", "revision": "a1145cb0243100b5574c74c467d23a3b2ea00b2aea1c038cb550168479bccb96", "ptbr": "Pela influência de {0}, fui procurar {1}, que gostou de mim e {1}atendeu formar uma relação."}
+{"id": "RoleLogLocal/351700", "revision": "1368691807badac8c12f8afd189290ff614e8e4ad2bb42968cfe9486a0b60e92", "ptbr": "Pela influência de {0}, fiquei completamente abatido."}
+{"id": "RoleLogLocal/351800", "revision": "d1e898e520f8f67d31dddb4e80323c189a375514de26ffed1743c3094e4a26ce", "ptbr": "Pela influência de {0}, fui procurar {1} {1}e expressei a minha admiração. Concordamos em formar uma relação de mentoria."}
+{"id": "RoleLogLocal/351900", "revision": "3c643238dc29212b118f92c00fc549944324ef0a944d2897f086e367c4153cee", "ptbr": "O poder de Elixir de {0} estava enlouquecendo no corpo meu, e eu atacava as pessoas indiscriminadamente."}
+{"id": "RoleLogLocal/352000", "revision": "0d9d4e9b664e0b0df5bc9105704d98140bb1d36b36e1760ff5e2d8014aafb1f2", "ptbr": "Pela influência de {0}, não pude deixar de atacar {1}."}
+{"id": "RoleLogLocal/352100", "revision": "6ad06b5babddea0c7343bef0b9c375ad3e3cf3357f8384466005e42f9941ae8c", "ptbr": "Pela influência de {0}, furei algo de {1}."}
+{"id": "RoleLogLocal/352200", "revision": "3483683dcf6579307b9d17ce5f03a7445b6ddf27b6431173caad5f74694f5f3d", "ptbr": "Pela influência de {0}, furei algo de {1}."}
+{"id": "RoleLogLocal/352300", "revision": "84af3fb10d6fb29c86f818ed9858cf3fcac4953abb80e57800dd304c0f59b4c8", "ptbr": "Pela influência de {0}, decidi dar todas as coisas minhas a {1}."}
+{"id": "RoleLogLocal/352400", "revision": "ce0028fc9fab9d1f5413282d8228b04b3909e33c7379606cb1435f198abde45b", "ptbr": "Pela influência de {0}, decidi dar todas as coisas minhas a {1}."}
+{"id": "RoleLogLocal/352500", "revision": "2276d02acec17d2f7822cf834807fdf9a0575700a47ab468fe3f3505b3308d19", "ptbr": "O veneno de {0} era tão forte que só conseguia pensar numa Dangkang fêmea. Quando recuperei os sentidos, me vi na guarida da Dangkang."}
+{"id": "RoleLogLocal/352600", "revision": "ee877dd38b7aa4344e506187062da1b690077177aa779d86119e17e1653574d5", "ptbr": "O veneno de {0} era tão forte que só conseguia pensar numa Dangkang fêmea. Quando recuperei os sentidos, me vi na guarida da Dangkang."}
+{"id": "RoleLogLocal/352700", "revision": "a9f1b66befaff1533a13d7deb1e2cf136f11f8a1eacc4b82ad9e6de677e12180", "ptbr": "Motivado por {0}, senti-me justo e golpeei os homens demoníacos que vi."}
+{"id": "RoleLogLocal/352800", "revision": "4b3685d9352aa17384d51867b07afa6454d53484c5ba61226b45517cb21a9b24", "ptbr": "Motivado por {0}, senti-me justo e golpeei os homens demoníacos que vi."}
+{"id": "RoleLogLocal/352900", "revision": "b8a32e73c07eed46fe14b4e31f3e34736916f9dff36b2710ac3c34c4127f90c8", "ptbr": "Motivado por {0}, senti-me demoníaco e golpeei os homens justos que vi."}
+{"id": "RoleLogLocal/353000", "revision": "63e2dc840661541c951976172a78c33f052e050f958ac73b43f7b77998bb1c72", "ptbr": "Motivado por {0}, senti-me demoníaco e golpeei os homens justos que vi."}
+{"id": "RoleLogLocal/401000", "revision": "df1b0c834b0834a47b7390bf3c9a9924d150036434989395fe753a6f57c5456e", "ptbr": "Entrou por acaso na casa de um imortal antigo e desencadeou uma aventura! Obteve toneladas de tesouro e {0} (Destino)."}
+{"id": "RoleLogLocal/401100", "revision": "df50173ef6e0858c65afaa962ea6a4f973bb75f6722f5859292d84657d07fc5d", "ptbr": "Ficou extremamente cruel após um encontro com um monstro maligno. Obteve {0} (Destino)."}
+{"id": "RoleLogLocal/401200", "revision": "2ded15114ec5d6bdf7ab6b81e29aa40febbb351475314458a4f67d45987a7f6d", "ptbr": "Gravemente ferido após cair de um penhasco, mas achou por acaso uma peça de Tesouro do Céu e da Terra. Recuperou-se por completo após tomá-la e obteve {0} (Destino)."}
+{"id": "RoleLogLocal/401300", "revision": "35ab4c2465a2ff5517cbba42dcb5e4a6162c52aef102ff6fc33bfa9c3ee59a0f", "ptbr": "Achou uma Fonte Sagrada antiga no fundo de um vale. Aumentou grandemente a Energia após cultivar lá e obteve {0} (Destino)."}
+{"id": "RoleLogLocal/401400", "revision": "a988a8484bfb37bbd1b2814d793ec4e82e9d7e66866e86f7468be7caacd3c513", "ptbr": "Achou por acaso um conjunto de Ruínas Antigas e recebeu a Bênção do Dragão Azul. Aumentou grandemente o poder e obteve {0} (Destino)."}
+{"id": "RoleLogLocal/401500", "revision": "432d2990d1662a27ceb3c2944354d51d114959242452d1219bf0feef96ef54c8", "ptbr": "Achou por acaso um conjunto de Ruínas Antigas e recebeu a Bênção do Tigre Branco. Aumentou grandemente o poder e obteve {0} (Destino)."}
+{"id": "RoleLogLocal/401600", "revision": "3a7511aa43685c40d99c803bb9886c0622df8ba9719a21857c38ae0a3a69af7d", "ptbr": "Achou por acaso um conjunto de Ruínas Antigas e recebeu a Bênção do Pássaro Vermilhão. Aumentou grandemente o poder e obteve {0} (Destino)."}
+{"id": "RoleLogLocal/401700", "revision": "323cef9791828396452ee922a087302bd514088b3f527ba4f84d9d228f0c1f6b", "ptbr": "Achou por acaso um conjunto de Ruínas Antigas e recebeu a Bênção da Tartaruga Negra. Aumentou grandemente o poder e obteve {0} (Destino)."}
+{"id": "RoleLogLocal/401800", "revision": "775a24f7315f24365853d27aca205783c17cd9700691c72b4672d2da26dc9725", "ptbr": "Achou um veio-mãe enquanto passava por um vale. Obteve toneladas de Pedras de Alma e {0} (Destino)."}
+{"id": "RoleLogLocal/401900", "revision": "44b1962c2ce1975730793e0effa2bef85099877e7fe9910606084b12374b4fcc", "ptbr": "Achou um lugar cheio de Qi enquanto coletava. Obteve toneladas de Tesouro do Céu e da Terra e {0} (Destino)."}
+{"id": "RoleLogLocal/402000", "revision": "471bb887a2cf139ea95cf8e6c0eccaaecd019c1d0987518b328db775d187f66e", "ptbr": "Achou por acaso o legendário Ático de Nuvem. Obteve toneladas de tesouro e {0} (Destino)."}
+{"id": "RoleLogLocal/402100", "revision": "3f2f0313cdffeceaf9dad40b1c55535aa333793474603719251f1afed3f396ba", "ptbr": "Entrou por acaso num lugar e desencadeou a Provação do Raio. Achou tesouro e {0} (Destino)."}
+{"id": "RoleLogLocal/402200", "revision": "42e7aaa876993f1beca42b980e4fb9af5208da0bb3483514cb8b00726b99e64b", "ptbr": "Entrou por acaso num lugar e desencadeou a Provação do Raio. Gravemente ferido pelo raio e obteve {0} (Destino)."}
+{"id": "RoleLogLocal/402300", "revision": "5ffca9c11ba6fe74e4fddc4cd93fb5dfeaf06ed3cd337f3adbacba6a8861f162", "ptbr": "Entrou por acaso na sede de uma seita antiga. Obteve um Artefato, um Manual e {0} (Destino) após remover as restrições dela."}
+{"id": "RoleLogLocal/402400", "revision": "dc08fe4da82fd671fc04adb1eb549de3313dd5e42548e13fdf00db0e4118c18c", "ptbr": "Achou por acaso um Santuário de Espada antigo e ganhou melhor compreensão das Perícias de Espada. Obteve {0} (Destino)."}
+{"id": "RoleLogLocal/402500", "revision": "9aa812e6bcee4692e5264d390ee7ad8d0a0d3face47481b3ea3006bd383e32fa", "ptbr": "Achou por acaso um Santuário de Espada antigo e ganhou melhor compreensão das Perícias de Lâmina. Obteve {0} (Destino)."}
+{"id": "RoleLogLocal/402600", "revision": "f3de92f8c9292e1c9f72ee4636d1703e9390fe8cc33e6029e67ebd1e906dbd69", "ptbr": "Achou por acaso um Santuário de Espada antigo e ganhou melhor compreensão das Perícias de Lança. Obteve {0} (Destino)."}
+{"id": "RoleLogLocal/402700", "revision": "e2127452eaa8c1a8aa373ed8862b5fde64482a9bd5a26a97b88f3b0963d96d65", "ptbr": "Caiu num lago gélido após ser atacado por um monstro. O lugar acabou sendo abençoado. Obteve um Manual de Água, um Artefato e {0} (Destino)."}
+{"id": "RoleLogLocal/402800", "revision": "b578a7e802bd1ffecde166cfc0285e388f4fb6f78395637dd09636e4f1791e55", "ptbr": "Caiu num lago gélido após ser atacado por um monstro. O lugar acabou sendo uma Caverna Abençoada. Obteve um Manual de Água poderoso, um Artefato e {0} (Destino)."}
+{"id": "RoleLogLocal/402900", "revision": "592cc33bfa8a55471c8c7072a13bdc4c508476f9d8264be8d438de242ea479f5", "ptbr": "Entrou por acaso num lugar abençoado. Obteve um Manual de Terra, um Artefato e {0} (Destino)."}
+{"id": "RoleLogLocal/403000", "revision": "c72a3441b99d6e8b02d5e20ee70ddc6060573e355821df0a2d01ecc9c75c1cd1", "ptbr": "Entrou por acaso numa Caverna Abençoada. Obteve um Manual de Terra poderoso, um Artefato e {0} (Destino)."}
+{"id": "RoleLogLocal/403100", "revision": "c48a2e902a9efebaeb48009f69c94d7e6e9fb68ac3be4596086c99bf7684f2db", "ptbr": "Entrou por acaso num lugar abençoado. Obteve um Manual de Madeira, um Artefato e {0} (Destino)."}
+{"id": "RoleLogLocal/403200", "revision": "c2901230ec25178af2c3d6d80bc91af85051a98d283b9fb3b4e91667cb9ea61a", "ptbr": "Entrou por acaso numa Caverna Abençoada. Obteve um Manual de Madeira poderoso, um Artefato e {0} (Destino)."}
+{"id": "RoleLogLocal/403300", "revision": "a746c66504c5c05ddc45577c8e266a164629621b0234359798c18a51b7f66603", "ptbr": "Entrou por acaso num lugar abençoado. Obteve um Manual de Fogo, um Artefato e {0} (Destino)."}
+{"id": "RoleLogLocal/403400", "revision": "18cc1a99f89e32c157785fbd84b654edfeda5dcb29a7e02e6ccf98e55526f8ea", "ptbr": "Entrou por acaso numa Caverna Abençoada. Obteve um Manual de Fogo poderoso, um Artefato e {0} (Destino)."}
+{"id": "RoleLogLocal/403500", "revision": "8d46fd9dbff844f5c4e95f4d26e8331c57a750b13088d75ea5ca5eae957c6a58", "ptbr": "Entrou por acaso num lugar abençoado. Obteve um Manual de Raio, um Artefato e {0} (Destino)."}
+{"id": "RoleLogLocal/403600", "revision": "19da05a13b257b66cd34d12cc3ed2bdf1a48b6bef05c219e6612511ad8f79990", "ptbr": "Entrou por acaso num lugar abençoado. Obteve um Manual de Raio poderoso, um Artefato e {0} (Destino)."}
+{"id": "RoleLogLocal/403700", "revision": "6784226fcf5a4a16ee40e0e152924957fa72a488cad00d5673a18443a0b5631c", "ptbr": "Entrou por acaso num lugar abençoado. Obteve um Manual de Vento, um Artefato e {0} (Destino)."}
+{"id": "RoleLogLocal/403800", "revision": "51c60bb857e7ef1a5e01a83c163ffa4fb8d5e5e30165f327f9eafc6468aaf1c4", "ptbr": "Entrou por acaso num lugar abençoado. Obteve um Manual de Vento poderoso, um Artefato e {0} (Destino)."}
+{"id": "RoleLogLocal/500001", "revision": "0bffe97cf62b073c1b89a75405aa0e855342f2ca35236f0e3c59f42e011e9f4f", "ptbr": "Mensagem de {name|B}"}
+{"id": "RoleLogLocal/510001", "revision": "a1aa0fa576e15ba3cef868a199a405b33531243dbaab83502246577f7d4b6bd7", "ptbr": "{name|A}, faz muito tempo desde a última vez que nos vimos... Gostaria de te ver mais, se conseguirmos achar um tempo."}
+{"id": "RoleLogLocal/510002", "revision": "878db0f1566d8c4d0c3461c5d73a28eaa742030e1e63bef72c9e36a06f00383e", "ptbr": "{relation|A|B}, faz um tempo. O {relation|B|A} sentiu a sua falta... Você deveria passar para me ver quando tiver chance."}
+{"id": "RoleLogLocal/510003", "revision": "15e911c3c5b1b13980397660d68502de70b400c4bfa6ded2c5935c307f9e6d81", "ptbr": "Discípulo, faz muito tempo desde a última vez que nos vimos. O Mestre sentiu a sua falta... Espero que tudo esteja bem com você."}
+{"id": "RoleLogLocal/510004", "revision": "ed4df0ebbfe62b91295d4c3b5fff46153d89533a1a15c81db5381724a5aff8cd", "ptbr": "Mestre, faz um tempo. Senti a sua falta... O senhor deveria passar para me ver quando tiver chance."}
+{"id": "RoleLogLocal/510005", "revision": "3251d8f786caeaa5732384769968d12c4b7eb8aa712adbd0a1c4a5f8dccf346d", "ptbr": "{name|A}, faz muito tempo desde a última vez que nos vimos. O {relation|B|A} sentiu a sua falta... Espero que tudo esteja bem com você."}
