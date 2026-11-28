@@ -1332,3 +1332,23 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Adventure Aim | Objetivo de Aventura | Poder/Riqueza/Sabedoria/Explorar o Mundo |
 | Canoe (sect relocation) | Canoa | recursos mínimos carregados |
 | Spiritual Realm in Miniature | Reino Espiritual em Miniatura | arena do Sábio Feio |
+
+### Lote 0095 (Furtos de seita, Jo e a Montanha Tian Yuan, editor de mods II)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Invisibility Elixir / Duration of Invisibility | Elixir de Invisibilidade / Duração da Invisibilidade | furtar Biblioteca/Pavilhão do Tesouro/explorar Pavilhão Espiritual |
+| Steal (from school) | Furtar | uiSteal/uiStealSchool |
+| Absorb Qi | Absorver Qi | Pavilhão Espiritual da seita |
+| Feng Shui Diagram (Man/Land/Sky/Nether) | Diagrama de Feng Shui: Homem/Terra/Céu/Submundo | Veia do Dragão |
+| Dragon Vein / Geomancy / Divination | Veia do Dragão / Geomancia / Divinação | minijogo da bússola |
+| Exquisite Stone Plate | Placa de Pedra Exquisita | recuperação da bússola |
+| Jo / Tian Yuan Mountain | Jo / Montanha Tian Yuan | mastro da trama da ascensão |
+| Qi Triplication / Master/Senior/Junior Soul | Trilocação de Qi / Alma Mestre/Sênior/Júnior | Zhang San |
+| Ghost Valley | Vale dos Fantasmas | região de Zhang San |
+| Cavern Map / Breakthrough Elixir (Jo) | Mapa de Caverna / Elixir de Rompimento | já no glossário |
+| Hunting Fairy / Nuwa | Fada Caçadora / Nuwa | memórias perdidas de Jo |
+| Demon's Arena / Spiritual Realm in Miniature | Arena do Demônio / Reino Espiritual em Miniatura | lote 94 |
+| Recall/Use cooldown, Use cost | Recarga de chamada de volta / Recarga de uso / Custo de uso | formas de artefato |
+| Heavenly Card | Carta Celestial | mod function |
+| Feng Shui stat | atributo de Feng Shui | bônus de passos |
