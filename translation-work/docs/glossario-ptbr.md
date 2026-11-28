@@ -1211,3 +1211,20 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Xingtian's Axe & Shield epilogue | Machado e Escudo de Xingtian | final após o abate |
 | Boreal Arc / Cosmos Compass | Arco Boreal / Bússola do Cosmos | tesouros de outro mundo |
 | Gleaming Dark Gold / Scarlet Orb | Ouro Escuro Reluzente / Orbe Escarlate | Dragão Flamejante / Serpente Feitiçaria |
+
+### Lote 0087 (Espíritos de monstro, Livros de Epifania, remodelação da Pena do Submundo e os Imortais Terrestres)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| ...'s Spirit (38 + 9 com prefixo) | Espírito de [monstro]; prefixos: Infernal, Nona Nuvem, Cerúleo, Quebra-Sonho, Nuvem Solitária, Feitiço de Sangue, Arranha-Céu, Imagem do Submundo, Devorador de Céus | Cabaça Mítica |
+| Epiphany Book (15, Mortal/Earth/Heaven) | Livro de Epifania - [reino] (Mortal/Terra/Céu) | aprimoramento de Artes Marciais com afixos |
+| Ancient Pages / Spirit Pavilion | Páginas Antigas / Pavilhão Espiritual | substituir o Reescrever o Destino |
+| Gourd Imp elixirs (4) | Elixir de EXP/Reino do Imp, Qi Verdadeiro do Imp da Cabaça, Elixir de Transformação | itens internos da Cabaça Mítica |
+| Nether Feather reshape | remodelar a Pena do Submundo | Su Mobai, cinco pedras pretas |
+| Five Go-piece spirits / Exquisite Games | cinco espíritos de pedras de Go / Jogos Exquisitos | episódio dos espíritos |
+| Earth Immortals (Black/White/Green/Yellow/Red/Taichong rank) | Imortais Terrestres de Grau Preto/.../Vermelho, Taichong | família de tesouros escondidos |
+| Mind Demon / Arena of Trial | Demônio da Mente / Arena da Provação | masmorra |
+| Realize/Comprehend UI (canwu) | interface de compreensão de afixos míticos | — |
+| Damage test dummy (damgeTest) | boneco de teste de dano (Praticar) | Reino de Pau de Madeira |
+| Mod framework prompts | estrutura de mods (version.dll) | — |
+| Save file issue helpers | auxiliares de arquivo de save e backups | — |
