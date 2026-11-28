@@ -2471,3 +2471,31 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | ignorance is bliss | a ignorância é felicidade | provérbio |
 | Langya Pavilion (琅琊阁) | Pavilhão Langya | log chinês |
 | Vale do Submundo Caído (陨幽谷) | tradução do log chinês | eventLog 2840003 |
+
+### Lote 0147 (Cabana de Seda, domínio Xiang e as três imortais)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Silken Cottage | Cabana de Seda | lar de <ta4> |
+| sacred beasts | feras sagradas | <ta4> |
+| Battle Soul / Kunwu / Divine Eye | Alma de Batalha / Kunwu / Olho Divino | três imortais de Chi You |
+| Immortal Shrine(s) | Santuário(s) Imortal(is) | consistente (lote 77) |
+| projections (of the immortals) | projeções | manifestações |
+| recognition (from the immortals) | reconhecimento | privilégio |
+| Celestial Abode Formation | Formação do Domicílio Celestial | armadilha do jogador |
+| Xiang family estate | domínio da família Xiang | cenário |
+| ancestral teachings | ensinamentos ancestrais | clã Xiang |
+| specimens | espécimes | obsessão de Xiang |
+| Journal Entry I/II/III | Registro do Diário I/II/III | diários chineses |
+| thread-bound tower | torre amarrada por fios | cena |
+| ice witch | bruxa gélida | caçadores (2800xxx) |
+| orb for refinement | órbe para refinamento | caçadores |
+| white-haired chicken | frango de cabelos brancos | imortal galinha (lote 78) |
+| three great deities of Chi You | três grandes divindades de Chi You | imortais |
+| demon couple fantasy | casal divino | delírio de Xiang |
+| beast incarnate | fera encarnada | Battle Soul |
+| 神秘洞天 | paraíso caverna misterioso | diário chinês |
+| 雪妖 | monstruosidade de neve | diário chinês |
+| 位面 | planos | diário chinês |
+| 洞天之异能 | capacidade de atravessar | diário chinês |
+| 木偶 | fantoche | diário chinês |
