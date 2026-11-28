@@ -2056,3 +2056,30 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | bounty/hawhaw | hawhaw mantido | risada de personagem |
 | file under D for Dumbass | arquive na letra D de Deafo | trocadilho adaptado |
 | verdict: leilão estágio 3 | lances de terceira rodada, desistências e vinganças | lote 132 |
+
+### Lote 0133 (Companheiros, xadrez dos imortais e resgates)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Roro Bird | Pássaro Roro | ave gigante da cena |
+| Pearl Turtle | Tartaruga Pérola | peixe-monstro |
+| Tree Vault | Cofre da Árvore | lugar |
+| Immortal Wardrobe | Guarda-Roupa Imortal | consistente |
+| Venomous Fang | Fang Venenoso | dragão seguidor |
+| take dragon form | assumir forma de dragão | réplica da DLC |
+| Taoist Fruit | Fruto Taoísta | lote 97 |
+| Revival Needle | Agulha de Ressurreição | item de ressurreição |
+| molting | muda (de escamas) | dragão |
+| pup/dog eyes | olhos de cachorrinho pidão | cena de Muqing |
+| poker face | cara de pau | xadrez |
+| diamond in the rough | joia bruta | idiomática |
+| give someone the slip | despistar | idiomática |
+| through thick and thin | na alegria e na tristeza | idiomática |
+| let someone off the hook | deixar livre | idiomática |
+| statecraft | arte de governar | diálogo do imperador |
+| offending one shall meet death | só encontrará a morte | frase do imperador |
+| purge the world | purgar o mundo | recorrente |
+| absolve the heart of hatred | absolver o coração do ódio | frase do dragão |
+| fellowship | comunhão | casamento de seita |
+| boxing-day scene names | Lingge, Mengyi, Muqing, Jiuchen, Ningshuang, Cangya mantidos | nomes próprios |
+| All Directions Death's Door... | Técnica Celestial Elberetheana Suprema de Ocultação aos Sentidos com Escudo Veloz de Vida às Portas da Morte em Todas as Direções | nome absurdo preservado |
