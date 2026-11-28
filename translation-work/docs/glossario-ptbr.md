@@ -2019,3 +2019,40 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | RoleCall: vocativos | Mestre, Discípulo, Pai, Papai, Mãe, Mamãe, Marido, Esposa, Imortal, Capanga, Ninguém, Mentor | tabela de chamadas |
 | {family|A} token | token de sobrenome mantido verbatim | RoleCall |
 | bare token rows | tokens {name|A}/{family|A} puros mantidos | o jogo renderiza |
+
+### Lote 0132 (Leilão avançado, passeios e companheiros)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| play hardball | jogar duro | leilão, recorrente |
+| filiality | filialidade | virtude confucionista |
+| what is the world coming to | no que o mundo está virando | idiomática |
+| burn your bridges | queime as pontes suas | idiomática |
+| a bidding war | guerra de lances | leilão |
+| small change | trocado | leilão |
+| wet behind the ears | imaturo | idiomática |
+| recipe for humiliation | receita de humilhação | idiomática |
+| the score | o placar | idiomática |
+| pauper army | exército de mendigos | zombaria de leilão |
+| too rich for your palate | rica demais para o paladar | idiomática |
+| well that's torn it | isto estragou tudo | idiomática |
+| I raise you | supero o lance seu | leilão |
+| read 'em and weep | conte-as e chore | idiomática |
+| nuff said | chega dito | registro coloquial |
+| peas in a pod | dois dedos de mão | idiomática |
+| pushover | moleque de vez | idiomática |
+| got another thing coming | vai levar outra | idiomática |
+| win-win | ganha-ganha | leilão |
+| token of my good faith | sinal da minha boa fé | leilão |
+| fall out (over) | desentender-se | regência |
+| on your head | a responsabilidade é sua | idiomática |
+| bury the hatchet | enterrar a machadinha de guerra | idiomática |
+| olive branch | ramo de oliveira | idiomática |
+| make it another day | marcarmos para outro dia | convite recusado |
+| stand someone up | dar bolo | idiomática |
+| bummer | chato | registro coloquial |
+| bring it | manda ver | provocação |
+| intended (noun) | pretendente | romance |
+| bounty/hawhaw | hawhaw mantido | risada de personagem |
+| file under D for Dumbass | arquive na letra D de Deafo | trocadilho adaptado |
+| verdict: leilão estágio 3 | lances de terceira rodada, desistências e vinganças | lote 132 |
