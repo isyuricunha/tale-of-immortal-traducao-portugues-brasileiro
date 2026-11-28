@@ -1524,3 +1524,17 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Expert (arma/elemento) | Especialista em ... | séries I/II |
 | Boost (prefixo) | Impulso de ... | séries de bônus |
 | Mystery Man / Chicken King | Homem Misterioso / Rei das Galinhas | socorros de destino |
+
+### Lote 0105 (Modo de batalha da DLC: reinos, personagens, Pavilhão dos Manuais)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Qi Refining / Foundation / Qi Condensation | Refinamento de Qi / Fundação / Condensação de Qi | reinos do modo de batalha |
+| Golden Core / Origin Spirit / Nascent Soul / Soul Formation | Núcleo Dourado / Espírito Original / Alma Nascente / Formação da Alma | reinos |
+| Enlightenment / Reborn / Transcendent | Iluminação / Renascido / Transcendente | reinos |
+| Early / Middle / Late | Inicial / Intermediário / Tardio | estágios dos reinos |
+| Hou Yi / Jingwei / Agar / King Luhua / Night Rain | Hou Yi / Jingwei / Agar / Rei Luhua / Chuva da Noite | personagens jogáveis |
+| Manual Pavilion / Pavilion Clerks | Pavilhão dos Manuais / Funcionários do Pavilhão | loja de percepções |
+| Enigmatic Stone / Enigmatic Soul | Pedra Enigmática / Alma Enigmática | tesouro de Fundir Percepções |
+| Rewrite Destiny | Reescrever o Destino | consistente com o lote 87 |
+| Constellation Archery / Feathered Form / Unstoppable Wings / Violet Cosmos / Qi Triplication / Thunderous Barrage / Ally of Spirits / Mirrored Move | Arquearia das Constelações / Forma Emplumada / Asas Imparáveis / Cosmos Violeta / Trilocação de Qi / Barragem Trovejante / Aliado dos Espíritos / Movimento Espelhado | técnicas dos personagens |
