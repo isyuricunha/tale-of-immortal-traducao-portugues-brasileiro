@@ -1314,3 +1314,21 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Six-sect Alliance | Aliança das Seis Seitas | — |
 | Alchemist's Invitation Letter / Map of the Temple's Branches | Carta de Convite do Alquimista / Mapa dos Ramais do Templo | itens 7000600-7000604 |
 | Mind Demons | Demônios da Mente | incenso alucinógeno |
+
+### Lote 0094 (Sala de Reclusão do Mestre, Sábio Feio e Arena do Demônio)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Master's Recluse Room | Sala de Reclusão do Mestre | evento 75015, meditação e destinos alquímicos |
+| Alchemist's Insight | Percepção do Alquimista | destino 8805500 (lote 93) |
+| Ugly Sage | Sábio Feio | mascarado com monstros; elixires refinados |
+| heaven-blessed / The Thunderborn | abençoados pelo céu / O Nascido do Trovão | físico 8012101 |
+| Demon's Arena | Arena do Demônio | apostas com monstros; 800501 |
+| Refined Huayu Elixir / Refined Nutrition Elixir | Elixir Huayu Refinado / Elixir de Nutrição Refinado | presentes do Sábio |
+| Imp EXP/Realm Elixir Recipe | Receita do Elixir de EXP/Reino do Imp | 6054011-6054041 |
+| Second Soul (Matured/Embryonic) | Segunda Alma (Madura/Embrionária) | 8012001-8012002 |
+| Bitter Harvest | Colheita Amarga | efeito 282310 |
+| Last Breath | Último Suspiro | mod function; estado de morte |
+| Adventure Aim | Objetivo de Aventura | Poder/Riqueza/Sabedoria/Explorar o Mundo |
+| Canoe (sect relocation) | Canoa | recursos mínimos carregados |
+| Spiritual Realm in Miniature | Reino Espiritual em Miniatura | arena do Sábio Feio |
