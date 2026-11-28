@@ -1967,3 +1967,35 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | kowtow | reverenciar | gesto |
 | mailman | carteiro | humor |
 | (me): narration, *sobbing* | narração 1ª pessoa, *chorando* | convenções |
+
+### Lote 0130 (Tushan, o Nexo Tao e a guerra entre Templos)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| S-Power | S-Poder | recurso da tundra |
+| Solar Stone | Pedra Solar | item de calor |
+| tundra | tundra | região |
+| Grand Elder | Grande Anciã | cargo de Tushan |
+| Fox Spirit Orb | Orbe de Espírito Raposa | item do feitiço |
+| vessel | vaso | corpo do espírito |
+| Tao Nexus / soul of the origin | Nexo Tao / alma da origem | lotes 109-110 |
+| nine-tailed fox | raposa de nove caudas | Tu Shanjun |
+| heaven's mandate | mandato do céu | recorrente |
+| half-fox, half-human | metade raposa, metade humana | transformação |
+| take me as your wife | aceitar-me como a sua esposa | pedido de Jagu |
+| my lord | meu senhor | servo de Tushan |
+| Nine Tails | Nove Caudas | tribo |
+| Mindsnap Temple | Templo da Mente Fulminante | consistente (lote 74) |
+| Taoist Mind Pavilion | Pavilhão da Mente Taoísta | consistente |
+| heresyName token | {heresyName|B} | nome da heresia |
+| lacquered plaque | placa laqueada | emblema |
+| Blood Puppet | Marionete de Sangue | evento |
+| crystal spirits | espíritos de cristal | evento |
+| Artifact Fiend | Demônio de Artefato | evento |
+| Qi Deviated Alchemist | Alquimista Qi Desviado | evento |
+| Power of Blood | Poder do Sangue | treino do Senhor do Sangue |
+| sweeping victory | vantagem arrasadora | logs de duelo |
+| monthLog: Vitality / Lifespan / Reputation | Vitalidade / Vida útil / Reputação | stats |
+| Sect Competition | Competição de Seitas | evento |
+| Leaderboard | Quadro de Líderes | recorrente |
+| Cultivator Alliance | Aliança dos Cultivadores | consistente |
