@@ -734,3 +734,11 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Trigger Adventure: X {0}/1 time or submit {0}/1 … to unlock | Acione a Aventura: X {0}/1 vez ou entregue {0}/1 … para desbloquear | aventuras: Fruto Espiritual num Penhasco, Guaxinim e Raposa, Luz Colorida, Fera Estranha, Rato Estranho de Asas Roxas, Lago Congelado… |
 | Sect/Town/Alliance Mission unlock rules | Missões de Seita/Cidade/Aliança nos mesmos termos do lote 45 | Varrer Monstros, Reparar o Muro, Dominar Monstros, Matar Inimigo da Seita… |
 | Debate/Spar/Send gifts/Invite/Small Talks … times to unlock | Debate/duelos de treino/presentes/convites/conversas de bobeira … vezes para desbloquear | ações sociais |
+
+### Lote 0058 (Desbloqueios de talentos de Espíritos de Artefato, continuação)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Mage (Normal Monster) | Mago (Monstro normal) | — |
+| Singing Horse / Xingxing / Green Parrot / Precious Fruit / Qilin (aventuras) | Cavalo Cantante / Xingxing / Papagaio Verde / Fruto Precioso / Qilin | novas aventuras |
+| Bounty Mission: Mythical Beast | Missão de Recompensa: Fera Mítica | Missão da Cidade |
