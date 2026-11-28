@@ -1297,3 +1297,20 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Poison Damage | Dano de Veneno | — |
 | Charge Skills | Técnicas de Carga | — |
 | Water Root | Raiz de Água | — |
+
+### Lote 0093 (Templo do Caldeirão Divino: a saga dos alquimistas)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Divine Cauldron Temple | Templo do Caldeirão Divino | seita de alquimistas |
+| Yao Chenzun / Shi Qing / Song Dongting / Huan Wen | Yao Chenzun / Shi Qing / Song Dongting / Huan Wen | nomes mantidos |
+| Revered Master Plumba / Zhihong / Chengguang / Sage Hydrargire | Venerável Mestre Plumba / Zhihong / Chengguang / Sábio Hydrargire | lore do livro de registros |
+| Elixir Recipe / Recipe Collection | Receita de Elixir / Coleção de Receitas | — |
+| New Elixir Exhibition | Nova Exibição de Elixires | evento da trama |
+| Surging Yang Poison / Powder | Veneno Yang Turbulento / Pó Yang Turbulento | destino congênito 8805501 |
+| Alchemist's Insight | Percepção do Alquimista | destino 8805500 |
+| Alchemist's Huge Cauldron | Caldeirão Enorme do Alquimista | masmorra 5600 |
+| melting pot / heart-vibrating / marrow-cleansing | pote de derretimento / vibração do coração / limpeza da medula | técnicas de resgate |
+| Six-sect Alliance | Aliança das Seis Seitas | — |
+| Alchemist's Invitation Letter / Map of the Temple's Branches | Carta de Convite do Alquimista / Mapa dos Ramais do Templo | itens 7000600-7000604 |
+| Mind Demons | Demônios da Mente | incenso alucinógeno |
