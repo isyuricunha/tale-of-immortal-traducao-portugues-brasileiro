@@ -2828,3 +2828,37 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Alas | Alas | suspiro do viajante |
 | inside and out | de dentro e de fora | idiomática |
 | deal | combinado | acordos |
+
+### Lote 0157 (a saga da Raiz Nula e a mulher perseguida)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Nil Root Constitution | Constituição de Raiz Nula | consistente (lote 156) |
+| Purple Essence Flower | Flor de Essência Púrpura | planta extinta |
+| River Ballast | Lastro do Rio | jade de Feng Shui |
+| water managers | gestores de água | descendentes de Yu |
+| Supreme Forge | Forja Suprema | consistente (lote 156) |
+| Secret tome | tomo secreto | |
+| Bipedal Hound | Cão Bípede | consistente (lote 61) |
+| Nether Demon Bounty Board | Quadro de Recompensas de Demônios do Submundo | |
+| rogue cultivator | cultivador errante | consistente |
+| grandmaster | grão-mestre | |
+| disciple / apprentice | discípulo / aprendiz | recusas |
+| Taoist Seed | Semente Taoísta | ensino |
+| Taoist Mind | Mente Taoísta | consistente |
+| Mind Sea | Mar Mental | consistente |
+| Mindsnap Temple | Templo Mente Fulminante | consistente (lote 130) |
+| Bitterfly | Bitterfly | nome próprio (lote 74) |
+| treasure land | terra de tesouros | consistente |
+| trove | paçoca | tesouro |
+| divination / oracle | adivinhação / oráculo | |
+| balmy sunlight | sol morno | oráculo |
+| Fond of | a fim de | humor |
+| sworn sibling | irmão jurado | relação |
+| sprained ankle | tornozelo torcido | |
+| walkway | passarela | penhasco |
+| notch | entalhe | marca da espada |
+| Foundation | Fundação | reino |
+| respite | trégua | opções |
+| Pat his shoulder gently | dar um tapinha no ombro dele | opções |
+| usher the visitor out | expulsar o visitante | opções |
