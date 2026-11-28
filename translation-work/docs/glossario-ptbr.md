@@ -1999,3 +1999,23 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Sect Competition | Competição de Seitas | evento |
 | Leaderboard | Quadro de Líderes | recorrente |
 | Cultivator Alliance | Aliança dos Cultivadores | consistente |
+
+### Lote 0131 (Leilão, recrutamento de discípulos e vocativos)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| I bid / I offer | Dou um lance de / Ofereço | leilão |
+| bidder | lance | leilão |
+| may the best man win | que venha o melhor | duelos |
+| punch above your weight | bater acima da categoria | idiomática |
+| drop in the ocean | gota no oceano | idiomática |
+| PMSL | RMDL (rindo de rachar) | sigla adaptada |
+| Karma can be a bitch | O carma pode ser uma deselegante | idiomática |
+| take you over my knee | pô-lo no meu colo | ameaça de castigo |
+| haggling | pechinchar | regateio |
+| magnanimous | magnânimo | recorrente |
+| grant my wish | atenda o desejo meu | súplicas de leilão |
+| fortune said | fortuna disse | fortuitos |
+| RoleCall: vocativos | Mestre, Discípulo, Pai, Papai, Mãe, Mamãe, Marido, Esposa, Imortal, Capanga, Ninguém, Mentor | tabela de chamadas |
+| {family|A} token | token de sobrenome mantido verbatim | RoleCall |
+| bare token rows | tokens {name|A}/{family|A} puros mantidos | o jogo renderiza |
