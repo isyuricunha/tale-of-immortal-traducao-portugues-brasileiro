@@ -755,3 +755,15 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Perfect Charge / dash skill / Spiritual Fox / Phantom Orb / Immortal Blast / Brutal Storm | Carga Perfeita / técnica de avanço / Raposa Espiritual / Orbe Fantasma / Explosão Imortal / Tempestade Brutal | idênticos ao lote 56 |
 | Enchant (Jiuchen) | Encantamento | — |
 | Berserk mode / invisibility effect / Shield Vitality | modo de fúria / efeito de invisibilidade / Vitalidade de escudo | — |
+
+### Lote 0060 (Descrições de talento dos Espíritos de Artefato, continuação)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Charged Skills | Técnicas Carregadas | — |
+| Martial damage | dano Marcial | — |
+| … knocked back, this enemy will receive N% more damage for Ns | …arremessado para trás, ele recebe N% a mais de dano por Ns | — |
+| …attacks in a row | ataques a mais em sequência | — |
+| instant kill a normal monster | matar instantaneamente um monstro normal | idêntico ao lote 56 |
+| blade auras | auras de lâmina | idêntico ao lote 56 |
+| The previous effect will be overwritten. | O efeito anterior será sobrescrito. | idêntico ao lote 59 |
