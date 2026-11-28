@@ -2183,3 +2183,31 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | kowtow | Kowtow | ritual mantido |
 | snob | esnobão | insulto |
 | kaomoji | mantidos verbatim | lote 75 |
+
+### Lote 0137 (Identidades heresiais, recusas de vínculo e mascotes)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| keeping a low profile | manter um perfil baixo | identidade |
+| meticulous | minucioso | descoberta |
+| meant to be acquainted | destinados a nos conhecer | destino |
+| confidential matter | assunto confidencial | identidade |
+| minion | lacaio | heresial |
+| organizational vision | visão organizacional | logs heresiais |
+| Taoist Minds | Mentes Taoístas | objetivo do Pavilhão |
+| Ghost Grass Serum | Soro de Erva Fantasma | item de caça |
+| Merry Drink | Bebida Alegre | taverna |
+| Manual Pavilion | Pavilhão de Manuais | loja |
+| Immortal Arena | Arena Imortal | recorrente |
+| put up for auction | pôr em leilão | leilão |
+| Adoptive Son/Daughter/Father/Mother | Filho/Filha/Pai/Mãe Adotivo(a) | relações |
+| Sworn Younger/Older Brother/Sister | Irmão/Irmã de Juramento mais novo(a)/mais velho(a) | relações |
+| birds of a feather | dois dedos de mão | idiomática |
+| talk to the brick wall | conversar com a parede | idiomática |
+| condemnation of the Heavens | condenação dos Céus | ameaça |
+| wasting youth on a rat | desperdicei a juventude em você, rato | insulto |
+| hibernate | hibernar | mascote |
+| street fighter | brigão de rua | mascote |
+| appreciative eyes | olhos apreciadores | frase do pássaro |
+| Three-legged Crow | Corvo de Três Pernas | lote 135 |
+| kaox: 1510xxx | mantidos verbatim | lote 75 |
