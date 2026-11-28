@@ -1095,3 +1095,20 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Xuanming / Ruochuan / Wei He / Houtu | Xuanming / Ruochuan / Wei He / Houtu | deuses e NPC |
 | Sharp Awl / Exorciser | Furador Afiado / Exorcizador | artefatos da Aliança |
 | Sea Sparkle | Cintilância do Mar | formação da Provação Transcendente |
+
+### Lote 0080 (Jade Bagua, Santuários Ancestrais, Galinha Imortal em batalha e a Montanha Tian Yuan)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Bagua Jade / Bagua Resonance / Bagua Teleport | Jade Bagua / Ressonância Bagua / Teletransporte Bagua | presenteia metade a um cultivador próximo |
+| Heavenly Path Protection (revive) | Proteção do Caminho Celestial | revive o parceiro por Pontos |
+| Ancestral Hall / Shrine (15) | Santuário Ancestral (Kunwu, Gata Iridescente, Médico Nobre, Peças Reluzentes, Mata-Sombras, Esquisito, Orquídea Lunar, Bloqueia-Sol, Olhos Divinos, Vento Flamejante, Água Serena, Alma de Batalha, Apanhador de Destino, Ilusão Etérea, Flor de Jade) | — |
+| suit_history (29) | falas dos 29 personagens nos Santuários (Jo, Tianbao, Hou Yi, Leviatã, Jingwei, Sunny, Dijiang, Zhu Yaoyue etc.) | — |
+| Immortal Chicken battle system | sistema de batalha da Galinha Imortal (37 técnicas: Raio Flamejante, Cascata de Espadas, Formação de Espada Suprema etc.) | Arena de Briga de Galinhas |
+| Immortal Feather / Battle Contribution | Pena Imortal / Contribuição de Batalha | — |
+| Nether-Chasing Fortune Stick / Nether Bloodstone / Demonic Crystal | Varinha da Fortuna Caça-Submundo / Pedra-Sangue do Submundo / Cristal Demoníaco | — |
+| Wave of Monsters walls (herd) | muros da Onda de Monstros | defesa da Aliança |
+| Steles of Tian Yuan (8 inscrições) | estelas da Montanha Tian Yuan (Grilhetas do Céu, Yin-Yang, Forma-Seres-Qi, machado de Pangu, Qi e Ar do Submundo, Taiji, raças) | lore central |
+| Immortal Shrine / Heavenly Art cast | Santuário Imortal / conjuração da Arte Celestial (Círculo Celestial, Poder da Lei) | — |
+| Tian Yuan Mountain dry well / chicken house / cave dwelling | poço seco / galinheiro / moradia de caverna | segredos da montanha |
+| Youxiong Village | Aldeia Youxiong | — |
