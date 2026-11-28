@@ -1128,3 +1128,20 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Dijiang (puppet bird) | Dijiang | imortal ave, missões de passeio |
 | Heavenly Mushroom race | raça dos Cogumelos Celestiais | imortal Bloqueia-Sol e o plano de rejuvenescimento |
 | Interspatial Ring | Anel Interspacial | — |
+
+### Lote 0082 (Canglong e Cangya, Lu Linxi, Dongfang Mingxue e o clã da Ave Azul, Zigu e a estela de espada)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Canglong / Cangya | Canglong / Cangya | rinoceronte de jade, bebida direto da garrafa |
+| Dongfang Mingxue / Muqing | Dongfang Mingxue / Muqing | surda-música do Clã da Ave Azul, lições de guqin e xun |
+| Lu Linxi (cervo) | Lu Linxi | apanha-a no jogo |
+| Ji Guhun (explorador) | Ji Guhun | Arroz Cerúleo |
+| Silk Grass / Cerulean Rice | Grama de Seda / Arroz Cerúleo | ingredientes das missões |
+| Heavenly Crystal / Shard of Heavenly Stone | Cristal Celestial / Lascas de Pedra Celestial | moeda do Imortal negociante |
+| Stele of Sword / Sword Sage | Estela de Espada / Sábio da Espada | compreensão anual, fragmento de espada |
+| Sword Sage's collection (4 vol.) | coleção do Sábio da Espada (4 vol.) | chaves da estela |
+| Immortal Shrine offerings | oferendas do Santuário Imortal | respostas padrão 8039985-9999 e 8040001-0016 |
+| Zigu (pintora) | Zigu | pigmento de 20 itens, retrato com o Espírito de Artefato |
+| Wheedle | akarajar | opção com Dijiang |
+| Yue'er | Yue'er | princesa do passado de Jianyi |
