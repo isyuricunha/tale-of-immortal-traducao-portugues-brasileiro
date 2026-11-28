@@ -2122,3 +2122,39 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | helter-skelter | em debandada | idiomática |
 | thorn in my side | espinho no meu lado | idiomática |
 | looming masses: <#df1c1c> etc | tags de cor hex preservadas | logs do torneio |
+
+### Lote 0135 (Portão do Dragão, elixires de rotina e vida na seita)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Dragon Gate | Portão do Dragão | Reino Mítico do torneio |
+| Dragon Gate Organization | Organização Portão do Dragão | torneio |
+| Treasury (arena) | Tesouraria | busca de tesouros |
+| Treasure (arena) | Tesouro | item divino de torneio |
+| Commission Disciples | Discípulos Comissionados | torneio |
+| Elder Cabinet | Gabinete de Anciões | torneio |
+| Heavy Wound Recovery | Recuperação de Ferimento Grave | tesouro de cura |
+| Heavily Wounded | Gravemente Ferido | estado de duelo |
+| Honor List | Lista de Honra | seita |
+| Lotus Pavilion | Pavilhão de Lótus | arena |
+| Dangkang Lair | Toca do Dangkang | elixir de rotina |
+| Hao Qi Elixir | Elixir de Hao Qi | rotina |
+| Evil Yuan Elixir | Elixir de Yuan Maligno | rotina |
+| Three-legged Crow Claw | Garra do Corvo de Três Pernas | receita |
+| Bambuki Slough | Muda de Bambuki | receita |
+| Yong Ning Soil | Terra de Yong Ning | receita |
+| Liberation | Liberação | elixir |
+| Advanced Alchemy | Alquimia Avançada | Técnica Secreta |
+| Sage Tianbao | Sábio Tianbao | consistente (lote 62) |
+| Spirit Platform Reversed Nether Ultimate Ten Techniques Number Two | Técnicas Dez Supremas do Submundo Invertido da Plataforma Espiritual Número Dois | nome absurdo preservado |
+| forfeit | abandono | regras de torneio |
+| dressing-down | resposta à altura | idiomática |
+| nip the problem in the bud | cortar o problema pela raiz | idiomática |
+| piece of cake | mamão com açúcar | idiomática |
+| dead meat | carne morta | ameaça |
+| asking for it | está pedindo | ameaça |
+| leave nothing on the field | não deixar nada no campo | esporte |
+| pull out | largar o cargo | promoção |
+| vintage | vintage | vinho |
+| hold your liquor | aguentar bem a bebida | idiomática |
+| turn pale as a ghost | empalidecer como um fantasma | idiomática |
