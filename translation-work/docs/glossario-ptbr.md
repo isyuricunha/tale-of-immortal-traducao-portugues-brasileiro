@@ -1145,3 +1145,21 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Zigu (pintora) | Zigu | pigmento de 20 itens, retrato com o Espírito de Artefato |
 | Wheedle | akarajar | opção com Dijiang |
 | Yue'er | Yue'er | princesa do passado de Jianyi |
+
+### Lote 0083 (História do Cultivador de Espada de Jianyi, clãs da Serpente e do Dragão, loja de Ji Guhun e presentes dos Imortais)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Sword Cultivator's Story (4 vol.) | História do Cultivador de Espada Livro 1-4 | lore completa de Jianyi (Solar da Esgrima, Yue'er, Portão do Céu, Estela de Espada) |
+| Swordsmanship Manor / Skygate | Solar da Esgrima / Portão do Céu | — |
+| Wandering Cultivator | Cultivador Andarilho | autor do livro |
+| Voodoo Serpent Clan / Leng Jingtang | Clã da Serpente Feitiçaria / Leng Jingtang | — |
+| Flaming Dragon Clan / Zhu Yaoyue | Clã do Dragão Flamejante / Zhu Yaoyue | Primeira Raça no Reino Imortal |
+| Cyan Monkey / Callous Wood | Macaco Ciano / Madeira Insensível | outros clãs |
+| Ji Guhun's Store / Heavenly Stone | Loja de Ji Guhun / Pedra Celestial | moedas: Cristais Celestiais |
+| Transcendent Coin / Mythic Transcendent Manual | Moeda Transcendente / Manual Mítico Transcendente | redimensionar Pedras |
+| Zigu's Painting (9) | Pintura de Zigu | com Yun Mengyi, Cangya, Jiuchen, Muqing, Li Ningshuang, Jiang Lingge, Zhu Yaoyue, Leng Jingtang |
+| Immortal gifts (7000401-0415) | presentes dos Imortais (Registro Completo da Pesca, Estatueta de Shuangshuang, Selo de Dijiang, Galhadas de Lu Linxi etc.) | — |
+| Sword fragment / Arcane Bead / Hanshan's Note | Fragmento de Espada Desconhecido / Conta Arcana / Nota de Hanshan | — |
+| Battle contribution monsters | Onda de Monstros: Leopardo Carmesim de Cinco Caudas, Felino de Rosto Humano, Cão Bípede etc. | — |
+| Heavenly Essence Elixir | Elixir da Essência Celestial | EXP pós-Transcendente |

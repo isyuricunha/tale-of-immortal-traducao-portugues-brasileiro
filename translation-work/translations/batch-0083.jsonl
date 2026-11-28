@@ -1,0 +1,500 @@
+{"id": "LocalText/battle_unit_name534", "revision": "ac4913d34d52cbb9b2508ce6eb1ac804bdf2edaf706b884e0c6fb465535aa8d9", "ptbr": "Úrsido Arcano"}
+{"id": "LocalText/battle_unit_name535", "revision": "6f72ff48827694b2a575ba4ea37eeef50fe822991a26b6d56a22e4d7094d6f69", "ptbr": "Cabra Carnívora"}
+{"id": "LocalText/battle_unit_name547", "revision": "466c4ffdb7e845c597897cf029bdef847b4190a79821e007934f16a34e4eaab1", "ptbr": "Cultivador Alojado pela Árvore do Submundo"}
+{"id": "LocalText/battle_unit_name548", "revision": "6f58a6e48572e532969ab14f8600d4de38caa8bcea9feb86d8fb6739a0179bb7", "ptbr": "Abelha de Cauda de Espada"}
+{"id": "LocalText/battle_unit_name552", "revision": "b25ef1d4a295bbe14b8495799f72b99d8e0460215aed9320738fe2f6c025811f", "ptbr": "Leopardo Vermelho Cornudo"}
+{"id": "LocalText/battle_unit_name553", "revision": "9248a772c7d0516e724bfbf6869ee74e9a42e00b09a700cff31da623ac039136", "ptbr": "Rato de Cabeça de Coelho"}
+{"id": "LocalText/battle_unit_name788", "revision": "668d159288e3f55d6deffb9cf4b20a95ceb376b3062452cf6f83a61a53d41082", "ptbr": "Leopardo Carmesim de Cinco Caudas"}
+{"id": "LocalText/battle_unit_name790", "revision": "59af6aa3102108fbf527381e5bcea9181fff99490eeb367f24c92379fcb1f1d1", "ptbr": "Rato Voador"}
+{"id": "LocalText/battle_unit_name793", "revision": "2121f1e45d139df27d2bc0e4d0ad0b930be21023396800f35d8213a806421e6a", "ptbr": "Felino de Rosto Humano"}
+{"id": "LocalText/battle_unit_name794", "revision": "e35ec45be9baffae293c2535cd9ee694d256e2ae583462e5311372ebda38f9d8", "ptbr": "Cão Bípede"}
+{"id": "LocalText/battle_unit_name795", "revision": "880dd329adbf101f92ec37ec6ec9b4f390163268875efe3d667e976ff4bfa9d9", "ptbr": "Pardo Sanguessuga"}
+{"id": "LocalText/battle_unit_name796", "revision": "965b4eab137b96b6a720ae0d182ff70e32ddfd40984b397e605a58dab60524b8", "ptbr": "Unicórnio Flamejante"}
+{"id": "LocalText/battle_unit_name798", "revision": "cf4c62f499a27694852bc634b1b20c385e70ed2f3792eb588f4524d672eafd5e", "ptbr": "Shen de Yu'er"}
+{"id": "LocalText/battle_unit_name800", "revision": "bb668a108bbc1a901113a2043d2fb8503dbc4399ec4bf1938c1d9ba1494c75b7", "ptbr": "Estrela Agoureira - Ave Vermelha"}
+{"id": "LocalText/battle_unit_name804", "revision": "1528456236a2ccd7775033b4b01d0954e8ba0cd7ed2bfffda2c9b79a9c16306d", "ptbr": "Taowu"}
+{"id": "LocalText/battle_unit_name805", "revision": "df180a7d699ff880f43f5afdaa356861a5a7c5862c3e2536f97b08e84af41cbd", "ptbr": "Estrela Eminente - Fênix"}
+{"id": "LocalText/battle_unit_name806", "revision": "180a78daddf3910485e16e1f974a0c82c2316c9e2e22c89df09a6c4ae724aaf7", "ptbr": "Arauto da Aurora - Roc"}
+{"id": "LocalText/battle_unit_name807", "revision": "4bec6e6764bc869d3908b50b9c56290c184a0a1a0b421050e527c07dc5605a75", "ptbr": "Quebra-Exército - Roc Dourado"}
+{"id": "LocalText/battle_unit_name811", "revision": "90a808bd2a6d69822a19148345a004f393637bb06e2d334a6ac51f875228129b", "ptbr": "Farol Celestial - Miemeng"}
+{"id": "LocalText/battle_unit_name812", "revision": "1a0191393095882cb66efc13302d38e5117fea6cfad9e0e2315db1f2bc422682", "ptbr": "Portão Cósmico - Ave Arcana"}
+{"id": "LocalText/battle_unit_name813", "revision": "397e89302bf41c13457322674f35f13ff618b2d5eed6a67a4eee6ac8842436f4", "ptbr": "Goumang"}
+{"id": "LocalText/battle_unit_name816", "revision": "f3e44b91eb6fdac22c59c369db0395496d5e5b6a7cfcebc22ea2614ae99e611d", "ptbr": "Yin Supremo - Vaga-lume"}
+{"id": "LocalText/battle_unit_name817", "revision": "a976466595dcdaf011cde028a1d2f68d52ddb381289fd33f9b8e45030fa08f7b", "ptbr": "Cogumelo Celestial Bloqueia-Sol"}
+{"id": "LocalText/battle_unit_name818", "revision": "c9b41e2840307bdcfa4781d3e65c58e65d2f653d43abe0dd1012ecb1dca2fe84", "ptbr": "Cogumelo Celestial Bloqueia-Sol"}
+{"id": "LocalText/battle_unit_name844", "revision": "388d2d647fa3ad846be8eb7cec04192bae472cae11909ac692ba4b50c35bcc6f", "ptbr": "Taotie"}
+{"id": "LocalText/drama_option80020005", "revision": "fe68a4591d71aec9d5d5251388cbf186b2159d120fbbe5a898a3648f2172e1db", "ptbr": "Contar o plano do Cogumelo Celestial"}
+{"id": "LocalText/drama_option80022011", "revision": "4ce1202e65b8620092b11f2e01d6f98f1521b8f56a704424021cdc70077595f6", "ptbr": "Arte Celestial?"}
+{"id": "LocalText/drama_option80022031", "revision": "a6984d83c12a8b74e07705efe3ee90cf4095442223ae3388178637a8876ac773", "ptbr": "Uma... ave gorda?"}
+{"id": "LocalText/drama_option80022032", "revision": "f9f306dc495723e6b1d32a95e33d1475d62df9d804ba897f6dccc928fe5cd960", "ptbr": "Sim."}
+{"id": "LocalText/drama_option80022061", "revision": "2691c19ac3882c30f19366f4a09a074450cf071ef48268ef51cefd7b653e3082", "ptbr": "Um assunto importante?"}
+{"id": "LocalText/drama_option80022071", "revision": "b04c7f41367dc7c251d002376f5b9f7c7870b966535c138cbea5efc7c089a35c", "ptbr": "Este é o assunto importante..."}
+{"id": "LocalText/drama_option80022081", "revision": "3738b714c6bb6b257c8e990ad3f8b7bd0015b7cd790684171aec79a22cbd5f39", "ptbr": "Está absolutamente certa, Imortal Dijiang!"}
+{"id": "LocalText/drama_option80022191", "revision": "dd63df43b17c3ebb20412345ce58260ea8a682e9a41b4bd6ae376b9c4ebaf4e8", "ptbr": "Imortal Dijiang, ainda pode lutar?"}
+{"id": "LocalText/drama_option80022192", "revision": "a5e4e223e1b1b4df258882cda58f23303560b315d0679be54a2dee5281c2d060", "ptbr": "Imortal Dijiang, ainda pode lutar?"}
+{"id": "LocalText/drama_option80023041", "revision": "e4e559c3ce54b6d5f0a22a997ebc08e6556e2734cab68f3f73b3a4e3f64ed758", "ptbr": "Obrigado, Imortal!"}
+{"id": "LocalText/drama_option80030001", "revision": "a40cdf10f8bf24cc068f59e07f1b84df6ad32c7223ec21c4c58584e6763bc638", "ptbr": "Bater papo"}
+{"id": "LocalText/drama_option80030002", "revision": "a0cc31f171525206c5591c333a88ed2a3b1c8f77be008ad74400ebb5047e5ca4", "ptbr": "Sacrificar"}
+{"id": "LocalText/drama_option80030003", "revision": "c63938590d6a5c017fa9a29cfd44635199d7af5b9ac030043767a04fd79f5e1a", "ptbr": "Buscar reconhecimento"}
+{"id": "LocalText/drama_option80030004", "revision": "bd8b19d28ca55e48e49fe31a764b2480334480dc27f29c01a4255098ab022c9c", "ptbr": "Treinar"}
+{"id": "LocalText/drama_option80030005", "revision": "d8e238fda70d9134d1791b634f458f38076b488f5fee05ad5922cbc80fd04df1", "ptbr": "Contar o plano do Cogumelo Celestial"}
+{"id": "LocalText/drama_option80031021", "revision": "452b27f26e0426c0efd4ae51e2f8f156cf81c96603853922ca2cf3f806abeb42", "ptbr": "É uma honra."}
+{"id": "LocalText/drama_option80031022", "revision": "9974f95afd484a44e7a5624c37c56330aa9d1fee7c35fd68f0cad8e647202e0b", "ptbr": "É um prazer."}
+{"id": "LocalText/drama_option80031031", "revision": "72782b718ba29a2a54d99a2a117bbb1bc93af6494bc95d74c090c8ae887419ff", "ptbr": "Sim! Por favor, faça-me um favor."}
+{"id": "LocalText/drama_option80031061", "revision": "ee925c18304f2fd808d6bfc86f1a5de8ce19b4e1561a468364c2b6939ce096cf", "ptbr": "Concordar"}
+{"id": "LocalText/drama_option80031062", "revision": "d470bf5abee2423242cc3bf191e64414b01f0f3fb8c5fc1c12f471b0cdb7f90d", "ptbr": "Deixe-me pensar a respeito"}
+{"id": "LocalText/drama_option80031071", "revision": "a092a098727d3c226410dc010b2109b2a17900a48948b20a90186048d69fbfb0", "ptbr": "Tenho sim"}
+{"id": "LocalText/drama_option80031072", "revision": "053dde49117f4266c8f696cc8f95315da3e5e0a9ce8000ee2c8a746f5afde535", "ptbr": "Ainda não..."}
+{"id": "LocalText/drama_option80031141", "revision": "6e1ecd4eb818698435bbf586886fb981fb89e79ac003ae5864d57e3d454fd699", "ptbr": "Ativar a Shuoli com Artes Marciais de Relâmpago"}
+{"id": "LocalText/drama_option80031142", "revision": "d48a7aaba92de9342c5d2f443483b66079769a3ca13a4ee306688d799d8441ed", "ptbr": "Partir"}
+{"id": "LocalText/drama_option80031161", "revision": "5070370ade878e21454294d2d16f54d2d3a0d04af1e38b4fa381a2d34bbac238", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option80040001", "revision": "bd21dc84339acb0bc9507a5221faa6266f1ded2f6d3fc32ac43823fa32e7f534", "ptbr": "Bater papo"}
+{"id": "LocalText/drama_option80040002", "revision": "b7ea81ca11bbe4dd719d2b3ee52150a044b270d1c421ce225a8c41c8cee39d4b", "ptbr": "Sacrificar"}
+{"id": "LocalText/drama_option80040003", "revision": "d297cc9091352272be3141ed3bee18fa18b94bfe4e77d4fc47b5d158cdb2f8e1", "ptbr": "Buscar reconhecimento"}
+{"id": "LocalText/drama_option80040005", "revision": "099e0797e5f25fbfb61ff5d15d59341fa44c50fbaec553240ce5ae21cdbf11cf", "ptbr": "Contar o plano do Cogumelo Celestial"}
+{"id": "LocalText/drama_option80041011", "revision": "4e301c4fe8e96d9b501aa12afbcec816f07374dc5f608cf90bc5252bfcc0e045", "ptbr": "..."}
+{"id": "LocalText/drama_option80041021", "revision": "aac9baa20233e69fc9b1059dd8cf7e9efb2e1e617bdbb4324c859125e62cef69", "ptbr": "Com a sua licença..."}
+{"id": "LocalText/drama_option80041031", "revision": "f637f250e414fbd29112a6daad2ad49501bdf292e203d6587ee78ebb81e953e8", "ptbr": "O que está fazendo...?"}
+{"id": "LocalText/drama_option80041041", "revision": "140515acc68eb9f541659dc7fe33988a955cba829fa71044585d2a38c94bccb3", "ptbr": "..."}
+{"id": "LocalText/drama_option80041061", "revision": "e4049483961ef4710ae23946e6cc7fccec156085495dd665a95ce0fc45418430", "ptbr": "O que significa?"}
+{"id": "LocalText/drama_option80041071", "revision": "f4e7056687d3e2c3324cd7f8741cf4f455660b2a9178684826fa9c96ca1f9f27", "ptbr": "..."}
+{"id": "LocalText/drama_option80041081", "revision": "6d781ac467750f8ac317e600e1e40c70306090543edc21c7c43ed103de22d476", "ptbr": "Não faço ideia"}
+{"id": "LocalText/drama_option80041082", "revision": "46384e7dea5c001259dbd65ca0fd4c3b4b9c74ec1e4a0d207e6d3fa541a708d0", "ptbr": "Sei um pouco"}
+{"id": "LocalText/drama_option80041083", "revision": "38e3f9eaddfbff2cece90aaede198387bfa26db3b13e37f2ff92a42268bc98d5", "ptbr": "Sei tudo"}
+{"id": "LocalText/drama_option80041141", "revision": "ad80bc1c3fdb65e07f5af24486669c82ad9a76e387094ce0598b22100c62b452", "ptbr": "..."}
+{"id": "LocalText/drama_option80041151", "revision": "72019a096760f4d1f17021db680394aaf134145538024ddc5617b06d7004192f", "ptbr": "São inimigas"}
+{"id": "LocalText/drama_option80041152", "revision": "57e4844a22005e42b1d39fe7c16a19759e02acfcd5d31159fa4f3c3d60de33e1", "ptbr": "São partes integrais do jogo"}
+{"id": "LocalText/drama_option80041153", "revision": "b9dcaf0968458793787fd9d1f79e7171d7607ed923f457007c1eb70b431a505e", "ptbr": "Coexistem em harmonia"}
+{"id": "LocalText/drama_option80041191", "revision": "21acee96512885133149fd6c70e9e10583e1eee4efe8e74b42c8f6ba22e275cb", "ptbr": "..."}
+{"id": "LocalText/drama_option80041221", "revision": "2c809aa5e970dd7d64849adcc2844e5245e736987e8471c69d3678d880d1a0f1", "ptbr": "Tenho sim"}
+{"id": "LocalText/drama_option80041222", "revision": "0dbba057e84ddb3c9b600bdb22601dab705ae30f9bec97357c1585706ac6cfa4", "ptbr": "Ainda não entendi"}
+{"id": "LocalText/drama_option80042031", "revision": "f0aaad7411f08e9f4ea1a08b27d38ead347216f631daf5cebcb017252b7a7b45", "ptbr": "Sim, preciso"}
+{"id": "LocalText/drama_option80042032", "revision": "a31eb37edf8bcbd63b3e7fa05b8a24c13c7d2564c45384f32206cb9d0165dc60", "ptbr": "Recusar"}
+{"id": "LocalText/drama_option80050001", "revision": "30a954a1125fdf845a94b3e08c0cdfa84a2fc980d0646312466b8a4f5f9c7e25", "ptbr": "Bater papo"}
+{"id": "LocalText/drama_option80050002", "revision": "63a91511b7600fe86340bbc1844a3982ed138a2a060f1327232c7e69b69afada", "ptbr": "Sacrificar"}
+{"id": "LocalText/drama_option80050003", "revision": "d90d7d3a9b4b972b55719c980c39055503a8d007c0c3f5fe22d7c590086e95d0", "ptbr": "Buscar reconhecimento"}
+{"id": "LocalText/drama_option80050004", "revision": "bef7b48f13d95d09c4d1d5eca90001bef0c7e1ade6fb8ca739e9a679b1f2b82f", "ptbr": "Sorte"}
+{"id": "LocalText/drama_option80050005", "revision": "71767ad00038d8989602f178ead7d420f300d081c1034e9b0548409fd3eb630a", "ptbr": "Contar o plano do Cogumelo Celestial"}
+{"id": "LocalText/drama_option80051081", "revision": "d38fddb4804692ae5ea79882d0d21f74dc0e3c72b689c6cf560408f0314d1e89", "ptbr": "Por favor, mostre alguma misericórdia e pouse a minha vida!"}
+{"id": "LocalText/drama_option80051082", "revision": "f69a6a22e8029f5b979ea89daabf2af989884b27b88b129891d72634fb93a405", "ptbr": "Não acho que tenha feito algo errado. Imploro que repense."}
+{"id": "LocalText/drama_option80051141", "revision": "a7df9e149a3cf437f9ce63da5b5959339384ea9f4885a8c5b1b4d6d04fbb9d43", "ptbr": "Como jogamos o jogo que mencionou?"}
+{"id": "LocalText/drama_option80051151", "revision": "2a8d90b7c8f50e77f1265089c37c44cc6c1dda3e8897cc389ce9ae2e3fb0da73", "ptbr": "Como posso jogar o jogo com você?"}
+{"id": "LocalText/drama_option80051171", "revision": "c063b1507217a9579583b0d74e4b50c6b50f0c41888e3adb316336f8104516e1", "ptbr": "Começar"}
+{"id": "LocalText/drama_option80051181", "revision": "9022a8e91fe12e315db6373720f6a0f699cbbb71d809ae69b53331bdc4be2dd1", "ptbr": "..."}
+{"id": "LocalText/drama_option80051191", "revision": "431467ae8f02249feb9954569aeb7cd993f3330b713b1fdad2e2a75353d9865c", "ptbr": "Obrigado, Imortal!"}
+{"id": "LocalText/drama_option80051221", "revision": "65f018154b0002cf71747682ddcc41f829412e9c333358e6558ec5fbcffdf85f", "ptbr": "..."}
+{"id": "LocalText/drama_option80051231", "revision": "0eafaec984fc3fd57ae86a3be91f7b3d9be543b7b73ab5057504418d41f81fa8", "ptbr": "Obrigado, Imortal!"}
+{"id": "LocalText/drama_option80051281", "revision": "e7afce615a2836d48b015ffa45a08bd8bd168b4427550d42ec894792fff07a9d", "ptbr": "Quero saber"}
+{"id": "LocalText/drama_option80051282", "revision": "8e787ef00d778788ce3073eeb186d48ffcb60c7649e8fc8946510f89410419db", "ptbr": "Não estou interessada"}
+{"id": "LocalText/drama_option80051311", "revision": "bf4b0fe856e0fcfeaf522331a20be0ad9d733f8738cb4f645122dc73c8a42003", "ptbr": "Sorte"}
+{"id": "LocalText/drama_option80051312", "revision": "3e49cdda1882f5b36fc13c1babc3a664d0a2c230f86385b51a9dc0d6f49b2b93", "ptbr": "Só quero ver você"}
+{"id": "LocalText/drama_option80051313", "revision": "5b7cf5cc488aeb8afc3a19db9f14b3590fd351b7c1d082f50d4b58192bc7ec29", "ptbr": "Nada"}
+{"id": "LocalText/drama_option80051341", "revision": "b2f5e6748498d65cde7fa0a03b2135f08feb2d7522810d1bc60b5ea9b6cec706", "ptbr": "Aqui"}
+{"id": "LocalText/drama_option80051342", "revision": "3f9e1ba3ef194641a97b9905ad2b624c57313039ff4325f5da313fcf07451148", "ptbr": "Deixe-me pensar a respeito"}
+{"id": "LocalText/drama_option80051351", "revision": "2179fa4cbc6fdc942c1a6c9ab62972eb265353afd06e006424da4bb0aff57861", "ptbr": "Começar"}
+{"id": "LocalText/drama_option80060001", "revision": "07ebcab5fa9385a121d6a97e98f4498a5457c5886699f3d7b5408ea0dab026b7", "ptbr": "Bater papo"}
+{"id": "LocalText/drama_option80060002", "revision": "134c2c8bf1bfe186bc1de795f8712b552e04a75d6a3a27a549ee9edb5d860ae4", "ptbr": "Sacrificar"}
+{"id": "LocalText/drama_option80060003", "revision": "89364309f18d18d319ebdc1ce83b1d9b51b58e160e59039db18f10e45a33de08", "ptbr": "Buscar reconhecimento"}
+{"id": "LocalText/drama_option80060004", "revision": "9d8ce2118365af30955912012a653c71af652def20f1d97b343305095cfa9eeb", "ptbr": "Treinar"}
+{"id": "LocalText/drama_option80060071", "revision": "b75d70cdaab0438eb3d35d1960bd23c53b4c854ccba14e2e02fd0e8b895d00f6", "ptbr": "..."}
+{"id": "LocalText/drama_option80060081", "revision": "9058d6e9af97199bae5b8858f2a1075cfaa4721a9761fa83d209c99eb073e1ec", "ptbr": "Zigu?"}
+{"id": "LocalText/drama_option80060091", "revision": "07ed28749fa58fca0be12800ae8ca8a1bd2ec301042168c9ee443f1ae14d0ec2", "ptbr": "Não tenho certeza."}
+{"id": "LocalText/drama_option80060131", "revision": "522083f777f062367dfcbaa473258e5e913fee7676598a65d4e0c465566ddac4", "ptbr": "30% de poder"}
+{"id": "LocalText/drama_option80060132", "revision": "c97ccc1ea1d564352da2a0fa8d355da00b2277278b44385573357b097848e08b", "ptbr": "90% de poder"}
+{"id": "LocalText/drama_option80060133", "revision": "f75bc5255937ae73759cbfee235c4e82ffe9edc61f1878d56581dff6ac13120f", "ptbr": "Preparar-se primeiro"}
+{"id": "LocalText/drama_option80060141", "revision": "d100b0d7a0b014666de1a33f83b933878909145c361bf5d3e7cb39f6775abcc9", "ptbr": "Implorar misericórdia"}
+{"id": "LocalText/drama_option80060142", "revision": "954b0fd0bb2134f5e62b82c2ebe26cfbb72d276c4a789182fc3e585885119a23", "ptbr": "Interrogar"}
+{"id": "LocalText/drama_option80060171", "revision": "93c4f526c6a7580b0f9382564badb6171f171abca92814d30d25d054230bb337", "ptbr": "Se mandar os súbitos te caçar de novo, vou deixar o mundo inteiro saber a sua maroteza!"}
+{"id": "LocalText/drama_option80060172", "revision": "29cd732163db312029b0842a474d02bb8311174aa2e38c2344fb1fa69c4e6c3f", "ptbr": "Se mandar os súbitos te caçar de novo, vou esmagar você!"}
+{"id": "LocalText/drama_option80060181", "revision": "cebb35adb507f3be1ea9debbc24d97c5b557d4f6751ccfd48d4b44590ebb5ca9", "ptbr": "Continue só fazendo isso, e vou deixar a sua notoriedade conhecida pelo mundo. Então, o plano de rejuvenescer a sua raça vai ser um fiasco!"}
+{"id": "LocalText/drama_option80060191", "revision": "c160c2cece58a04f5edf0708d7a124700f5b061e94bc6d33c5f672f893a6baab", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option80060201", "revision": "71bcd1ad3fc19d9f1ff28ad971bd8e5114063d882188e1120c9a7e4f8bca0c9c", "ptbr": "Bom. Assim vou poupar você desta vez."}
+{"id": "LocalText/drama_option80061011", "revision": "681f4f55b174350f80be87034f0a83e87819d1f265ef3c0f044439c30e9a63ac", "ptbr": "Aceitar"}
+{"id": "LocalText/drama_option80061012", "revision": "af3cf713e7a71ac27ad6b646695da461351f39e32193b1a2fe83082444a18c8d", "ptbr": "Deixe-me pensar a respeito"}
+{"id": "LocalText/drama_option80061041", "revision": "009fe181041433140d3fae22ae25a59bc05975c950c0e0524c1df87cff9f84d2", "ptbr": "Vou tentar"}
+{"id": "LocalText/drama_option80061062", "revision": "806f6e755fdb8c054ec4162cd623864939672354bb5576130d9f002ef0e48950", "ptbr": "..."}
+{"id": "LocalText/drama_option80061081", "revision": "5b978c2c6486374b1e77c6f3fdfe7cee98b58ce62ca27d5da5d43fa8e627685b", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option80061101", "revision": "dd5fa972ed501c303e118f82e77ad331330941557257030bfde6b993606d747c", "ptbr": "Concordar"}
+{"id": "LocalText/drama_option80061102", "revision": "3150500bb166557bf423da1494101ffcb0d2d910793aa46f34ca41b0c96472ea", "ptbr": "Discordar"}
+{"id": "LocalText/drama_option80061151", "revision": "8a8f42a08c4d9ca86a95757a4865021d9cd51b3e9f859624f3b578e0738c19ae", "ptbr": "Seguir"}
+{"id": "LocalText/drama_option80061152", "revision": "4f85a8e88718bc58a5bcb2bf3a0bf1f39c6e2fc7abf872700dc13bc76bb037a3", "ptbr": "Recusar a seguir"}
+{"id": "LocalText/drama_option80061201", "revision": "a732f168a16d5f1495b117bca09b3edad4f5963d9b79d68288892b199f19a492", "ptbr": "<b>Arte Celestial</b>..."}
+{"id": "LocalText/drama_option80061251", "revision": "5e5b754c54b579e7ec47e67315572d7f515e2bb21943f4301fead4feb424faa7", "ptbr": "Rejuvenescimento? Raça dos Cogumelos Celestiais? Plano mestre?"}
+{"id": "LocalText/drama_option80061261", "revision": "16e1431aa32b060f78637d2f7f6d524fee308b495e1c5757f97ca7bdc1621160", "ptbr": "Dominar o mundo?"}
+{"id": "LocalText/drama_option80061262", "revision": "7248f837eb12195c038cd59d91d593ba3d78f72e68dd656d65d8ff31dc19dd39", "ptbr": "Você já contou isso..."}
+{"id": "LocalText/drama_option80061271", "revision": "c0f517166782120373a11ea361a879012f59f890327fc705915aba56014cb8a0", "ptbr": "..."}
+{"id": "LocalText/drama_option80061401", "revision": "e509dc9127014e1c0bb231bb7c48d6d5bb8c1861af6a76ba2e3fc16200650c62", "ptbr": "Aceitar"}
+{"id": "LocalText/drama_option80061402", "revision": "11f38516dd1b80ba6b2aaea4d975ecb3b34ed5af5a805938b737cc4670119897", "ptbr": "Deixe-me pensar a respeito"}
+{"id": "LocalText/drama_option80061441", "revision": "6e6aee99a10dc41e6b2d394ee95d5f4659dab99b9fd14ed93ddc035f34ab5ea3", "ptbr": "Está completada"}
+{"id": "LocalText/drama_option80061442", "revision": "ab59b136c5c06c2fca1adc1fc7b785597dbe53bac21318d95dc63f34bb136725", "ptbr": "Ainda não..."}
+{"id": "LocalText/drama_option80061471", "revision": "0cd8fae5fb89eeeccd32ea7c90de5256682a40b0af3ef091a1936f532d499422", "ptbr": "Imortais incluindo Lizhu, o Rei Luhua e Su Mobai"}
+{"id": "LocalText/drama_option80061491", "revision": "765d1a8c3fe331758fbbc1b6dc6260906678f94e987cf81a640c787c6c70390f", "ptbr": "Lizhu"}
+{"id": "LocalText/drama_option80061492", "revision": "16cab6dfd1253b2b1040c2035f85f0c347292a30586530566bb2a044d7390c23", "ptbr": "Rei Luhua"}
+{"id": "LocalText/drama_option80061493", "revision": "99c91a19151cb443f3d59b7efb2e4068786ca1f55217f39e09a06e1adea3beff", "ptbr": "Su Mobai"}
+{"id": "LocalText/drama_option80063011", "revision": "463fe6e763d20eb23811f67eb8d370ac0a3837bb4301df41ec0172f0a151baad", "ptbr": "Concordar"}
+{"id": "LocalText/drama_option80063012", "revision": "1a2e743622d8f4102a831e6b012d49a5402eb4fa4ce1e598250b076e885a4860", "ptbr": "Vou pensar"}
+{"id": "LocalText/drama_option80063021", "revision": "5a2c3506d3c31aca5dc77353dab6b453b662bb36dee3618ccb0d1e3c5dcb2bbf", "ptbr": "E o rejuvenescimento da raça dos Cogumelos Celestiais?"}
+{"id": "LocalText/drama_option80063041", "revision": "478ea6cff777c9288ef91c0cfefd216394662601d1815437ceec166ac31f8c75", "ptbr": "Esmaguei a galinha"}
+{"id": "LocalText/drama_option80063042", "revision": "e598c72279ab0e142ab25f7314003c19b829aef0ef79437a79acdff395679671", "ptbr": "Ainda não completado"}
+{"id": "LocalText/drama_option80063061", "revision": "48acbf8b55bd0cc66b6b056b3eae9db3ef5c434583b14f5fdc44522ad46798df", "ptbr": "Confirmar"}
+{"id": "LocalText/drama_option80063062", "revision": "362bad68100f2cffdaf9a0262d809a3124efc25bc46a5f54bf30182f13a7797e", "ptbr": "Preparar-se primeiro"}
+{"id": "LocalText/drama_option80064031", "revision": "c3b4524b6c4600f6bcd6285fd8e21797dca39e7817db433e4dad5f86f98b7a8d", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option80070001", "revision": "5bc3fbfbc8deb763cbc51bf6ff968e4abeba1a7502f6c38fba34b9d5c34fac76", "ptbr": "Bater papo"}
+{"id": "LocalText/drama_option80070002", "revision": "6265e282b75a8e750dc2263de845806d76ca64ba5372ef7d10e5f85d78daa4a0", "ptbr": "Sacrificar"}
+{"id": "LocalText/drama_option80070003", "revision": "de081a59010388c13fe223374c6d892ce7fc2287c8268838bc79b193645d94df", "ptbr": "Buscar reconhecimento"}
+{"id": "LocalText/drama_option80070004", "revision": "ea3dd5a0d9c72f45bd50ed495b97f0d3470a9f1229b0e9638b0d6a617ce968c0", "ptbr": "Treinar"}
+{"id": "LocalText/drama_option80070005", "revision": "dbba48db12f7cc3138e44c92d6b8af24b11cef250781993fc73b12803026075f", "ptbr": "Contar o plano do Cogumelo Celestial"}
+{"id": "LocalText/drama_option80070091", "revision": "2cda4ea322c60bf8ddafa26899b91cda320d89c040514f6e1a11e35105e74a0c", "ptbr": "10% de poder"}
+{"id": "LocalText/drama_option80070092", "revision": "7606bd36ea6f8015ea30404b5f22eb5f8b94694bd64ecd84a8ab49fe95e3e1b0", "ptbr": "30% de poder"}
+{"id": "LocalText/drama_option80070093", "revision": "184451b3c594b44cb894668cb1a798ed42efb8bad6223519a45440445db4ce79", "ptbr": "50% de poder"}
+{"id": "LocalText/drama_option80070094", "revision": "508d16f10176ba5e322999a09eaf6e3d73581462d8c7f2136610ad9e215ae6a5", "ptbr": "70% de poder"}
+{"id": "LocalText/drama_option80070095", "revision": "9515722e744a05a2d249f49fbc9ba39f8f51723917092e9a0aee04e924890095", "ptbr": "90% de poder"}
+{"id": "LocalText/drama_option80070096", "revision": "d26786c5f04b51794aef7715f15fc5bf23f2118b71df5ede1570e104cd41f93e", "ptbr": "Preparar-se primeiro"}
+{"id": "LocalText/drama_option80071011", "revision": "8bccb037deab0f3d83ab189169cf43456ac4286794f6e6e2f1bd977c748ed660", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option80072011", "revision": "bcf7358503efff44621ad83502ca7f50393d6ec121ee2a18a4a896a45aeb8b4a", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option80073011", "revision": "f5f0f57584293c4f9e4ccbf29eb0a4447c13e8c756ea5f729b447b58ab6618a9", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option80074011", "revision": "244a04399a482bc5ed432d115487eaa35c685c3934218edb891e74805d520c72", "ptbr": "Justiça"}
+{"id": "LocalText/drama_option80074012", "revision": "61cf4927b1713bc59f1be0afe776cbfb2795b6f43b8d932a375b0a4e879b418e", "ptbr": "Poder"}
+{"id": "LocalText/drama_option80074013", "revision": "209586949e84d3a7ef2af97be75e3a966fe6a6e35ee067e4543790348906b09b", "ptbr": "Ambos são indispensáveis"}
+{"id": "LocalText/drama_option80074051", "revision": "2165b68bbec09d7dd9ce12abfc4bdec8d8dfa6a4a4ce5643e9c8e701da4f2d01", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option80075011", "revision": "9b2a1e6cba3e58a20a1c7b46708daa2ce8e2bea5ee99c105ec6e906a3368f6cd", "ptbr": "Talvez tenha ouvido falar"}
+{"id": "LocalText/drama_option80075031", "revision": "ce83c576c327606d6a3387481170cd98ec77af9b34781b754046ff914c05e9b0", "ptbr": "Concordar"}
+{"id": "LocalText/drama_option80075032", "revision": "0bff92558d70dceadde38e74e6d27f4257afc23ea64d483dbfa49b9400d4a129", "ptbr": "Vou pensar"}
+{"id": "LocalText/drama_option80077011", "revision": "7ef77d07ac4f7e082e412ba05df65e25aaade25a1a056ba38563f62c8dfb5623", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option80080001", "revision": "ea460a34ca52949bcd1d76a85027a7b7fd75456bc1f328a67268e4e8eae9ecc9", "ptbr": "Bater papo"}
+{"id": "LocalText/drama_option80080002", "revision": "ebb436bf85e17b2e7ebea0852f84a11d501907d3f28b1bbd2e0b7b2ab6e8dc8a", "ptbr": "Sacrificar"}
+{"id": "LocalText/drama_option80080003", "revision": "c729e9020304af1eaeda9ba274419fe56d060523161e0309c99e516d209e9209", "ptbr": "Buscar reconhecimento"}
+{"id": "LocalText/drama_option80080004", "revision": "0f77120792471d6574bea9a05d0efe3019f9f687214c915be0557581543d6480", "ptbr": "Treinar"}
+{"id": "LocalText/drama_option80080005", "revision": "a06097e5a5523cae6c60d86aa4362da356e21b284b83979852452dfebe2bb9b2", "ptbr": "Contar o plano do Cogumelo Celestial"}
+{"id": "LocalText/drama_option80080071", "revision": "8262de26b97695a599e540d481b33b2e8c6ea9708f291d627cf601e21f9be535", "ptbr": "30% de poder"}
+{"id": "LocalText/drama_option80080072", "revision": "3ff200c51548636de405132124db0150421564a0c66f490e168ae3b70142a35f", "ptbr": "50% de poder"}
+{"id": "LocalText/drama_option80080073", "revision": "662d7f8b4286c7be3e3c33ae7662ea09b7701b1e61594ded399d459f57dc9e8e", "ptbr": "70% de poder"}
+{"id": "LocalText/drama_option80080074", "revision": "4bf4198f1cba5f304af12a1b46573a1903273c6614dd172f02f37c7cc1bdf64b", "ptbr": "Preparar-se primeiro"}
+{"id": "LocalText/drama_option80081011", "revision": "7aab2a735e01b3b70695d3b14f2d53fb6a3f223f79a1fb99925c841705549cb7", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option80081012", "revision": "93b365ab4c24d6ad397eb9855e5e623fbd85a40c960dfd4f259ff25a8210cbe7", "ptbr": "Vou pensar"}
+{"id": "LocalText/drama_option80082011", "revision": "248b872cede8c9e3f62e56259e535d7f31d79cf70c5236eb23c9388fd57182bb", "ptbr": "Confirmar"}
+{"id": "LocalText/drama_option80083011", "revision": "76d520966f5e1803f6038582e9a92c4e9c1bd61ec09e3e4e7835c0f217ac521c", "ptbr": "Concordar"}
+{"id": "LocalText/drama_option80084011", "revision": "3537fc7d9b468001d5d03e6003bd1be4438fa31d89c1b7dd321dcd78de98ad1a", "ptbr": "Posso achar algum prazer para você?"}
+{"id": "LocalText/drama_option80084021", "revision": "a2f2db9ecb439cd97a71b7df2af19b389281e6014501ae4498a044df3025ca3a", "ptbr": "Aceitar"}
+{"id": "LocalText/drama_option80084022", "revision": "b907f7267ae738f3a1d58770bc8aff06afcdfe8103f86baf0a80213821886e17", "ptbr": "Vou pensar"}
+{"id": "LocalText/drama_option80085011", "revision": "b9acf9d3dda6c9ba809b8221fc44de9b7dfded422a77d15a43bede7333be342b", "ptbr": "Posso achar mais algum prazer para você?"}
+{"id": "LocalText/drama_option80085031", "revision": "0a278826d78ab1908a958f399b7677a0170570f794e876e7880397698316d629", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option80085032", "revision": "efb449fee293cf3ca8d50ccad7e8f6dd526a262ca27fd26eea8c2cca2ef19092", "ptbr": "Pensar melhor"}
+{"id": "LocalText/drama_option80090001", "revision": "b3460259800fc46556440250986ee1edc4eed64ed76dfc73a048f547b2d95a26", "ptbr": "Bater papo"}
+{"id": "LocalText/drama_option80090002", "revision": "219c517889ac54c9f502c2841fcdf33e6ecbd9219b6b2316445e436492e9737c", "ptbr": "Sacrificar"}
+{"id": "LocalText/drama_option80090003", "revision": "326040ffad1bdb9715ff9b8517bba6286a3a65ef3985021c0d3ef9a8ea0a1de0", "ptbr": "Buscar reconhecimento"}
+{"id": "LocalText/drama_option80090004", "revision": "7799801bf77625f85011bbce063d5d023b1fb1a0d5380e2b3c90ba4e1e58bd36", "ptbr": "Jogar"}
+{"id": "LocalText/drama_option80090005", "revision": "6a509fc9111191fb1bad9889b917294366a81d4e8f587e53f2841b3e6523933a", "ptbr": "Contar o plano do Cogumelo Celestial"}
+{"id": "LocalText/drama_option80091011", "revision": "64e91e579901ccab4b910b074a7f18f96ee3d58d2252ab971ee318ea6ebcc047", "ptbr": "Investigar"}
+{"id": "LocalText/drama_option80091012", "revision": "db9b5d8586a0bc83af5ff788e9d89f73ab804958166e98115b2bb98012cd825c", "ptbr": "Partir"}
+{"id": "LocalText/drama_option80091021", "revision": "c210ede5b3ba28690f0d239ab4ce300b07769993f21018d2f7523e05936c2943", "ptbr": "Brincar com ela"}
+{"id": "LocalText/drama_option80091022", "revision": "ccd890e3fc5579792e8e0a8ad8bfee68de2cbed5bab9f7cb29c4e1f27a5e6e4f", "ptbr": "Pegá-lo"}
+{"id": "LocalText/drama_option80091051", "revision": "327712910be37d285db883a56e8653b9e7e9f341485377b2db7b89e79590b028", "ptbr": "Começar a brincar"}
+{"id": "LocalText/drama_option80091531", "revision": "25fad8ef22680d80242de830662b4d37a3271f7419dd1363cac8364570b551da", "ptbr": "Tentar de novo"}
+{"id": "LocalText/drama_option80091532", "revision": "6e4eed36aa325a8fc048a3a35ea7e86be01304a04c49cdaf8b5819d994f64ce3", "ptbr": "Talvez outra hora"}
+{"id": "LocalText/drama_option80092011", "revision": "0344ab125903a8edd340fb412d1e3775cc9c9f3106ee86431a5489e9b3c9c1ce", "ptbr": "Começar a brincar"}
+{"id": "LocalText/drama_option80092012", "revision": "fbe4f7e37480778bcdd3eb7c8dca19840cc0a24e6211da1656c8036ff9158304", "ptbr": "Talvez outra hora"}
+{"id": "LocalText/drama_option80092051", "revision": "ff3725e0594eae6305ca77b1543a788fe7b6d1f6c4300a0a2af51524c636423a", "ptbr": "Tentar de novo"}
+{"id": "LocalText/drama_option80092052", "revision": "f2e2c95f91ea4d3780c91c532cf13bd09556a022bb03bcca2c7978a03f4e653f", "ptbr": "Talvez outra hora"}
+{"id": "LocalText/drama_option80100001", "revision": "f05ec2e8ed8611a832830455b3b082eb579be44ba5cec6a5b9ab19d45b8dac73", "ptbr": "Bater papo"}
+{"id": "LocalText/drama_option80100002", "revision": "e247495614ebad681b612917920513248b2b9d73f10e4d95246c685567a835b1", "ptbr": "Sacrificar"}
+{"id": "LocalText/drama_option80100003", "revision": "6be5320f19558b242109ff2abacc3f6406fdcc11546e5bbb17f5e3b6f87f94f2", "ptbr": "Buscar reconhecimento"}
+{"id": "LocalText/drama_option80100004", "revision": "4e10dc6ee63382ff6d48869783ae2305cd30d7fc094bd6ca74cbdba317fbd699", "ptbr": "Treinar"}
+{"id": "LocalText/drama_option80100005", "revision": "d8530069b4fce80c826aad8aac841d3b7cf007f2de329edbf902c5970b0a9ffd", "ptbr": "Contar o plano do Cogumelo Celestial"}
+{"id": "LocalText/drama_option80100006", "revision": "6e33903b2a3f4eec359ec8d0f5ae9ae584e7499e50b6d6063ee1aff04c7b2729", "ptbr": "Dar uma lição à galinha em nome do Cogumelo"}
+{"id": "LocalText/drama_option80100711", "revision": "a27d25acab89643b3caa6ea1d697452832297bb4835c872f990af53288d82168", "ptbr": "Confirmar"}
+{"id": "LocalText/drama_option80100712", "revision": "ca10b9576b2852743d87c1568fd4e534124161cfb38923cee601ef7f90ee76fa", "ptbr": "Preparar-se primeiro"}
+{"id": "LocalText/drama_option80101011", "revision": "23815e075bb5727fb2f82510c255da5e83727d334afeb7d2c7da01fcd9da86e8", "ptbr": "Aceitar missão"}
+{"id": "LocalText/drama_option80101012", "revision": "53624c6d4284f62a5f7992b797982df502cc35604bebc0d39ea15f883d85da5d", "ptbr": "Recusar"}
+{"id": "LocalText/drama_option80101041", "revision": "b5289d23f91f503a97306e3ad8aa0130e17ee293052b0d09638598b5a66ec44c", "ptbr": "Aceitar missão"}
+{"id": "LocalText/drama_option80101042", "revision": "4d890b75673bfdc1dd0a40fb2dc961b0bbd1c9d7f26117a0b2ed452fb8b625ad", "ptbr": "Desafiar"}
+{"id": "LocalText/drama_option80101071", "revision": "c0bb0845fdd615dc4361b9ba3184774c72a236fdcd1acc3e66c15a220e9038b6", "ptbr": "Aqui está"}
+{"id": "LocalText/drama_option80101072", "revision": "59ed095c5381b5d4415aff1a0db1e3a6117c987ab4d9e53ef332f82ac2f8d5d1", "ptbr": "Vou procurar de novo"}
+{"id": "LocalText/drama_option80101201", "revision": "f973288f470e6f7dd0845af54fd5484298fc653a80baa7b4a31a71b67a6bdbac", "ptbr": "Sim, Imortal."}
+{"id": "LocalText/drama_option80101301", "revision": "f4a67caba2c7c56bad34b789fe6887bc39c151eadd422c1f268a4fdc32ec3408", "ptbr": "Aceitar missão"}
+{"id": "LocalText/drama_option80101311", "revision": "351d736cf882914881ac43094573800b62e186ad7cbb4b3dd89863c9f2301b47", "ptbr": "Aqui está"}
+{"id": "LocalText/drama_option80101312", "revision": "c4df7b6b290b9be91b8b51347a3df655da45205942650cbf060210d0bd98ec2b", "ptbr": "Vou procurar de novo"}
+{"id": "LocalText/drama_option80101331", "revision": "a450a5a881706aa59a632dd8b61ad83fc5d50e7eac4cb76c51ee88d887ef7c32", "ptbr": "Aceitar missão"}
+{"id": "LocalText/drama_option80101341", "revision": "db88cf83b56ace8cabeb0bc0b54348309335007fb6f50eccc002496822933932", "ptbr": "Aqui está"}
+{"id": "LocalText/drama_option80101342", "revision": "0d4a54b4cd9fe29359ced41fa73d3d07f3664814d0aed57331206892ce202f94", "ptbr": "Vou procurar de novo"}
+{"id": "LocalText/drama_option80101361", "revision": "07601f7684b2a27e8b3cb3c0e1f16d3c14ea0ca6dab477371285eb91605ea02b", "ptbr": "Imortal, por favor, pense com cuidado"}
+{"id": "LocalText/drama_option80101371", "revision": "24be7226c8db021a982545ef9da881dbeb9097950a4e1852caccf9551428878f", "ptbr": "Aceitar missão"}
+{"id": "LocalText/drama_option80101381", "revision": "9d41866b882c8c8adab4368d7a93d918e87a11b39a8638881f6e23d25d98be84", "ptbr": "Aqui está"}
+{"id": "LocalText/drama_option80101382", "revision": "0b28012d1998db9d1aba670642d94964d0c4432fb97c5706224aa7346150b9b6", "ptbr": "Vou procurar de novo"}
+{"id": "LocalText/drama_option80101401", "revision": "8e406d967fa22bca10375a91ad3076c376af4250162561c31f8f5d04dfc6f2f0", "ptbr": "Aceitar missão"}
+{"id": "LocalText/drama_option80101411", "revision": "9636bd8e42a958e2072d894d3b8fef13cae3ddfb2046c62553e01026c6923f98", "ptbr": "Aqui está"}
+{"id": "LocalText/drama_option80101412", "revision": "92002b363289c36931bf77400d097f9b6c1d6b83af420b6f8dc9d1eb1e7b3b4e", "ptbr": "Vou procurar de novo"}
+{"id": "LocalText/drama_option80101431", "revision": "862c2587d26c1c991fd732d517e11de5d767adfdf1f6a60c5095ab1c8b00b0e6", "ptbr": "Aceitar missão"}
+{"id": "LocalText/drama_option80101441", "revision": "b830596ec91e2035948f3cc61c9bdeb2ff1f7bc79196fff20ed977e58743330e", "ptbr": "Aqui está"}
+{"id": "LocalText/drama_option80101442", "revision": "fe58a173dcea7be87d7a019e513aa6c5ffb9f7366e66f13df040cab0f275360f", "ptbr": "Vou procurar de novo"}
+{"id": "LocalText/drama_option80103011", "revision": "b19efef2928b85c9502e932ce4c5915eb95ba9731376d634a103c158c19cd5d4", "ptbr": "Já ouvi falar"}
+{"id": "LocalText/drama_option80103012", "revision": "823e1f2b0f7032791c597db24bb67fe109b4d8687c71b1f533819cc7671b4f36", "ptbr": "Nunca ouvi falar"}
+{"id": "LocalText/drama_option80103021", "revision": "8526bbe5a5cfe448d30a25afb22f5f0fefd12c7c7acf2ba779d9d41e2172d824", "ptbr": "Aceitar missão"}
+{"id": "LocalText/drama_option80103022", "revision": "fd114c54efed1ac9031f44366c17cf97525ff6eda3afc0066e5e3181a592dac3", "ptbr": "Recusar"}
+{"id": "LocalText/drama_option80103041", "revision": "b3888fd5269941505837eea20244fd4ca08d25fda98950b065e756bb6df458ee", "ptbr": "Aqui está"}
+{"id": "LocalText/drama_option80103042", "revision": "0057ad87ab0e2f3d77ed33c18f46951ad29a107c86a6a0998056a689c3ef1e02", "ptbr": "Vou procurar de novo"}
+{"id": "LocalText/drama_option80104061", "revision": "9671e67c7dac48a0981ad3c2e27bf7fb2acbb980437129558be8642a4a29af65", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option80105041", "revision": "4693d28239db99cfd2745d1b468ba09aea47387087d4bd0409aac83cef8b9abf", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option80120001", "revision": "f6ba067970f0e70f8fcfb92160ac2e8cdd2846ebe294c9b669c7dd0fc02ad9db", "ptbr": "Bater papo"}
+{"id": "LocalText/drama_option80120002", "revision": "49309d4fbb6d903f2f4ba446a1eaa984d189d53cacf516afd70d0a3014123804", "ptbr": "Sacrificar"}
+{"id": "LocalText/drama_option80120003", "revision": "22fa96ef287f1fda651ba75b0a16b5af9a9dc3da3fb7def6d32b4b7ee0950cd6", "ptbr": "Buscar reconhecimento"}
+{"id": "LocalText/drama_option80120004", "revision": "4451eaab2b73d4e99f4c6483bdf340821571064a5eadf752203204cc1aadd380", "ptbr": "Loja"}
+{"id": "LocalText/drama_option80120005", "revision": "9d41e490e102a1475761337b87759a5c6a18bb28c9a4bf431ac09ebab963b58e", "ptbr": "Contar o plano do Cogumelo Celestial"}
+{"id": "LocalText/drama_option80121011", "revision": "5cd7b11c637cf4912bd437d547fb65c80facd6d04b3f5d6b100cbd179e04bea0", "ptbr": "Como negociar com você?"}
+{"id": "LocalText/drama_option80121021", "revision": "5164ca3cf99de1923ea78bacec41a2be554eb102f76d5ae0b6f4760baa4d22cc", "ptbr": "Concordar"}
+{"id": "LocalText/drama_option80121022", "revision": "ce77cf15c7cfcac514af4572f7c38d9fa1468c9d86cac2a0f04a0db1d2b0679d", "ptbr": "Vou pensar"}
+{"id": "LocalText/drama_option80130001", "revision": "b25d4065b09d18c34034a36ff0a780032ec9989623b1652636e650844a86d78f", "ptbr": "Bater papo"}
+{"id": "LocalText/drama_option80130002", "revision": "f7094b0c64a5b8a32449bf1b24096cca8877f40cc7738a6e04238353a37c3ff7", "ptbr": "Sacrificar"}
+{"id": "LocalText/drama_option80130003", "revision": "e1772c24d85245a5cfa2c30e8f864a37325c566dd7f91d6496a59ba40fe7b3ae", "ptbr": "Buscar reconhecimento"}
+{"id": "LocalText/drama_option80130004", "revision": "0b907de68313e4990727e941edcd223eeb4581ed4cee0e537e970d95ecdb7e53", "ptbr": "Treinar"}
+{"id": "LocalText/drama_option80130005", "revision": "22519dea2841623da03788d55d5c0fceb84d5525272ad855995b48196c2b6672", "ptbr": "Pedir a Mingxue que toque para Canglong"}
+{"id": "LocalText/drama_option80130006", "revision": "5b7352299c707bcfb4bd7d22cbedb62ac6a3de7f506528bb3c29c01bcf5cc3f7", "ptbr": "Contar o plano do Cogumelo Celestial"}
+{"id": "LocalText/drama_option80130711", "revision": "f7c81ea27e1db2e3147a22df50884c86f18be668c3f739543e3180a927c19379", "ptbr": "30% de poder"}
+{"id": "LocalText/drama_option80130712", "revision": "0bd969cb40c4a1fe848795bdab3dd12bff69e1bd673b2abf7d8d01f0d657a0e4", "ptbr": "70% de poder"}
+{"id": "LocalText/drama_option80130713", "revision": "890b2e4e07a788ff4551469b74f84f73e7f91a8abfbea09674d46780433db602", "ptbr": "90% de poder"}
+{"id": "LocalText/drama_option80130714", "revision": "de29e5a8e3915b85c38d813c48509f657b849881a2166ee4c9611270738da412", "ptbr": "Preparar-se primeiro"}
+{"id": "LocalText/drama_option80131011", "revision": "32d9cd7b9a5c758bbf1e00af3f4086aa70ac775ba38ea0e370a56baf5c2d034c", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option80131012", "revision": "5215f00e8dd8cc33044500b26c2776f29052cdfa16df14d12faf208699db03d7", "ptbr": "Vou pensar"}
+{"id": "LocalText/drama_option80132011", "revision": "4c66c7b3c4e83f61de51b8e04fabe435009ed2040e231c8a59f890f49e38d288", "ptbr": "Concordar"}
+{"id": "LocalText/drama_option80132031", "revision": "bbcb81a71a3dae9634919a1ff2c393dc23737f7639d56c2a7780ace2a9cc1262", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option80133011", "revision": "a8c82081452da8c53f3f84b44c31400081b52d39415fcb00e83bfaf9eda950e2", "ptbr": "Aceitar"}
+{"id": "LocalText/drama_option80133012", "revision": "dd728f26b8b3a6489f1dc8ed322b6f9406f3e74bb8cd7b7735257a37913da021", "ptbr": "Deixe-me pensar a respeito"}
+{"id": "LocalText/drama_option80135011", "revision": "75a80fcb6f4a63c9648344af694a0958dec074274861b8112253e23f4ebdde1f", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option80140001", "revision": "220333426318486942520f1ebc6e1fb82edc20a010d232900279a36025acfcad", "ptbr": "Bater papo"}
+{"id": "LocalText/drama_option80140002", "revision": "8154b43b55f19afcd5f50a805934d3e1c8d82f21f1832037fc1704bc849ccd04", "ptbr": "Sacrificar"}
+{"id": "LocalText/drama_option80140003", "revision": "92714837241e041ba7b614d331c3d6fed6fe4433b8ea6dd5e106b39030ce24d8", "ptbr": "Buscar reconhecimento"}
+{"id": "LocalText/drama_option80140004", "revision": "c1d85176f76620e6171057858d65a3e05137291a42f38a1ea0fcee6481f4aade", "ptbr": "Pedir uma pintura em nome de Jianyi"}
+{"id": "LocalText/drama_option80140005", "revision": "c4831fc38714b04363df9cab401402ebe88f56647131a982a52758f971cb3d3f", "ptbr": "Pedir uma pintura"}
+{"id": "LocalText/drama_option80140006", "revision": "3d2eb4542c3d3627573c0f75f80ef9e39ac81c90e026ae34623c33d3707eb77b", "ptbr": "Contar o plano do Cogumelo Celestial"}
+{"id": "LocalText/drama_option80141031", "revision": "7c20ade0c2795ce2261f699795063f775c03e3f7e2852faad9a669fc23d89e78", "ptbr": "Cogumelo Celestial Bloqueia-Sol"}
+{"id": "LocalText/drama_option80141032", "revision": "cc6743a212ad70bf36d6db547c099a6b18576af6bd965c67f79eec9d1387b012", "ptbr": "..."}
+{"id": "LocalText/drama_option80141051", "revision": "378eecd11a7a0637fe3b5a2a17915b198809bdc692d6ce5c81be31950fa61d82", "ptbr": "Orar"}
+{"id": "LocalText/drama_option80141061", "revision": "248afdf5667177ba0cf6b3209b1997c782afb58aa8ff12bd5fd6c6ce1e4d3218", "ptbr": "Aceitar"}
+{"id": "LocalText/drama_option80141062", "revision": "d7b763aa47ea6059ab58466b0f92a62a89e96388dd871f82ce57d16a504a3aaf", "ptbr": "Recusar"}
+{"id": "LocalText/drama_option80141071", "revision": "62bf752c01c7942eb5d3450199a12d8fe5a658b5b52ad8ee774be385d75b4c60", "ptbr": "Aceitar"}
+{"id": "LocalText/drama_option80142021", "revision": "befba5cd79214e6ffabb7e17301f2839cef442b0ac83a7446396e10a10b368dc", "ptbr": "Só?"}
+{"id": "LocalText/drama_option80142041", "revision": "0ac78f746cc663808028cfb6a91a6aa2ff7bb90c0bde1b9aa528b9cd1b782c81", "ptbr": "Concordar"}
+{"id": "LocalText/drama_option80142042", "revision": "2513d7826f70697dd69dfad65be71a9ce0a1c959d3faa382cafa18be147639b5", "ptbr": "Deixe-me pensar a respeito"}
+{"id": "LocalText/drama_option80142051", "revision": "57f47c2e322a2b205cdb98256519b2fba36cd3116733c1ef8e0dbc65f61931c5", "ptbr": "Aqui está"}
+{"id": "LocalText/drama_option80142052", "revision": "4f95d13b1199865fb33afdb28cf3782ffb37107df4df71c72b24dae8a9f969af", "ptbr": "Ainda não achei"}
+{"id": "LocalText/drama_option80143021", "revision": "fd96c36f05ac13b5adecb63cc51a7e4fa051d82cde6d83723a8960c3a24f8115", "ptbr": "Sim, preciso"}
+{"id": "LocalText/drama_option80143022", "revision": "101d1770f6cb3d34da3a836777a1f2cac1b47006d0ce4af64bb8d3092015eaf5", "ptbr": "Não precisa disso. Um retrato só meu serve"}
+{"id": "LocalText/drama_option80143041", "revision": "932e8b9c9f2509d15b0063e9ca120ac40436d1dc2437f5fd0ae09e6a91676bd8", "ptbr": "Yun Mengyi"}
+{"id": "LocalText/drama_option80143042", "revision": "1ef2cededbf205f044014590514d51e9d5b212de5795777985bfb6b0485e86ae", "ptbr": "Cangya"}
+{"id": "LocalText/drama_option80143043", "revision": "312858fc7c81c2b0be3790963871f93b92e1cfdd6a71d39b297932809169b561", "ptbr": "Jiuchen"}
+{"id": "LocalText/drama_option80143044", "revision": "5e97f5ea0f88ceceb377c678c586fa7c6ad103d1b8a9b3f882e817d6ff4b3842", "ptbr": "Dongfang Muqing"}
+{"id": "LocalText/drama_option80143045", "revision": "8af6b84efc49f404062e851bcf6c49f6ccdefb2b658e78206967e61cb2c90556", "ptbr": "Li Ningshuang"}
+{"id": "LocalText/drama_option80143046", "revision": "d0945fc7e6bfb7c4f92548433a6c2321ef1ef137e3b0a6aeb36503ee38645572", "ptbr": "Jiang Lingge"}
+{"id": "LocalText/drama_option80143047", "revision": "669c3d4cf61fa63538e9f19bef05c6222d0553df7b2934d5683cc5ce96c66fd2", "ptbr": "Zhu Yaoyue"}
+{"id": "LocalText/drama_option80143048", "revision": "acefd0d5642664e56b685f6be9f5861a11486739d1b24d5dfe71967ba2cc1ec6", "ptbr": "Leng Jingtang"}
+{"id": "LocalText/drama_option80210001", "revision": "5821500e2e2d1f241640c528914accbcfbb7bdd06930f643a2caa11a0fe13c60", "ptbr": "Bater papo"}
+{"id": "LocalText/drama_option80210002", "revision": "5ba1346106c485b31193cf42cb4d77513bdd706d012969716ca17a8a9fe6b46a", "ptbr": "Sacrificar"}
+{"id": "LocalText/drama_option80210003", "revision": "f261b31122cac16596e292018f8987439493290ea7d989a728a1681dae6697ff", "ptbr": "Buscar reconhecimento"}
+{"id": "LocalText/drama_option80210004", "revision": "91d7f86c80b8b51dba7a6d6e32ff08031c0d473ac5c5c5228eb9f1eb1023a256", "ptbr": "Treinar"}
+{"id": "LocalText/drama_option80210005", "revision": "946364e240f57b38810697db41772159ead8f822010819c1dd8ae53a3bdabc1c", "ptbr": "Contar o plano do Cogumelo Celestial"}
+{"id": "LocalText/drama_option80210411", "revision": "dd3b1213081a5545f7d502e92307cf52fe89576239f011b64972711963b77eb0", "ptbr": "10% de poder"}
+{"id": "LocalText/drama_option80210412", "revision": "48228cf8e0441dc281182469fc758932c8ea560f465cab73d40cba25088c7ed2", "ptbr": "30% de poder"}
+{"id": "LocalText/drama_option80210413", "revision": "c1692349a6a7df592a2c4fc05dc9ed6d662e8d64d454e08deeb919edb1e87081", "ptbr": "50% de poder"}
+{"id": "LocalText/drama_option80210414", "revision": "3dde64b405d1c0d75cafd3967e04b3201f1aa1f55a4e3ab95f0dd392835fce0a", "ptbr": "70% de poder"}
+{"id": "LocalText/drama_option80210415", "revision": "f93a5a2a636baf4a9f1c5be6145404e7e1a9f25839438923a823df26ffd82a3b", "ptbr": "90% de poder"}
+{"id": "LocalText/drama_option80210416", "revision": "c205f6ed38f89f0d42a46b3d6d4f87a293b8c95a11ae50ed7b62020c8ca9d5fe", "ptbr": "Preparar-se primeiro"}
+{"id": "LocalText/drama_option80211121", "revision": "d998f1fb28e5d92656231dccc52c4732615347a18404441b2eaccd3632f8e590", "ptbr": "Aceitar e poupar esta pessoa"}
+{"id": "LocalText/drama_option80211221", "revision": "c0ae04e340a594fc13bd334d7a9a1522bad3dcf6bc8f66c1f05253a00fd0dd57", "ptbr": "Compreender"}
+{"id": "LocalText/drama_option80211222", "revision": "16a9aac88dcf208e39ee107bedf5ab521effcfda9f0a25b50dd3c17bea20c906", "ptbr": "Partir"}
+{"id": "LocalText/drama_option80211321", "revision": "e739a3ad1d5753e791740e6a7d3e24d2623bd503e78d1b62d5d0913ccd1fc60a", "ptbr": "Aceitar e poupar esta pessoa"}
+{"id": "LocalText/drama_option80211411", "revision": "606ff524233a614e4fd5eb1649f1f00e52f21863bb28d7f4e52afc7724b0efef", "ptbr": "O que aconteceu?"}
+{"id": "LocalText/drama_option80211421", "revision": "d62587b4ba685d81afefaabf792cf0bfae2261761f9d270f1c32e3d03bf4dcb2", "ptbr": "Que rumor?"}
+{"id": "LocalText/drama_option80211441", "revision": "c39fdc210ca24f0b69267d69bfc710dc979130fc4c90c17406b4cefa33cf2108", "ptbr": "Vou tentar"}
+{"id": "LocalText/drama_option80211442", "revision": "cec0a7d0688cb9fdefbcfec2e28e6df9d99b9c963179a6fcc73a29f5641bf181", "ptbr": "Não estou interessada"}
+{"id": "LocalText/drama_option80211581", "revision": "e3822d818ed10d7c2a549dea102a2978b805c18057aa40d0093e87e902de69bb", "ptbr": "Assumir"}
+{"id": "LocalText/drama_option80212011", "revision": "63b2e528f63e749680edbac1c596355326502be53c1c151266cadf3911115db2", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option80212012", "revision": "c93fe4af9574da929de95c992a5df325d6b0c82411fb212790b4e15193b2dad8", "ptbr": "Deixe-me pensar a respeito"}
+{"id": "LocalText/drama_option80213011", "revision": "df650ae1adeaa8bd16319e00ef5525ac447147814db4d11cc9501880a61ab871", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option80213012", "revision": "f3033ff967a900ff67850f11f53a652cf3e89673479180dd306873f7b838b93b", "ptbr": "Deixe-me pensar a respeito"}
+{"id": "LocalText/drama_option80213031", "revision": "79a29ce0d907169eadf01c5969ffbbdafa46b63afb5120c43a2cf53c06048e21", "ptbr": "Sou um com a espada."}
+{"id": "LocalText/drama_option80213032", "revision": "40c281332738eed3ee63131e91aa421a49a81e60538ff197f868fda53a864c40", "ptbr": "Não tenho espada na mão, mas incontáveis espadas na mente."}
+{"id": "LocalText/drama_option80213033", "revision": "e6fe2199558287cc509eb5637a0c563cba14bc3cd7bdd8be4e1121866aced052", "ptbr": "Grama, madeira, pedra. Tudo pode servir como a minha espada."}
+{"id": "LocalText/drama_option80214011", "revision": "6402ac3dbb7b85fb8d3f79f17201e17f44a86831b7abc08a69b3711d8140a79b", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option80214012", "revision": "7430666e813e94ee8a83eda41431a7b4ba6ca550255f83ebdab1bebbfb6182ae", "ptbr": "Deixe-me pensar a respeito"}
+{"id": "LocalText/drama_option80215021", "revision": "4a3eec727aa8f3fb5200f9f7e84148a07ecdd21413f4d326ab7cdf7eb78a1c3d", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option80215022", "revision": "79f748e7ae67a11d665b6f1f6263957eaa709d1ba2644e1269505247bee228fa", "ptbr": "Deixe-me pensar a respeito"}
+{"id": "LocalText/drama_option80216011", "revision": "c7a6681730d9bdd8068d52ecc22cb31d2e337f3f35dfda7287535baf2cf908cc", "ptbr": "Sente falta de Yue'er?"}
+{"id": "LocalText/drama_option80216012", "revision": "11a6472e7aec99b12b92e0f6636597553ca086cfabbb5b4b7caac6254ecd25aa", "ptbr": "Se arrepende da escolha que fez então?"}
+{"id": "LocalText/drama_option80216031", "revision": "3ededa536bddadf619677dbe0d03686b94b508ea163ddfaec56eff1533f6b44c", "ptbr": "Que tal eu achar um pintor para desenhá-la?"}
+{"id": "LocalText/drama_option80216061", "revision": "5fabf91569f2717d47247c7277ca7991501424d678c67472c301100b4e95195e", "ptbr": "Sim"}
+{"id": "LocalText/drama_option80216062", "revision": "80b5cdb81612816a08e2b9d467ced4d4f306730d11766f4683ef7d8af8ce0d04", "ptbr": "Ainda não completado"}
+{"id": "LocalText/drama_option80217011", "revision": "c6b4667ad4b919dcdce2b387c41f437facbffb61b140a397fdd158d22d0390f4", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option80300001", "revision": "a2dbb6baef76f5abf8845f9ab419acaa503b1885ff16c52e10eecea8749efd64", "ptbr": "Teletransporte do Santuário"}
+{"id": "LocalText/drama_option80300011", "revision": "b5a601b675731e84d55d916bcf54edb7c9c46b14dd521c341d00a58692103264", "ptbr": "Seguir e investigar"}
+{"id": "LocalText/drama_option80300021", "revision": "7742c914199660597d19dcd7dfd3459b9f32745f4d087792f85263a81108a765", "ptbr": "Perguntar"}
+{"id": "LocalText/drama_option80300022", "revision": "31dbd34f6f53cbdc1f20f6346b1c48b560f7c8bf96e65317d7f27c3173281909", "ptbr": "Sair em silêncio"}
+{"id": "LocalText/drama_option80301011", "revision": "6bce2a6683fa8853ed74cd69e51069a5eef4c33b1b6b5dc20f6b1a0e19c1b777", "ptbr": "Por que diria isso?"}
+{"id": "LocalText/drama_option80301021", "revision": "05f3eac554850ffcc9e09257e7ccb2dc6dd3370ff7886d5f3af9c2d499512b25", "ptbr": "Por favor, me explique"}
+{"id": "LocalText/drama_option80301022", "revision": "22f66f10d4c4f1d5f163549f8e4fa86668e76828595aa7ae287d9c7961069789", "ptbr": "Desculpe, não estou interessada"}
+{"id": "LocalText/drama_option80301061", "revision": "b9070a7249a603de9cb8b3c40e11afa341fe1860836ca613011229f524a9fe04", "ptbr": "Obrigado por me informar"}
+{"id": "LocalText/dungeon_victory_desc_2303", "revision": "1058bb4faf241b238692e760715b3c94a54a040eb4b906ea82abbd78e121e7ce", "ptbr": "Por favor, aguente 30s no Reino Místico, até que as lanças de bambu parem de cair."}
+{"id": "LocalText/dungeon_victory_desc_2380", "revision": "f812415c3262d504589bb8766805f3070ae2d804ab3eb71e79930dc20362d525", "ptbr": "Por favor, derrote e capture o Monstro dentro de 120s. Caso contrário, o Monstro vai saber a sua intenção e fugir."}
+{"id": "LocalText/immortalAncestralHallName", "revision": "b2dd22cf63bd73b8100e9e2c4103352c22cd5250f898babcee36b73a5da11a19", "ptbr": "Santuário Imortal"}
+{"id": "LocalText/item_book_desc_7000305", "revision": "f40054fd442738eac367a094a1dd88b0a1a40c713f5e4b13d821c4510dd701eb", "ptbr": "                     Livro 1\\n\\n    O meu amigo me pediu para registrar uma figura maravilhosa, e escrevi esta História do Cultivador de Espada em 4 Livros. Talvez alguém os leia no futuro.\\n                                             -- Cultivador Andarilho|    A noite caiu. Relâmpagos lampejavam pelo Solar da Esgrima, e uma tempestade se juntava.\\n\\n    Jianyi, então um menino de 10 anos, escondia-se sozinho numa câmara escura. O tilintar de armas vinha de fora da sala, mas ele só podia ficar aqui impotente. Era só um aprendiz, e seria impossível juntar-se à batalha.\\n\\n    Finalmente, os sons de luta sumiram. Jianyi esgueirou-se para fora da câmara e atravessou o pátio. O solo debaixo dele estava molhado de manchas carmesins, e, ao lado dos pés dele, a placa outrora imponente do Solar da Esgrima estava partida em pedaços.|    Jianyi tinha sido abandonado antes, mas então o mestre dele achou o menino e o trouxe de volta ao Solar. Depois de vários anos de vida, ele já via aqui o lar dele.\\n\\n    Agora, aquela vida despreocupada tinha sumido para sempre.\\n\\n    Foi a primeira vez que ele sentiu um desejo forte de ser poderoso. Se eu fosse poderoso o bastante, pensou, poderia impedi-los?|    Jianyi ateou fogo à ruína do Solar e queimou o passado dele em cinzas, mas o ódio já tinha criado raiz na mente dele.\\n\\n    Ele começou a vagar com a espada dele e achou uma floresta de montanha recôndita para residir. Treinou com diligência e só parava quando tinha de achar algo para comer ou algum lugar para dormir. O domínio de espada dele avançou depressa, e, só uns anos depois, ele sentiu que tinha superado os ensinamentos aprendidos no Solar.\\n\\n    Hora de achar outro palco. Jianyi decidiu deixar a floresta e continuar o treino dele num mundo mais amplo."}
+{"id": "LocalText/item_book_desc_7000306", "revision": "375dabe322016faa8ae278e774fe6f0e585b36ea7186de9a228e8d906d728325", "ptbr": "                     Livro 2\\n\\n                Por    Cultivador Andarilho|    O tempo passou. Agora Jianyi completou vinte anos e virou um jovem espadachim. No entanto, nunca foi tão imprudente como a maioria dos rapazes, e, quando se encara o rosto esguio dele, pode-se achar lampejos de coragem nos olhos dele.\\n\\n    Durante estes anos, Jianyi atravessou montanhas e rios e encontrou muitas dificuldades. Mas ele sempre estava pronto para tirar lições delas, e a técnica dele foi assim aprimorada passo a passo.\\n\\n    Ele viajou pelo mundo. Quando achava alguém cometendo malfeitos, punia-o com a espada. Portanto, fez muitos inimigos.\\n\\n    Neste dia, os inimigos dele o caçavam e, para escapar deles, ele entrou no fundo da montanha. Infelizmente, monstros formidáveis lá sentiram a presença dele e estavam prestes a avançar contra ele.|    Ele não se encolheu diante do perigo iminente, mas naquele momento crítico, a imagem dos pares falecidos emergiu diante dos olhos dele. A minha vida vai acabar aqui em breve, e é triste saber que nunca poderei vingá-los. Pensou.\\n\\n    De repente, uma explosão enorme ocorreu por perto. Os monstros o deixaram para investigá-la, e ele também foi golpeado em inconsciência pela onda de choque.\\n\\n    \"Está acordado?\" Jianyi abriu os olhos e viu uma garota de idade parecida com a dele falando com ele com voz suave.|    Achando-se num ambiente desconhecido, ele ficou alerta e tentou levantar-se. Vendo isto, a garota apressou-se a dizer: \"Calma. O meu pai disse que precisa descansar agora.\"\\n\\n    A ansiedade dele foi sentida pela garota atenciosa, e ela continuou: \"Não se preocupe, não há estranho nenhum na nossa aldeia. Está a salvo aqui.\"\\n\\n    Portanto, depois de vários dias de descanso aqui, Jianyi finalmente soube a causa da explosão. Foi acionada pela luta entre dois cultivadores mestres, e os sons dela distraíram os monstros. Ele também foi derrubado por ela, mas logo foi achado e resgatado pela garota chamada Yue'er, que colhia ervas na montanha então.|    Remédios comuns só podiam curar as feridas na superfície, e os danos nos meridianos só podiam recuperar com o tempo.\\n\\n    Agora, ele hospedava-se com os familiares de Yue'er e ajudava-os com os afazeres domésticos.\\n\\n    Estes dias pacíficos eram tão diferentes da vida que ele levava depois de deixar o Solar. Ao mesmo tempo, os dois jovens inocentes começaram a sentir algo nunca conhecido antes durante as vidas diárias deles."}
+{"id": "LocalText/item_book_desc_7000307", "revision": "d385410791ee5ffb2d7beabace6e6125747ba03d4462ec2d875a9f81ab63d1ad", "ptbr": "                     Livro 3\\n\\n                Por    Cultivador Andarilho|    Os pais de Yue'er também notaram o afeto entre os dois.\\n\\n    Acharam Jianyi um espadachim bonito e justo. Além disso, o amor entre eles era tão verdadeiro. Seria bom para Yue'er achar um marido tão diligente e atencioso como ele.\\n\\n    No dia seguinte, justo antes de estarem prestes a falar com ele sobre a proposta de casamento, Jianyi sumiu.|    Ele partiu de lá à meia-noite porque tinha sentido a presença de coisas estranhas aparecendo ao redor da aldeia. Elas visavam a ele, e ele não estava disposto a envolver os aldeões.\\n\\n    Jianyi também deixou uma carta para Yue'er e os pais dela. Expressou a gratidão dele a eles e lhes providenciou uma grande quantia de dinheiro. Sabia que eles poderiam levar uma vida muito mais fácil com ela desde então.\\n\\n    No entanto, não mencionou o afeto entre Yue'er e ele.|    Jianyi sabia que o amor seria bom demais para ele. O passado dele era acidentado, e o caminho dele nunca foi liso. Qualquer um que se aproximasse dele poderia ser agarrado pelo destino impiedoso, e ele era sensato o bastante para deixar a pessoa amada num lugar mais seguro.\\n\\n    Os inimigos dele o acharam só meio dia depois. Desta vez, Jianyi encontrou oponentes muito mais difíceis de lidar que antes. A batalha deles durou dias e, finalmente, Jianyi estava exausto; a espada dele se estilhaçou.|    Mas ainda havia um inimigo diante dele. Era o líder da seita que tinha eliminado os pares de Jianyi no Solar anos atrás.\\n\\n    Jianyi, fatigado e desarmado, sustentou-se com um joelho no chão. Este jovem abateu todos os meus companheiros exceto eu sozinho! O líder da seita estremeceu ao pensar na esgrima do jovem. Mas, agora achando o oponente incapaz de desferir qualquer contra-ataque, ficou muito aliviado.\\n\\n|    Ele era de fato talentoso, e se pudesse ter mais tempo para avançar, seria invencível. Talvez seja bom... terminar a carreira dele aqui e agora."}
+{"id": "LocalText/item_book_desc_7000308", "revision": "97feb3395837b956641e53b41dce7a638d0fbe7d7089d104698c4ea90f75ac5a", "ptbr": "                     Livro 4\\n\\n                Por    Cultivador Andarilho|    Era na primavera. O sol morno brilhava atrás da folhagem verdejante.\\n\\n    O líder da seita estava pronto para desferir um último golpe. Vendo a espada aproximada com um lampejo frio, Jianyi estava incomumente calmo. No entanto, uma animosidade amarga o roía.\\n\\n    Se ao menos pudesse lutar por mais um minuto! Levaria a justiça aos nossos inimigos e deixaria ninguém escapar, mas agora...\\n\\n    Jianyi fechou os olhos e esperou pela morte dele.|    Uma brisa chegou. O mundo se aquieta, e agora Jianyi, um espadachim sem espada, sentiu as armas dele por todo lado ao redor dele.\\n\\n    Concentrou a mente e tentou senti-las e achou que aquelas espadas prontamente disponíveis eram folhas de grama e de árvores.\\n\\n    Deu-lhes um comando, e inúmeras lâminas verdes flutuaram para o ar e se transformaram numa aura de espadachim. A aura continuou a se expandir e, em breve, virou um redemoinho imenso acima dele.|    Até a espada metálica na mão do oponente dele foi agarrada. O líder da seita descobriu, para o espanto dele, que não conseguia mais agarrar a arma dele, como se ela tivesse despertado e estivesse prestes a se reunir a outras lâminas.\\n\\n    Vendo a vantagem dele perdida, só pôde descartar a espada e fugir.\\n\\n    Jianyi abriu os olhos de novo. Olhou para o oponente em fuga e disse: \"Vá.\"|    Então, uma lâmina prateada avançou do redemoinho da aura do espadachim e atravessou o último inimigo dele.\\n\\n    O líder da seita encarou a ferida impossível, incapaz de entender a origem da lâmina que o perfurou. Então deu o último suspiro.\\n\\n    Jianyi também desabou no chão. Agora vingou os pares dele, e a jornada dele culminou.\\n\\n    De então em diante, podia perseguir o que quisesse.|    Anos depois, no norte do mundo, uma espada cortou o céu em dois, e o Portão do Céu se abriu. Um homem de robe ciano ascendeu de lá ao Reino Imortal, com o cabelo branco puro como neve.\\n\\n    O final já era conhecido por todos, pois as pessoas sabiam que ele era o primeiro cultivador de espada do tempo dele, Jianyi.\\n\\n    Quando o Portão do Céu estava prestes a se fechar, miríades de vontades de espada caíram do reino atrás dele. Perfuraram as barreiras entre mundos, e uma delas veio a este mundo. Uma montanha em Chi You foi talhada em penhascos por ela.|    Os descendentes neste mundo ainda podem sentir o domínio de espadas da figura lendária ali, e por isso o lugar foi nomeado \"Estela de Espada\"."}
+{"id": "LocalText/item_desc10051", "revision": "4ad0b26bfc16f8d761a3b52dc9b44ab2c0edf3464deb2fbd93247779b995aa7a", "ptbr": "Moeda Transcendente"}
+{"id": "LocalText/item_desc2821005", "revision": "65ee64c41ebb227fb2eafc517ce1b58c4913b0c64f7f5787c823cd870d6e6c8f", "ptbr": "Um Elixir da Aliança dos Cultivadores, condensado de Qi e Ar do Submundo por meio de feitiços misteriosos. Pode aumentar EXP para cultivadores que alcançaram Transcendente."}
+{"id": "LocalText/item_desc7000305", "revision": "4c81749c58003ab94ae49dbb0e64ffec30fe17effa5f19bcaa2e9298a8fa318d", "ptbr": "Registros da história secreta de um cultivador de espada mestre. Parecem os restos de um capítulo de uma obra maior. Não se sabe quem compilou, mas muita coisa parece embelezada."}
+{"id": "LocalText/item_desc7000306", "revision": "abfea6f27a9c780b53ac4c66861179fec9a4ddeb49c260180fc2d7544b6fbe3a", "ptbr": "Registros da história secreta de um cultivador de espada mestre. Parecem os restos de um capítulo de uma obra maior. Não se sabe quem compilou, mas muita coisa parece embelezada."}
+{"id": "LocalText/item_desc7000307", "revision": "e2db13815dd279d0a5a84ad985d998fcf29749d6dd26521b2e31c287ebbff9bd", "ptbr": "Registros da história secreta de um cultivador de espada mestre. Parecem os restos de um capítulo de uma obra maior. Não se sabe quem compilou, mas muita coisa parece embelezada."}
+{"id": "LocalText/item_desc7000308", "revision": "34f3e079426a53ef26d4a2e0d3a6b3600bf860434ee073e25633ad312f32dfd5", "ptbr": "Registros da história secreta de um cultivador de espada mestre. Parecem os restos de um capítulo de uma obra maior. Não se sabe quem compilou, mas muita coisa parece embelezada."}
+{"id": "LocalText/item_desc7000309", "revision": "2a7f63d3fee7c84022fea7bb3cddd2624927d5f3557768c0c1c70ecc9c9f2f76", "ptbr": "Um fragmento de espada contendo poder celestial. Não pode ser usado corretamente, já que é só um fragmento."}
+{"id": "LocalText/item_desc7000310", "revision": "fff6c09528bd2cfa7a582d1431c9fc56a3959aad36634e4bd287fab4d4d1d599", "ptbr": "Pintura de Zigu criada segundo a sua descrição. Ela retrata a vida imaginada de Linyuan no Solar da Esgrima com Yue'er."}
+{"id": "LocalText/item_desc7000311", "revision": "4739dfdf6d26b710e8879c9acc2c417ea4b53deaf60f52d6d035676c7510826f", "ptbr": "Uma flor crescida no Campo Ártico."}
+{"id": "LocalText/item_desc7000312", "revision": "65c8e01c016feaa2c3d31482e0e1a938db53bb16287dcc06433ac4b660feca4a", "ptbr": "Uma flor crescida nas montanhas; costuma ser guardada por monstros. Chance de obter depois de derrotar as Feras Míticas nas Cem Mil Colinas."}
+{"id": "LocalText/item_desc7000313", "revision": "35a9260631015f06f995d6cfc7a8a6c31560e26e4f1ac1457942ea20a1c07f75", "ptbr": "Uma flor crescida em Lei Ze."}
+{"id": "LocalText/item_desc7000316", "revision": "11303b5c7cff700073dd7f19d0cddc98cd0b41a50f0bb61e64e073e277280504", "ptbr": "Um barril cheio de peixes pulando e se esfregando."}
+{"id": "LocalText/item_desc7000317", "revision": "f57c9770fd3c5b19978c54a0062d1bafd2f6247ffec24dfefb61571c94f75766", "ptbr": "Um tipo de arroz translúcido e semelhante a jade nutrido pelo Qi do mundo."}
+{"id": "LocalText/item_desc7000318", "revision": "ef6e79093c67ad80ba3cff000377304d161a3540cb41eb28daabe4d24379b1d3", "ptbr": "Uma pequena nota mostrando o lugar onde Li Hanshan escondeu o tesouro dela. Alguém diz que ela também contém segredos de outros Imortais, mas talvez seja só mais um rumor..."}
+{"id": "LocalText/item_desc7000319", "revision": "363bf36a480c299e4c4c09aaf26b582230fe7a0398541e7eddd6a829d879502c", "ptbr": "Uma conta de uso desconhecido. Você vê inscrições ininteligíveis nela."}
+{"id": "LocalText/item_desc7000401", "revision": "a21e657f3e542d618705797a6c4a4aff590ceb03e8c462c28161f2ab8da47b67", "ptbr": "Não pode ser usado. Um presente de Liangqu; parece ter sido escrito pelos mestres da pesca neste mundo, com todas as espécies de peixes e os hábitos de vida deles incluídos."}
+{"id": "LocalText/item_desc7000402", "revision": "e60594f0f92afd9f9b6568d5db51c96ae2d7e983703e053b39f3eec9dfbea331", "ptbr": "Não pode ser usada. Um presente de Shuangshuang; ela tem uma semelhança espantosamente vívida com a gata no ombro dela."}
+{"id": "LocalText/item_desc7000403", "revision": "0d418775cc3fecc6bf1377f8f46a58728c939d88385d75503ce3dbff35d461b8", "ptbr": "Não pode ser usado. Um presente de Feng Linglan; é um livro de medicina volumoso discutindo o Qi e o Ar do Submundo, cheio de escritos e conteúdos obscuros."}
+{"id": "LocalText/item_desc7000404", "revision": "2b54000203f4a4f94b432fa433bdd8736ac1a918d56b422a30fb06842cd4e4a3", "ptbr": "Não pode ser usado. Um presente de Dijiang; é um pedaço de papel com a pegada dele. Talvez o único uso dele seja ser colecionado."}
+{"id": "LocalText/item_desc7000405", "revision": "a19261dd4a727dcff660ce4c366a30acdd1b623e0f93c3873a0ab86a33032e18", "ptbr": "Não pode ser usada. Um presente de Yaoji; é uma flor que nunca vai murchar. Pode-se sentir a fragrância leve dela."}
+{"id": "LocalText/item_desc7000406", "revision": "57e7086efff9d8a849a498b792ac036cf2dd65d92db0b14791eb54e677a1c486", "ptbr": "Não podem ser usadas. Um presente de Su Mobai; são um par de pedras de Go, uma preta e a outra branca. Elas se aproximam constantemente uma da outra, mas nunca vão colidir."}
+{"id": "LocalText/item_desc7000407", "revision": "74dea99b2ca8f4a349dcc6ca77d2b6243841e92a8f94dd77ccc094eb4df04e0e", "ptbr": "Não pode ser usada. Um presente de Li Hanshan; é uma Varinha da Fortuna vermelha indicando Bênção Maior; talvez algo bom aconteça."}
+{"id": "LocalText/item_desc7000408", "revision": "8dbd5fae4c3b6fbbaff30457161c28b600f481edcd6fb1958e95a134e17ed9fe", "ptbr": "Não pode ser usado. Um presente do Cogumelo Celestial Bloqueia-Sol; está dormindo; talvez não seja despertado por nada."}
+{"id": "LocalText/item_desc7000409", "revision": "baa59337af2822821bafb7d6013881739b84dd8ddc23921296bd198fe9927df4", "ptbr": "Não pode ser usado. Um presente de Lizhu; é um emblema com a inscrição lida como \"Lizhu\". É feito de materiais desconhecidos; talvez não pertença a este mundo."}
+{"id": "LocalText/item_desc7000410", "revision": "2450304f8f4987545988ae373249e7f3b1bbe4d5c280dce4bc7c357b2262a3c1", "ptbr": "Não pode ser usada. Um presente de Canglong; é uma garrafa com o cheiro de bebida. Você lembra da instrução de Canglong sobre o vaso usado para beber mal a vê."}
+{"id": "LocalText/item_desc7000411", "revision": "d1c19c1a688cc76ff616e403da8f88a88e4d1f551c8f584c771b82f0cddd992b", "ptbr": "Não podem ser usadas. Um presente de Lu Linxi; são um par de galhadas trocadas; as superfícies delas ainda são felpudas."}
+{"id": "LocalText/item_desc7000412", "revision": "834732d517b9f27cdf5ed1ba028ec45d0f98a5c99cacaed141e2ab462a68c237", "ptbr": "Não pode ser usada. Um presente do Rei Luhua; é um pedaço de uma pena majestosa, mas talvez o único uso dela seja fazer cócegas em alguém."}
+{"id": "LocalText/item_desc7000413", "revision": "1ffbd749b0d8fef1b1cebc8801134b14791410215932539597912bf19516bfb4", "ptbr": "Não pode ser usada. Um presente de Jianyi; é uma espada outrora manejada por ele quando era menino. Há algumas amolgadelas na espada."}
+{"id": "LocalText/item_desc7000414", "revision": "0217643546745cd8b7b34f8c2d0ca619ef7161c3313f40acf4f4ac773d1d0621", "ptbr": "Não podem ser usadas. Um presente de Ji Guhun; é uma lasca de Pedra Celestial, mas parece vir de algum lugar que não seja um lugar celestial."}
+{"id": "LocalText/item_desc7000415", "revision": "dea6cacaae7560cb17e6594de0f2137bedcb2faf5399023761f680cd9c23071b", "ptbr": "Não pode ser usada. Um presente de Mingxue; é uma flauta novinha em folha, igual à pendurada no cinto dela."}
+{"id": "LocalText/item_desc7000416", "revision": "86fdba8480df953fe9a0f95fbf2d3e0ee656e1427e120815b28c4a9a5122f4cf", "ptbr": "Uma pintura dada a você por Zigu. Ela pintou você nela; talvez seja assim que você parece aos olhos dela."}
+{"id": "LocalText/item_desc7000417", "revision": "40c46283b5993711f40d89c4232fd8a1f47eed4c56f7c9a3de84450f08071c33", "ptbr": "Uma pintura dada a você por Zigu. Ela pintou você e Yun Mengyi nela; talvez seja assim que vocês dois parecem aos olhos dela."}
+{"id": "LocalText/item_desc7000418", "revision": "69c5b8ed8d9a0f7aef4328fb43a44fb5a9299a79f98032ec82f17ca3b2e34b44", "ptbr": "Uma pintura dada a você por Zigu. Ela pintou você e Cangya nela; talvez seja assim que vocês dois parecem aos olhos dela."}
+{"id": "LocalText/item_desc7000419", "revision": "f9af95f2137c3498911645a4050a556bf5e529598f93f674c6013f1c6a3427a4", "ptbr": "Uma pintura dada a você por Zigu. Ela pintou você e Jiuchen nela; talvez seja assim que vocês dois parecem aos olhos dela."}
+{"id": "LocalText/item_desc7000420", "revision": "7da8c7ea9802bd0c90509f9c2d5516f05d560a47e4789417de7f440f536c1cf1", "ptbr": "Uma pintura dada a você por Zigu. Ela pintou você e Muqing nela; talvez seja assim que vocês dois parecem aos olhos dela."}
+{"id": "LocalText/item_desc7000421", "revision": "ce3ab8b2d20db3700214297c9658de243002b1ad55df2391b813b2e0f19675b4", "ptbr": "Uma pintura dada a você por Zigu. Ela pintou você e Li Ningshuang nela; talvez seja assim que vocês dois parecem aos olhos dela."}
+{"id": "LocalText/item_desc7000422", "revision": "db1140cb54a4740b0f6e390748f223035106458e4693bdd2b6e76f86ca5e27dc", "ptbr": "Uma pintura dada a você por Zigu. Ela pintou você e Jiang Lingge nela; talvez seja assim que vocês dois parecem aos olhos dela."}
+{"id": "LocalText/item_desc7000423", "revision": "3f239c9360cc882778e8939983dd4f38fd30e052151b55b20e13764523520ee6", "ptbr": "Uma pintura dada a você por Zigu. Ela pintou você e Zhu Yaoyue nela; talvez seja assim que vocês dois parecem aos olhos dela."}
+{"id": "LocalText/item_desc7000424", "revision": "f9fc97b935dc0fcf7b303d76af95ade93011c4123a57e8a7da0458c90aedfb76", "ptbr": "Uma pintura dada a você por Zigu. Ela pintou você e Leng Jingtang nela; talvez seja assim que vocês dois parecem aos olhos dela."}
+{"id": "LocalText/item_name2821005", "revision": "ce1373578473765ba64d1dae63372a8ececd0122696b137d13b134f304b3be0c", "ptbr": "Elixir da Essência Celestial"}
+{"id": "LocalText/item_name7000305", "revision": "ff9774e9815c0ba06ea28bee184aaf94d592209386a2a058eb65eccb7a697977", "ptbr": "História do Cultivador de Espada Volume I"}
+{"id": "LocalText/item_name7000306", "revision": "a35eb572032f76d969bc2481ee0a2f6b3ced67b616fb4164c95173acdc395291", "ptbr": "História do Cultivador de Espada, Livro 2"}
+{"id": "LocalText/item_name7000307", "revision": "03c35ec7485e1c60998e115d45d1ddcea5d6ec710af868663442bb3e55863a77", "ptbr": "História do Cultivador de Espada, Livro 3"}
+{"id": "LocalText/item_name7000308", "revision": "1832f00e074079719b8662b9944f26c03d90c7f6393eeee9dbd5145c9becbb06", "ptbr": "História do Cultivador de Espada, Livro 4"}
+{"id": "LocalText/item_name7000309", "revision": "23e9abc9920cc5e23a8c683ea04dbef3e51eba8a3c6d8dd2dfbcc26b2f4fb8c8", "ptbr": "Fragmento de Espada Desconhecido"}
+{"id": "LocalText/item_name7000310", "revision": "2a1e3dccfa22a8ff3102dcaf7b15a42c4cbe502fa9960da6fbb14177878a7105", "ptbr": "Pintura de Zigu"}
+{"id": "LocalText/item_name7000311", "revision": "bb0f8d750542b13d618b86e99b17f4dd0ad9d864fb1c05210213620a9806970a", "ptbr": "Xuanjing"}
+{"id": "LocalText/item_name7000312", "revision": "176968dbe62a0044702ff34838d2cb2d6f50ec9c6dda343acfcd5687f839f81b", "ptbr": "Muyuan"}
+{"id": "LocalText/item_name7000313", "revision": "2638f97a77638228354ef98145683c511170fb84b56b1a0583da8478fdbfb13e", "ptbr": "Shuoli"}
+{"id": "LocalText/item_name7000316", "revision": "d6cc1075cb371449ff29e3cbd9084a07610f6c1a7ce587a5b69e21b4f8845721", "ptbr": "Um Barril de Peixes"}
+{"id": "LocalText/item_name7000317", "revision": "20c4517e2608a263f004c81655e97b054535ff6fec7f3643c305e22ee081ef85", "ptbr": "Arroz Cerúleo"}
+{"id": "LocalText/item_name7000318", "revision": "ec4c7e1112a1efdd38ca05a29b82540e3008c9bcc37d63e0a6a85328ca38d91c", "ptbr": "Nota de Hanshan"}
+{"id": "LocalText/item_name7000319", "revision": "ddd6427a5511b15e1824aa6e4f92bfdddf45935930fefded0a113b194e547c38", "ptbr": "Conta Arcana"}
+{"id": "LocalText/item_name7000401", "revision": "7e16e29a5ecbbe4d365d3cfd01613be06ac5a473cea3c6cd0395c052d7674f3b", "ptbr": "Registro Completo da Pesca"}
+{"id": "LocalText/item_name7000402", "revision": "364bdb930697bbb3fe716f914250630ad60b1cf8cf0f7d77cef199aba9f680e4", "ptbr": "Estatueta de Shuangshuang"}
+{"id": "LocalText/item_name7000403", "revision": "a71ac6de45bce24cdc86519c43bb608f49a57466c30ca4422ddcfe632e012925", "ptbr": "Introdução Breve ao Qi e ao Ar do Submundo"}
+{"id": "LocalText/item_name7000404", "revision": "2d45366c7874a157b14b523f68b79cac3e79b652d52693dc1f9e2cafd4a2736c", "ptbr": "Selo de Dijiang"}
+{"id": "LocalText/item_name7000405", "revision": "c45b8ba61c2baec12234f07bc3f33d6dc5f3ebdf258a7e21902d3938e00a720a", "ptbr": "Flor de Yaoji"}
+{"id": "LocalText/item_name7000406", "revision": "51e4e7d10127b99d6105607d0e9d548dcaee5421eb2af3c102548fd641d4a31b", "ptbr": "Pedras de Go de Su Mobai"}
+{"id": "LocalText/item_name7000407", "revision": "90d66a305b65e9de04f439b277b546649f894a4ce9e54c7551dfbb76b20f22cd", "ptbr": "Varinha da Fortuna de Li Hanshan"}
+{"id": "LocalText/item_name7000408", "revision": "7123c663fc59a8730213a4b1514778eb8d71963fa34c8b4c04046067f41e00cc", "ptbr": "Um Pequeno Cogumelo Celestial"}
+{"id": "LocalText/item_name7000409", "revision": "7013c991166e57faae9fb7ee196ecfbf70e4ec77a5fdf973dfe53b4ce6405b52", "ptbr": "Emblema de Lizhu"}
+{"id": "LocalText/item_name7000410", "revision": "9b80605a6a23b3e764e2be00f4f9f39ec3ae22add07f35a22cf050953d8c87e0", "ptbr": "Garrafa de Bebida de Canglong"}
+{"id": "LocalText/item_name7000411", "revision": "5ed12e95caf9cd171b265890f31343c601396f2bb865a774ca94c410e4eb8b81", "ptbr": "Galhadas de Lu Linxi"}
+{"id": "LocalText/item_name7000412", "revision": "655a3de3c651c841a977f13711cea908ee094b3dba99f0f3732f8e8a76700a5b", "ptbr": "Pena do Rei Luhua"}
+{"id": "LocalText/item_name7000413", "revision": "4fd0bf4a3f57e48d1ba42eab6073264b2f303cf497ddd7d130b41e6dfc186fa9", "ptbr": "Espada de Jianyi"}
+{"id": "LocalText/item_name7000414", "revision": "2180a6a193df8ce9435cd3ed13daf5b529c725af45356697f953b8517cf62fc9", "ptbr": "Lascas de Pedra Celestial"}
+{"id": "LocalText/item_name7000415", "revision": "8033da4b812f01be1ed7cb8926abe2e9d7cda729ded13ab8a6fbb627ea7681e9", "ptbr": "Flauta de Mingxue"}
+{"id": "LocalText/item_name7000416", "revision": "80260b5f513a82e883e3b3b973e7b346079197b856d6c50625b4a4826d64041f", "ptbr": "Pintura de Zigu"}
+{"id": "LocalText/item_name7000417", "revision": "d70dfb0af1893a345928f154ea48b6e6faa6e53ef6d33799d6eb2e4979eb4cf8", "ptbr": "Pintura de Zigu"}
+{"id": "LocalText/item_name7000418", "revision": "80eb8db30bf3b14265a0aa555f3f4ecf7b67be70e0cbe188e6b6a9f909edd8aa", "ptbr": "Pintura de Zigu"}
+{"id": "LocalText/item_name7000419", "revision": "9cc5699751ee324014c3352ba860e461f098443580b127f83f825c5ca3012cb7", "ptbr": "Pintura de Zigu"}
+{"id": "LocalText/item_name7000420", "revision": "716ece03f32d9201e324234b9c6dd3e264665fc2871fe2787ab68b44229aa8ec", "ptbr": "Pintura de Zigu"}
+{"id": "LocalText/item_name7000421", "revision": "12d8bcafe3e50796b4f2d9ce6df7debb869af2303d194e9b5c25da6b01706892", "ptbr": "Pintura de Zigu"}
+{"id": "LocalText/item_name7000422", "revision": "8ac8ee50a3798a979b546c9b5f75509569a43c86aeee0fe1c5f0fe048f1fbc3c", "ptbr": "Pintura de Zigu"}
+{"id": "LocalText/item_name7000423", "revision": "f74d63de594e559497f3771fcf5b3e526e00287bb115d6b9c55a3741b836d91e", "ptbr": "Pintura de Zigu"}
+{"id": "LocalText/item_name7000424", "revision": "56fee8c36dfcadc520278d9ede939744058222329e08b1706dfd765319663f6b", "ptbr": "Pintura de Zigu"}
+{"id": "LocalText/taskDesc2140001", "revision": "40a970d2eb73210aa2ae5aee8b9ea780008177a6ba6ba8d3c1a324c8b1ced82c", "ptbr": "Vá ao Santuário de Zigu e peça uma pintura em nome de Jianyi."}
+{"id": "LocalText/taskDesc3000001", "revision": "591d86de4aaac0c703e18fb3d1da245c8bf099bca8f1118784ab8d24ad9be3ef", "ptbr": "Abata um Homem Cogumelo e traga-o a Liangqu."}
+{"id": "LocalText/taskDesc3000002", "revision": "0efef4a30bff085e2754b26a1fb635c210af6bb95f21def8b6bdc2d566556969", "ptbr": "Vá a {destination} e traga os peixes que pescou a Liangqu."}
+{"id": "LocalText/taskDesc3000021", "revision": "2c25c44c199279100b4831491356cb43ca3044acb06c6b42744f28b8e1c222dc", "ptbr": "Ache {itemLink5031686} e traga-o a Feng Linglan."}
+{"id": "LocalText/taskDesc3000031", "revision": "0f6d8ad2cba33b0b19bad40fcd11f12a1e37fb654ef940b1a68dde2dca5a5c0d", "ptbr": "Ache 1 {itemLink5021684} para Dijiang."}
+{"id": "LocalText/taskDesc3000032", "revision": "4fcaa7f097df16686f8f0986e73cf02d61e15685b8a82327eb530c047a6cc416", "ptbr": "Ache 10 {itemLink5021244} para Dijiang."}
+{"id": "LocalText/taskDesc3000033", "revision": "56c6634ccd30ad23e73ee85e7c3a68a4d1dcaf72e872657e1060e1cd0a9cf6bd", "ptbr": "Ache 30 {itemLink5021124} para Dijiang."}
+{"id": "LocalText/taskDesc3000034", "revision": "250f23ee8b5bad08dad611cfcb85e3c0579c07359aac06fd93116f08f6ce00b1", "ptbr": "Ache 6 {itemLink5021284} para Dijiang."}
+{"id": "LocalText/taskDesc3000035", "revision": "2ed34d607b3160cfe29db8e7cfa5c8054c936542cebba5aec2ee034820753e1d", "ptbr": "Ache 2 {itemLink5021204} para Dijiang."}
+{"id": "LocalText/taskDesc3000036", "revision": "45f1a1c65f2c5cbcd62b2206beb9c8898a5db937acf9ea15bd543a4c8d7839e5", "ptbr": "Vá a {destination} e ache {itemLink7000311} para Yaoji."}
+{"id": "LocalText/taskDesc3000037", "revision": "467fb9fc31f7e6442f5fe6132671d046504c4a4a267dafd30d5305ced9b98504", "ptbr": "Vá a {destination} para colher a flor e ache {itemLink7000312} para Yaoji. (Probabilidade extremamente baixa de ser achada nas Feras Míticas nas Cem Mil Colinas)"}
+{"id": "LocalText/taskDesc3000038", "revision": "77189f77958869cf30b3b366ce1d9e3976f4d2287017c35e50c5059bd5c6f70b", "ptbr": "Vá a {destination} e ache {itemLink7000313} para Yaoji."}
+{"id": "LocalText/taskDesc3000039", "revision": "c13f2a1c3bd2fa0ec6f9091c637c992a767a6764ccad7a522464ad17cc8f1e2d", "ptbr": "Vá a outros santuários para recitar o plano do Cogumelo Celestial Bloqueia-Sol a cada Imortal."}
+{"id": "LocalText/taskDesc3000040", "revision": "9224cfc8b8c7d6959282748e53cbf23a0b5e3cf3a342568a23721cbc7ef14f94", "ptbr": "Vá a {destination} e ache o Cogumelo Celestial Bloqueia-Sol depois de completar o desafio."}
+{"id": "LocalText/taskDesc3000041", "revision": "9ca1f6bc95dca35d006e8e2ab71dbe2f6e3961d39eeec1bcae91c766a8aa279f", "ptbr": "Vá ao Santuário do Rei Luhua e informe a ele a ira do Cogumelo Celestial Bloqueia-Sol. Então derrote o Rei Luhua e informe a sua vitória ao Cogumelo."}
+{"id": "LocalText/taskDesc3000042", "revision": "2b21380b13ea2065822d192c853453389dc4751629b868754d05a763c59372f2", "ptbr": "Ache 20 {itemLink5341201} e traga-os a Zigu."}
+{"id": "LocalText/taskDesc3000043", "revision": "5b07a0446abfb41902ac19aef823d5d81d5cdc856962a6783082c0ab0fb85153", "ptbr": "Ache duas {itemLink5031051} e traga-as ao Rei Luhua."}
+{"id": "LocalText/taskDesc3000044", "revision": "2a6f65fbfce7de7eb6a9caeaabf744bcc86cedf2b0b170a7b0a6e4ef38869e70", "ptbr": "Ache duas {itemLink5031081} e traga-as ao Rei Luhua."}
+{"id": "LocalText/taskDesc3000045", "revision": "dc0a2d5d4d864a7aa782c884915162f6383f602ae97699dd4c8cc66564623ec6", "ptbr": "Ache uma {itemLink5031324} e traga-a ao Rei Luhua."}
+{"id": "LocalText/taskDesc3000046", "revision": "0d63ef25ddeeb36b6f1622b51379e3c96a34204a38d76f4e07e2a3f1850cb60f", "ptbr": "Ache uma {itemLink5031284} e traga-a ao Rei Luhua."}
+{"id": "LocalText/taskDesc3000047", "revision": "0f8e9a702f3df29047174ca45b8432bb893e17bdcb9cf035e13c9e73830aab8b", "ptbr": "Ache duas {itemLink5031506} e traga-as ao Rei Luhua."}
+{"id": "LocalText/taskDesc3000048", "revision": "e69534221ca43d04d6dd7bb6c4e37d1fbcaa6d53264fa1c496384101b24a9114", "ptbr": "Ache sete {itemLink5031162} e traga-as ao Rei Luhua."}
+{"id": "LocalText/taskDesc3000049", "revision": "e6570f0755531b9e87dbd956cc3b7a137b4e6b3a1c6ccd64a82b609c109cac27", "ptbr": "Ache {itemLink7000317} e traga-o ao Rei Luhua."}
+{"id": "LocalText/taskDesc3000050", "revision": "e83419938e9c8168abc1deb080f3675863d177b841ff2b7ac4a833c41ac81779", "ptbr": "Peça a Muqing que ensine música a Mingxue por um ano."}
+{"id": "LocalText/taskDesc3000051", "revision": "6910bb5aac1ea8c75f96050a707925e87c4187487b165503a5302e9bfbce838b", "ptbr": "Ache sete {itemLink5301102} e traga-os a Muqing."}
+{"id": "LocalText/taskDesc3000052", "revision": "beb26d4c41d1ec6ac28c2293190209163b8e14533eb61bccfca71077dbf77ae2", "ptbr": "Vá a {destination}, derrote a Treva do Submundo e traga {itemLink5082245} a Su Mobai."}
+{"id": "LocalText/taskDesc3000053", "revision": "af7de1d23de18dc1b1cf3f4feac5d3fd6cfd862efd672200a7da33dfad061b45", "ptbr": "Vá a {destination} e investigue-o."}
+{"id": "LocalText/taskDesc3000054", "revision": "1ee67d809825754592173d76e84f206a7bcf6b91e0fa5c5ff5c91ded57992d69", "ptbr": "Vá a {destination} e investigue o que acontece."}
+{"id": "LocalText/taskName2140001", "revision": "64bd8ba7cb199bf826bfbda09d5561280b44c334470d4e1f7e4cfc9236bd42c3", "ptbr": "Pedir uma pintura"}
+{"id": "LocalText/taskName3000001", "revision": "21bc8bd9f925782598b72daf3585fa305faaffd07bb64e1cb3f67f65c94219c0", "ptbr": "Achar um Homem Cogumelo"}
+{"id": "LocalText/taskName3000002", "revision": "3af543d3505189907ad40337899b99c4209ec1952aa1fa8384be76e4047808c8", "ptbr": "Pescar"}
+{"id": "LocalText/taskName3000021", "revision": "faee6b3733de8c9ad74198e1e537bfc2cd162fd5a82052adf025bde012c73cf1", "ptbr": "Achar Erva"}
+{"id": "LocalText/taskName3000031", "revision": "3f1adccb4a68e0699e04e86df171b2918d8c5aa163f5ef9e30ff6c91ce57ce59", "ptbr": "Material de Dijiang"}
+{"id": "LocalText/taskName3000032", "revision": "b4491e7edea29e15d6aa7bf35998b4683fe07e3359a5564ec2e1898aec3dd1d4", "ptbr": "Material de Dijiang"}
+{"id": "LocalText/taskName3000033", "revision": "997b8c170b7730383c8716d9585db697f8f23c9e3878648e1337c01d37e66b40", "ptbr": "Material de Dijiang"}
+{"id": "LocalText/taskName3000034", "revision": "0d96decc99cd9cc8f5b124a3676d30f543aabbafbfd74dcb8aff9907584aee34", "ptbr": "Material de Dijiang"}
+{"id": "LocalText/taskName3000035", "revision": "eba9d2fc2a5513766ea0694169071d048a7939e5f183ecda9b341bf2513084db", "ptbr": "Material de Dijiang"}
+{"id": "LocalText/taskName3000036", "revision": "bad40721716d530c5712b2e8e739824dd7a8a7ff98b8d27db15ba4ec765db331", "ptbr": "Colher Flor"}
+{"id": "LocalText/taskName3000037", "revision": "68f8e2a8fc2c2532e91a42a4adad57fb8cc5d47127ea2891eec5f9c745af3083", "ptbr": "Colher Flor"}
+{"id": "LocalText/taskName3000038", "revision": "cafa284e942739cea9d24617cf61c68d3fa2ee8e9482ee5d9a1429ff109f61c1", "ptbr": "Colher Flor"}
+{"id": "LocalText/taskName3000039", "revision": "a2722cbed297ca293475638dfd58c89f20107dca72f5f6c3bf964399362376e7", "ptbr": "Rejuvenescimento da Raça dos Cogumelos Celestiais"}
+{"id": "LocalText/taskName3000040", "revision": "d3b30381aec906d7c9d87add1fcf5bf622425f462d02f48e76f2aa8479c4504f", "ptbr": "Provação do Cogumelo Celestial Bloqueia-Sol"}
+{"id": "LocalText/taskName3000041", "revision": "677069ff4af43b0a2110fd9446509d8871f24244cde538f440cf7b53604fc22e", "ptbr": "Ira do Cogumelo Celestial"}
+{"id": "LocalText/taskName3000042", "revision": "8179e9ef3df666ace43ab7adff39cb87d2811ada470074300ddf10a4c1a0c01a", "ptbr": "Material de Pintura"}
+{"id": "LocalText/taskName3000043", "revision": "5bffb75720d56a61c06e39020f8d63b82e56ead7c82a2fae3a8ea737e898db3c", "ptbr": "Material Exigido pelo Rei Luhua"}
+{"id": "LocalText/taskName3000044", "revision": "3c83f9a81b6e2a35d14fe24ede70a4cd6fd073a6538265f41685897269f9422a", "ptbr": "Material Exigido pelo Rei Luhua"}
+{"id": "LocalText/taskName3000045", "revision": "308c7920224acaf87c3a921ef9d5882165280e1683392550e74718066fa12f88", "ptbr": "Material Exigido pelo Rei Luhua"}
+{"id": "LocalText/taskName3000046", "revision": "76e6816cf5aa5dc38a1e06097c9d79fda15c6f3039fadee023c0ecf7ed702409", "ptbr": "Material Exigido pelo Rei Luhua"}
+{"id": "LocalText/taskName3000047", "revision": "b8ea8b8a8120b0669f1edf8f7bed77798152ed19a80fb7c21fa2085d563c9c9a", "ptbr": "Material Exigido pelo Rei Luhua"}
+{"id": "LocalText/taskName3000048", "revision": "e2e28ee68e57161f70f6f7bcc58a3e47bab245f94fc08cd5e3a96886f06ad17b", "ptbr": "Material Exigido pelo Rei Luhua"}
+{"id": "LocalText/taskName3000049", "revision": "c31b7fe44f97d3dcd22fe0da5653124eea5157791db5db8590ae4ae8b8a515f6", "ptbr": "Comprar Arroz Cerúleo"}
+{"id": "LocalText/taskName3000050", "revision": "fac5db0a3746e367c4e7066274fdf0dbe115e46a4c648f2c328fcd3e72c24606", "ptbr": "Lição de Música"}
+{"id": "LocalText/taskName3000051", "revision": "d54e3841ea5055d0730f2fb21688a48a0276aa4a0ee8a82284b399fb62632604", "ptbr": "Material para Fabricar Guqin"}
+{"id": "LocalText/taskName3000052", "revision": "a2d59c443efcc3ac255be25b3ae8f0ce0a54e3595621fd1bc8adf8820641ade2", "ptbr": "Achar o Ar Primordial - Água"}
+{"id": "LocalText/taskName3000053", "revision": "c624ff63508451d27a9b479cc5f00f32b4db88b2c54d1d7bc8a4f41e5664c871", "ptbr": "Ir ao Santuário de Kunwu"}
+{"id": "LocalText/taskName3000054", "revision": "15613c5ff45b1a1d62bb085d6dcaff68d09112a854c55505a9bddac9b44db7e7", "ptbr": "Ir à Estela"}
+{"id": "LocalText/uiImmortalStore_Buy", "revision": "c65ac19647b42443aec5e851d034603fb48adb248c77c0a6972106ec3b12875b", "ptbr": "Comprar"}
+{"id": "LocalText/uiImmortalStore_Exchange", "revision": "848a2d5a3e137290854ae22a91efa921b38cd3b7b17761b52eee1feaeba99044", "ptbr": "Redimensionar Pedras"}
+{"id": "LocalText/uiImmortalStore_ExchangeHint1", "revision": "ba0af6b31097f7c9a33e8297dbb33ac2d142ff428d08afd4935585ec28cd15ba", "ptbr": "Itens Redimensionáveis"}
+{"id": "LocalText/uiImmortalStore_ExchangeHint2", "revision": "b5ad2ab470e73bcd7bc2af5710119ca79a7665d5a34e5c734a3c8a870eebfd40", "ptbr": "Cada Manual Mítico Transcendente pode redimensionar"}
+{"id": "LocalText/uiImmortalStore_ExchangeHint21", "revision": "3e1656cbaf8689eb00f88bac6bc010e3d99b9ea90067a0ba88cb3952eac22a5c", "ptbr": "1"}
+{"id": "LocalText/uiImmortalStore_MyInventoryHeader", "revision": "ec53f4613bcf11e977fc735462f0fc12b0caaac7e46b8b3118bf98da7855e8cf", "ptbr": "Inventário"}
+{"id": "LocalText/uiImmortalStore_NoMoney", "revision": "6bc0a2ff1928610e5f1d62c9c8f035e1225ff6cca01d35b97cd6dda55df501fd", "ptbr": "Pedra Celestial insuficiente (clique em Redimensionar para obtê-las)"}
+{"id": "LocalText/uiImmortalStore_OpenInventory", "revision": "34cd912c79966bf6d8619c7b196d2f4067e55b6bf9c26566f62d26005a38a192", "ptbr": "Redimensionar Pedras"}
+{"id": "LocalText/uiImmortalStore_OwnTokenAmount", "revision": "6abfe513c0863adbaa1be007422f3809a921f34a71a0fa3c7957705e9d3d7538", "ptbr": "Possuído: {0}"}
+{"id": "LocalText/uiImmortalStore_RefreshGoodsIntervalHint", "revision": "22fce64d98d2b1d9a44bb2783b8ee0efac26cc5dcf82d713a37e9472405ede3e", "ptbr": "Atualiza a cada 3 meses"}
+{"id": "LocalText/uiImmortalStore_SoldOut", "revision": "2e7aee4b458a8629a2e1d4ed6509c8f67658288c7650b0494f1929ecd7042771", "ptbr": "Esgotado"}
+{"id": "LocalText/uiImmortalStore_StoreHeader", "revision": "46ff4dbbee094d63eee89dc89b2b47d022e317af977518a355fedf1566d5c5f2", "ptbr": "Loja de Ji Guhun"}
+{"id": "LocalText/wushe_1", "revision": "d604f87d0dc600eefe36607be9ebfda30879498cf249d022378105a4f6d1145c", "ptbr": "Clã da Serpente Feitiçaria"}
+{"id": "LocalText/wushe_2", "revision": "7546e64b286d261c83b2c7c1fd418f4a21a3359cce6856811abb684e0f00e757", "ptbr": "Leng Jingtang, o jovem mestre do Clã da Serpente Feitiçaria. Nascido sob a oposição do Clã do Javali Selvagem, que carrega o sangue demoníaco inato, Jingtang foi salvo por muitos dos seus membros de tribo ao custo das vidas deles no momento mais crítico. Então, sem conhecer o próprio passado, ele voluntariamente assume a missão de lutar contra os inimigos naturais dele, e sabe que as leis da natureza que oprimem o clã dele só podem ser despedaçadas pela força dele como um dragão. Para alcançá-lo, Jingtang segue as lendas antigas do clã e parte para coletar o sangue de todas as raças no Reino Imortal. Embora os inimigos demoníacos do clã oponente sempre tentem detê-lo, e o poder dos membros da tribo dele nunca possa se comparar aos do Dragão Flamejante e da Ave Azul, ele continua a jornada dele com determinação total."}
+{"id": "LocalText/wushe_3", "revision": "c91fca6d2463969197f4308e4e0173ffdeb258b9e930b70bea411ee0edd7aab2", "ptbr": "A minha sede de sangue está me devorando... O que está acontecendo!"}
+{"id": "LocalText/wushe_4", "revision": "54492f5618af4d181e7ee57181fdfb9b2563dc55174d5728575750f4f1807aae", "ptbr": "Vá, fuja e sobreviva! Por que eu me tornaria isto!"}
+{"id": "LocalText/wushe_5", "revision": "5061e9fa0f123c5ebef5eb4e4fdd8294ef30a4311ff47276cdc84ce5f4939717", "ptbr": "Que campanha maravilhosa entre dragões e aves. Se nós, as serpentes, pudéssemos lutar contra os javalis só uma vez, o nosso clã não estaria preso naquele destino desprezível..."}
+{"id": "LocalText/wushe_6", "revision": "1fa0e1dce83b4d8de2d80ff55d0600b3348a5c54b44e4ac0ef73c3bdc9009435", "ptbr": "General Jiu, você é um oponente respeitável. Venho pelo sangue do seu clã... e agora, talvez eu... morra em breve..."}
+{"id": "LocalText/wushe_7", "revision": "d5a98f852945ee7c237d030bd9e9b0d6717f6dddf35615518b97a36b82c15f7f", "ptbr": "Este abrigo será o meu legado... e espero que, no dia em que os meus membros de tribo o acharem, possam viver a salvo sob o céu."}
+{"id": "LocalText/zhuolong_1", "revision": "04c941afbe67932eabc66932eb2d2de34cb90754a8a1b93298edfdff3ff9b622", "ptbr": "Clã do Dragão Flamejante"}
+{"id": "LocalText/zhuolong_2", "revision": "c4dee4ce0292b642f5cbd3c76285dce840aecb1486e2922dff9395f013015836", "ptbr": "Zhu Yaoyue, a princesa do Clã do Dragão Flamejante, e a grande imperatriz entre os seus contemporâneos. Quando era menina, o pai imperador dela morreu de uma doença séria. Crescida sob ameaças de dentro e de fora, Yaoyue fica esperta e diplomática para manter a reputação do clã dela como a Primeira Raça no Reino Imortal. No entanto, a jornada diante dela nunca é lisa. As figuras belicosas no Clã da Ave Azul planejam há muito tomar o título, e até outros clãs como o Macaco Ciano e a Madeira Insensível são seduzidos e conluiam no esquema deles. Finalmente, Yaoyue abre o selo nos itens deixados pelo pai dela e sabe a causa da doença dele, bem como o azar da própria dela."}
+{"id": "LocalText/zhuolong_3", "revision": "7b32c0b57eb0111bb242d479998308face651aee34ea64906d1f7942b50788c1", "ptbr": "O Clã do Dragão Flamejante é o governante nato de todas as outras raças no Reino Imortal. No entanto, poucos podem ver o preço por trás disso."}
+{"id": "LocalText/zhuolong_4", "revision": "c82790407c42b654819b16246626581544b2b9445a1e6cf7d022a2a80154a4e9", "ptbr": "Esta coroa... Talvez você nunca me entenda, mas ela deve ser minha."}
+{"id": "LocalText/zhuolong_5", "revision": "5f391cac778b15de1cf2ae93a8d8c3d4580fed89bed3d64b85bebcb15bb24b83", "ptbr": "Se o meu pai morreu de verdade por causa disso, ele de verdade sacrificou tudo por todos nós..."}
+{"id": "LocalText/zhuolong_6", "revision": "e8836874d46cad13d2941a6ceb0b8ebaa602852f69f7fd1cb47512f62e4a194a", "ptbr": "A agonia de ser consumida por correntes flamejantes... Talvez eu seja queimada em cinzas em segundos."}
+{"id": "LocalText/zhuolong_7", "revision": "32e8b730483dcf10434049f41d1e6a1c0641309ef0572d374ce24e3aea4d1e89", "ptbr": "A Primeira Raça no Reino Imortal? Absurdo e lamentável... mas talvez seja o que estou destinada a defender."}
