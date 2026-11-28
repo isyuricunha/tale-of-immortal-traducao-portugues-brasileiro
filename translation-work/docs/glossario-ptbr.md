@@ -2862,3 +2862,39 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | respite | trégua | opções |
 | Pat his shoulder gently | dar um tapinha no ombro dele | opções |
 | usher the visitor out | expulsar o visitante | opções |
+
+### Lote 0158 (as duas personalidades e o Círculo do Reencontro)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Mind Mirage | Miragem da Mente | veneno da alma (Lingsu) |
+| Mind-cleansing Herbs | Ervas Limpa-Mente | planta venenosa |
+| Calm Tea | Chá da Calma | ritual |
+| Mourning Tea | Chá do Luto | veneno despedida |
+| Sharp Strand | Fio Perfurante | artefato de Tianyi |
+| Lingsu the Alchemist | Lingsu a Alquimista | veterana |
+| Tianyi | Tianyi | veterano marcial |
+| Tianxuan | Tianxuan | Anciã do Pavilhão (lote 62) |
+| Reunion Circle | Círculo do Reencontro | tesouro disputado |
+| Taoist Divine Tree | Árvore Divina Taoísta | doutrina |
+| embroidered pack | sacola bordada | presente |
+| earthen pot | pote de barro | veneno |
+| jade-green beverage | bebida verde-jade | chá |
+| inner chamber | câmara interna | quarto |
+| aftertaste | aftertaste | chá |
+| scums | escória | lados |
+| mind | Mente | Mind = Mente |
+| two personalities | duas personalidades | drama |
+| Year X, Month X | Ano X, Mês X | diários (chinês) |
+| pierced the head | furou a cabeça | Sobera |
+| awl | sovela | tortura |
+| alchemist | alquimista | |
+| antidote | antídoto | |
+| SAVE HER | SALVE-A | legenda da carta |
+| point of view | ponto de vista | sobrevivência |
+| from now on we're strangers | de agora em diante somos estranhas | rupturas |
+| second-to-none | inigualável | duelos |
+| dim-witted | trouxa | autoelogios |
+| miser | sovina | presentes |
+| listless kites | pipas sem vida | resgates |
+| narrow escape | fuga por pouco | consistente |
