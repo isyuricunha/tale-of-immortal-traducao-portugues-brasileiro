@@ -1077,3 +1077,21 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Flame Begonia | Begônia Flamejante | — |
 | Reborn Artifact / Transcendent Artifact | Artefato Renascido / Artefato Transcendente | bonecos de sangue e melodia com variações |
 | Divine Mulberry Guardian | Guardiã da Amoreira Divina | — |
+
+### Lote 0079 (Poderes Celestiais e Ar Primordial, conjuntos de batalha, aldeia sonho de Houtu e afins de técnica)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Heavenly Art / Heavenly Power / Essence Heavenly Power | Arte Celestial / Poder Celestial / Poder Celestial de Essência | — |
+| Primordial Air (Wood/Water/Earth/Demon/Life) | Ar Primordial (Madeira/Água/Terra/Demônio/Vida) | cadeia dos deuses Goumang, Xuanming, Houtu |
+| Taichu/Taisu/Taishi Heavenly Glass | Vidro Celestial Taichu/Taisu/Taishi | — |
+| Solar Needle / Body Reconstruction | Agulha Solar / Reconstrução Corporal | ressurreição de NPC |
+| 8 cogumelos (Spiritual/Great Strength/Tiny/…) | Cogumelo Espiritual, da Grande Força, Diminuto, Congelante, Flamejante, Tóxico, Super, Fantasma | itens de batalha |
+| Demon Lord a Evil Demigod (I-VI) | Senhor Demônio a Semideus Maligno (I-VI) | níveis da Onda de Monstros |
+| liaison affixes (71) | Fogo de Relâmpago do Equilíbrio, Água Serena, Trovão Surdo, Corredora de Nuvens, Aurora da Essência, Canção da Ilusão etc. | liaojicitiaoname |
+| Battle suits (35) | Truque do Ermo, Manual do Segredo Celestial, Perícia Suga-Estrela, Cânone da Caverna Arcana, Nuvem Andarilha, Jade Tilintante, Palma de Tempestade etc. | battleAbility_suit |
+| Sword Aura / Felblade / Hellspear | Aura de Espada Mata-Dragão / Lâmina Fel / Lança do Inferno | termos de técnicas |
+| Mind Sea erosion / Mind Spirits | erosão do Mar da Mente / Espíritos da Mente | — |
+| Xuanming / Ruochuan / Wei He / Houtu | Xuanming / Ruochuan / Wei He / Houtu | deuses e NPC |
+| Sharp Awl / Exorciser | Furador Afiado / Exorcizador | artefatos da Aliança |
+| Sea Sparkle | Cintilância do Mar | formação da Provação Transcendente |
