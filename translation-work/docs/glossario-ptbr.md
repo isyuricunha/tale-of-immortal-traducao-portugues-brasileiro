@@ -1429,3 +1429,24 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Dutiful Teacher / Diligent Student | Mestre zeloso / Aluno aplicado | sistema ensinar/aprender |
 | Empyrean Edge / Scorching Eruption / Verdant Quills / Devouring Sand / Drunken Blade | Fio do Império Celestial / Erupção Escaldante / Espinhos Verdantes / Areia Devoradora / Lâmina Bêbada | substituições de técnicas 9300201-205 |
 | Violet Kid | Menino Violeta | destino congênito 9300203 |
+
+### Lote 0100 (Carreira, eventos de seita, menino Tonto e créditos finais)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| careerLog / careerAssess (36) | registro de carreira e avaliações finais | Títulos Taoístas com padrão N.º 1 |
+| Backup Disciples / Prestige / Stability | Discípulos Suplentes / Prestígio / Estabilidade | eventos 818000x |
+| Story of Charms, Parts I-V | História dos Talismãs, Partes I-V | pub_rune + tarefas 2120013-17 |
+| Mysterious Taoist | Taoísta Misterioso | chefe da linha de talismãs |
+| Empyrean Edge / Shadowless | Fio do Império Celestial / Sem Sombra | substitui Espada Estrela Partido |
+| Jo's Huge Flying Sword | Grande Espada Voadora de Jo | chefe da masmorra |
+| Ultimate/Void/Quiet - Zhang San | Supremo/Vazio/Sereno: Zhang San | batalha final |
+| Spirit Feather | Pena Espiritual | renascimento após a promoção |
+| Guigu Studio | Estúdio Guigu | créditos (Fevereiro de 2023 mantidos) |
+| Dumb (menino da montanha) | Tonto | fala característica mantida |
+| Snowgleam Flower / Everfrost / Fallen Valley | Flor de Reluzneve / Sempregele / Vale do Caído | novo arco pós-100 |
+| Sanguira / Xi / Yu / Jiang Lanyan | Sanguira / Xi / Yu / Jiang Lanyan | nomes mantidos |
+| Grave Robber's Diary | Diário de um Saqueador de Túmulos | novel da avaliação 17 |
+| Doctor Sage / Kindhearted Sage / Divine Mentor | Sábio Doutor / Sábio Coração Bom / Mentor Divino | títulos de avaliação |
+| Death Fight / Body Reconstruction | Luta de Morte / Reconstrução de Corpo | — |
+| uiCreatePlayer_emo | expressões de criação (Feliz/Tímido/Irritado/Preocupado/Medroso) | — |
