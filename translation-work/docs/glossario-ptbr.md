@@ -2675,3 +2675,36 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | pull the wool over my eyes | puxar a lã sobre os olhos meus | idiomática |
 | where there is a will, there is a way | onde há vontade, há um caminho | provérbio |
 | bigwig | grande figura | Yuan'er sobre o Mestre |
+
+### Lote 0153 (a queda de Luo Ying, Xingtian e a Amora Divina)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Mu Kuiyuan | Mu Kuiyuan | Gerente da Biblioteca |
+| indica rice / Premium Indica Rice | arroz indica / Arroz Indica Premium | Wei He |
+| Wei He | Wei He | cultivador fazendeiro |
+| Jinghong | Jinghong | discípulo pesquisador |
+| Nan Zhen | Nan Zhen | guarda misteriosa |
+| Dafeng | Dafeng | monstruosidade do vento |
+| Jade Incense | Incenso de Jade | presente de Xi Zhao |
+| secret dungeon | calabouço secreto | labirinto |
+| Aeon Remnant Scroll | Pergaminho Remanescente do Éon | tesouro de leilão |
+| Rewrite Destiny | Reescrever o Destino | consistente (lote 87) |
+| schoolFate | schoolFate|A | token |
+| Elixir Recipe | Receita de Elixir | upgrade |
+| Spiritual Item | Item Espiritual | recompensa |
+| headless giant | gigante sem cabeça | Xingtian |
+| Divine Forest | Floresta Divina | tocas dos gigantes |
+| the untamed | os Domados | consistente (lote 129) |
+| Muqing | Muqing | imortal companheira |
+| Jade Bird Clan | Clã do Pássaro de Jade | origem musical |
+| five notes of the ancient Chinese scale | cinco notas da escala chinesa antiga | música |
+| the four methods of diagnosis | os quatro métodos de diagnóstico | medicina |
+| not my cup of tea | não é a minha praia | idiomática |
+| day in and day out | dia após dia | idiomática |
+| die in peace | morrer em paz | despedidas |
+| breathes her last | respira o último hálito dela | morte de Luo Ying |
+| written in the stars | escrito nas estrelas | idiomática |
+| at your service | a seu serviço | fórmula |
+| two-cored Flame Begonia | Begônia de Chama de dois miolos | elixir de Lixi |
+| pestilence | peste | Ar do Submundo |
