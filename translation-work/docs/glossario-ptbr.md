@@ -1450,3 +1450,20 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Doctor Sage / Kindhearted Sage / Divine Mentor | Sábio Doutor / Sábio Coração Bom / Mentor Divino | títulos de avaliação |
 | Death Fight / Body Reconstruction | Luta de Morte / Reconstrução de Corpo | — |
 | uiCreatePlayer_emo | expressões de criação (Feliz/Tímido/Irritado/Preocupado/Medroso) | — |
+
+### Lote 0101 (Yu, a Barreira de Yu e Sanguira no Sempregele)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Sir Mighty / Yu | Sr. Poderoso / Yu | apelido de Xi para o ancestral |
+| Tushan / Tushan Jun | Tushan / Tushan Jun | esposa de Yu, dama da névoa |
+| Yu's Barrier | Barreira de Yu | plano de controle da inundação |
+| Grandpa Wise / Jagu | Vô Sábio / Jagu | vila de Bai Yuan |
+| Iron Shard | Lasca de Ferro | relíquia do clã de Xi |
+| Xirang | Xirang | terra viva que encheu o Mar do Leste |
+| Snow Fox Clan | Clã Raposa das Neves | sangue de Tushan |
+| Sangue Clan / Sanguine Riverstar | Clã Sangue / Sanguine Riverstar | o Senhor do Sangue, traidor ancestral |
+| soul-refining art | arte de refinar almas | técnica vil do Senhor do Sangue |
+| Enigmatic Stone (crimson) | Pedra Enigmática (carmesim) | metade destruída por Sanguira |
+| Fallen Valley / Ancient Soul Fragment / Frostsoul Gem | Vale do Caído / Fragmento de Alma Antigo / Gema de Alma Gélida | lote 100 |
+| Blood Lord's lair | covil do Senhor do Sangue | masmorra final do arco |
