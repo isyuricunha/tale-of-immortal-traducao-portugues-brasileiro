@@ -3089,3 +3089,28 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | 木糠之气 | odor de serragem | |
 | 留书一封 | uma carta deixada | |
 | 道侣 | parceiros de Dao | consistente |
+
+### Lote 0165 (últimos prefixos de combate)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Streaming / Flowing | Corrente / Fluxo | prefixos 298-299 |
+| River-run / Engulfing / Oceanic | Curso do Rio / Engolfante / Oceânico | água |
+| Symbolic / Tolling / Vesseled | Simbólico / Badalada / Vasado | objetos rituais |
+| Trigrammic / Phenomenal | Trigrâmico / Fenomenal | divinação |
+| Southern / Northern / Eastern | Meridional / Setentrional / Oriental | direções |
+| Autumnal / Spring | Outonal / Primaveril | estações |
+| Cardinal | Cardeal | ave mítica (鸿) |
+| Anserine | Ganso | ave (雁) |
+| Umbral / Nacreous / Silken | Umbral / Nacarado / Sedoso | texturas |
+| Karmic / Tainted / Maculado | Cármico / Maculado | carma |
+| Heaped / Adorned / Plumed | Acumulado / Ornado / Emplumado | formas |
+| Landed | Terrestre | 寰 |
+| Hailing | Saudoso | 潇 |
+
+### Correções de fechamento
+
+| Item | Correção |
+| --- | --- |
+| LocalText/battle_juan (lote 24) | rótulo de UI ficara sem tradução (EN era o ideograma cru 卷); traduzido como "Pergaminho" |
+| LocalText/GodEyeSkills_desc_7684 (lote 76) | ideograma residual 续 removido do texto PT (lixo do próprio original EN) |
