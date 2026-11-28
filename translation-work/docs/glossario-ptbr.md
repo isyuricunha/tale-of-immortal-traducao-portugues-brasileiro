@@ -1487,3 +1487,25 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Ultima Sand | Areia Última | item do Vale do Caído |
 | Artifact Spirit | Espírito de Artefato | transformação da alma de Yu |
 | Foolish Old Man / Wise Old Man | Velho Tonto / Vô Sábio | chefe de Bai Yuan |
+
+### Lote 0103 (Técnicas elementais da DLC e prefixos de aprimoramento)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Oceanic Palm / Seven Star Finger / Ethereal Blast / Shadowy Finger | Palma Oceânica / Dedo das Sete Estrelas / Explosão Etérea / Dedo Sombrio | palma e dedo da DLC |
+| Fierce Fire / Sinful Flame / Firerider | Fogo Feroz / Chama Pecaminosa / Cavaleiro do Fogo | fogo |
+| Spiritual Torrent / Ice Blast / Soulreaper | Torrente Espiritual / Explosão Gélida / Ceifador de Almas | água |
+| Purple Lightning / Lightning Cloud / Spiritual Lightning | Relâmpago Púrpura / Nuvem de Relâmpagos / Relâmpago Espiritual | relâmpago |
+| Windbound / Sandstorm / Wild Wind | Ligado ao Vento / Tempestade de Areia / Vento Selvagem | vento |
+| Spiritual Rock / Meteorfall / Rock Puppet | Rocha Espiritual / Queda de Meteoro / Marionete de Rocha | terra |
+| Primal Energy / Poisonous Plants / Thorny Spirit | Energia Primal / Plantas Venenosas / Espírito Espinhoso | madeira |
+| Spirit Seal | Selo de Alma | efeito do Dedo das Sete Estrelas |
+| Fiery Flame | Chama Feroz | gerada por técnicas de fogo |
+| Frost | Gelo | efeito de lentidão da água |
+| Wind Blade / Whirlwind / Wind Wall | Lâmina de Vento / Ciclone / Muralha de Vento | vento |
+| Earth Golem / Rolling Stone | Golem de Terra / Pedra Rolante | terra |
+| Small Flower Faerie | Fada Flor Pequena | invocação de madeira |
+| Entangle / Poisonous Thorn | Enredo / Espinho Venenoso | efeitos de madeira |
+| Internal Injury | Ferida Interna | dano fixo por camada |
+| Charge Skills / Charge Distance | técnicas de Investida / Distância de Investida | categoria |
+| Recharging Point | Ponto de Recarga | consistente com o lote 102 |
