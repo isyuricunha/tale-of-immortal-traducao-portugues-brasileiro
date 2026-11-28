@@ -2402,3 +2402,34 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | shed my shackles | despirmear as correntes | libertação |
 | <ta1> token | nome da bruxa mantido verbatim | 2820xxx |
 | {itemLink1011724} token | item de busca mantido | 50164xx |
+
+### Lote 0145 (Lou Ye e o enigma do leque)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Night Rain (EN spelling of 娄夜) | Lou Ye | mesma pessoa; EN usa os dois nomes |
+| Lou Ye's backer | a patrona dela | a cultivadora mestra |
+| master cultivator | cultivadora mestra | antagonista do arco |
+| Sky Double Pupils | Pupilas Duplas Celestiais | poder |
+| Four Symbols Seal | Selo dos Quatro Símbolos | selo |
+| Five Elements Seal | Selo dos Cinco Elementos | selo |
+| Azure Dragon / Vermilion Bird / Black Tortoise / White Tiger | Dragão Azul / Pássaro Vermelho / Tartaruga Negra / Tigre Branco | Quatro Símbolos |
+| Feng Shui power spot | ponto de poder de Feng Shui | recorrente |
+| Feng Shui nexus | nexo de Feng Shui | difere do evento Jianghu (Nexo Feng Shui) |
+| Nether Flames / Nether Fire | Chamas do Submundo / Fogo do Submundo | armadilha |
+| Nine Grids divination | divinação das Nove Grades | 九宫 |
+| ley lines | veias terrestres | geomancia |
+| Wind Antelope | Antílope do Vento | criatura |
+| green serpents under a curse | serpentes verdes sob maldição | cena do selo |
+| jade tablet | tábua de jade | item |
+| shackle | grilhão | recorrente |
+| kindred spirit | espírito afim | Lou Ye e a mestra |
+| soulmate | alma gêmea | idiomática |
+| cut from the same cloth | feitas do mesmo pano | idiomática |
+| between a rock and a hard place | entre a cruz e a espada | idiomática |
+| hit the nail on the head | acertar em cheio | idiomática |
+| leave me high and dry | me deixar na mão | idiomática |
+| the world's my oyster | o mundo é todo meu | idiomática |
+| lapdog | capacho | insulto |
+| eight desolations (八荒) | Oito Desoladas | cosmologia |
+| lain of the plum poem (2823621) | verso poético mantido com \\n literal | poema de Lou Ye |
