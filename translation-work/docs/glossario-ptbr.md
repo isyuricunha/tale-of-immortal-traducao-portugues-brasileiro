@@ -682,3 +682,20 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Santuários Imortais imortais (Kunwu, Nili, Xuanhu, Xingzhu, Yingshi, Lichen, Yuelan) | nomes em pinyin | wenjuan25 |
 | wenjuan (enquete de jogadores, EN + CH) | traduzida por completo | — |
 | Protection of Yang / Divine / Refreshing Snack / Ingested Poison / Backache / Art of Defense / Suspicious Mind / Dream of Lightning / Toxin | Proteção do Yang / Divino / Lanche Revigorante / Veneno Ingerido / Dor nas Costas / Arte da Defesa / Mente Desconfiada / Sonho de Raio / Toxina | destinos pós-nascimento |
+
+### Lote 0055 (Interface de Espíritos de Artefato, Vale do Caído e Diálogos)
+
+| Inglês (EN) / Chinês (CH) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Artifact Spirit Pact / Cancel Pact / Dissolve | Pacto / Cancelar pacto / Dissolver | interface do espírito |
+| Spirit Power / Spirit Power Capacity | Poder de Espírito / Capacidade de Poder de Espírito | — |
+| Refine / Repair / Upgrade / Combine / Separate | Refinar / Reparar / Melhorar / Combinar / Separar | ações de artefato |
+| Refining Material / Fusion Stone / Heavenly Materials / Earthly Materials | Material de refinamento / Pedra de Fusão / Materiais Celestiais / Materiais Terrenos | — |
+| Impurity / Impurities: N / impurities removed | Impureza / Impurezas: N / impurezas removidas | — |
+| Soul Lure | Isca de Almas | tesouro do Vale do Caído (idêntico ao lote 44) |
+| Nomes dos espíritos (spriteName 1001-2024) | pinyin + nomes traduzidos: Mengyi, Cangya, Jiuchen, Muqing, Ningshuang, Lingge, Zhu Yaoyue, Leng Jingtang, Yunling, Huofa, Fio de Prata, Xuanti, Bajiao, Jiuzhu, Zhenxin, Fio Afiado, Caronte, Pena Ardente, Feiming, Youling, Garra Afiada, Presa Sombria, Voodoo, Muke, Brigão, Fazedor de Chuva, Presa Venenosa, Cauda de Lâmina, Olho Sanguessuga, Abismo de Miragem, Escama Verde, Nuvem Tortuosa | coerentes com o lote 44 |
+| Diálogos dos espíritos (spriteSub/sprite_ 1001-1006) | traduzidos por completo | Mengyi (raposa da neve), Cangya (touro veterano), Muke (ferreiro esquecido), Zhu Yaoyue (menina musical), Youling (silenciosa), Leng Jingtang (mentora) |
+| Ghost Mountain minigame: Crystal Level / Refine Crystal / Upgrade Protection / Destroy Rate | Nível do cristal / Refinar cristal / Proteção de melhoria / Taxa de destruição | Pagode Devora-Almas |
+| Survey (jianyi) | Pesquisa | — |
+| wenjuan25 santuários imortais (fonte CH) | pinyin + “Santuário Imortal” | Qingcang, Shenmu, Fenglan, Zhishui, Douhun, Fuming, Tianhuan, Qiongfang |
+| wenjuan26-32 (enquete de celular, fonte CH) | traduzidas por completo | — |
