@@ -1,0 +1,500 @@
+{"id": "LocalText/achievement_kejiesuo", "revision": "266351de3c9046dec7ea9959fc993649455d64709f6f573427fbfc677b47ad72", "ptbr": "Desbloqueável:"}
+{"id": "LocalText/auctionDialogue_qingqiu", "revision": "b986be7a44dbf809419d73621f3e0e6b75126f84ff5e9bf50944811f526b966c", "ptbr": "Pedir"}
+{"id": "LocalText/auctionDialogue_qingqiutishi", "revision": "04905827f33f0c0f4e89a77cf1996cbb254e2d7ac2fa68e3a689d4c6540668dc", "ptbr": "Você pode presentear itens e Pedras Espirituais para persuadir alguém a não dar lance"}
+{"id": "LocalText/auctionDialogue_weixie", "revision": "adebeb78d23b1e18b7bd2347e18f94cdeaeee14d30aa88818a93e6c7ef6f03b6", "ptbr": "Ameaçar"}
+{"id": "LocalText/banbenjihua", "revision": "e11ec30381066595eb974435b1a8109f2aa74186c6039a3d6c424f9da8ea3d3e", "ptbr": "Atualizações principais"}
+{"id": "LocalText/battleInfo_text12", "revision": "106e55541255c3daf6761d985eba541c3c3a92f259f97c2a55266a970a0a8ee4", "ptbr": "Conceder?"}
+{"id": "LocalText/battle_gongjibatishi", "revision": "5bb9f944177ef7179ee6abad41ace616afae3986df89b92cfbe6d1aa955b7088", "ptbr": "Atacar o Demônio da Seca?"}
+{"id": "LocalText/battle_lingliyiman", "revision": "79c4c4f437b1f2548f767ed81518f0e9bdf5d2b39a622e3de610a3ded54bec7b", "ptbr": "Energia cheia"}
+{"id": "LocalText/battle_tiliyiman", "revision": "1ef7b976e2c2a45284b2d9a453a9bb9f3971603baaeaeb5fdf7657652c94491c", "ptbr": "Vitalidade cheia"}
+{"id": "LocalText/common_xuyao2", "revision": "a618d6873f7d28494885410f626a117869f0c35c927d362dc584d9b8bddb7324", "ptbr": "Ativar"}
+{"id": "LocalText/conditionDesc162104", "revision": "984c0597accf8d55135db4765b4c7eb9b130b5ac7e6d68f43f13acd2656a4cf2", "ptbr": "Reino requerido: Fundação"}
+{"id": "LocalText/conditionDesc162105", "revision": "7b5bbda30dba42ed597b81f05c4ecf31b8453ed915e408448c042aec158e8814", "ptbr": "Reino requerido: Fundação"}
+{"id": "LocalText/conditionDesc162106", "revision": "c3d2dc8fddf543e54186fef25b16d2d55af2724ca92fbfba072970be99a16c74", "ptbr": "Reino requerido: Fundação"}
+{"id": "LocalText/conditionDesc162107", "revision": "e744e314e35d6c8903855da4e7ad10643795176bb5094905a703a40ca144c151", "ptbr": "Reino requerido: Condensação de Qi"}
+{"id": "LocalText/conditionDesc162108", "revision": "a415a5c158731b21cf31b78b35c71e6ec5d337732b3d0a42e25405d6f1bbc8dc", "ptbr": "Reino requerido: Condensação de Qi"}
+{"id": "LocalText/conditionDesc162109", "revision": "372761c292e80f1be0e816fe179524f5e43d903a97096639e46925291b2ecf9c", "ptbr": "Reino requerido: Condensação de Qi"}
+{"id": "LocalText/conditionDesc162110", "revision": "9a38b11c86adb11d2fecbd15167450805d27abc2c65f6b4fb9160b9b0a05efb1", "ptbr": "Reino requerido: Condensação de Qi"}
+{"id": "LocalText/conditionDesc162111", "revision": "8235f692e26a91711ad1fe2fd4c2c806130b345f68964cfcdc4edfcf840db916", "ptbr": "Reino requerido: Núcleo Dourado"}
+{"id": "LocalText/conditionDesc162112", "revision": "da37892bcf9cca3c8ef6acf418b0ffac0d48c731a6500f253a6c7b4094899985", "ptbr": "Reino requerido: Núcleo Dourado"}
+{"id": "LocalText/conditionDesc162113", "revision": "597a3e0b82d1d85b7ad34e51d082907e4253f0cd01ea1fbae9503b786d90e14f", "ptbr": "Reino requerido: Núcleo Dourado"}
+{"id": "LocalText/conditionDesc162114", "revision": "cbd12211bf7a9e7f2f2eee9148f7a6c6a3f2a35ced0bfdfb6b044d91d6b06d18", "ptbr": "Reino requerido: Núcleo Dourado"}
+{"id": "LocalText/conditionDesc162115", "revision": "29e57449010123eee9f9c6bf7f598acffd92723176592b9eef22e4eb1885f58b", "ptbr": "Foco insuficiente"}
+{"id": "LocalText/conditionDesc162116", "revision": "3ff1df4276e845631082f1ec440ee941d50f2022fe67d633e30f24febe2ced41", "ptbr": "Foco insuficiente"}
+{"id": "LocalText/conditionDesc162117", "revision": "fb73eb101359f3afd2738ca7fc9ac24dae33e23525c9124f0c7f5513fb7b5aa2", "ptbr": "Foco insuficiente"}
+{"id": "LocalText/conditionDesc162118", "revision": "2ac3b07ea9e03a2d5792d4fe028ecf97e61052d3d0656eb1a237cf2350ba5f4a", "ptbr": "Foco insuficiente"}
+{"id": "LocalText/conditionDesc162119", "revision": "084773c1c2a95e9d549313034ac71e08b978c3c040034029bc5c8aa09b312958", "ptbr": "Foco insuficiente"}
+{"id": "LocalText/conditionDesc162120", "revision": "9255c4e013cafb87b960bbb6c7d7d73594ddfc3241234c1f5d506607b631e73c", "ptbr": "Foco insuficiente"}
+{"id": "LocalText/conditionDesc162121", "revision": "18043592dd50aa5faa76dc7e6bc95a4dada1a5923d66ddd27d992c9179b02f51", "ptbr": "Foco insuficiente"}
+{"id": "LocalText/conditionDesc162122", "revision": "2d22c4c7d0ad634df97b80af7a339944742573d809d6abe7140cb23908ae9670", "ptbr": "Foco insuficiente"}
+{"id": "LocalText/conditionDesc162123", "revision": "dd0d85abd44213b97432a24a453b1c287869a404591972a8f3a6ec24b9d2575a", "ptbr": "Foco insuficiente"}
+{"id": "LocalText/conditionDesc173201", "revision": "143fa903614a945e1693e7cee6898d3c69b5431eb488b49d682e8774cd8cfbe8", "ptbr": "Pedras Devora-Almas insuficientes"}
+{"id": "LocalText/conditionDesc173202", "revision": "c53c127e48ad1f574df6ea9e415dd5680013c95ff9d75d79298fa643befefab2", "ptbr": "Pedras Devora-Almas insuficientes"}
+{"id": "LocalText/conditionDesc173203", "revision": "173e4109cd13bd8689b64c34e94195f7ef8fbe351f36243b22d89f87da15f52f", "ptbr": "Pedras Devora-Almas insuficientes"}
+{"id": "LocalText/conditionDesc173204", "revision": "f70b0b4326b3f9c53bc17544145e8fa5a45dff7d0f9a348010b0acee2a55f5cd", "ptbr": "Pedras Devora-Almas insuficientes"}
+{"id": "LocalText/createPlayer_wanjiazhuanshu", "revision": "638ffa5ceea1b94c920149936db16be26de8c25d3656ab0409b375d106f22fce", "ptbr": "Exclusivo do jogador"}
+{"id": "LocalText/cundangchuli1", "revision": "19c06849432dbfd8df0b4b8158ec0a49e06ee256c000d7f85c9353c017d4fbe5", "ptbr": "Processando o save: {0}..."}
+{"id": "LocalText/cundangshengji", "revision": "d008ffeef49053de4913db6e3d59034f0dd4672ac66cc43d1c2e0a173256c85e", "ptbr": "O save está sendo atualizado. Fechar o jogo agora corromperá o save!"}
+{"id": "LocalText/danmo1", "revision": "43dac224d3c02a59fbc7ac35a8db5332c8ff60bf74fbe41bd4f99afcd3d8f2a1", "ptbr": "Alquimista"}
+{"id": "LocalText/daoru_tishi1", "revision": "0867ce2a07f7b53791008f69ff4408fa3559c38d0820296985ce5b5ccf04c675", "ptbr": "Importar dados globais? (Configurações de teclas, níveis de dificuldade desbloqueados etc.)"}
+{"id": "LocalText/diff_nandu5tishi", "revision": "2876a5d00a05470c795937a1d9ec12d49ced7024fe1338e611995008f75a8d8c", "ptbr": "O modo Caos é extremamente difícil. Pode ser frustrante, então pense bem antes de escolher este nível de dificuldade.\\nEscolher o nível Caos?"}
+{"id": "LocalText/dramaDialogue_kuaisutiaoguo", "revision": "6d24f4e50c368f8b9ae49e83fd42eb926fb03c311d56c21337cf3a900aa730e0", "ptbr": "Você pode pular diálogos sem opções"}
+{"id": "LocalText/drama_dialogue22831", "revision": "f63106b4e2a6a4567d65b285299cd57612c4814208846d8d529ba7d903815a1c", "ptbr": "Se um dia a Seita exigisse que você sacrificasse a vida pelo bem maior, o que você faria?"}
+{"id": "LocalText/drama_dialogue22832", "revision": "e7b43f9f6a4209e9771108657adfcd2bfcf8dcd66020b4c4de1de15a7aa5837a", "ptbr": "Se a força do seu inimigo superasse muito a sua, qual seria o melhor caminho?"}
+{"id": "LocalText/drama_dialogue22833", "revision": "5a258498a22b4e8a2ab59f86db321f698acc4a6de0d15e5583c3fc376daeac93", "ptbr": "Se um dia um inimigo derrotado implorasse pela vida dele, você o deixaria ir?"}
+{"id": "LocalText/drama_dialogue22834", "revision": "764276e6cf427984a24822dcd9d6c40a98e8f8a9751bbfb65f2bb922832dbe77", "ptbr": "Se você visse uma bela mulher tomando banho numa nascente da montanha... o que você faria?"}
+{"id": "LocalText/drama_dialogue22835", "revision": "d7a9ca757ba960dfeb82d522e665ceaec82bd801f18378ca83d58c78806b85aa", "ptbr": "Se alguém que você odeia e que cometeu muitos atos malignos de repente percebesse os erros e começasse a fazer o bem, você deixaria o ressentimento de lado?"}
+{"id": "LocalText/drama_dialogue22836", "revision": "6a538886d592611051cc71642ab9f38b0ca8b907988663a5148e6b85c9018115", "ptbr": "O seu cultivo estagnou, mas você só tem 3 anos de vida. Persevera ou desiste e passa o resto da vida se divertindo?"}
+{"id": "LocalText/drama_dialogue22837", "revision": "39769230a9d702bb9bf330f99522c9fb5f653396527ca40565ea50865f6a5e0c", "ptbr": "Você encontra um demoníaco que quer ser seu amigo. Você deixaria as diferenças de lado e faria amizade?"}
+{"id": "LocalText/drama_dialogue22838", "revision": "050d39e8eaf6ea31156fb91c66bd032f46b33072d9569e967fff859a14ff3114", "ptbr": "Alguns dizem que Cultivadores devem se concentrar em uma habilidade só, enquanto outros dizem que devem aprender muitas para estar prontos para qualquer eventualidade. O que você acha?"}
+{"id": "LocalText/drama_dialogue22839", "revision": "6565e5756e0b352cd79ba7f919a11594e5fac781bc599824c5fd5307ac41ef10", "ptbr": "Se um dia o seu Mestre começasse um reino de terror, embora ele tenha sido gentil com você no passado, você cumpre o dever e luta contra ele, ou permanece leal e o ajuda?"}
+{"id": "LocalText/drama_dialogue22840", "revision": "c1261082777f62ca123926b7114535aa6f8d29de64e1d67866c02930fe0989a8", "ptbr": "Um membro da sua família direta e o seu amor caem no Poço do Demônio ao mesmo tempo, mas você só pode salvar um. Qual dos dois você salva?"}
+{"id": "LocalText/drama_dialogue22841", "revision": "6fcec67139789c568911cd1b40e17032102d865abc16a0a0842724774fbf21b7", "ptbr": "Cultivar é um caminho duro, cheio de engano e morte. Se você pudesse voltar no tempo e viver uma vida cheia de felicidade, faria isso?"}
+{"id": "LocalText/drama_dialogue22842", "revision": "b0c6e3292edc6df75b6ef5862e9490d1ee9a9311856db8dbbc15d1821f3752f2", "ptbr": "O que veio primeiro, o ovo ou a galinha?"}
+{"id": "LocalText/drama_dialogue22843", "revision": "38ef33f14c62cce1e4398c9d4fd6f0037c469522c808be070067802b67813bf1", "ptbr": "Um velho está fingindo estar ferido. Quando alguém estende a mão, o velho acusa a pessoa de tê-lo ferido e exige compensação. As gente estão relutantes em ajudar hoje em dia. Quando você vê alguém pedindo ajuda, o que faz?"}
+{"id": "LocalText/drama_dialogue22844", "revision": "298ea233647f47561c36de6ba0132498ba0cf87fe1e23cd47f654ef2c2c407ae", "ptbr": "Alguns dizem que o Caminho do Cultivo é um teste de força individual, enquanto outros dizem que alianças são importantes. O que você acha?"}
+{"id": "LocalText/drama_dialogue22845", "revision": "ba5d837ff43dd09bedd24109a759ffbde13bc971448f2179399ea9cf6e8d00b6", "ptbr": "Alguns dizem que o Caminho da Imortalidade é decidido no nascimento, enquanto outros dizem que é preciso perseverança para abrir caminho. O que você acha?"}
+{"id": "LocalText/drama_dialogue22846", "revision": "d9718d297439a91ffe388a6c765b3480c7448486c426794628cf24ca97573348", "ptbr": "Se você visse um corpo morto na estrada, o que faria?"}
+{"id": "LocalText/drama_dialogue22847", "revision": "85fc52c00a9326863b3e3d282fd0b66b7c2300aa0c5b6fbf0831ee2e999fa767", "ptbr": "Alguém está morrendo na estrada. O último desejo dele é entregar uma caixa a uma certa pessoa, e ele pede a sua ajuda. O que você faz?"}
+{"id": "LocalText/drama_dialogue22848", "revision": "719032ee2b5a71dcedbbef39cde06feea0136363c018ffb36759f4215f6b70c9", "ptbr": "Para romper ao estágio seguinte, você precisa passar por uma provação de raio. Há milhares de civis ao redor; se você continuar, eles certamente morrerão. O que você faz?"}
+{"id": "LocalText/drama_dialogue30219", "revision": "4bc2487fec7928c2fb1d507b9ab361da0afa1da26ef6487546fdd5523ad865f5", "ptbr": "Traidor imundo, você vai pagar hoje! MORRA!!!"}
+{"id": "LocalText/drama_dialogue6210401", "revision": "8831ca4df1418b3bd20751a473bafe9eb07d49da78cbde323fc17e8efad3d786", "ptbr": "Ao seu redor, tudo se desfaz como papel na água. As imagens desaparecem. Você acorda com um grito e percebe que tudo não passou de um sonho..."}
+{"id": "LocalText/drama_jibalaile", "revision": "88e248002b9d0f640e4db428ba0b91eeee3a9c510260f89ff7ba28b763cc697c", "ptbr": "O Rei das Galinhas Chegou!"}
+{"id": "LocalText/drama_lisilaiye", "revision": "8a77b191e8817fc66f6a9c4c36e5bbdad8120f1f5e392a23721eef30cc37b88e", "ptbr": "O Jo Chegou!"}
+{"id": "LocalText/effect_desc7000391", "revision": "821367b1f56f436daa4f2ae66defbac160374eee769072efb743e520f64b7d28", "ptbr": "Você recebe 1 camada de Sombra de Espada cada vez que causa dano. A sua próxima Técnica Suprema acionará Sombras de Espada I quando houver camadas suficientes."}
+{"id": "LocalText/effect_desc7000401", "revision": "7164ab29c4a3b12ea73769a1683a1d9025e584e0de1da040974e948721dd83c9", "ptbr": "Você recebe 1 camada de Guarda cada vez que recebe dano. A sua próxima Técnica Suprema acionará um escudo quando houver camadas suficientes."}
+{"id": "LocalText/effect_desc7000411", "revision": "37d380201261f934b9dba07c8f4f1e12ea9a0d06fd67a32399a596699a55a8db", "ptbr": "Você recebe 1 camada de Luz Estelar cada vez que mata um inimigo. A sua próxima Técnica Suprema acionará um raio de luz estelar quando houver camadas suficientes."}
+{"id": "LocalText/effect_desc7000571", "revision": "5af4e71486ac3d2a2de0b48a715e4452ff749f4cf42ac1f91e8962172783c13d", "ptbr": "Você recebe 1 camada de Sombra de Espada cada vez que causa dano. A sua próxima Técnica Suprema acionará Sombras de Espada II quando houver camadas suficientes."}
+{"id": "LocalText/effect_desc7000581", "revision": "c1828ff88d2f32f67d7a9306e062c63a5afed726c987a58bddbc0530da306343", "ptbr": "Você recebe 1 camada de Guarda cada vez que recebe dano. A sua próxima Técnica Suprema acionará um escudo quando houver camadas suficientes."}
+{"id": "LocalText/effect_desc7000591", "revision": "ac15fa2565b12549824af5ea3a57101284087fd70eaaaa9d1ff2d9e9aab127c6", "ptbr": "Você recebe 1 camada de Luz Estelar cada vez que mata um inimigo. A sua próxima Técnica Suprema acionará um raio de luz estelar quando houver camadas suficientes."}
+{"id": "LocalText/effect_desc70010122", "revision": "e047da7855b2190973602294f07de3b3484732157b6dea40d013a968e99a04a4", "ptbr": "ATQ +&700101_zjgj&"}
+{"id": "LocalText/effect_desc70010123", "revision": "08730236b65208f3bec15d7dca518eb1def697b80b2df77c68f2eabcfae5be25", "ptbr": "ATQ &700101_jdgj&"}
+{"id": "LocalText/effect_desc70010252", "revision": "2eae11cfa3704d693474703465fc39ce55494b4b47aa8fd88d5394f81112f352", "ptbr": "ATQ +&700102_zjgj&"}
+{"id": "LocalText/effect_desc70010253", "revision": "ae8660e1ef4ae1d4f48bffe9203d049e667257a97474bf00936927cf185c760d", "ptbr": "ATQ &700102_jdgj&"}
+{"id": "LocalText/effect_desc70010372", "revision": "577c6ccdb3e3dfcbca53a476ef24284e14e755b10b3ed3ad365506ad5e30317d", "ptbr": "ATQ +&700103_zjgj&"}
+{"id": "LocalText/effect_desc70010373", "revision": "054551406efa46f01a09c17ad7cbb52c58b0d6c49e935eaeef45f77a79122dd0", "ptbr": "ATQ &700103_jdgj&"}
+{"id": "LocalText/effect_desc7001047", "revision": "bdfcec48c28282840bc2d03259d29950a6a51d2631e93693914f74a8ba1adf5c", "ptbr": "Vitalidade Máxima +&700104_tlsx&"}
+{"id": "LocalText/effect_desc7001058", "revision": "11f36d2ad5cc433ba2a423edd147005b8166bc18a2512dc2e7b10b2460b5f372", "ptbr": "Vitalidade Máxima +&700105_tlsx&"}
+{"id": "LocalText/effect_desc7001069", "revision": "64e6bf1e90f34a7bc57c0d56dd549cf5816da5f3d5bb2839bdc341e09173b749", "ptbr": "Vitalidade Máxima +&700106_tlsx&"}
+{"id": "LocalText/effect_name70002713", "revision": "25e37cf623069e4a3726b28645fee963b4c9746a832410d116e4ee9f83b23c38", "ptbr": "Legado do Imperador: recarga"}
+{"id": "LocalText/effect_name7000391", "revision": "28f624a1d599ceb1a7ea4bffd257df1532241d517d01f383bd9ad9166a2fce68", "ptbr": "Sombra de Espada"}
+{"id": "LocalText/effect_name7000401", "revision": "845f6ab5193b6e5f1276e0950ecc80c7054cce8e77e2a11ce34791a5b8361c64", "ptbr": "Guarda"}
+{"id": "LocalText/effect_name7000411", "revision": "c759541c3f92929eb9ab79f89d11d8b6943619dc338384b4b9f0fc43470a61b5", "ptbr": "Luz Estelar"}
+{"id": "LocalText/effect_name7000571", "revision": "27a99b20f9cd629a0888b12c2b558488640de01f62c04c826afd41ef93383243", "ptbr": "Sombra de Espada"}
+{"id": "LocalText/effect_name7000581", "revision": "2f2db29317d5f583ec293b8318f9150db5a575d7637e5437edc25fedec4060cb", "ptbr": "Guarda"}
+{"id": "LocalText/effect_name7000591", "revision": "b1d8888458f684f13f1559db8eafa54abcd9c0f2917762bdb9627ccc8afeaff3", "ptbr": "Luz Estelar"}
+{"id": "LocalText/elderName1", "revision": "bcb60e156facfe1ebbbd6faeeecfe966a82e435ae10043f7c08343e108c1fccd", "ptbr": "Jiaolong"}
+{"id": "LocalText/elderName2", "revision": "64417565ee5364c1877c52a4d2a257e70d959f13d5c57a240d9f20af4acbada0", "ptbr": "Gouchen"}
+{"id": "LocalText/elderName3", "revision": "ec9c4c1e9f3f37c0d862971760fd434aad34443f37497bbb076c0354645ca0cd", "ptbr": "Xuangui"}
+{"id": "LocalText/elderName4", "revision": "dccd3603596a6d6de823145e400d355ba99de8a075e0fe7d4fc676f88e01103c", "ptbr": "Luwu"}
+{"id": "LocalText/elderName5", "revision": "692adfcbf9325e77fe06478894b210792a5b0942ef25d82c55e4eec58e8cf940", "ptbr": "Chongming"}
+{"id": "LocalText/elderSkillDesc1", "revision": "48946c639fb7b66dd00a7bd94827b800b60bcbc8618a372a4ade5218b8d72840", "ptbr": "Em combate, cada vez que você usa uma Técnica Especial, o seu dano aumenta em &27100_tssh&% (até &27100_tssh|x27100_djcs|f0&%)."}
+{"id": "LocalText/elderSkillDesc11", "revision": "c2241977412e3bde1ae86c666658ad520e9754582ef9015d2fa24590fb003289", "ptbr": "ATQ +&27101_tsgj&"}
+{"id": "LocalText/elderSkillDesc12", "revision": "2e8c99d37a8f9f9f48aa0a74bb10cb252ee713e8128af9835e10ea1572a600cd", "ptbr": "ATQ +&27102_tsgj&"}
+{"id": "LocalText/elderSkillDesc2", "revision": "bfbe7629c8715bb71d1c372f50fec0b17fd3399c21bcd03242869649af34144e", "ptbr": "Em combate, um selo aparece sob um inimigo aleatório a cada &27200_cfjg&s. Cada selo dura &27200_cxsj&s, e inimigos selados não podem conjurar Técnicas de Movimento."}
+{"id": "LocalText/elderSkillDesc3", "revision": "155369150daabd15ab3ab384b5d76d307892f91968a92d74917d32a0e1208ddd", "ptbr": "Em combate, depois de cada (&27300_ljsh&% da sua Vitalidade Máxima) de dano recebido, você acionará o Casco de Xuangui, reduzindo bastante o dano recebido por &27300_cxsj&s. Este efeito não pode ocorrer mais de uma vez a cada &27300_nzcd&s."}
+{"id": "LocalText/elderSkillDesc4", "revision": "6731e03c041da9db9dd3c254faea1de328ca40538f897dc7457f0b22969ff794", "ptbr": "Em combate, cada vez que você usa uma Técnica de Movimento, a sua Agilidade aumenta em &27400_tsys& (até &27400_tsys|x27400_djcs|f0&)."}
+{"id": "LocalText/elderSkillDesc5", "revision": "da5ed5f951c5d93d02dcffb86fdecf1b108ea56fc55970b31c671b85933bc5ec", "ptbr": "Cada vez que você entra numa sala nova com menos de &27500_tllj&% de Vitalidade, recupera instantaneamente &27500_hftl&% de Vitalidade."}
+{"id": "LocalText/email_shanchusuoyou", "revision": "2edad7547b85c0caaffd04aaeb14e0561406eb2d9c130b8730cd62a1b7bfbc3e", "ptbr": "Apagar lidas"}
+{"id": "LocalText/email_shanchutishi", "revision": "8c5405e3fcc6f9578c5d744049d9e2b2d114352f2391048e036dd9401554e780", "ptbr": "Apagado!"}
+{"id": "LocalText/gamePlan1", "revision": "f04157963bda4c671b5c5cf6341daf945398e79277d640955de53f2ef0c3ae2a", "ptbr": "1. Corrigir todos os grandes bugs do jogo.\\n2. Adicionar mais aventuras.\\n3. Reinos novos: Formação da Alma e Iluminação. Lançar a história principal: Kuafu Persegue o Sol."}
+{"id": "LocalText/gamePlan2", "revision": "6c43b97e4696b86d777f8d4caa329000f68e7e7636e7fa2d8c01b53e60dfc625", "ptbr": "1. Recurso novo: forjar Artefatos.\\n2. Alfa da Oficina dos jogadores (cancelado nesta versão por problemas técnicos. O recurso da Oficina será adiado.)\\n3. Recurso novo: reescolher a habilidade de Destino Reescrito.\\n4. Recurso novo: trocar de roupa.\\n5. Otimizações do jogo."}
+{"id": "LocalText/gamePlan3", "revision": "5d00c59b598850c8e30358a736a2c66fa1040d3ee7a53a6e84e84441cd2b4f9f", "ptbr": "1. Otimização: mecânica dos Espíritos de Artefato.\\n2. Redesenho: mecânica das seitas.\\n3. Nova organização misteriosa aparece.\\n4. Recurso novo: NPCs Escolhidos pelo Céu."}
+{"id": "LocalText/gamePlan4", "revision": "d168a217c134829ab425798f5cb7e3b696fe4a15c36af7fbddca7a2e70769f02", "ptbr": "1. Patch do Olho da Providência, ativando o Artefato Olho da Providência.\\n2. Funções de animação e expressão dos NPCs."}
+{"id": "LocalText/gamePlan5", "revision": "b88ee88ec12c4f24d8a6ea566de2caf029b8a71d15a6896bba50554b3f714ad3", "ptbr": "Ferramenta de MOD vers. 1.0 BETA: os jogadores poderão criar aventuras, histórias, eventos, personagens, monstros e masmorras."}
+{"id": "LocalText/gamePlan6", "revision": "9d4e4e7d4a7f8e8a8899ce7b7acf061aedbc2ab75a30f09065951fee9bcc93a5", "ptbr": "1. Reinos de Ascensão e Ascensão plena abertos; história principal Xingtian Empunha o Machado e o Escudo lançada.\\n2. Novas técnicas avançadas adicionadas (Técnicas Mentais herdadas, Artes Celestiais).\\n3. Aliança Imortal adicionada.\\n4. Onda de Monstros e desafios dos Santuários Imortais adicionados.\\n5. NPCs Demônios Sombrios adicionados."}
+{"id": "LocalText/gamePlan7", "revision": "ccabe11d309847b430db92488de34e7408218c28ea32f55d8dacf705c99a4bcd", "ptbr": "1. Artefato novo: a Cabaça Mítica. Permitirá aos jogadores coletar almas de monstros e refiná-las.\\n2. Alquimia otimizada. Agora as funções básicas de um Alquimista são jogáveis. (Adicionaremos mais Elixires no futuro)"}
+{"id": "LocalText/gamePlan8", "revision": "2f966d49e12d22878e5850fcffc23a74a4cd25b81db4597afbdb3bf99eb4e0fa", "ptbr": "1. Montanha Tian Yuan desbloqueada.\\n2. Oficina dos jogadores vers. 2.0: os jogadores poderão participar de designs e melhorias de jogo mais complexos.\\n3. Talismãs disponíveis.\\n4. Feng Shui otimizado."}
+{"id": "LocalText/gamePlanTime0", "revision": "82b82ecde5ee1d2ec55e4d99970e1a583c99459c0694af1179317688f976fd26", "ptbr": "Seguir a ordem"}
+{"id": "LocalText/gamePlanTime1", "revision": "51cb08ae3e26033b2996fc7bed4da3337f8d8fbc3832f8a1ae888b7740d25b22", "ptbr": "Já atualizado"}
+{"id": "LocalText/gamePlanTime2", "revision": "1813d31bf8f2e6785e18d9010576ecf205a194332bec5b89e978e23f83e6ffaf", "ptbr": "Já atualizado"}
+{"id": "LocalText/gamePlanTime3", "revision": "59f31c9e916be7b65e9ad0a56456bccbac8a181cad103812571685dbcd1e091c", "ptbr": "Já atualizado"}
+{"id": "LocalText/gamePlanTime4", "revision": "d33759f7a5a246df415f03c5d4231c392800525aa70fa1a06ccac65c86de2ed0", "ptbr": "Já atualizado"}
+{"id": "LocalText/gamePlanTime5", "revision": "24e481e0364beff97e0716c228ff17da3a6c2daa1876b0ec5ebf76fd161a8713", "ptbr": "Já atualizado"}
+{"id": "LocalText/gamePlanTime6", "revision": "6a997817149a53641f5437f4ab7908d5c7d48606c5d46ca8344230e428044119", "ptbr": "Já atualizado"}
+{"id": "LocalText/gamePlanTime7", "revision": "6d8416922ea87ec8ff2b71cbc61afd17079457b9885a82a4dcdcb2aa806ed78f", "ptbr": "Atualizado"}
+{"id": "LocalText/gamePlanTime8", "revision": "47d8f26f2e1fe3e72e8309cce17461d496843e9ce430ce910dbc6b8e26d63f3b", "ptbr": "Atualizado"}
+{"id": "LocalText/gamePlanTime9", "revision": "553d35a6fc7febae5a333fe25cf635bdc3b9a9228170cada23ecee36c763ecef", "ptbr": "0"}
+{"id": "LocalText/gamePlanTimeNext", "revision": "9010bbd977f6f9760f5f20c77d05a39b935efac8d567991ad8ef0ab978ade618", "ptbr": "Próximo"}
+{"id": "LocalText/gamePlanTimeTip", "revision": "74e5ded23060e9231c130547cc8f34e562564ffb0ff091cece819e69d30b9277", "ptbr": "Data planejada de atualização: {0}"}
+{"id": "LocalText/game_baochunshibai", "revision": "023bf8d5b48842e64bd5b31891b69af25ba31cd893552ed7d7fe955b5228e15c", "ptbr": "Falha ao salvar o jogo. Tente de novo."}
+{"id": "LocalText/game_baocuncundang1", "revision": "4e88f68b89a319af3e163877aa9147abadff1ce1570f2a42b2f81ebe713210d5", "ptbr": "Escolha uma pasta para armazenar o seu save."}
+{"id": "LocalText/game_baocuncundang2", "revision": "089ebcd0aaaaf971ea6f2efaaa352e2cc1370e1edaa38e5d8d4cdc54db59fec9", "ptbr": "Saves exportados!"}
+{"id": "LocalText/game_baocuncundang3", "revision": "ea4bc120d0ccc13a9490a9b38b6d2a75ad8d6ecbfd105b5fecd0b7ad808163f1", "ptbr": "Selecione a pasta: CacheData!\\nPor favor, selecione a pasta: CacheData!"}
+{"id": "LocalText/game_baocuncundang4", "revision": "852545916bbe325e9661eb7b0c54b12c12314ac184cec300e5f9930456eed686", "ptbr": "Saves importados!"}
+{"id": "LocalText/game_baocuncundang5", "revision": "3fedd5b5c538f6137aa30641e2753d6042d756c18a4becdeb2e79da72e23049d", "ptbr": "Nenhum save encontrado no seu armazenamento local!"}
+{"id": "LocalText/game_baocuncundang6", "revision": "1f2a3b2b4bfd4f41a0803143434ae00d76262a63df272db9a178ae8a3cc33831", "ptbr": "Nenhum save na pasta selecionada!"}
+{"id": "LocalText/game_baocuncundang7", "revision": "3bb12f80a4b8d39519601b08787dcc90e6064926ca0a20c1db9c0449754d776e", "ptbr": "{0} save(s) serão importados. Você não tem espaços de save suficientes. Apague alguns saves atuais antes de tentar de novo."}
+{"id": "LocalText/game_baocuncundang8", "revision": "758649ac9522d9ae90ff2ddf866a5cecdfc2f6d47b22a3d5e8996c1bfbb5fa6e", "ptbr": "Por favor, selecione a pasta: CacheData!"}
+{"id": "LocalText/game_daochucundang", "revision": "d3c00e3df169d128c1a82509ef641fce7e80e7553cdf1522cead0b332d225dfd", "ptbr": "Exportar saves"}
+{"id": "LocalText/game_daorucundang", "revision": "dd4f97eb1dac9cf3d2f0e02959c7cbaa27c3cf0412ce80f8e34beb052edb9511", "ptbr": "Importar saves"}
+{"id": "LocalText/game_gengxinyouxi2", "revision": "bd8948bc115d648dc72eec44f083fc66fb120bd7093dcacd55de74f3ab9fcef8", "ptbr": "Atualize o jogo para a versão mais recente!"}
+{"id": "LocalText/game_kongjianbuzu", "revision": "d563888c822021a44a95559af5f120b3a434bea5090728f96f4bf06f53efc2c3", "ptbr": "Espaço de armazenamento insuficiente. Falha ao salvar o jogo!"}
+{"id": "LocalText/game_shiquqiyun", "revision": "5c2c1921061e4217106ef95c26d0b6b45878d669cf7db7f59433f9cb37866f5b", "ptbr": "Destino perdido"}
+{"id": "LocalText/game_shuxingyiman", "revision": "3f01553c9ead24e3463a7f0654384ef4ff001678b6ab9676f6c643b0b49b4151", "ptbr": "(Cheio)"}
+{"id": "LocalText/game_tiaoguo", "revision": "026b29050a9ad508c7620abbf33c5cf00cde651074bdab4bc215bdcce6251240", "ptbr": "Pular"}
+{"id": "LocalText/game_tiaoguo2", "revision": "cf0bc7cdf16eed399f37a460af7aeed12d7b731967752c18fc9b2fa637f047c1", "ptbr": "Pular"}
+{"id": "LocalText/game_tiaoshirizhi", "revision": "e0d975a3fb878b1206b0b18958a37609cbed65f3430997ec5bf46033b1cfb0ba", "ptbr": "Exportar log de depuração"}
+{"id": "LocalText/item_cangbaotushiyongtishi", "revision": "7e158a72b5cfeb8565aa6918a38feb2b631687649a54db9764a92a08a0e2d117", "ptbr": "Gastar Pedras Espirituais para infundir Energia em {0}?\\n<r>{1}</r>"}
+{"id": "LocalText/item_cangbaotutishi", "revision": "05508589c9379b7597dca1936577b2652f30d16ef4fc66b05cb78c5524439bd4", "ptbr": "Localização marcada: "}
+{"id": "LocalText/item_shouxunshibai", "revision": "6bc8c4c72c5b20cb4f767a810c4c5bbdea922eca6f0f7c533aa72d0822529bcd", "ptbr": "Nenhum espaço especial encontrado!"}
+{"id": "LocalText/item_tansuotishi1", "revision": "24ae615e859d834106bf7fada99b970e3e3a7708f6933197e19aa9d51c58b325", "ptbr": "{0} não pode ser usado aqui!"}
+{"id": "LocalText/item_xinqiangjianshao", "revision": "c5c88148b0d604b71f7d82a7038e8b639e29ffea3058938cd919e4d405ba8b85", "ptbr": "(Você não tem interesse em {0}. O seu Humor {1}.)"}
+{"id": "LocalText/jinrumijingxiaohao1", "revision": "f9b51f4ad5f949065a0ad0f5040d337279c30c7422c10ec7766c192231d152da", "ptbr": "Gastar 500 Pedras Espirituais para entrar?"}
+{"id": "LocalText/jinrumijingxiaohao2", "revision": "ea4963b57a6cc5aaa1d7482ae785b91e50009400528b62627e3de7009c06bad1", "ptbr": "Gastar 1000 Pedras Espirituais para entrar?"}
+{"id": "LocalText/jinrumijingxiaohao3", "revision": "a8ca9fe71e99ed74c3ed39647688dc4f093f4ff5bc511f377c856a9d95ec3846", "ptbr": "Gastar 1000 Pedras Espirituais para entrar?"}
+{"id": "LocalText/jinrumijingxiaohao4", "revision": "9575cd6726ba0350f7e89179e3a610da0cd9c9feadef3eae864093e306e051bf", "ptbr": "Entrar agora?"}
+{"id": "LocalText/jinrushihuntaxiaohao1", "revision": "aabc5a35c60ab5085f9a7882a1d9684c6943f2ac32f97c5baaac561ed4133280", "ptbr": "Entrar no Pagode Devora-Almas?"}
+{"id": "LocalText/jinrushihuntaxiaohao2", "revision": "68dd7e0cdb81ea45a61c2e8aca09c97977915a8aeaeb54d556715160a2750b42", "ptbr": "Entrar no Pagode Devora-Almas?"}
+{"id": "LocalText/jinrushihuntaxiaohao3", "revision": "4c3f6526d5b0bc90cd949fd230b0abb7a435dccbdc987240fe78d14a60ea1d7c", "ptbr": "Entrar no Pagode Devora-Almas?"}
+{"id": "LocalText/jinrushihuntaxiaohao4", "revision": "de30f7c251fa574ba061f442dcaf2de314a51d86ce2a792fb8b15d3fc14a2436", "ptbr": "Entrar no Pagode Devora-Almas?"}
+{"id": "LocalText/liandan_cailiaotishi", "revision": "7b63819a84b9f9e437f77905982df1e1652dd1c10a345c7eca523b41e34b3f84", "ptbr": "Esta Fornalha não aceita materiais {0}!"}
+{"id": "LocalText/map_shoucizhuru", "revision": "bae76cb2444361b87f468e5c0c104fdd3756751c71ff07511ad421acf39fda20", "ptbr": "Primeira infusão"}
+{"id": "LocalText/map_yiman", "revision": "c06763ee64636d249df7d90259f99a824ed455a979ca870e61999eca1f749a9b", "ptbr": "Cheio"}
+{"id": "LocalText/martial_shentongyulantishi", "revision": "46a50752a8ae0d83347edbec74c7e45e07620676c8c830b5b568f3d8133f6e10", "ptbr": "Pré-visualização de Técnica Suprema indisponível."}
+{"id": "LocalText/matchFight_benlunduizhen", "revision": "8f611429fa9dbdc6dcfa60d228650b910e346b516f4de0c9d5a06473aee55d5c", "ptbr": "Chaves"}
+{"id": "LocalText/matchFight_duizhan", "revision": "0c6474050e8ebb0fbb1ec8bc30d9c82f8352c812e27226e0580ef7e4e275f9b3", "ptbr": "<r>Duelo</r>"}
+{"id": "LocalText/matchFight_duizhenzhong", "revision": "b4dd242fb2739e08bcfade82a354d1090d7e71fb4ff72c19b5cad567b505f174", "ptbr": "Em luta"}
+{"id": "LocalText/matchFight_jieguo", "revision": "8b352df0635f9688c5a53f8f1367e586af3f021c76865ddeba87cf1c80a1f75e", "ptbr": "Resultados"}
+{"id": "LocalText/matchFight_jinruxiayilun", "revision": "e4af710c45dc1dc38a320451e461be30e895b50e70e599764aa9e3bb58089f53", "ptbr": "Próxima rodada"}
+{"id": "LocalText/matchFight_kaishizhandou", "revision": "be1e3e224aea0b6ad8babae95fb6b6bae8371b69518a86e7945a03b4e4650231", "ptbr": "Lutar"}
+{"id": "LocalText/matchFight_likai", "revision": "e0d2c81c1d1ebe228f93d01d38b7ee4e5c5c7d63c168bd9bacb5e63bf5e4c4ef", "ptbr": "Sair"}
+{"id": "LocalText/matchFight_lunkong", "revision": "06cf16d60d1549425985daa7f691e4f5589eec46591f2fed02db597aaf5e8a2a", "ptbr": "Rodada de bye"}
+{"id": "LocalText/matchFight_xiayilun", "revision": "2a6a1a60f95170a2f67c44133f59d98620c88d560f2566e142c5c94a7ea61d11", "ptbr": "Próxima rodada"}
+{"id": "LocalText/miji_zhuangbeizhong", "revision": "283ac0492c310de60992f4809f4c8039dbb12e8e11c451252acfa71782ae6695", "ptbr": "(Equipado)"}
+{"id": "LocalText/mijingxiaohao3", "revision": "4e1e62a26907d4a8ab7bce92066210a1ea84ed215c90937629bc5936f45dbbed", "ptbr": "Entregar Fruto Espiritual x3"}
+{"id": "LocalText/mijingxiaohao4", "revision": "799314aaeab680bb624f07208d8560d2e578b1ba36f19c50619c448b9e4f13c8", "ptbr": "Entregar Fruto Espiritual x5"}
+{"id": "LocalText/minmap_biaoji1", "revision": "6ca1ffbf4c223c2f6e759096c371acb0dc9b5acc948d7c911ad36ab569309afb", "ptbr": "Marcar"}
+{"id": "LocalText/minmap_biaoji10", "revision": "758f071d32cbde00674f8d31a78196022e20eeb18b6d0aca2c9f0205717975c2", "ptbr": "Marcado!"}
+{"id": "LocalText/minmap_biaoji2", "revision": "b13063f4779160fac775e0e0c74e208a434a434774dafa9dc6371323f92cb9d0", "ptbr": "Remover marca"}
+{"id": "LocalText/minmap_biaoji3", "revision": "ceacfeb92c1ea7ab76a95c477cea9d79a8f4310359492d62228ccb44f5d14f25", "ptbr": "Marque NPCs para ver as localizações deles no Mapa Regional.\\nCusto: {0} de Vigor\\nFoco usado: {1}\\n(Usado: {2}/{3})"}
+{"id": "LocalText/minmap_biaoji4", "revision": "e3cf979c9137c273a2de143433ec379407a00e5a471d4ab3fbbecbd33402d798", "ptbr": "Remover marca\\n{0} de Foco serão liberados\\n(Usado: {1}/{2})"}
+{"id": "LocalText/minmap_biaoji5", "revision": "f26a59ea9ac15e9b9ae7c9ae95f1a0c81aba223dadd018aaabc9f7d9a9ad397a", "ptbr": "Foco Máximo"}
+{"id": "LocalText/minmap_biaoji6", "revision": "442cf8f3496f2fd8063a342b51d608feb4cea7b8ceee0c8b3e9ef80cd41c9e97", "ptbr": "Marcado"}
+{"id": "LocalText/minmap_biaoji7", "revision": "1863bf7e7341aaabc2866d12fd1e8b5b1611d95fe72decbba78d9e440b17d665", "ptbr": "Usado"}
+{"id": "LocalText/minmap_biaoji8", "revision": "20af57d089aebb0dd5ccb39f0569fd5a1f063db85e1069dee47ef55b1ebc789e", "ptbr": "Marca removida!"}
+{"id": "LocalText/minmap_biaoji9", "revision": "1036531e14249973eff8c01282230d5ce422357c9135f517ad7eee39631d48af", "ptbr": "Foco insuficiente"}
+{"id": "LocalText/modConditionTitle_acSchoolPost", "revision": "b577895d4abf165c2735ba6fc4987e2af22c5d76da41fbc2523014cd86ad1b73", "ptbr": "Busca na lista de relações de um personagem especificado um NPC com o cargo de Seita mais alto que não seja mais baixo que um Cargo especificado. Se houver, define o NPC achado como C (o NPC-C fica disponível para condições subsequentes)"}
+{"id": "LocalText/modConditionTitle_acScreen", "revision": "99212c2fc0a04c9896d91161c2dba28030ac0690939f35287efeaaeb0efd6b78", "ptbr": "Busca na lista de relações especificada de um personagem especificado um personagem que atenda a uma certa condição. Se houver, define o NPC achado como C (o NPC-C fica disponível para condições subsequentes)"}
+{"id": "LocalText/modConditionTitle_askAppellationType", "revision": "eafd4592fed6d96513382c439af8d2ae78ec646c6d44c1f9f1c5b3ce40a542c7", "ptbr": "Verifica se o personagem especificado tem um Título Taoísta do tipo especificado"}
+{"id": "LocalText/modConditionTitle_attrs", "revision": "946d24070ea3fb6cc6b67cb1f735470eee1695934ea1f694d3d9d0deb946d404", "ptbr": "A soma dos atributos especificados não é mais baixa que o valor especificado"}
+{"id": "LocalText/modConditionTitle_bcRelationType", "revision": "1eec6aa6dcd37dd8fd1cc2d163280648a3c10d6014584a7dd42c30f59f70dc53", "ptbr": "Busca na lista de relações especificada do NPC-B um NPC que tenha a relação especificada com o NPC-A. Se houver, define o NPC achado como C (o NPC-C fica disponível para condições subsequentes)"}
+{"id": "LocalText/modConditionTitle_containsArea", "revision": "08a7a16ebbfb50bd6853940c2b65c220d54d48e9e4021c63f104f30d6f1432c2", "ptbr": "Verifica se uma área de losango ao redor do personagem se sobrepõe à área especificada"}
+{"id": "LocalText/modConditionTitle_dramaInfoValue", "revision": "5c6a2e287dfa02c5d4c15ec161247f3a32b1d7ee39b87365004c2eada4e507b4", "ptbr": "Se Kuafu existir, verifica o estado atual de Kuafu"}
+{"id": "LocalText/modConditionTitle_dungeon", "revision": "981aba330a6c1b2fb2e115f3b071c5488b1e7321ba531c45929f3280a1b97a80", "ptbr": "Verifica se o jogador está na masmorra do ID especificado"}
+{"id": "LocalText/modConditionTitle_haveSprite", "revision": "531ea8f3648d374c703b3afa89596a6aa6c81d641e4e07e37271d9b1e35b0792", "ptbr": "Verifica se o personagem especificado tem um Espírito de Artefato especificado"}
+{"id": "LocalText/modConditionTitle_isResourcesPoint", "revision": "7a3452f389904405e1f69a50bc4803d1189268eee2d87d0f7ddad34c57857068", "ptbr": "Verifica o tipo de ponto de recurso de Seita na posição atual do jogador"}
+{"id": "LocalText/modConditionTitle_isSpriteEquipted", "revision": "79d49c1093647eec9e64e63122ffccc0cf763f3bf9b659037d35f053dd020ff2", "ptbr": "Verifica se um Espírito de Artefato especificado foi combinado a um dos Artefatos equipados do jogador"}
+{"id": "LocalText/modConditionTitle_lastItemEffectType", "revision": "8e32bdb36b5f38323f6c77d2c7a43dbcdd2f9c2fcbb96d312c665ff7cccaaef1", "ptbr": "Verifica se o último item selecionado é do tipo e da raridade especificados (pelo comando: abrir interface de seleção de itens)"}
+{"id": "LocalText/modConditionTitle_lastItemID", "revision": "71694c52b587c4744176301fc0443d261d43dc96eda1c3b44a9f45c5f727ae24", "ptbr": "Verifica se o último item selecionado é o item especificado (pelo comando: abrir interface de seleção de itens)"}
+{"id": "LocalText/modConditionTitle_lastItemLevelType", "revision": "5609d73fe85ee4437d2b7d7084629ee8cb3b6e80e741027d6f2659aa97556aae", "ptbr": "Verifica se um item entre os últimos itens selecionados do tipo especificado é da raridade especificada (pelo comando: abrir interface de seleção de itens)"}
+{"id": "LocalText/modConditionTitle_moreDialogue", "revision": "3cd887c3d5faf7d38f1bd9e338345f4067a8704125f49143e3a44238c7362d80", "ptbr": "Busca enredos acionados um número especificado de vezes numa série de enredos, ou os que não foram"}
+{"id": "LocalText/modConditionTitle_roleElder", "revision": "43b20abbd693a3ea93fb92930836e43d2ea0e96f095a1294ac699775d0938885", "ptbr": "Verifica se o jogador ativou uma Alma Divina especificada"}
+{"id": "LocalText/modConditionTitle_schoolTask", "revision": "abfdf5b0ee9765496c79ee4c9d509047fa6efd3bf37ea2bbb429a368ad556e50", "ptbr": "Verifica o estado da Missão de Seita do jogador"}
+{"id": "LocalText/modConditionTitle_skillGrade", "revision": "f7b20c1be26529d9137c6fd8d6bbe98c31eb65ddac35e1ab6ae49e417e28ff12", "ptbr": "Verifica se a Técnica Marcial do tipo especificado alcançou a Proficiência especificada"}
+{"id": "LocalText/modConditionTitle_spriteClose", "revision": "ed3f5b61eb2072266fff6945082d52f8781638e4a7591c376f61d019e3dea85a", "ptbr": "Aumenta a Afinidade do jogador com o Espírito de Artefato (um coração por 60 de Afinidade)"}
+{"id": "LocalText/modCondition_askAppellationType_value3Name", "revision": "891895c347dc35995c392da420d42a5f085f0854a58cff2faa37ab5d5884c0f0", "ptbr": "Possuído ou não"}
+{"id": "LocalText/modCondition_attrs_value1Name", "revision": "133de4acefb130cdb44d349fde12eff0fc31a8b3483b0691c7a76c57d7754ead", "ptbr": "Soma de atributos não menor que o valor definido"}
+{"id": "LocalText/modCondition_bcRelationType_value1Desc", "revision": "c27d221f835329de84f049c523b63f89742ff843ac50e887512c23e6d7ffb79b", "ptbr": "Por exemplo: buscar na lista de Pares do NPC-B um NPC que seja o Cônjuge do NPC-A."}
+{"id": "LocalText/modCondition_bcRelationType_value1Name", "revision": "4c9848ed831de8bdd576cf97314fc48b7d94e0c73885ccd821c19655ad7ab3ae", "ptbr": "Busca todos os NPCs com a relação especificada com o NPC-B"}
+{"id": "LocalText/modCondition_bcRelationType_value2Name", "revision": "788ced472638bc89af4f2e8f2a6c4341af681342aaeb61037f6127f7fb69586b", "ptbr": "Se houver um NPC com a relação especificada com o NPC-A"}
+{"id": "LocalText/modCondition_containsArea_value1Name", "revision": "d39aeb28371ea9d4c5282a7e69c93b3fb9e2e95e75b365b0c849060210cf562c", "ptbr": "Área de losango"}
+{"id": "LocalText/modCondition_dramaInfoValue_value2Name", "revision": "d3445ca7e878f01d58356a68fb4cb6cea374d03a5a33f476bced4d5c9a141feb", "ptbr": "Valor de referência"}
+{"id": "LocalText/modCondition_lastItemEffectType_value1Name", "revision": "45f68a7ebea899d758e85b7556e4e9bb0de4862a1dd6980ce485e1200de54c16", "ptbr": "Raridade do item não menor que o valor definido"}
+{"id": "LocalText/modCondition_moreDialogue_value1Name", "revision": "f8f4870a959a9d9db796fbc4a9d0ab579f58ff0857cbb7896d8da2d2abbd1de5", "ptbr": "Acionado antes ou não"}
+{"id": "LocalText/modCondition_moreDialogue_value2Name", "revision": "b64866f52f77483c756eadf2dde27e6cef57a5077f779de5da9ff9bed01693fa", "ptbr": "Quantidade requerida"}
+{"id": "LocalText/modCondition_spriteClose_value2Name", "revision": "7a8b0d5a515c7af9cd134eea63dfbfe226edecc680c21b120cd6f65dec4c85f7", "ptbr": "Aumento mínimo de Afinidade"}
+{"id": "LocalText/modCondition_spriteClose_value3Name", "revision": "fa685d8bc7ade8df15c882037c93d58f31f30a663369da24a3ca49c599c49188", "ptbr": "Aumento máximo de Afinidade"}
+{"id": "LocalText/modEffectType3_breakActionGridMine_value2Name", "revision": "f860eed731f3e930695b62c8eb1c325098d1a7b9cc464e70942fac1d6fbb8924", "ptbr": "Enredo lançado após a pausa"}
+{"id": "LocalText/modEffectType3_breakActionGridMine_value3Name", "revision": "f3bf11f59b3b936a60a1516e7c7c568e730a3701dcbd6a1e956c92770d6369cb", "ptbr": "Intervalo de acionamento (em meses)"}
+{"id": "LocalText/modEnum10079EnumDesc6", "revision": "12ce8ff05d02cde85f199e9d4e61ab857e44d57a997ddf6616d8b17425f4bf6f", "ptbr": "Tipo de anel equipável."}
+{"id": "LocalText/modEnum10079EnumName6", "revision": "5c03d055c6f059c4893eb0005f3a7d8a98c88d230f2afe100ea337a45e758a9c", "ptbr": "6-Anel"}
+{"id": "LocalText/modEnum10127EnumName_0", "revision": "d914a634ca2b2d8b28ca5103550091777da3d101b117948f83ff0e7610a8d56b", "ptbr": "0-Reino mais alto"}
+{"id": "LocalText/modEnum10127EnumName_1", "revision": "e9953315ce8f61fe2fc141f7399eab40eca24e7b17b8d627610bbd5d899c7a4b", "ptbr": "1-Reino mais baixo"}
+{"id": "LocalText/modEnum10127EnumName_10", "revision": "673bdc036646c72586eebedad6663334eb81dd72fbb969a3a65314152c2b78c9", "ptbr": "10-Reputação mais alta"}
+{"id": "LocalText/modEnum10127EnumName_11", "revision": "76c936113ff09f3a35a567dca8f90d82c9b8464929172d1227fa07a327414fb2", "ptbr": "11-Reputação mais baixa"}
+{"id": "LocalText/modEnum10127EnumName_2", "revision": "bdef52d05fde164d4adcb8e10f8f7e5419fbb9645c4471639e24705db51661bd", "ptbr": "2-Cargo mais alto"}
+{"id": "LocalText/modEnum10127EnumName_3", "revision": "08aed9ef67bf51ddd82e493e8d4c8413854a560188fd4fd7788208e47122cfaa", "ptbr": "3-Cargo mais baixo"}
+{"id": "LocalText/modEnum10127EnumName_4", "revision": "7fdc4514ef217ea2d82fba99f06749029bc611d246f7f69ab012f498ded78a57", "ptbr": "4-O mais velho"}
+{"id": "LocalText/modEnum10127EnumName_5", "revision": "82a75a0af73a56a561f9dd3d14fbc998be4b17481ddd21e56b4901f5b11e01c1", "ptbr": "5-O mais novo"}
+{"id": "LocalText/modEnum10127EnumName_6", "revision": "6e5adca85011d407ca1aed180e810db3d2c0b4931f8654033aef0bf8b7842885", "ptbr": "6-O mais próximo"}
+{"id": "LocalText/modEnum10127EnumName_7", "revision": "49459e8ad140971c0246affb55ce1ba9436138641c4e2c19781dfb210e111744", "ptbr": "7-O mais distante"}
+{"id": "LocalText/modEnum10127EnumName_8", "revision": "3d1ed8668214e15e56fcace0b72bde6e1122314b6186508abc340db913145b90", "ptbr": "8-Carisma mais alto"}
+{"id": "LocalText/modEnum10127EnumName_9", "revision": "025de120203dc0b10decbd7e8881d6a6af65cd1eafc3d65a86d88f108c64bd83", "ptbr": "9-Carisma mais baixo"}
+{"id": "LocalText/modEnum10127Title", "revision": "a7cfbb8a40bca6fe28e8cf7f2f908beb3178c641f4b088d03133315f86a3fc6c", "ptbr": "Condição especificada"}
+{"id": "LocalText/modEnum10128EnumDesc0", "revision": "06412500d8533ea21d0e92777586a6e717ce0bd9ddfe8bfdab5c0b30331eecd7", "ptbr": "Vitalidade Máxima de Kuafu 5.000"}
+{"id": "LocalText/modEnum10128EnumDesc1", "revision": "1b5f54e20c487b754c537217892c752bec26a79b10595244a30c8601e0ce5b5f", "ptbr": "Vigor Máximo de Kuafu 1.500"}
+{"id": "LocalText/modEnum10128EnumDesc2", "revision": "ccbe8823774d4e223f505f8d9d974b5fd61aadafc142252f58e85f56f77f0704", "ptbr": "Saúde Máxima de Kuafu 1.000"}
+{"id": "LocalText/modEnum10128EnumName_0", "revision": "c67d923314ea2ee60e689612dd114f55a6e1ef182edbcf4c600e80e9320d4614", "ptbr": "0-Vitalidade atual"}
+{"id": "LocalText/modEnum10128EnumName_1", "revision": "d8bb3e84ed2b49048ac2fa84f81afe93c0c292c58f9edc44055ffab6a351ae44", "ptbr": "1-Vigor atual"}
+{"id": "LocalText/modEnum10128EnumName_2", "revision": "faa5e1dc8ab7a8c258adddf265cb4e6431b666640f823d43dd7e30793242f8b1", "ptbr": "2-Saúde atual"}
+{"id": "LocalText/modEnum10128Title", "revision": "e0a9e2e3040676ab203301d9785541def772cda401988f226bff53d8939d92db", "ptbr": "Estado de Kuafu"}
+{"id": "LocalText/modEnum10129EnumName0", "revision": "cfa786912fd91a2375a4d59bad0a9f502305dbb6013640025d60da846b0e5258", "ptbr": "0-Sem Espírito de Artefato"}
+{"id": "LocalText/modEnum10129EnumName1", "revision": "d796f86d5bbbf9ac179708330870a471a918341d6cb13ff3ab7dfeec6fd3a2ff", "ptbr": "1-Com Espírito de Artefato"}
+{"id": "LocalText/modEnum10129Title", "revision": "587c83e93d93ce15d155376eb5ded703c91bd923db35b06d33f1d0f6190fc6b3", "ptbr": "Estado do Espírito de Artefato"}
+{"id": "LocalText/modEnum10130EnumName0", "revision": "e541b49b6881bad5b16d802594157f63116e6fd5c79c4ce3278428fdf5236183", "ptbr": "0-Ponto de recurso de qualquer Seita"}
+{"id": "LocalText/modEnum10130EnumName1", "revision": "53bc2ec306798adb914b7df088e23f932baa13640651012d51f294051f7b0501", "ptbr": "1-Ponto de recurso da sua Seita"}
+{"id": "LocalText/modEnum10130EnumName2", "revision": "b00dc53455c0e7b4ccaf967e56f52dc44c2d0ffa9c97c987c3982bc4a6a6a445", "ptbr": "2-Ponto de recurso de outra Seita"}
+{"id": "LocalText/modEnum10130EnumName3", "revision": "eb0049251c34c8c9112386d70d47fa44eba9df2ec625969d6e49e01c6600082a", "ptbr": "3-Ponto de recurso na missão de saque do jogador"}
+{"id": "LocalText/modEnum10130Title", "revision": "a251cf332dac529f32b3ed5ba2b814ee907d81d2e948a8273e755af1a7503b48", "ptbr": "Verifica o tipo de ponto de recurso de Seita na posição atual do jogador"}
+{"id": "LocalText/modEnum10131EnumName101", "revision": "a24646e7ca3cae52940e4eb486e3c42aeb56a34cdc28edd07fdb00da40969996", "ptbr": "101-XX Nº 1 XX"}
+{"id": "LocalText/modEnum10131EnumName102", "revision": "fbdfae4bf356c6c606f806f4cb8edcb7bc50743f4449c06102b5b23e834a8dea", "ptbr": "102-Encantador XX"}
+{"id": "LocalText/modEnum10131EnumName103", "revision": "89c83ad61cf85151c4a8856a5026ce34138eb3e8605af1dfc7aa2e373042b4d1", "ptbr": "103-XX Campeão"}
+{"id": "LocalText/modEnum10131EnumName104", "revision": "4f6b08da274e0aa94810810de1291c1ebfa7494957d5740743cf0f8049e5d305", "ptbr": "104-Benfeitor XX"}
+{"id": "LocalText/modEnum10131EnumName105", "revision": "79b34a30f4629f7d44530404443a7e9f7c8d864ee21af1c43cc02d137d8090ae", "ptbr": "105-Moda XX"}
+{"id": "LocalText/modEnum10131EnumName106", "revision": "b9ae7197ab027f655c24f941f51c8b6b75ffbf1de9366812b2a1d1c95268a65b", "ptbr": "106-Descontraído XX"}
+{"id": "LocalText/modEnum10131EnumName107", "revision": "2cd0314def9db010c46db62d6d694ff06f04ebe581b970434f449d5f463435f1", "ptbr": "107-Elixir XX"}
+{"id": "LocalText/modEnum10131EnumName108", "revision": "df990e85186540f2087ce27c633054766a82ab9fdf81f6207cff2c990374a09d", "ptbr": "108-Instrumento XX"}
+{"id": "LocalText/modEnum10131Title", "revision": "d196726aa931d01375b8e73f90a3d2a4740570250455e7d828b29a33225bb9ef", "ptbr": "Tipo de Título Taoísta"}
+{"id": "LocalText/modEnum10132EnumName0", "revision": "13f2adce0b8c46823caab0f6193b3f5ceea467a6a2f033bb96f95c8ed78a2c42", "ptbr": "0-Maior preço unitário do item"}
+{"id": "LocalText/modEnum10132EnumName1", "revision": "870674ec30628cdc841989277dfba3fe74fb992af754257172f6ffb1e0a36993", "ptbr": "1-Raridade mais alta"}
+{"id": "LocalText/modEnum10132EnumName2", "revision": "687061fa2e7a024a991a45ff5066349eba16f973ba6ccaf2aa4a3a894f608dc6", "ptbr": "2-Maior preço total do item"}
+{"id": "LocalText/modEnum10132Title", "revision": "937f573c05d8f6d53ba21274727927769e56d104df9d0985c926c2f1a935bf01", "ptbr": "Critério de escolha de item"}
+{"id": "LocalText/modEnum10133EnumName0", "revision": "1c288b4983467ababec7a69c4e862a005cd1255d9e19afbdcabdc912f7469c12", "ptbr": "0-Verificar Reino (pode ficar em Último Fôlego)"}
+{"id": "LocalText/modEnum10133EnumName1", "revision": "d75bccae6276118a2c5d0c32b5e2e1bb6e5ed406b0b3e5e6543ce42b8cd3b5de", "ptbr": "1-Morrer imediatamente (nunca fica em Último Fôlego)"}
+{"id": "LocalText/modEnum10133Title", "revision": "0854ba17ddcfa11e31bdb3585828d09dea74c3a194682da5b68da3e34799dffe", "ptbr": "Tipo de morte"}
+{"id": "LocalText/modEnum1022Title", "revision": "98310d633d8ebcde7be47daca93fedf7c4fb77a321c02e1da375cb77001a20b4", "ptbr": "Nível"}
+{"id": "LocalText/modEnum1023Title", "revision": "2ecba30ce3e67d9fd5c66fd720f34036c61f288b1ec9a0db4e90228e6341734e", "ptbr": "Requisito de tipo de arma do Manual"}
+{"id": "LocalText/modEnum1024Title", "revision": "3f0b453ab1c5641d83bf8367a18389c0b38d3e827403f07f44a51747079d35fe", "ptbr": "Requisito de tipo de atributo do Manual"}
+{"id": "LocalText/modFunctionTitle_addClose", "revision": "c08de68ee70be82527da26e3fac763ebb2207ae888c3f8547c7423fbc1ddadd7", "ptbr": "Aumenta o Rancor do Personagem 1 contra o Personagem 2"}
+{"id": "LocalText/modFunctionTitle_addCurAttrPercent", "revision": "1d060cf086f67e5ce68f405748372b8812da496e97b927a54e4486c598353a07", "ptbr": "Aumenta ou diminui atributos pela porcentagem dos atributos atuais"}
+{"id": "LocalText/modFunctionTitle_addNPCLuck", "revision": "3d5b009df28269ec650062838f162881af1d88de7db0d47a74130e5368d44d8d", "ptbr": "Adiciona o Destino (Criação) especificado ao personagem especificado"}
+{"id": "LocalText/modFunctionTitle_changeFateFeatureLuck", "revision": "74e6a3a47e4d549b5255fc01784b3c5caedafb6658627eb54c2a9bc8bc08ec40", "ptbr": "Ao abrir a interface de substituição de Destino Reescrito, o Destino Reescrito especificado aparece com certeza para substituição."}
+{"id": "LocalText/modFunctionTitle_delEventfunction", "revision": "05aaf154e0ef9870388bb69702eb513726412515f4251bf81a6dca20ebfbc396", "ptbr": "Define um comando a ser executado quando o evento é apagado"}
+{"id": "LocalText/modFunctionTitle_finishNewSchoolTask", "revision": "2a97c69a4fa851e021aef76510760949b7284a7d69ab0bb8267c1ace00fd04d5", "ptbr": "Completa a última Missão de Seita aceita"}
+{"id": "LocalText/modFunctionTitle_getWell", "revision": "d3db096d32ba1f83c9ba03e9ce64aa709fae7cd5578335d51d497743a7fdc443", "ptbr": "Chama a função de hospedagem da Taverna para restaurar por completo o estado do personagem"}
+{"id": "LocalText/modFunctionTitle_itemSelectLevel", "revision": "ff6de71eae4caaaf7aed5e2e4cc08bf7f606ee9c3504eddd1d66be09ae87160a", "ptbr": "Abre a interface de seleção de itens e seleciona um item com filtro de categoria principal e raridade (o item é consumido ao selecionar)"}
+{"id": "LocalText/modFunctionTitle_killNPC", "revision": "93fb3b40ac23d3e82d527cdd6d6d4dc3646f4e91ecea8e3996a8901963ed6f1b", "ptbr": "Extrai e mata o NPC especificado"}
+{"id": "LocalText/modFunctionTitle_mapCreateBuildInRange", "revision": "a4f2bb4dd6f8225bd6c1174e47d174d7c451bb1085eba84f27b8f5e72e1951d3", "ptbr": "Cria um portal numa certa área ao redor de coordenadas do mapa-múndi"}
+{"id": "LocalText/modFunctionTitle_returnLastReward", "revision": "1c5f80d3345a5cbcf05b65c889529fe4ddfdb11188f2a3c49e76a3d747c310aa", "ptbr": "Perde o último item obtido e o devolve à origem (pode ser usado com stealTownNpcItem)"}
+{"id": "LocalText/modFunctionTitle_setEventDuration", "revision": "cf278af7943ecc02f1b7a4dffe1da58bafb4dd444fc9ae989d84e0be2acd7eba", "ptbr": "Define o tempo restante de um evento e executa um comando quando o evento é apagado"}
+{"id": "LocalText/modFunctionTitle_setUnitGhost", "revision": "a5977f15453557248f5c2a80aad9deb095cd4e5c1757da625c2a69a767393f93", "ptbr": "Define o personagem especificado como em Último Fôlego"}
+{"id": "LocalText/modFunctionTitle_showTownSubBuild", "revision": "3fc80ba64117d0acb49816d5e568358f2ab1372dd2e3dbcb9c62b829b97f97e9", "ptbr": "Desbloqueia o Cofre de Árvore da cidade"}
+{"id": "LocalText/modFunctionTitle_sound", "revision": "822d077ec966b49e1f406c09bb48cf419179c7732442a697417cb2f5ff242fe8", "ptbr": "Toca efeito sonoro"}
+{"id": "LocalText/modFunctionTitle_stealTownNpcItem", "revision": "dfd33371f401e106d6cf8a687b1bb09206c35c6362c0d4df75ade701dc32478a", "ptbr": "Extrai o NPC e obtém um item dele com o maior preço unitário"}
+{"id": "LocalText/modFunction_addClose_value1Name", "revision": "eb737da661d9aab266203f1406629f4b2f32dd6d4bd19df732f04a3164b1bc52", "ptbr": "Personagem 1"}
+{"id": "LocalText/modFunction_addClose_value2Name", "revision": "974965e87118a3368e2d1841d3f626efc27a449bb8bf7aaa281b70c847590cb3", "ptbr": "Personagem 2"}
+{"id": "LocalText/modFunction_addClose_value3Name", "revision": "09a3beebd5a4620a646c9a42df1ba4e30a34b6b60aff4b3b79b15a23c705f982", "ptbr": "Aumento mínimo de Rancor"}
+{"id": "LocalText/modFunction_addClose_value4Name", "revision": "e37ba49dae2996222161edf09b03761291d1a429cceabe1cbb58b1afe360ac88", "ptbr": "Aumento máximo de Rancor"}
+{"id": "LocalText/modFunction_addCurAttrPercent_value2Desc", "revision": "50b53ee6db97fbba688b34e5a80b543f0aa4e6a57041655e39ab88ebf08f78c8", "ptbr": "Por exemplo, se o ATQ atual é 88 e você digita uma porcentagem de 50, ele ganha 44 de ATQ extra."}
+{"id": "LocalText/modFunction_addCurAttrPercent_value2Name", "revision": "b65ee3d5584c6f9d7eca37150c8fb58f5ffe9c602e067e70de1fe86208f34af8", "ptbr": "Porcentagem de mudança"}
+{"id": "LocalText/modFunction_addNPCLuck_value3Name", "revision": "1c8f04f9de8d70804a132253bf930d5c14b130ec013b3de1d92dd6ebac4595a0", "ptbr": "Duração (meses; -1 permanente)"}
+{"id": "LocalText/modFunction_delEventfunction_value2Name", "revision": "6bf3cb4e3b8d3abbebb38cc662e5b5457503028d4883d0ed67d1a20eecc75fc9", "ptbr": "Comando a executar quando o evento é apagado"}
+{"id": "LocalText/modFunction_getWell_value1Name", "revision": "a26aeea57490b6e35b921b9867ee45859469715c6825b57c6bc915d271dcef0b", "ptbr": "Enredo lançado antes da recuperação de estado"}
+{"id": "LocalText/modFunction_itemSelectLevel_value1Name", "revision": "89f5502b620b876f78d226aebec970b64277e7dd57fef9bbf5aa809165e83492", "ptbr": "Texto de dica"}
+{"id": "LocalText/modFunction_itemSelectLevel_value2Name", "revision": "e2babce7634515c7313cdf0eded53053c3ccbf6f07d9cb788bde50cce2124c83", "ptbr": "Quantidade de itens selecionados"}
+{"id": "LocalText/modFunction_itemSelectLevel_value3Name", "revision": "01c0f12ac711a405821a91a8e1653dc81fc6d1f76f7c05b26bee8a6bb2fddb74", "ptbr": "Raridade mínima do item"}
+{"id": "LocalText/modFunction_itemSelectLevel_value4Name", "revision": "1c33646ab5201e31c193758de6d3ccc9ca760a0ea8f02260e7da1c0cf516fb67", "ptbr": "Raridade máxima do item"}
+{"id": "LocalText/modFunction_itemSelectLevel_value5Name", "revision": "5e040058b4d637d5e234b44ad41f70b2b1eb1f59226139057c5d89a3b6998c0e", "ptbr": "Categoria principal do item"}
+{"id": "LocalText/modFunction_killNPC_value1Name", "revision": "784de97eed000364fdcea7ca8cd2b6f8c874859bca11d48787869311288560b4", "ptbr": "Assassino"}
+{"id": "LocalText/modFunction_killNPC_value3Name", "revision": "b98d37813f1b22bc323edca129117dc55964ab84c6f4483109cec87aba5b0134", "ptbr": "Morto"}
+{"id": "LocalText/modFunction_mapCreateBuildInRange_value2Name", "revision": "3ea1a71d0b1ce06173b488052ec7fc0be9fdab806b72a62312ae40d8761e4771", "ptbr": "Coordenada X do Mapa-Múndi"}
+{"id": "LocalText/modFunction_mapCreateBuildInRange_value3Name", "revision": "6a656fe397e115c6672af3f396d4fe2bdc99241c91de97fb6f7f8d6c00d9e87b", "ptbr": "Coordenada Y do Mapa-Múndi"}
+{"id": "LocalText/modFunction_mapCreateBuildInRange_value4Name", "revision": "fe2016595b0ac6c0023c06e531866f91a32d809f29639d7738b34ecb636d5ce4", "ptbr": "Área mínima de coordenadas"}
+{"id": "LocalText/modFunction_mapCreateBuildInRange_value5Name", "revision": "056cd728d8a1019a2405db83fe6301e7ca5155fb2a2113600cb7815c64562965", "ptbr": "Área máxima de coordenadas"}
+{"id": "LocalText/modFunction_mapCreateBuildInRange_value6Name", "revision": "912e5216be1f660f7043e477df3598d4b0adf1283768db2cd4dbfc1582f2687d", "ptbr": "Coordenada X do destino de teletransporte"}
+{"id": "LocalText/modFunction_mapCreateBuildInRange_value7Name", "revision": "7fa08e9a338cc74fe892e21ed0da7240a8ffe41486af853ef20e874a02f30ea5", "ptbr": "Coordenada Y do destino de teletransporte"}
+{"id": "LocalText/modFunction_setEventDuration_value1Name", "revision": "c21a056c1d4c01d3f69b037047b5f9de10cc9bdcab86fa0b64bcc34af2e44943", "ptbr": "ID do evento"}
+{"id": "LocalText/modFunction_setEventDuration_value2Name", "revision": "5830b491e5da86ea94af02fd9d0181ea952b5a1a0badaf8ce47e9f3443d79b33", "ptbr": "Tempo restante (meses; -1 significa infinito)"}
+{"id": "LocalText/modFunction_setEventDuration_value3Name", "revision": "8023867072ae45651950025172ee12d248ae419fb37f570f7055b39ca1f7a7cd", "ptbr": "Comando a executar quando o evento é apagado"}
+{"id": "LocalText/modFunction_stealTownNpcItem_value2Name", "revision": "f7548ca489d699da36a1dc1ef6555f87e1d29d4d6abe49f9d40e12d68433401f", "ptbr": "Quantidade de itens obtidos"}
+{"id": "LocalText/modFunction_stealTownNpcItem_value4Desc", "revision": "3de54daa1a4f4228dd79e4e0ad73f864a21f1d6717953420757ed57419026259", "ptbr": "Se nenhum item for encontrado no NPC, este item será gerado; caso contrário, o item encontrado será gerado."}
+{"id": "LocalText/modFunction_stealTownNpcItem_value4Name", "revision": "e9180c874f9735964c2ea5b34af52977380c83230c8fa06618bf01ec0e7ad644", "ptbr": "Derrubada padrão de item"}
+{"id": "LocalText/modFunction_stealTownNpcItem_value5Name", "revision": "508269af39c843e3677802f5781223d5fdb1c94574803c9bbbabe55d9c2a51a6", "ptbr": "Quantidade da derrubada padrão de item"}
+{"id": "LocalText/mod_bendimozu", "revision": "377f4563101d37dc44cefcbe87bcf25a0fed5fcf05c7c00272e6479b107f1c7d", "ptbr": "Gerenciar mods locais"}
+{"id": "LocalText/mod_bendimozu2", "revision": "90dfb4cf45cd9cd65c092c90eca2e21730ebcf39af88a7f63bf70483f8c41bf6", "ptbr": "Diretório raiz de mods locais"}
+{"id": "LocalText/mod_bianxiedaima", "revision": "cb5259837598418e8001aa6219321bdef9d27eeb7e1b7b220516e5e75ce6758b", "ptbr": "Escrever código"}
+{"id": "LocalText/mod_bianxiedaima1", "revision": "0215e0fc05b89a552b1031f9f095b5f1ca3fb0d12ef395b18968c4e488567f96", "ptbr": "Abrir o diretório de código"}
+{"id": "LocalText/mod_bianxiedaima2", "revision": "551b86d7dda3f94ad4ec999314bd389f8a16c4fcc2258aa76422f901c3983f84", "ptbr": "Abrir o diretório de tutoriais"}
+{"id": "LocalText/mod_bianxiedaima3", "revision": "b25e64beae89bd7457273798df02b297e5a2cc0e75968dd7919ac86630607c4c", "ptbr": "Modifique o código para criar o seu mod. Recomenda-se que iniciantes leiam o tutorial primeiro."}
+{"id": "LocalText/mod_bianxiedaima4", "revision": "110125cda026ab9709bc4d18bdb6ce4775ed6750135a8a3931a49c97df3f2dd2", "ptbr": "Espaço de nomes do código:"}
+{"id": "LocalText/mod_bianxiedaima5", "revision": "0b9c35e410c7a7a4982021c0f93b45ac948bba83438ea1c3fa01087850e2235e", "ptbr": "O espaço de nomes padrão é o ID do mod. Não é preciso mudá-lo, a menos que haja conflito com outro mod.\\n\\nSe você mudou manualmente o espaço de nomes do código do mod, é preciso mudar o espaço de nomes aqui da mesma forma, ou o carregamento da DLL falhará!!!"}
+{"id": "LocalText/mod_biaoqianid1", "revision": "8afcb2a44325a3f22c06b747bb7dfa11a7ae7f6adaaaab759f4fcf719aecc7f2", "ptbr": "Sorte"}
+{"id": "LocalText/mod_biaoqianid10", "revision": "618085a5decf2d7f7b48076cf5c7ecfb2f67ff62cae3e4f5c7c8c8ed3012bcc9", "ptbr": "Inglês"}
+{"id": "LocalText/mod_biaoqianid2", "revision": "ddc17de95df6005750c50b6c3f232d455017a273b449a645e8fc574ce7b2ab4e", "ptbr": "Enredo"}
+{"id": "LocalText/mod_biaoqianid3", "revision": "ac76f46e3dc61e3a10dc13c35c9bc05fbe248d651e1f8c162a625b92f0d8f353", "ptbr": "NPC"}
+{"id": "LocalText/mod_biaoqianid4", "revision": "b146f7c22c0c88a5730f73b2e3624d920e069b23dbfc30b0a2e03bc81fb8acf1", "ptbr": "Batalha"}
+{"id": "LocalText/mod_biaoqianid5", "revision": "e42552366137f05864a3a3efdeaff92ecd4e78363bc8d3bed195cf868f7b7de9", "ptbr": "Função"}
+{"id": "LocalText/mod_biaoqianid6", "revision": "bd089309bdd554959312b20979c37039366bd6dcfd71d172482bd6433a31def8", "ptbr": "Item"}
+{"id": "LocalText/mod_biaoqianid7", "revision": "f56add58e2ffbc5f2f6fdf83db2a6ab75e42e7a38e4654fb43101c2f98ccbea0", "ptbr": "Embelezamento"}
+{"id": "LocalText/mod_biaoqianid8", "revision": "58b610fdd95abc42b039a2ff8809a7c0fc4e592c1d4d988437321546ff3b865f", "ptbr": "IntegradoGrande"}
+{"id": "LocalText/mod_biaoqianid9", "revision": "a1d1e76032c99ddd7c61fb0dd4a36e1cc57874469de6e8332fb9e83f8f21f108", "ptbr": "CodigoAberto"}
+{"id": "LocalText/mod_biaoqianming1", "revision": "c0b226abac1b0b223263c75fc9e01c71027b70424f3d3c08ae34b7da53e623aa", "ptbr": "Destino"}
+{"id": "LocalText/mod_biaoqianming10", "revision": "d6af9e89babc6071062587070ca363dfc867f6333825f5983a04abda5581b2bc", "ptbr": "Inglês"}
+{"id": "LocalText/mod_biaoqianming2", "revision": "b4600b567e56f394badf592665cd6c86c7f976f12616f0c2a5710e38ffa6b80f", "ptbr": "Enredo"}
+{"id": "LocalText/mod_biaoqianming3", "revision": "5fc570a67b6f08210ac21b95712cf563f251fcaf6013414f00e994303d545255", "ptbr": "NPC"}
+{"id": "LocalText/mod_biaoqianming4", "revision": "c973f86a46a439f6dd16e242e1cc1bf29daf3daddeba09a3b4376299d437e358", "ptbr": "Batalha"}
+{"id": "LocalText/mod_biaoqianming5", "revision": "300acad461d6275f88352c4af2c4a4c3bf9f2498fd715e0a9f6ef92dd7e32fba", "ptbr": "Função"}
+{"id": "LocalText/mod_biaoqianming6", "revision": "74ce8e5fd4a34982ec6b5a0242d7f1fd2f49de46229c4799776c5bc7a4045f90", "ptbr": "Item"}
+{"id": "LocalText/mod_biaoqianming7", "revision": "14d356644b16d5e3374447e70558418bb6feb58422ad909ef767401d79754c90", "ptbr": "Cosmético"}
+{"id": "LocalText/mod_biaoqianming8", "revision": "160dc003e88e0234672123836e429e8f0e7bbd774ce7345abf4bec89fd8d1e21", "ptbr": "Integrado grande"}
+{"id": "LocalText/mod_biaoqianming9", "revision": "b1be64decf9d0551cedec161e521436a47ab17409ac99045ab3ffd6abd2b60eb", "ptbr": "Código aberto"}
+{"id": "LocalText/mod_chuangjiannpc13", "revision": "455032b61f910a128ff4d476138e149be64f9c5a38c33f7240970d93a848296d", "ptbr": "Escolhido pelo Céu ou não"}
+{"id": "LocalText/mod_chuangjiannpc14", "revision": "24d631656c9bc9bc49834a3e2b346011881e64fa70a4c63be5d73518f9d75d27", "ptbr": "Se um NPC gerado é Escolhido pelo Céu por padrão."}
+{"id": "LocalText/mod_chuangjiannpc15", "revision": "7a26466eb3f8fcd72dddf9a08e95e6e0c3e90dd86f4b71751e9cc80441059f91", "ptbr": "Vive para sempre ou não"}
+{"id": "LocalText/mod_chuangjiannpc16", "revision": "3402431a208f48bd864db0d801f98490d4c6c2621883e99ae7c4900b98bbd552", "ptbr": "Se definido como Vive para sempre, o NPC nunca morrerá."}
+{"id": "LocalText/mod_chushishouming", "revision": "a382a081c25b853461b3edd6dc0abd9e66c9997ff05de9856a3e8f25aa178744", "ptbr": "Se definido como 0, usará a longevidade inicial baseada no Reino"}
+{"id": "LocalText/mod_dabaoxiangmu1", "revision": "112960757f43ed6d5cefbe245a96b1a778fb7b4bf8b9d7a0f5248e0a7e39c324", "ptbr": "Empacotar o projeto e enviar ao desenvolvedor"}
+{"id": "LocalText/mod_dabaoxiangmu2", "revision": "9e5a3d81f42d7a73b8edbcaa5bb95d0a71f92fdee0edea80e61efdd55d300ca4", "ptbr": "Depois de empacotado, o projeto pode ser reeditado. Assim, pode ser empacotado quando ocorrer um erro para dar feedback ao desenvolvedor ou compartilhado com outros jogadores para desenvolvimento posterior."}
+{"id": "LocalText/mod_dakaiwangye", "revision": "03508ab9f6574bf37a1098b846a6194da76b980774fd8966cc0a2211a4747783", "ptbr": "Abrir a versão de navegador da Oficina!"}
+{"id": "LocalText/mod_danweic", "revision": "39ae1f907cf09596c5e295cd1eac9e8cac239dce082b0796fbf69b8cb4c21bec", "ptbr": "NPC-C"}
+{"id": "LocalText/mod_danweic1", "revision": "b9d2c5c4ffdfc9ce7526b2a27b01ba8612ac8f71730aaffb8d3bd2a92ab21e9e", "ptbr": "Alguma condição pode buscar um NPC adicional e definir o NPC achado como C, para ser usado em condições subsequentes.\\n\\nPor exemplo: a condição bcRelationType busca na lista de relações especificada do NPC-B um NPC que tenha a relação especificada com o NPC-A. Se houver, define o NPC achado como C.\\nO NPC-C fica disponível nas condições subsequentes."}
+{"id": "LocalText/mod_danyaokexiedaishuliang", "revision": "c5c7d2d688eb79b276fef20b5a410f65840e0d0433da17a2b19654e55bad26de", "ptbr": "A quantidade máxima a carregar em batalha"}
+{"id": "LocalText/mod_danyaozhuangbei", "revision": "dae241f99faccd0cd159922427c0afdf4eef20f729e18072f184ec2594c4b785", "ptbr": "Equipável ou não"}
+{"id": "LocalText/mod_danyaozhuangbeitishi", "revision": "574f6d118c6d54666045034f4dacdaf3a3a06239c21e6508112a865910fc9af4", "ptbr": "Só os Elixires equipados que aumentam Vitalidade/Energia/Foco fazem efeito nas masmorras."}
+{"id": "LocalText/mod_daochugongcheng1", "revision": "b1b97aa51d1bb9d76e244aa0b49d36c47a36813c4641ea8ec3188b5ef510a948", "ptbr": "Exportar projeto"}
+{"id": "LocalText/mod_daochugongcheng2", "revision": "6f9fd683dd072569ecbfabf09e51242394b3fa3956c4c3314f785babfa96fb93", "ptbr": "Depois de exportado, o projeto do mod pode ser reeditado. Assim, pode ser exportado quando ocorrer um erro para dar feedback ao desenvolvedor ou compartilhado com outros jogadores para desenvolvimento posterior."}
+{"id": "LocalText/mod_daochugongcheng4", "revision": "5f6cefc0815970bf00626809a90a3f6a89263512cb10fd56aca584d05d3c9e26", "ptbr": "Projeto exportado"}
+{"id": "LocalText/mod_daorutishi1", "revision": "f62f006b1195ec231e690a5f0f2967f4c8ea85e5df360a3bc064d7a3d19468d8", "ptbr": "Selecione a pasta de dados do mod Mod_xxxxxx para exportar"}
+{"id": "LocalText/mod_daorutishi2", "revision": "5c0e3d13d6fb8fb8f5b9b0b8da64f83b1371b7590fead42817ba2795e6ac5b1a", "ptbr": "Selecione a pasta de dados do mod Mod_xxxxxx para exportar"}
+{"id": "LocalText/mod_dianzan", "revision": "dc4cd19a193b46f7bd184632ca8c852914101fd71361df8f69f3add867796fe0", "ptbr": "Avaliação"}
+{"id": "LocalText/mod_dianzhanguoshao", "revision": "fcb3220fa9cae8aeb88aa0107a42f744332938456e490f03355f8dbb9ed83366", "ptbr": "Curtidas insuficientes"}
+{"id": "LocalText/mod_diushitishi1", "revision": "4d9fd64fbf456ddd5f3429c36d4423ea17749224f2d923f9782a44de6df0fc39", "ptbr": "Remover o aviso de mod perdido"}
+{"id": "LocalText/mod_diushitishi2", "revision": "87d6fff80f918529d9c140ae59be39baae99c0a59eacc494287244abd4ae5aeb", "ptbr": "Remover permanentemente todos os avisos de mod apagado e entrar no jogo?"}
+{"id": "LocalText/mod_fuzhitishi", "revision": "d233e004647c2c6503b44c038c83bc375201d84e7e228431216d146cff8ccd54", "ptbr": "Nota: efeitos, comandos e condições não podem ser copiados. Tais dados se perderão depois de copiar a configuração!"}
+{"id": "LocalText/mod_gaojigongneng", "revision": "a14ef01171f87136377cd3cab8fb2a2131c31db6a4dba2c591840b467593e643", "ptbr": "Funções avançadas"}
+{"id": "LocalText/mod_gengduocaozuo", "revision": "07e07e61d2c4804671eb221ae1ac2adb52a16316a7d15f54607a242d081d8003", "ptbr": "Mais"}
+{"id": "LocalText/mod_gengxinriqi", "revision": "5ef4fe5158c22041c3c128b686afce89df01b98f59a3180f3a48ab07d36e9e28", "ptbr": "Data de atualização:"}
+{"id": "LocalText/mod_huodong", "revision": "307562559ed3b2af52a9a907758217b95f892ed0eef522546714d4636ad2f9c0", "ptbr": "Atividade"}
+{"id": "LocalText/mod_huodongneirong", "revision": "7e9c9cd9ca8a1c740c9ee668ebfeef553fab1ae0193adf1f09cc88f24a7719e4", "ptbr": "<align=center><size=30>Concurso de Mods de TOI S1</size></align>\\n\\n\\n\\nA Oficina Steam de Tale of Immortal já está disponível! Para recompensar o esforço dos criadores de mods e enriquecer o conteúdo do jogo, decidimos realizar um concurso de criação de mods com várias categorias de premiação alta. Convidamos todos os criadores a participar e mostrar os seus excelentes talentos!\\n\\n1. Canal de inscrição:\\n　·Envie o seu mod original à Oficina de TOI e marque-o com a categoria do concurso, até 3 de julho às 24:00 (horário da China).\\n　·Empacote o seu mod em formato zip e envie-o para [ info@lightning.games ] com o título: [Concurso de Mods de TOI S1] Categoria do concurso + Nome do mod + Apelido da conta Steam que você usou para enviar o mod. \\n　·Mantenha o seu e-mail aberto para que possamos contatá-lo a tempo.\\n\\n2. Requisitos de participação:\\n　·O mod deve estar na estrutura oficial do editor de Mods, podendo ser baixado e atualizado automaticamente depois de assinado.\\n　·Só mods que cumprem os regulamentos da comunidade de TOI podem se inscrever e ganhar prêmios.\\n　·O mod deve funcionar normalmente no jogo.\\n　·O mod tem introdução com imagem e texto para mostrar brevemente as funções e características dele.\\n　·A identidade de quem envia será verificada pelo moderador, e quem for pego inscrevendo-se no concurso com o mod de outro criador será desclassificado.\\n\\n3. Prêmio do Criador:\\n　3.1 Critérios do Prêmio do Criador\\n　　·O número de assinaturas será o critério principal de pontuação.\\n　　·Avaliaremos se os mods pertencem às categorias inscritas. Os mods que não atenderem aos requisitos das categorias inscritas serão atribuídos às categorias corretas. Voto de coalizão em violação das regras da comunidade é proibido e resultará em desclassificação. A identidade de quem envia será verificada pelo moderador, e quem for pego inscrevendo-se no concurso com o mod de outro criador será desclassificado. Se algum mod no ranking de premiação estiver envolvido nas situações acima, os resultados e os motivos do tratamento serão divulgados.\\n　　·Somaremos a contagem de assinaturas de todos os mods participantes às 12:00 de 17 de julho (horário da China), tomaremos a decisão acima e anunciaremos a lista final em 29 de julho (horário da China).\\n　　·Cada mod só pode ser enviado a uma categoria e premiado uma vez, e será classificado e premiado na categoria inscrita no e-mail.\\n\\n　3.2 Categorias e prêmios do Prêmio do Criador\\n　　·Integrado grande\\n　　·Mods inscritos nesta categoria devem incluir uma série de missões que atravessam 4 ou mais escalões.\\n　　·Ao mesmo tempo, devem atender aos requisitos de uma ou mais das três categorias: [Batalha], [Embelezamento] e [Função].\\n　　　*ou seja, a categoria [Item, Destino, Personagem, História curta] não está na lista de categorias adicionais.\\n　　·Além disso, todo o conteúdo dos Mods inscritos nesta categoria não pode ser extraído, empacotado e inscrito nas outras categorias ao mesmo tempo.\\n　　　i.Primeiro lugar (Rank 1): RMB18888\\n　　　ii.Segundo lugar (Rank 2): RMB8888\\n　　　iii.Terceiro lugar (Rank 3): RMB3888\\n　　·Embelezamento (embelezamento de mapas, de personagens etc.)\\n　　　i.Primeiro lugar (Rank 1): RMB3888\\n　　　ii.Segundo lugar (Rank 2): RMB1888\\n　　　iii.Terceiro lugar (Rank 3): RMB888\\n　　·Batalha (técnicas, CHEFES, masmorras etc.; mods que só funcionam em destino ou destino reescrito devem ser inscritos em [Item, Destino, Personagem, História curta])\\n　　　i.Primeiro lugar (Rank 1): RMB3888\\n　　　ii.Segundo lugar (Rank 2): RMB1888\\n　　　iii.Terceiro lugar (Rank 3): RMB888\\n　　·Função (localizações funcionais novas, otimizações de interface, otimizações de experiência etc.)\\n　　　i.Primeiro lugar (Rank 1): RMB1888\\n　　　ii.Segundo lugar (Rank 2): RMB888\\n　　　iii.Terceiro lugar (Rank 3): RMB588\\n　　　iv.Premiação honorífica (Ranks 4-5): RMB388\\n　　·Item, Destino, Personagem, História curta (destinos, Destinos Reescritos, montarias, itens, NPCs, aventuras ou missões de história curta etc.)\\n　　　i.Primeiro lugar (Rank 1): RMB888\\n　　　ii.Segundo lugar (Rank 2): RMB588\\n　　　iii.Terceiro lugar (Rank 3): RMB388\\n　　　iv.Premiação honorífica (Ranks 4-5): RMB188\\n\\n　3.3. Prêmio do Estúdio:\\n　　·Os mods participantes com mais de 1000 assinaturas durante o concurso entram na lista de avaliação oficial, da qual os membros do estúdio escolherão 10 mods favoritos. \\n　　·Cada criador dos mods selecionados será premiado com RMB888 e pacotes de brindes oficiais de TOI, incluindo almofadas, fones de ouvido e medalhas.\\n　　　*Os criadores que receberem o Prêmio do Criador podem ganhar o Prêmio do Estúdio ao mesmo tempo, como extra.\\n\\n4. Cronograma:\\n　　·Prazo de envio: até 3 de julho às 24:00 (horário da China)\\n　　·Cálculo dos dados do Prêmio do Criador: até 17 de julho às 12:00 (horário da China)\\n　　·Data de anúncio da premiação: 29 de julho (horário da China)\\n5. Entrega dos prêmios:\\n　　·Para criadores que moram na China continental: \\n　　·A entrega será feita dentro de 30 dias úteis após receber e confirmar as informações de pagamento ou o endereço de entrega do criador premiado.\\n　　　*Atenção: se o criador não tiver um cartão bancário adequado para receber a transferência, ofereceremos um cartão Amazon do mesmo valor, calculado pelo câmbio de 29 de julho (horário da China).\\n\\n6. Fale conosco:\\n　　·Se você tiver dúvidas sobre o concurso, entre no nosso servidor Discord pelo link abaixo e poste as suas dúvidas no canal LOOKING-FOR-HELP.\\n　　·https://discord.gg/6KKh3v7V5e\\n\\nA interpretação final deste concurso pertence ao estúdio de Tale of Immortal\\n"}
+{"id": "LocalText/mod_jiazaimozutishi", "revision": "aea3f58e15c36dc9e23ed14386d3b2bcb2e31252120abfc8266079321ed562ae", "ptbr": "Este save jogou o mod seguinte."}
+{"id": "LocalText/mod_jichugongneng", "revision": "c9e5ef4fa0791a28cc179fe1049722fbdbbaf98efc8e0e7ea076fc3a0b8dbcf1", "ptbr": "Funções básicas"}
+{"id": "LocalText/mod_jiezhi_gezirongliang", "revision": "fae5bc9b090e99711744355e38f076a8de19b20c1c5510b9e3e3806e17d2ade9", "ptbr": "Espaços de Inventário adicionados"}
+{"id": "LocalText/mod_jiezhi_xiaoguo", "revision": "781170b7ddac2d682b7bad040477edc45a0dd672171e4b27c50097b7d27c8850", "ptbr": "Efeito do Anel"}
+{"id": "LocalText/mod_jinyongtishi", "revision": "c0057d0c1f9f72988d12fde62a601aa50a239aa9883aea3e71515d59afd226f0", "ptbr": "O mod que você desativou contém códigos. Ele só será desativado depois de reiniciar o jogo."}
+{"id": "LocalText/mod_mozuleixing1", "revision": "b20ed2d8291f23d777118134e19f5c512a24ef6aa0201cb2b8195851309e431a", "ptbr": "Tipo:"}
+{"id": "LocalText/mod_mozuleixing2", "revision": "292ad34952dc5a8f70c92fa41c612ad7e1f45bf7950e8e6731fdeac81c97968f", "ptbr": "Este é um mod local. Depois de apagá-lo, os arquivos do mod também serão apagados. Apagar?"}
+{"id": "LocalText/mod_mozuleixing3", "revision": "59890b27513c7996c2a50368ba55d8c5070d3330038f93dd3a5873f750820f3f", "ptbr": "Este é um mod da Oficina. Depois de cancelar a assinatura, você pode assiná-lo de novo na Loja de Mods. Cancelar a assinatura?"}
+{"id": "LocalText/mod_mozuleixing4", "revision": "9de2f18aa4f5fc7acd6b3771d6423404071253fed26744d1336c99a1f9146fea", "ptbr": "Diretório do mod:"}
+{"id": "LocalText/mod_mozuleixingbiaoti1", "revision": "971eb36fbadd2234c790e8cf5114572126afa9accf9ef3a3163d9c7b87fe80f0", "ptbr": "Mods da Oficina"}
+{"id": "LocalText/mod_mozuleixingbiaoti2", "revision": "a8e5edb3b572844faf336eb45c22924c6f03a5364297a27fb6354181d8c298ce", "ptbr": "Mods locais"}
+{"id": "LocalText/mod_mozupaixu1", "revision": "f6aa6dec1906a6241c766b2f8e6e662b78f4bebaed8afcd36f809c8e670439b1", "ptbr": "Populares"}
+{"id": "LocalText/mod_mozupaixu2", "revision": "6e4db4a1029239fb3651c0c7ca368743a33576ccc6a6be4d647673ed9db67f08", "ptbr": "Mais jogados"}
+{"id": "LocalText/mod_mozupaixu3", "revision": "63ae0fd72bf36fc91dab4d5f8cfc014082021de3da0087a742d9ef1493c25ab4", "ptbr": "Mais assinados"}
+{"id": "LocalText/mod_mozupaixu4", "revision": "b95e7fedf0f3bc94fd0c19e17259c844ace76adf69b8896f29f71e91393ae298", "ptbr": "Criações mais recentes"}
+{"id": "LocalText/mod_mozupaixu5", "revision": "62fc721de2fed20e043fb44eff40d1c9abf546904820c117353057b3ca4ec2f6", "ptbr": "Atualizações mais recentes"}
+{"id": "LocalText/mod_mozushangdian1", "revision": "44758f0031596d12ccb849994bad5c9f77c71f3c669a6fb38412110135a5da4e", "ptbr": "Loja de Mods"}
+{"id": "LocalText/mod_mozushangdian2", "revision": "a68906f830e1bd9cf58b2874cc5582800643bd70b516697b8bbaf32623011564", "ptbr": "Baixar mais mods"}
+{"id": "LocalText/mod_mozushangdian3", "revision": "df813e4b9460e8ce13ddc67672918600c1747722f46501d945ad83956543fb5f", "ptbr": "Comunidade"}
+{"id": "LocalText/mod_mozushangdian4", "revision": "9521ba1edefbec5ec3a3716a025b14a64fd8931a2c5211de5878fe7585f7be0a", "ptbr": "Interagir e compartilhar"}
+{"id": "LocalText/mod_mozushangdian5", "revision": "80587d0b08520a43892c81c07a37402bebe778683ac046faff7c96b144619f2b", "ptbr": "Gerenciar mods locais"}
+{"id": "LocalText/mod_npcshouming", "revision": "818b0fa2d6362fd3bd8f16a46c8bec02f92cacd23ca3da292748f6619d5ee83e", "ptbr": "Longevidade (anos)"}
+{"id": "LocalText/mod_paixubiaoti", "revision": "613cf6df73f5248393bd60e875ed8752dd11fa1cba15c50ff9061fa4a241f754", "ptbr": "Ordenar"}
+{"id": "LocalText/mod_qianzhitishi", "revision": "afcc0f7af3b8a6d552a82319d7d62654381bf9c0be9061378b3d8e8a86786a3b", "ptbr": "Você não assinou os mods de pré-requisito. Assiná-los?"}
+{"id": "LocalText/mod_shanchutishi2", "revision": "37685ee65e0da17bb25238d34a2d7eb02da6e70fa0945eb15927fd2034d66785", "ptbr": "Para evitar apagá-lo por engano, abra o diretório raiz do projeto do mod para apagar manualmente a pasta do projeto de origem."}
+{"id": "LocalText/mod_shangchuancuowu_15", "revision": "101a8380315f6e9519f45c52ad2f4859b08e287aa5ad0d3dbc6c860b5db6754e", "ptbr": "Erro de conta. Contate o desenvolvedor do jogo!"}
+{"id": "LocalText/mod_shangchuancuowu_16", "revision": "b7444f8ea6fbadc147b285d8d8a88d0c94796a9d6cf082286a31a2d5fea9f560", "ptbr": "Tempo da operação esgotado. Tente de novo!"}
+{"id": "LocalText/mod_shangchuancuowu_17", "revision": "ca33565f76ce90e53a22737c6dbf108c701d805b401a71a96f639a47fa26f060", "ptbr": "Erro de conta. Contate o desenvolvedor do jogo!"}
+{"id": "LocalText/mod_shangchuancuowu_2", "revision": "c98b6c8f0fe9315f614dc1e22e47bf8b90cf8e0f47c900bf180d7860b821b571", "ptbr": "Se você tiver erros por conexão de rede ou arquivo em uso, tente enviar de novo. Se ainda falhar, reinicie o jogo ou o computador e envie de novo!"}
+{"id": "LocalText/mod_shangchuancuowu_3", "revision": "239dc62fa1516f760ba62a2e0d53e0a377d51fa693a854274725730172f57461", "ptbr": "Erro de rede. Tente de novo!"}
+{"id": "LocalText/mod_shangchuanfenxiang", "revision": "da9a62aeb1bd7f7e61260143327b107938f6f84296ac93c68c7eb933689a24c6", "ptbr": "Enviar e compartilhar mod"}
+{"id": "LocalText/mod_shangchuanggongfangtishi", "revision": "ea1ec9537c60b6e8ae9e0be4a956c507afd0e739bbcc320248731cd340df822b", "ptbr": "Depois de enviar à Oficina, outros jogadores podem baixar os seus mods na Loja de Mods, e você também pode assinar os seus próprios mods na loja!"}
+{"id": "LocalText/mod_shangchuangtishi", "revision": "962be92fd9ce4de03aa8fba1812cd77474ae5d7e74ae582a6e0680282a73da16", "ptbr": "Mova a pasta Library do projeto de recursos Unity3D para um diretório fora do mod ou apague a Library antes de enviar o mod de novo.\\n<r>Você NÃO deve renomear a Library diretamente.</r>\\n\\nComo a Library é uma pasta de cache e é grande, você não precisa enviar a Library à Oficina."}
+{"id": "LocalText/mod_shangchuanmozu1", "revision": "f3d2de9cbef1076f50af49f207126307579f4ef4bedd8ba8d60acc143c621da1", "ptbr": "Exportar Mod"}
+{"id": "LocalText/mod_shangchuanmozu2", "revision": "8b692a418672609341d1eee40e702a4b5be394504ac6adc5343cdba93f01a328", "ptbr": "Enviar à Oficina Criativa"}
+{"id": "LocalText/mod_shangyiye", "revision": "44795ed78dfc5bd8c60e71a40a5084a969dbdad7ee068e874adbda04bd6490fd", "ptbr": "Anterior"}
+{"id": "LocalText/mod_shenhun", "revision": "068733b9529e6a01c12bceeccf076b1c84de0517f22bf591f7cfb1a4a8cafa8f", "ptbr": "Alma Divina"}
+{"id": "LocalText/mod_shezhibiaoqiantishi", "revision": "706157f498669099fd9eeb6c6a7fbf7429d0caccb853391a29217355ea1dc45a", "ptbr": "Sem etiqueta!"}
+{"id": "LocalText/mod_shulianduleixing", "revision": "af339f004404070a756095d9b3dced76757b3329afd9afab0b279674431d9778", "ptbr": "Tipo de proficiência"}
+{"id": "LocalText/mod_sousuo", "revision": "4ba10135bae24a3886dc54a67d25ee065e555e6d26b1fa3e154eb0387e9b715b", "ptbr": "Buscar"}
+{"id": "LocalText/mod_tiaoshishuoming", "revision": "6757eb9eb3feb3bd0910438245ba4b2631971ccb00d3498bf75524a972e8ef01", "ptbr": "Não é preciso exportar um mod em desenvolvimento. Basta entrar no jogo para ajustar o mod.\\n\\n<o>Pressione Ctrl+F12 durante a depuração para abrir o console e verificar e imprimi-lo.</o>"}
+{"id": "LocalText/mod_tupianguoda", "revision": "159a6890196ec23238c4472110b4765ae12b556b5c8c63c578b4726058524e86", "ptbr": "Tamanho da imagem grande demais. A largura e a altura não devem exceder {0}x{1}!"}
+{"id": "LocalText/mod_weihuzhong", "revision": "f71fc9684d1ea89e0011f7f8b3440d28c2956d2cc62ae3734f0382821c682c80", "ptbr": "Em manutenção."}
+{"id": "LocalText/mod_weihuzhong2", "revision": "4b99ab1774381181e10decbd6ff3f86f6ecfe065f04ed3b2891749815050f697", "ptbr": "Comunidade Fanbook em melhoria."}
+{"id": "LocalText/mod_weihuzhong3", "revision": "f7c57b22749ba0e1024ebe064d94a649be834018def340f05ea07f9a8ec551e3", "ptbr": "Aguarde o aviso oficial."}
+{"id": "LocalText/mod_weijiazaimozu", "revision": "960449b26d5abcd55eb25cbc25cbb22526305e0daf56c4fba86b07dd6b7f1072", "ptbr": "<r>(Mod não carregado)</r>"}
+{"id": "LocalText/mod_xiayiye", "revision": "277e11a3f8db54e931409440e1080ac90b372e21501daaf331a9280c584c2034", "ptbr": "Próximo"}
+{"id": "LocalText/mod_xiugaipeizhi1", "revision": "3150d1fb6f5b40c39360ef974f5224a191afb466f995574ae48b90bd2b7b8f2c", "ptbr": "Modificar configuração do jogo"}
+{"id": "LocalText/mod_xiugaipeizhi2", "revision": "3d09e6b9e134f567ded2dca107f5f241fe99aa695cfb68e0cf9fa941187762cf", "ptbr": "Modifique a configuração para criar o seu mod. Recomenda-se que iniciantes leiam o tutorial primeiro."}
+{"id": "LocalText/mod_xiugaipeizhi3", "revision": "66d82bcd311cea834c6f4e70bcfe27c062f35fd344dc7a432df74fb11d6db19a", "ptbr": "ID da configuração atual:"}
+{"id": "LocalText/mod_xiugaipeizhi4", "revision": "d63d31c0c2edd2de3010ea2d369014e379814a9af8580f2a88ecc78d5657ae04", "ptbr": "Redefinir ID"}
+{"id": "LocalText/mod_xiugaipeizhi5", "revision": "cba8db0170640b09818162784ca9e7698d7db10048e4d4a0ba132edd3d357c5d", "ptbr": "O ID de configuração é o ponto de partida do índice de todas as configurações. Não é preciso mudá-lo, a menos que haja conflito com outro mod."}
+{"id": "LocalText/mod_xiugaipeizhi6", "revision": "d7efec3c4a924b52ac2ca13cd32ff80a8f6e2f87c884dcdd9f835a80cf6547a6", "ptbr": "Depois de modificar o ID de configuração, os saves que carregaram este mod serão corrompidos. Não redefina o ID de configuração, a menos que seja necessário!!!\\n<r>Redefinir o ID?</r>"}
+{"id": "LocalText/mod_xiugaipeizhi7", "revision": "2ad97b415d24b967627ff0c0972e037a12c3b3c9da616d3f71dd043b522bc715", "ptbr": "Abrir o diretório de configuração"}
+{"id": "LocalText/mod_xiugaipeizhi8", "revision": "dc244ad38aa5dd86ef5dc301e55db47a4124560e0b62477e0a71a2b2ab382628", "ptbr": "Abrir o diretório de tutoriais"}
+{"id": "LocalText/mod_xiugaipeizhibiaoti", "revision": "d4f6aeb9683bc018a0a972fb0b04c105eab01b0c5280dc0aa967a36799d5e456", "ptbr": "Modificar configuração"}
+{"id": "LocalText/mod_xiugaiziyuan1", "revision": "469b1947259c71758d5ba53ce9a57e8929ae34180241d71087572c6447756b01", "ptbr": "Modificar recursos"}
+{"id": "LocalText/mod_xiugaiziyuan2", "revision": "60fd30ee6517c30363b402fd20abdf144df76d480388b0443001d8f8c8bf505c", "ptbr": "Abrir o diretório de tutoriais"}
+{"id": "LocalText/mod_xiugaiziyuan3", "revision": "dae2733b1e46c31042391425898e8825a203e6628e014c51760ad5bf89e2db26", "ptbr": "Abrir o diretório do projeto"}
+{"id": "LocalText/mod_xiugaiziyuan4", "revision": "324eb7b0486cebb5fefd5de9d12d0a995d0ad4f117d503fba5627258e631dbf3", "ptbr": "Modifique os recursos do jogo para criar o seu mod. Recomenda-se que iniciantes leiam o tutorial primeiro."}
+{"id": "LocalText/mod_yidingyuemnozu", "revision": "1d44c4b2e3b8cf461af2bef3bab79aab4867c3de92588d6fdd51b43c69b2ad3e", "ptbr": "Mods assinados"}
+{"id": "LocalText/mod_yijiazaimozu", "revision": "8a0e6227edbdab2f899b43f2e4d9b36c0bf5b852f51b76980f1cf6c8ffab2ede", "ptbr": "<g>(Mod carregado)</g>"}
+{"id": "LocalText/mod_yunxingkucuowutishi", "revision": "c91341a731d9dc333473b49527a6347a4d78a4c116237f19160f19390a4b9ea4", "ptbr": "Ocorreram erros ao iniciar o carregador de Mods. Alguns mods estão indisponíveis. Uma possível causa é haver caracteres chineses no caminho de instalação do jogo. Consulte o arquivo de log no diretório de instalação do jogo “MelonLoader\\\\Logs”."}
+{"id": "LocalText/mod_zhizuomozu", "revision": "f4a2cdd228ba864ce4dfdfd61a0b5bef5a2ceb937d598345d431c664aa81bb45", "ptbr": "Criar Mod"}
+{"id": "LocalText/mod_zongmenrenwu", "revision": "d0e24e19e1c89b2b5f3f554b8253438010c33cc8bee5f32245d1bd486ab6b0f2", "ptbr": "Missão de Seita"}
+{"id": "LocalText/mod_zongmozu", "revision": "4f46d9c69a171eadf82b3c6d752bd40a843ab0367d0ba38d5b702dff95cae1c4", "ptbr": "{0} mods no total"}
+{"id": "LocalText/mod_zuidazifu1", "revision": "3c4042d1cdfe66919ff589da27f89c205d652211c69acff66166a00cea8668d2", "ptbr": "Comprimento do texto limitado a {0} bytes!"}
+{"id": "LocalText/mod_zuozhe1", "revision": "81828bb60cf0fc4eb01b8a461d6418f25c50faa5ed78fe70c393e6fb2d4f8310", "ptbr": "Autor:"}
+{"id": "LocalText/mod_zuozhe2", "revision": "307572d11f16da2ba01975606c0e26152dadbac33d3b36e0b9a7fa7341871148", "ptbr": "Clique para digitar o nome do autor"}
+{"id": "LocalText/mod_zuozhe3", "revision": "b122c956cbf96daf95bf5436ad3b812d77ea22e215b9269e183b1bcc4b37a1c9", "ptbr": "Autor do Mod"}
+{"id": "LocalText/modchuangjiannpc14", "revision": "e68adaf6c88745ab821b0eec9a365b59a8b09554cee4f986011d5968cfd6a84f", "ptbr": "Destino (Criação)"}
+{"id": "LocalText/modchuangjiannpc15", "revision": "58168bf38a9edd927fe57dc677370c78d0bf60f6c3c0c10aa9d2127e5dbd9b37", "ptbr": "Sem Destino (Criação)"}
+{"id": "LocalText/modrenyiqiling", "revision": "4b81ab5d8c4303780d6ed66b8bcf2d3d49eca6225c8834e715af2689e2fd3873", "ptbr": "Qualquer Espírito de Artefato"}
+{"id": "LocalText/modsuoyouquyu", "revision": "44aed991694a27639b69c7feb9529476cec2b6dca25be1fc8cd0b90741089c49", "ptbr": "Todas as regiões"}
+{"id": "LocalText/modwanjia", "revision": "65ad53ff2274eed169815bd05e50d12bd0ad09f69a5a864943d5773b29dc0784", "ptbr": "Jogador"}
+{"id": "LocalText/npc_chazhaotishi", "revision": "f2667bde2eba00bd4f8525efb9a061c5123ee87480d744793c47fe3fb10385f2", "ptbr": "Digite o nome"}
+{"id": "LocalText/playerRelation_NPCToPlayer", "revision": "c89087233917ab6226276a33d88a27ce1ebbd243469078fa70f043bd5245ab2f", "ptbr": "A afinidade do alvo por você"}
+{"id": "LocalText/playerRelation_playerToNPC", "revision": "bdc169aa44dddd429e56582b9cdd6eb88fb87e16acf64636c083443c6bdd6251", "ptbr": "A sua afinidade pelo alvo"}
+{"id": "LocalText/propInfo_yixuexi", "revision": "68fa659d238621887379bb905676a641d6dba0f7b29099861db75a2bda65a57f", "ptbr": "Aprendido"}
+{"id": "LocalText/propSell_caozuotishi", "revision": "28ea1b2b1b77d81daa2df4fe3fe3f84f4fa60b372b187d5f5dca8be307511b7c", "ptbr": "Arraste um item ou use o atalho: Ctrl+botão esquerdo do mouse"}
+{"id": "LocalText/props_wufashiyong", "revision": "4d4e1a087116be1617a3bf303d593642b4ad9fd4ce63e64a046f6298fa1ec51d", "ptbr": "Este item não pode ser usado no momento."}
+{"id": "LocalText/props_zhengli", "revision": "cc922c4eee7d10fe8b0de0cb5709160eb189a9c19176db5c7d035b591b6ae721", "ptbr": "Organizar"}
+{"id": "LocalText/role_feature_postnatal_name6104001", "revision": "08dedf29f15d7e457f4ac48fedbc84d34514cb350bccbf20a1d178f13cf5322f", "ptbr": "Boi Auspicioso"}
+{"id": "LocalText/role_feature_postnatal_tips6104001", "revision": "41da6402e009467e0d873b938f712115baf5c92ff15fe514f9bd0055fe85f926", "ptbr": "Sorte +20"}
+{"id": "LocalText/schoolRank_biwupaiming", "revision": "4223c0c6a9f927152da7edd5133d4acc110213892fc4b524318b9f062abe4853", "ptbr": "Ranking de {0}"}
+{"id": "LocalText/schoolRank_gongxijiaru", "revision": "d9d8cb0b4264ba627b778923a65dcb3762da62b8df6744bcd26ae006ea3c033c", "ptbr": "Parabéns aos Cultivadores abaixo por entrarem na nossa seita!"}
+{"id": "LocalText/schoolRank_gongxijinsheng", "revision": "fcfb31d477d32a6442ecb646d6830b62c5b4a4ce244c7640fb489313680fdd41", "ptbr": "Parabéns aos Cultivadores abaixo por se tornarem membros {0}!"}
+{"id": "LocalText/school_baishi1", "revision": "f7b9f4c317be4a1fb3d77949d86e78014b9c69516f5cca0f7587d75ab0f021b6", "ptbr": "Pedir a {0} para ser o seu mestre"}
+{"id": "LocalText/school_baishi2", "revision": "d3dc8db74ea4ba0cba41ced326a8f1112404a0bd01c5276b18b2e20fe0742e7e", "ptbr": "Não preciso de mestre"}
+{"id": "LocalText/school_baomingbishi", "revision": "d442938f50e2cf7683ab7d7cc0d18ac216c9829e64242bd9bd0108db817159dc", "ptbr": "Inscrever-se em {0}?"}
+{"id": "LocalText/school_bishi1", "revision": "a350088d1cdd5865659a0132325162ef00f86935f389fdd69ef9772eef1078ac", "ptbr": "Provas da seita"}
+{"id": "LocalText/school_bishi2", "revision": "e3294dd0fc8c17066e95050f5f4e19d4152159584235363de4e9fa4616119349", "ptbr": "Duelo de Promoção (Discípulo)"}
+{"id": "LocalText/school_bishi3", "revision": "7c61df3df21d1e1f007221eeb7184f476593c8910a3d6172de9c20295fdfc9a4", "ptbr": "Duelo de Promoção (Discípulo Real)"}
+{"id": "LocalText/school_bishi4", "revision": "570f25bd3ac214b8c2ce22bfad8ba06f28d2964b00b0569bc71296a1cc28b2e3", "ptbr": "Duelo de Promoção (Ancião)"}
+{"id": "LocalText/school_bishi5", "revision": "304f47f2e6f0b33f3885ec5f6139cd212a72d9a92b93d8d4ef2fdd6125941913", "ptbr": "Duelo de Promoção (Grande Ancião)"}
+{"id": "LocalText/school_jingyanyiman", "revision": "39a1e0574ece50d2739488ee2d01b6968d1a09cd2cee15ffb9e35cdcd7b3bb35", "ptbr": "Gargalo alcançado!"}
+{"id": "LocalText/school_kaiqibishi", "revision": "6a8093a3f9c584ec1beb224fffaaceba886c2f315749c9d2c60c23f364175335", "ptbr": "Ativar {0}?"}
+{"id": "LocalText/school_yibaoming", "revision": "99dfc5951074070320f0ae1b48f79e8c70cd76f28546da321441b21c53d15391", "ptbr": "Inscrito!"}
+{"id": "LocalText/school_yibaominganniu", "revision": "30ac65bf72f31d776c2c24e598726606054791e1b948697db43802d126e97637", "ptbr": "Inscrito"}
+{"id": "LocalText/tianshubuzu_cundang", "revision": "048e9249b5895cfc3c9af6815d614ff90ad48fda20308e610df421a770003640", "ptbr": "Você só pode salvar o jogo depois que o mês atual terminar."}
+{"id": "LocalText/townFight_baoming", "revision": "b018f767031d3632b4e5f68b72c53f8ddd9f086c630bf1bb5ad051d31b1437b5", "ptbr": "Inscrever-se"}
+{"id": "LocalText/townFight_baomingshengxiandahui", "revision": "326a355879138498a99b2ca0464629889b6defc8f8ffbef9b1fde0ad097f0fd4", "ptbr": "Inscrever-se no Torneio Imortal?"}
+{"id": "LocalText/townFight_baomingtiaojian", "revision": "f5be7f30b3b546fa3817c1ac65ccd610507128cf25864e9276bf2295cc7664e5", "ptbr": "Requisitos"}
+{"id": "LocalText/townFight_baomingtishi", "revision": "533ccefcf20568ac7cf6dc94991408040a3d5682d3a818b93cd481e4bb81cc4c", "ptbr": "Requer entrar numa seita desta área."}
+{"id": "LocalText/townFight_baomingtishi1", "revision": "1c47bb55ca8ea4bf150337161d1d282e6a3a81185b93dc458ee51d1dbdb0c63c", "ptbr": "Reino requerido: {0}"}
+{"id": "LocalText/townFight_baomingtishi2", "revision": "1f7dcd4dc0fb5bcb373110905760ce42420a9a6642bd7dfe5e0074ebf436d43f", "ptbr": "Reputação requerida: {0}"}
+{"id": "LocalText/townFight_baomingtishi3", "revision": "c09ffc78c3fbb8cce7218a16949ff399f9a774a8985e33bfb2cbb3b1487fb690", "ptbr": "Cargo requerido: {0}"}
+{"id": "LocalText/townFight_jingjiexuqiu", "revision": "3adb06ed6ec0a0d1b8b0f48d8e540804bfdaeb2f789acb8d99637e8fdbeb164d", "ptbr": "Reino: {0}"}
+{"id": "LocalText/townFight_kaiqibishi", "revision": "f97d6f2095ca2250c0b191037e3e883967d862628dbf6ff205e0182aef8969cb", "ptbr": "Ativar o Torneio Imortal?"}
+{"id": "LocalText/townFight_kaiqishijian", "revision": "348044b0d8356eb01a8052989631535b7199b2c0a937968664c0d80509595c09", "ptbr": "O Torneio Imortal começará em {0}"}
+{"id": "LocalText/townFight_shangjiepaiming", "revision": "30d047a58ae030b2d3fa1ec4c9a3a1a18d45d0b7a6ad518a07fbbce523d1c0a9", "ptbr": "Ranking anterior"}
+{"id": "LocalText/townFight_shengwangxuqiu", "revision": "6f09ff2b62138b83d1e3c376579ead890355afddcd644a4d7ba4ae23765929b6", "ptbr": "Reputação: {0}"}
+{"id": "LocalText/townFight_shengxianpaiming", "revision": "3d7848dd2de91c7e009bb8dab6ab63a1e0db733472bcd5d6682225754b28a78e", "ptbr": "Ranking do Torneio Imortal"}
+{"id": "LocalText/townFight_yibaominganniu", "revision": "3771581353d358db0cdec75c6c1e411ac6c1a7236f87401e24716a802970e8d5", "ptbr": "Inscrito"}
+{"id": "LocalText/townFight_zhiweixuqiu", "revision": "e9a35856254eec61ef7c02709d5911cbe9337333cbc20355ec1dad08890d48ca", "ptbr": "Cargo: {0}"}
+{"id": "LocalText/townStorage_ketuodong", "revision": "dc1823932d92a430b17b0b3f2fc3a73b5e38587449309fae4deb030dd4f1ead0", "ptbr": "Arraste um item para selecionar a quantidade de depósito/retirada. Alternativamente, use o atalho: Ctrl+botão esquerdo do mouse"}
+{"id": "LocalText/town_hejiutishi", "revision": "80215955c02bbd8e3ff57219e890fe038c5a3f95e7721987b30dd6da95f8049a", "ptbr": "Alcance {0} para beber em {1}!"}
+{"id": "LocalText/town_liandanquxiao", "revision": "f4a706b3a9acfe5e889f9ef25caa2a9bc02c261675b885b82ab48174693604d3", "ptbr": "Se você cancelar agora, os materiais serão devolvidos, mas a Durabilidade da Fornalha cairá. Cancelar mesmo assim?"}
+{"id": "LocalText/town_liandantishi", "revision": "08ca6074ed9d0290e004e0dfa048d7d9cf1d168938485a61c123eb5f17364776", "ptbr": "Este Elixir é complicado demais para ser preparado na Oficina. Compre a receita dele e prepare-o você mesmo."}
+{"id": "LocalText/town_lundaotishi", "revision": "a3ea58f29761bcb68d0e6e82bc2958c4f3105532aadda4448480858d068e89dd", "ptbr": "Entre numa seita ({0}) para participar do Torneio Imortal!"}
+{"id": "LocalText/upGrade_kuaisufangru", "revision": "41bbe7345e574bbfdbd73eeec0340b9d9e0b05cbcbd6705061ec7c107ef47d88", "ptbr": "Adicionar automaticamente"}
+{"id": "LocalText/upGrade_nitiangaimingtishi", "revision": "3200d8f5848504d69c9734b99d577ea272db6f316f6da6d901271d0e18baaafb", "ptbr": "Destinos possíveis após este Rompimento"}
+{"id": "LocalText/upGrade_nitiangaimingtishi2", "revision": "55f0a2336bd19773ef9f2c4970ab2573928533e54490c6c0a8d1a142e1bb0ec3", "ptbr": "Destino Reescrito desta Mente Taoísta"}
+{"id": "LocalText/winExtraDesc_162101", "revision": "db30bc94b89cb17235ceeb87716c5faf9fb195f204eee8111bd1805a2ac5555a", "ptbr": "O Tesouro do Céu e da Terra mais precioso em {#building10005Name_162101} está <r>sumido</r>. Parece não haver nada de valor em {#building10005Name_162101}..."}
+{"id": "LocalText/winExtraDesc_162102", "revision": "125ecb1b21149b794601cd88fad11735d86e4bb5d273aaa722c28728e50cc94b", "ptbr": "O Tesouro do Céu e da Terra mais precioso em {#building10005Name_162102} está <r>sumido</r>. Parece não haver nada de valor em {#building10005Name_162102}..."}
+{"id": "LocalText/winExtraDesc_162103", "revision": "0cec80f0137eaa465284d687c19d46cad3b38eaf0210c2bd4546b349d9d52538", "ptbr": "O Tesouro do Céu e da Terra mais precioso em {#building10005Name_162103} está <r>sumido</r>. Parece não haver nada de valor em {#building10005Name_162103}..."}
+{"id": "LocalText/winExtraDesc_162104", "revision": "5221756885a78c8254a208f5c266d117f98511683536093f4cd101b63394b725", "ptbr": "O Tesouro do Céu e da Terra mais precioso em {#building10005Name_162104} está <r>sumido</r>. Parece não haver nada de valor em {#building10005Name_162104}..."}
+{"id": "LocalText/winExtraDesc_162105", "revision": "c69548149cec904fc4d89c6505edb6aa94dabb48119921a23f6c4debee0e873e", "ptbr": "O Tesouro do Céu e da Terra mais precioso em {#building10005Name_162105} está <r>sumido</r>. Parece não haver nada de valor em {#building10005Name_162105}..."}
+{"id": "LocalText/winExtraDesc_162106", "revision": "83420deabbed7ddd10a2552af6bbcfc56038c89a956e5ed1a68556f6fb807b9d", "ptbr": "O Tesouro do Céu e da Terra mais precioso em {#building10005Name_162106} está <r>sumido</r>. Parece não haver nada de valor em {#building10005Name_162106}..."}
+{"id": "LocalText/winExtraDesc_162107", "revision": "262d3fa6f7bc4f15fa4f3b400dd3ababa46f9fdebd3da6f697603bd8296c541c", "ptbr": "O Tesouro do Céu e da Terra mais precioso em {#building10005Name_162107} está <r>sumido</r>. Parece não haver nada de valor em {#building10005Name_162107}..."}
+{"id": "LocalText/winExtraDesc_162108", "revision": "46bbeeed94fdd600c752e25d1fcafa3ed086c14bf88dc8c3f679b9fc80898008", "ptbr": "O Tesouro do Céu e da Terra mais precioso em {#building10005Name_162108} está <r>sumido</r>. Parece não haver nada de valor em {#building10005Name_162108}..."}
+{"id": "LocalText/winExtraDesc_162109", "revision": "cd7d597dfab99c153b5c26d81d50eaed3ef58de7c40e6aba4b5dd474cb8c509d", "ptbr": "O Tesouro do Céu e da Terra mais precioso em {#building10005Name_162109} está <r>sumido</r>. Parece não haver nada de valor em {#building10005Name_162109}..."}
+{"id": "LocalText/winExtraDesc_162110", "revision": "0ca6d502912b6c46cb1dba78dfc983641ee68aa92676e7f7e180a1742f13cd4b", "ptbr": "O Tesouro do Céu e da Terra mais precioso em {#building10005Name_162110} está <r>sumido</r>. Parece não haver nada de valor em {#building10005Name_162110}..."}
+{"id": "LocalText/winExtraDesc_162111", "revision": "6e05af47185a29af53fcb8e873edcf8ebbfc6f00d9ef2eff63d52af344eea55c", "ptbr": "O Tesouro do Céu e da Terra mais precioso em {#building10005Name_162111} está <r>sumido</r>. Parece não haver nada de valor em {#building10005Name_162111}..."}
+{"id": "LocalText/winExtraDesc_162112", "revision": "508ce7144dd13ab7791dbf1e4efbc61051b805b3a6efda5145891d9fffd96364", "ptbr": "O Tesouro do Céu e da Terra mais precioso em {#building10005Name_162112} está <r>sumido</r>. Parece não haver nada de valor em {#building10005Name_162112}..."}
+{"id": "LocalText/winExtraDesc_162113", "revision": "e4d0e02998e4437995a60962cfa2f410d46871fd200b2ea78f04135a2369d931", "ptbr": "O Tesouro do Céu e da Terra mais precioso em {#building10005Name_162113} está <r>sumido</r>. Parece não haver nada de valor em {#building10005Name_162113}..."}
+{"id": "LocalText/xuekui1", "revision": "745ee5d14ce6fee78302e6eb8771b74cbf3d41dcf8ddc11e9b5379b9077f46d6", "ptbr": "Boneco de Sangue"}
+{"id": "LocalText/yaoyuanxiaohao", "revision": "4a7364fa155c81836d415ee0e8ff329e8edbf05fdd58fee5bc0886b9ed70144f", "ptbr": "Adicionar 50 Ervas ao Altar"}
+{"id": "LocalText/zouhuorumo1", "revision": "09642035671bfd6c37e5dd789ac4e6a52a8b0c8030119ec190e67cb05af5ed4f", "ptbr": "Qi Desviado"}
+{"id": "LocalText/zuobiao_jing", "revision": "54cf6d268d127c9627bd5e56cba09d2f1197f5de02e8cf7d9aebca1d5fefdf50", "ptbr": "N"}
+{"id": "LocalText/zuobiao_wei", "revision": "e4ac80e705e879eaa08bcbaa99633d3ec53a9e8e8ce1017ce93c08fe5e69b3a8", "ptbr": "L"}

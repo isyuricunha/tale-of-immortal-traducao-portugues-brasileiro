@@ -644,3 +644,21 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Export Mod / share | Exportar Mod / compartilhar | — |
 | Taoist Seed / Taoist Mind | Semente Taoísta / Mente Taoísta | idêntico ao lote 44 |
 | Mod Editor User Agreement (mod_tiaokuan5, fonte CH) | Contrato de usuário do editor de Mods | traduzido do chinês |
+
+### Lote 0053 (Interface geral, Duelos e Aviso de Atividade da Oficina)
+
+| Inglês (EN) / Chinês (CH) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Sword Shadow / Ward / Starshine | Sombra de Espada / Guarda / Luz Estelar | efeitos de Alma Divina |
+| Immortal Tournament / Sign Up / Fixtures / Duel / Bye Round | Torneio Imortal / Inscrever-se / Chaves / Duelo / Rodada de bye | matchFight + townFight |
+| Sect Tryouts / Promotion Duel (Disciple…) | Provas da seita / Duelo de Promoção (Discípulo…) | school_bishi |
+| Mark (minimap) / Remove Mark | Marcar / Remover marca | minmap_biaoji |
+| Export/Import Saves (CacheData) | Exportar/importar saves (CacheData) | — |
+| Perguntas de enredo 22831-22848 (diálogos do início de jogo) | traduzidas por completo | — |
+| Elder names (Jiaolong, Gouchen, Xuangui, Luwu, Chongming) | Jiaolong, Gouchen, Xuangui, Luwu, Chongming | nomes em pinyin |
+| Blood Puppet / Qi Deviated / Auspicious Ox | Boneco de Sangue / Qi Desviado / Boi Auspicioso | — |
+| First Infusion / Full / Bottleneck reached! | Primeira infusão / Cheio / Gargalo alcançado! | — |
+| mod tags: Beautify / Cosmetic / Large Comprehensive / Open Source / English | Embelezamento / Cosmético / Integrado grande / Código aberto / Inglês | etiquetas da loja |
+| Mod contest announcement (mod_huodongneirong) | Concurso de Mods de TOI S1 | tradução completa do aviso |
+| Soul Devouring Stones / Soul Devouring Pagoda | Pedras Devora-Almas / Pagode Devora-Almas | idêntico ao lote 47 |
+| gamePlan6 (fonte CH) | plano de atualização da 0.8.60xx | traduzido do chinês |
