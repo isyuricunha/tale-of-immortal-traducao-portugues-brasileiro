@@ -662,3 +662,23 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Mod contest announcement (mod_huodongneirong) | Concurso de Mods de TOI S1 | tradução completa do aviso |
 | Soul Devouring Stones / Soul Devouring Pagoda | Pedras Devora-Almas / Pagode Devora-Almas | idêntico ao lote 47 |
 | gamePlan6 (fonte CH) | plano de atualização da 0.8.60xx | traduzido do chinês |
+
+### Lote 0054 (Reinos Tao, Campos de Regra e Almas Divinas)
+
+| Inglês (EN) / Chinês (CH) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Tao Realm / Tao Soul / Tao Gems | Reino Tao / Alma Tao / Gemas de Dao | sistema de Iluminação |
+| Rule Field / Field Skill / Cast | Campo de Regra / perícia de Campo / Conjurar | tecla Campo |
+| Rule (buff/debuff rooms) | Regra | regras de masmorra |
+| Impurity / Purity | Impureza / Pureza | combinação de Almas Tao |
+| Breath of Soul Formation / Shard | Hálito de Formação da Alma / Fragmento de Hálito | item de rompimento |
+| Skygate Keeper / Stairway to Heaven | Guardião do Portal Celestial / Escadaria para o Céu | — |
+| Divine Soul Enhance / Infuse / Keep | Aprimoramento da Alma Divina / Infundir / Manter | — |
+| Xuangui Shell / Chongming Charge / Jiaolong's Fury / Gouchen's Bond / Luwu's Phantom | Casco de Xuangui / Investida do Chongming / Fúria do Jiaolong / Laço do Gouchen / Fantasma do Luwu | habilidades das Almas Divinas |
+| Melted Armor / Trial by Fire / Soul Break / Scar / Panic / Shattered / Rend / Sealed Meridians / Poisonous Thorn | Armadura Derretida / Provação de Fogo / Quebra de Alma / Cicatriz / Pânico / Fragmentado / Ruptura / Meridianos Selados / Espinho Venenoso | efeitos de Campo |
+| Samadhi Flame / Core Material / Supplementary Materials / Impurities | Chama Samadhi / Material central / Materiais complementares / Impurezas | minijogo de forja |
+| Tao Ruby/Emerald/Obsidian/Amber/Pearl/Amethyst | Rubí/Esmeralda/Obsidiana/Âmbar/Pérola/Ametista de Dao | itens 50720xx |
+| Panlong Mountain / Secluded Valley / Rocky Valley / Moonfall Mountain / Exorcism Peak | Montanha Panlong / Vale Recôndito / Vale Rochoso / Montanha da Lua Caída / Pico do Exorcismo | masmorras das Almas Divinas |
+| Santuários Imortais imortais (Kunwu, Nili, Xuanhu, Xingzhu, Yingshi, Lichen, Yuelan) | nomes em pinyin | wenjuan25 |
+| wenjuan (enquete de jogadores, EN + CH) | traduzida por completo | — |
+| Protection of Yang / Divine / Refreshing Snack / Ingested Poison / Backache / Art of Defense / Suspicious Mind / Dream of Lightning / Toxin | Proteção do Yang / Divino / Lanche Revigorante / Veneno Ingerido / Dor nas Costas / Arte da Defesa / Mente Desconfiada / Sonho de Raio / Toxina | destinos pós-nascimento |
