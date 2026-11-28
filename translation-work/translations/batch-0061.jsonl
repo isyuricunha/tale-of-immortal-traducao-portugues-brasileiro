@@ -1,0 +1,500 @@
+{"id": "LocalText/skill_desc91071", "revision": "f4ebe66909494c89089eedca84489fd82d642d7fadee396edc30d4c7e969e1c8", "ptbr": "Cada ataque tem &91071_pfgl&% de chance de quebrar a defesa do inimigo ao acertar, aumentando o dano recebido dele em &91071_shbl&% por &91071_pfcs&s."}
+{"id": "LocalText/skill_desc91072", "revision": "e9804a665cff7945e2a8e367cda8f7fe616f077f52df12bc357081e1be702165", "ptbr": "Gera uma poça fria sob os pés de um inimigo aleatório a cada &91072_htjg&s, causando &91072_pgwl& de dano por segundo aos inimigos na área e reduzindo a Agilidade deles em &91072_jsbl&%. Quando um aliado causa dano a um inimigo dentro da poça fria, restaura &91072_hftl& para o aliado atacante (recarga: &91072_hfjg&s)."}
+{"id": "LocalText/skill_desc91073", "revision": "a1b15f7452af4891b433d64881327e43596c2089bc61d6cddae3b218af10fedc", "ptbr": "Depois de gerar &91073_xlcs& poças frias, invoca um trovão celestial numa grande área para causar &91073_xlwl& de dano aos inimigos e aplicar uma armadura de trovão aos aliados. Um aliado com armadura de trovão recebe &91073_lkhd&% de dano e solta raios nos inimigos próximos, causando &91073_lkwl& de dano ao longo do tempo por &91073_lkcj&s."}
+{"id": "LocalText/skill_desc91081", "revision": "6d247c65d65bd87abae6a4ebca5530d4fc116469ff99578920bdac5bcf0e8617", "ptbr": "Cada ataque tem &91081_dqgl&% de chance de roubar sangue do inimigo ao acertar, restaurando &91081_hftl& de Vitalidade para você na hora, e envenenando o inimigo, que perderá &91081_dqtl& de Vitalidade por segundo por &91081_dqcj&s, até &91081_dqcs& camadas."}
+{"id": "LocalText/skill_desc91082", "revision": "363ce714b7c00e01ee49ffdec31d8315d446bd3e85c66e2dc2d1cf387e25c5e6", "ptbr": "Disponível depois de roubar sangue do inimigo &91082_xjcs& vezes. Sacrifique &91082_xjtl|x-1|f0&% da sua Vitalidade atual e mantenha um inimigo amarrado dentro do alcance de &91082_ljfw&, reduzindo a Agilidade dele em &91082_ljjs&%, desativando as Técnicas de Movimento dele e reduzindo o dano causado dele em &91082_ljjdsh&% por &91082_jlcj&s."}
+{"id": "LocalText/skill_desc91083", "revision": "3892cae0c5ce88d752de123bb7a199d06416d98faa60874e3477825227094b89", "ptbr": "Disponível depois de sacrificar &91083_dwcs& vezes nesta batalha. Conjura uma névoa venenosa por &91083_dwcj&s, fazendo cada inimigo receber &91083_dwwl& de dano por segundo, reduzindo a Agilidade deles em &91083_dwjs&% e o dano causado deles em &91083_dwjdsh&%, e aumentando o dano causado dos aliados em &91083_dwzs&%."}
+{"id": "LocalText/skill_name_middle91071", "revision": "7dbc9dd18b2f01a05346d9f071ed172bbe0f43b3fbe75d555be27e7ff3422157", "ptbr": "Céu Partido Ardente"}
+{"id": "LocalText/skill_name_middle91072", "revision": "e55d69b4eefae2efa4c34cd2787863d9dac4f99cf497b711c0de1660b1a8141e", "ptbr": "Mergulho do Abismo"}
+{"id": "LocalText/skill_name_middle91073", "revision": "88ccf8acdd7907818025a594d7b4c4da929695cd4d4fa63f3595fc805bf42c9b", "ptbr": "Trovão Celestial"}
+{"id": "LocalText/skill_name_middle91081", "revision": "c70d68b7c261809cda9860b3ed244feb9b61aa02e2acea2736b3945bf3a8b837", "ptbr": "Quebra de Alma"}
+{"id": "LocalText/skill_name_middle91082", "revision": "751e921a5abf84f6063b03818f54c9bc591876634707edc48a0fbef5876aabc7", "ptbr": "Abraço de Sangue Frio"}
+{"id": "LocalText/skill_name_middle91083", "revision": "9701c0e2a69028570d988c7104c021e3687f6a4caa26be2b78747bca35477858", "ptbr": "Erosão Marinha"}
+{"id": "LocalText/spriteTalentDesc100701", "revision": "c095c9005c59908f6b3e7e5bf28de3c2c5795550f41dc00e7569454fc51b034f", "ptbr": "DEF do artefato com que este Espírito de Artefato está combinado +5%"}
+{"id": "LocalText/spriteTalentDesc100702", "revision": "50909f1da450cd322df8151177a25bbb9fd8b39f60bdaa87a0c128f8c52eb589", "ptbr": "Crítico do artefato com que este Espírito de Artefato está combinado +30%"}
+{"id": "LocalText/spriteTalentDesc100703", "revision": "939f09cd8c80b7d492f1c0563d91e9a3362b2b039c1b237709c6cf8bc89d46f3", "ptbr": "Custo de Foco do artefato com que este Espírito de Artefato está combinado -10%"}
+{"id": "LocalText/spriteTalentDesc100704", "revision": "7bfff31937adfe0eea33226562b624202e67a2eb1e8179099ceb591b90974142", "ptbr": "Custo de Foco do artefato com que este Espírito de Artefato está combinado -3%"}
+{"id": "LocalText/spriteTalentDesc100705", "revision": "1fcc4586de144cd70c0cf57a546dea798d1af14d53ddee968c1edc38e555b94c", "ptbr": "Duração do artefato com que este Espírito de Artefato está combinado +15%"}
+{"id": "LocalText/spriteTalentDesc100706", "revision": "58830641f1f843f7e723f9a1d88c652d60ea26806af64659a798f8bf563af2dd", "ptbr": "Vitalidade Máxima do artefato com que este Espírito de Artefato está combinado +10%"}
+{"id": "LocalText/spriteTalentDesc100707", "revision": "bca76e3df16012ef31b0cc91a63702957c38a9030ec1baafdedb358135827514", "ptbr": "Redução de Crítico do artefato com que este Espírito de Artefato está combinado +100%"}
+{"id": "LocalText/spriteTalentDesc100708", "revision": "ccb5196d60b1cae455676884df2a70f9b40cfdb8222f523d4c107ff19d228d3c", "ptbr": "Aprendeu {#skill_name_middle91072}. Gera uma poça fria sob os pés de um inimigo aleatório a cada &91072_htjg&s, causando &91072_pgwl& de dano ao longo do tempo aos inimigos na área e reduzindo a Agilidade deles em &91072_jsbl&%. Quando um aliado causa dano a um inimigo dentro da poça fria, restaura &91072_hftl& de Vitalidade para o aliado atacante (no máximo uma vez a cada &91072_hfjg&s)."}
+{"id": "LocalText/spriteTalentDesc100709", "revision": "4ceef634c34404a9d1f38f66d6f2b80202dfb2ff0bd1fcd4f2c80746f71e774e", "ptbr": "A chance de {#skill_name_middle91071} quebrar a defesa do inimigo +&91071_pfgl%1+1&%."}
+{"id": "LocalText/spriteTalentDesc100710", "revision": "1402da8e67b5911728da01a5338434f938aa229e578b986fcdda48211c69c0f4", "ptbr": "ATQ do artefato com que este Espírito de Artefato está combinado +5%"}
+{"id": "LocalText/spriteTalentDesc100711", "revision": "92a48854af0f6b9ee01fc03c96910602feb055b28edddf264347efe6283df3d6", "ptbr": "DEF do artefato com que este Espírito de Artefato está combinado +5%"}
+{"id": "LocalText/spriteTalentDesc100712", "revision": "31eab7d3499cbfa8ac7d46a1104975806aa062e44193721485ff4bb10c07ff91", "ptbr": "O artefato com que este Espírito de Artefato está combinado consome 5% a menos de Foco para conjurar a técnica dele."}
+{"id": "LocalText/spriteTalentDesc100713", "revision": "04df27939df33896bd139cd1ccb091c3fe24da8ea84672a3360d3ae5bf832b62", "ptbr": "Duração do artefato com que este Espírito de Artefato está combinado +5%"}
+{"id": "LocalText/spriteTalentDesc100714", "revision": "cdee2c89f589bd35c97880062e3cc19100b219720d2a94b65b5ac0b2e1b53f7a", "ptbr": "Vitalidade Máxima do artefato com que este Espírito de Artefato está combinado +5%"}
+{"id": "LocalText/spriteTalentDesc100715", "revision": "6994fb564e09d0cec0b44d82e6bee9abcf7029db03df25da260ee12bbee873a5", "ptbr": "{#skill_name_middle91071} aumenta o dano recebido dos inimigos em &91071_shbl%1+1&%."}
+{"id": "LocalText/spriteTalentDesc100716", "revision": "a65e483df7f1cf42293f708d0463bc441a50e4c96cf01c4f266bff95abd8009b", "ptbr": "{#skill_name_middle91071} aumenta o dano recebido dos inimigos em &91071_shbl%2+1&%."}
+{"id": "LocalText/spriteTalentDesc100717", "revision": "b1ab9becde0268e21c39f628d81082cd6cfd240e4b4872f131a2e871c2e7502f", "ptbr": "A chance de {#skill_name_middle91071} quebrar a defesa do inimigo +&91071_pfgl%2+1&%."}
+{"id": "LocalText/spriteTalentDesc100718", "revision": "15aac289fe5a6963b50a808ba9c0b20b6829fc2c1821a7d26af70af6e6de3c2e", "ptbr": "Área de {#skill_name_middle91072} +&91072_htfw%1+1&."}
+{"id": "LocalText/spriteTalentDesc100719", "revision": "5288961d01b2ff8eebc7aa7f76eca6c4ece3e344d60f5b15e232606fb75f43c8", "ptbr": "A restauração de Vitalidade de {#skill_name_middle91072} para aliados +&91072_hftl%1+1&."}
+{"id": "LocalText/spriteTalentDesc100720", "revision": "b2bc70b118480acd09fb833e7ab19ea5d5376e1c87b05b3318c4bf14037de773", "ptbr": "Dano de {#skill_name_middle91072} +&91072_pgwl%1+1&."}
+{"id": "LocalText/spriteTalentDesc100721", "revision": "7bd55013f0959933fe88ae81f9349208b868339b7daec117476e9d0a78d2a627", "ptbr": "Dano de {#skill_name_middle91073} +&91073_xlwl%1+1&."}
+{"id": "LocalText/spriteTalentDesc100722", "revision": "98e942f025777c1d269ffdc2b4cc30fa6752566fedfdba3011deb0c0a352a282", "ptbr": "ATQ do artefato com que este Espírito de Artefato está combinado +7%"}
+{"id": "LocalText/spriteTalentDesc100723", "revision": "28cbcde70d16a5b0fbe26aad084fd2c6578b602e614ce7c70e06b95fe8b923de", "ptbr": "DEF do artefato com que este Espírito de Artefato está combinado +7%"}
+{"id": "LocalText/spriteTalentDesc100724", "revision": "d7dc8f1fce688e1f6f07500d86b825ae17c022adfc11e5e8af22ddd750f945fb", "ptbr": "O artefato com que este Espírito de Artefato está combinado consome 7% a menos de Foco para conjurar a técnica dele."}
+{"id": "LocalText/spriteTalentDesc100725", "revision": "a5602ea11bbf492c5d752601db3de4ae491f38f42b3ea5e7240421117ceccffe", "ptbr": "Duração do artefato com que este Espírito de Artefato está combinado +7%"}
+{"id": "LocalText/spriteTalentDesc100726", "revision": "2d8eee07163a8d69cce0bd6c629baea2f2c8363c1e03ad5abab6259de116674e", "ptbr": "Vitalidade Máxima do artefato com que este Espírito de Artefato está combinado +7%"}
+{"id": "LocalText/spriteTalentDesc100727", "revision": "6ccf546c681358b6503e7b17012a3da776a3d544af23f806dabab5f16e139d78", "ptbr": "O dano causado pelos inimigos dentro de {#skill_name_middle91073} &91073_lkhd%1+1&%."}
+{"id": "LocalText/spriteTalentDesc100728", "revision": "6948b8a223e6ca79de8d93d7ca23316d4309edaed1042c89c644d11acc879353", "ptbr": "O dano causado pelos inimigos dentro de {#skill_name_middle91073} &91073_lkhd%2+1&%."}
+{"id": "LocalText/spriteTalentDesc100729", "revision": "3ecfbcd8435204a5fb96fde8b9db2a78591132aa13fdc8dae7e3422ad0bf2b51", "ptbr": "A duração do escudo de {#skill_name_middle91073} +&91073_lkcj%1+1&s."}
+{"id": "LocalText/spriteTalentDesc100730", "revision": "8bc23718789e73031bcdc42bb27ac0d053ac666dc036663103a515ab48fe990b", "ptbr": "Quando você está equipado com o artefato com que este Espírito de Artefato está combinado, depois de você causar dano a inimigos dentro do alcance de &910741_jcdfw& com a Técnica Especial, a recarga da Técnica Especial &910741_jcdsj&s. Recarga: &910741_jcdjg|+910741_jcdjg%2+1|f0&s."}
+{"id": "LocalText/spriteTalentDesc100731", "revision": "af782d19e93b9850db7c876000c28466b4de6f99c3dde5e53256c36997eaf05c", "ptbr": "Quando você está equipado com o artefato com que este Espírito de Artefato está combinado, depois de você causar dano a inimigos dentro do alcance de &910741_jcdfw|+910741_jcdfw%1+1|f0& com a Técnica Especial, a recarga da Técnica Especial &910741_jcdsj&s. Recarga: &910741_jcdjg|+910741_jcdjg%2+1|f0&s. O efeito anterior será sobrescrito."}
+{"id": "LocalText/spriteTalentDesc100732", "revision": "6121a56b2f043de9080f0a0f7380db604530f53bdf39d0b7789706f0e3ac2919", "ptbr": "Quando você está equipado com o artefato com que este Espírito de Artefato está combinado, depois de você causar dano a inimigos dentro do alcance de &910741_jcdfw|+910741_jcdfw%1+1|f0& com a Técnica Especial, a recarga da Técnica Especial é reduzida em &910741_jcdsj&s. Recarga: &910741_jcdjg|+910741_jcdjg%2+1|+910741_jcdjg%1+1|f0&s. O efeito anterior será sobrescrito."}
+{"id": "LocalText/spriteTalentDesc100733", "revision": "fc71d52e41517aa1cda0f817de262c5633e1d3a490dd2f4950524f5e82b80035", "ptbr": "Quando você está equipado com o artefato com que este Espírito de Artefato está combinado, sempre que você recupera Vitalidade, você ganha um escudo de &910742_hdbl&% da quantia recuperada. Recarga: &910742_hdjg&s."}
+{"id": "LocalText/spriteTalentDesc100734", "revision": "eb6933e320725ab7d6c28fe868a0fabb018ebb593f3c775797eaa099ae2adc3b", "ptbr": "ATQ do artefato com que este Espírito de Artefato está combinado +10%"}
+{"id": "LocalText/spriteTalentDesc100735", "revision": "b777a19f91879f75bed6b4e23cbdabacac4c6c3784bc3b69fa318d090acaf662", "ptbr": "DEF do artefato com que este Espírito de Artefato está combinado +10%"}
+{"id": "LocalText/spriteTalentDesc100736", "revision": "847b5f18081cf5db0bf85c04ddd2f311a3538f9202491a41d2ca9a3b1146e849", "ptbr": "O artefato com que este Espírito de Artefato está combinado consome 10% a menos de Foco para conjurar a técnica dele."}
+{"id": "LocalText/spriteTalentDesc100737", "revision": "169446ebfd369187030a5aab7890f29c0bbb441e65494eb55fd167657b0e463e", "ptbr": "Duração do artefato com que este Espírito de Artefato está combinado +10%"}
+{"id": "LocalText/spriteTalentDesc100738", "revision": "6fbc45a6f5d4ff7ae5a66e190da7d93c917c470e23935031af9484928be946fa", "ptbr": "Vitalidade Máxima do artefato com que este Espírito de Artefato está combinado +10%"}
+{"id": "LocalText/spriteTalentDesc100739", "revision": "2d55a7e69e662fbeb85a8985de70fc8a570293e8c46669c142335dc9dbcc13aa", "ptbr": "Quando você está equipado com o artefato com que este Espírito de Artefato está combinado, sempre que você recupera Vitalidade, você ganha um escudo de &910742_hdbl|+910742_hdbl%2+1|f0&% da quantia recuperada. Recarga: &910742_hdjg&s."}
+{"id": "LocalText/spriteTalentDesc100740", "revision": "e2df48f5ed4c3ce97d4934e400f4adb860a97dfd650453fd96ce9f1d16193e0b", "ptbr": "Aprendeu “{#sprite_race_7_passive_1}”. A Taxa de Crítico de todos os inimigos &910743_bjbl& por &910743_bjcj&s. Recarga: &910743_bjjg&s."}
+{"id": "LocalText/spriteTalentDesc100741", "revision": "d41207714f3e0c1c5426827a69c4f4b9b0cb115ff43c8e64f217dbbc8e8bd149", "ptbr": "Recarga de {#sprite_race_7_passive_1} &910743_bjjg%1+1&s."}
+{"id": "LocalText/spriteTalentDesc100742", "revision": "08ec316a928387d7a2180e941cfd911a1557f91c491c56969a63f9cc028cbe1a", "ptbr": "A duração da redução de Crítico de {#sprite_race_7_passive_1} +&910743_bjcj%1+1&s."}
+{"id": "LocalText/spriteTalentDesc100743", "revision": "45bee7e0a6f1962b42320670fc2066391a47f75370fc53a3c33d29523e03f0ae", "ptbr": "Aprendeu “{#sprite_race_7_passive_2}”. Invoca uma chuva de gelo de alcance &910752_bwfw&, causando &910752_bywl& de dano aos inimigos e congelando os inimigos dentro dela por &910752_bdsj&s. Recarga: &910752_byjg&s."}
+{"id": "LocalText/spriteTalentDesc100744", "revision": "ae2b3844b13e55027025244a0da6f4495d48c35c5b405ed9b81e64f2f7acc3ff", "ptbr": "Poder de {#sprite_race_7_passive_2} +&910752_bywl%1+1&."}
+{"id": "LocalText/spriteTalentDesc100745", "revision": "2c3f24ee2a976bdbad0e1e59aba2b8d24a4933956261d3cb340296ea9318b396", "ptbr": "A duração de congelamento de {#sprite_race_7_passive_2} +&910752_bdsj%1+1&s."}
+{"id": "LocalText/spriteTalentDesc100746", "revision": "b2e5a4339e8724984f2f33ebe9599f7382ff055e6e4d5dbd3472f105e44df9cb", "ptbr": "ATQ do artefato com que este Espírito de Artefato está combinado +13%"}
+{"id": "LocalText/spriteTalentDesc100747", "revision": "19d19882b9ddd355ddf63fb14c99b2720c941e74b38fff5622cd2c9500d9ddc8", "ptbr": "DEF do artefato com que este Espírito de Artefato está combinado +13%"}
+{"id": "LocalText/spriteTalentDesc100748", "revision": "c0e83f7d9b5c23718b034984b633f15166bf4f9ad19fcf7b7b3245ecd265100f", "ptbr": "O artefato com que este Espírito de Artefato está combinado consome 13% a menos de Foco para conjurar a técnica dele."}
+{"id": "LocalText/spriteTalentDesc100749", "revision": "66a21bcb928c582ab74355f1de85011f409480765c25c3b4987afb5aa9f54454", "ptbr": "Duração do artefato com que este Espírito de Artefato está combinado +13%"}
+{"id": "LocalText/spriteTalentDesc100750", "revision": "bb7b37e668df65801f8e68309a1b559fefe191420b2f5544eac9d9b0bf6bf043", "ptbr": "Vitalidade Máxima do artefato com que este Espírito de Artefato está combinado +13%"}
+{"id": "LocalText/spriteTalentDesc100751", "revision": "d3bd205a69a3ab5cc3169367a9db3a8c4a668b33b5f7d3fdbf27e9553d4ea202", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc100752", "revision": "53d91744d09abaa534fad4131a040607033d068ed2e89083e2a01f0374a566d5", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc100753", "revision": "8ec780c01c66104e52b17088bfa8b2b6debc50d9fb363f2233ced13ec5f77cf9", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc100801", "revision": "da230bd0a7d831b36b06d5f3475888ac2c5d8ee71542d704d48a03135a80966d", "ptbr": "ATQ do artefato com que este Espírito de Artefato está combinado +5%."}
+{"id": "LocalText/spriteTalentDesc100802", "revision": "ca2cf75f6ffed926207bce93029815d93b9c441a1622d4376377a1cd465def39", "ptbr": "Duração do artefato com que este Espírito de Artefato está combinado +15%."}
+{"id": "LocalText/spriteTalentDesc100803", "revision": "cb7ada91be2f69321e12f9e30ae1973985667bd103dc2a294abaf40674fc04cb", "ptbr": "RES de Crítico do artefato com que este Espírito de Artefato está combinado +10%."}
+{"id": "LocalText/spriteTalentDesc100804", "revision": "0ffa6636d7dbe398bb61a8462586f0e1cc9b58975222eeec3d8c91f40378a7c5", "ptbr": "O artefato com que este Espírito de Artefato está combinado consome 3% a menos de Foco para conjurar a técnica dele."}
+{"id": "LocalText/spriteTalentDesc100805", "revision": "bd3a00f24fd7ea806a3087b2ca223901fc988fa1a35febf296816381646e067c", "ptbr": "Vitalidade Máxima do artefato com que este Espírito de Artefato está combinado +10%."}
+{"id": "LocalText/spriteTalentDesc100806", "revision": "5cc382a2d309f22a34ff9a7bf77f59e20049939646f4b8b3568b6063173989d8", "ptbr": "DEF do artefato com que este Espírito de Artefato está combinado +5%."}
+{"id": "LocalText/spriteTalentDesc100807", "revision": "f08a3c4e6e610d8ac98aa9b5c5457398440a6db14570da1e4f2c7cabf2f89137", "ptbr": "Custo de Foco do artefato com que este Espírito de Artefato está combinado -10%."}
+{"id": "LocalText/spriteTalentDesc100808", "revision": "c1009cf7aef0efdce4d30aac4bfd990635a16c9174fff0cd382fe8ee5f81ba1e", "ptbr": "Aprendeu {#skill_name_middle91082}. Disponível depois de roubar sangue do inimigo &91082_xjcs& vezes. Sacrifique &91082_xjtl|x-1|f0&% da sua Vitalidade atual e mantenha um inimigo amarrado dentro do alcance de &91082_ljfw&, reduzindo a Agilidade dele em &91082_ljjs&%, desativando as Técnicas de Movimento dele e reduzindo o dano causado dele em &91082_ljjdsh&% por &91082_jlcj&s."}
+{"id": "LocalText/spriteTalentDesc100809", "revision": "6fd1fd244012040531d2b860ba1a84d073596302fc5e27e7f24b120193aac10e", "ptbr": "A chance de {#skill_name_middle91081} roubar sangue do inimigo +&91081_dqgl%1+1&%."}
+{"id": "LocalText/spriteTalentDesc100810", "revision": "95f1402ebf138a00b55db2940e797ae9f33b02648d54b79875d6b9c8855d002e", "ptbr": "ATQ do artefato com que este Espírito de Artefato está combinado +5%"}
+{"id": "LocalText/spriteTalentDesc100811", "revision": "6b34a6f66ca41499d30efd2021628136a282f66b07d7fa10f2a62fff8a962a47", "ptbr": "DEF do artefato com que este Espírito de Artefato está combinado +5%"}
+{"id": "LocalText/spriteTalentDesc100812", "revision": "d9b48d279ef221e362134a636d23bccac42a6a8e31e5c0b457a164f7adb8ac31", "ptbr": "O artefato com que este Espírito de Artefato está combinado consome 5% a menos de Foco para conjurar a técnica dele."}
+{"id": "LocalText/spriteTalentDesc100813", "revision": "fbcbc68427dde4abc787399bf99ab214ed8b72e867c7c354ab67c756702633f6", "ptbr": "Duração do artefato com que este Espírito de Artefato está combinado +5%"}
+{"id": "LocalText/spriteTalentDesc100814", "revision": "34b8e36ec96954ecda5f28dc82ec9419d885a9216d32509245f02071122cb21e", "ptbr": "Vitalidade Máxima do artefato com que este Espírito de Artefato está combinado +5%"}
+{"id": "LocalText/spriteTalentDesc100815", "revision": "b3e38775c23a52b085efafc45f18e1952610ec1e4e482d053cede42d802b2a84", "ptbr": "A chance de {#skill_name_middle91081} roubar sangue do inimigo +&91081_dqgl%2+1&%."}
+{"id": "LocalText/spriteTalentDesc100816", "revision": "14e6c7db6793a4bfa755e486ac0001882d92f69a23b5271e4b05b7cb38639236", "ptbr": "A perda de Vitalidade por segundo do efeito de veneno de {#skill_name_middle91081} +&91081_dqtl%1+1&."}
+{"id": "LocalText/spriteTalentDesc100817", "revision": "4de965586408bb9eb0374dd63430663d6a4753788071de6b1cd36309ae14696b", "ptbr": "A duração do efeito de veneno de {#skill_name_middle91081} +&91081_dqcj%1+1&s."}
+{"id": "LocalText/spriteTalentDesc100818", "revision": "b76e7ab94816cb82d22e6e235c9c987c4f9fd0eaaa5ddef5478c738689a8ad05", "ptbr": "Duração de {#skill_name_middle91082} +&91082_jlcj%1+1&s."}
+{"id": "LocalText/spriteTalentDesc100819", "revision": "43e6057793adc2e5af3564f1680a2fef3913aa12fef12d8026b9361b62013e6a", "ptbr": "{#skill_name_middle91082} afeta adicionalmente o dano causado do inimigo amarrado em &91082_ljjdsh%1+1&%."}
+{"id": "LocalText/spriteTalentDesc100820", "revision": "c825c729fa25291e9a88e09ef753c95f88a452b06253f491e80d1f81fbf2323f", "ptbr": "{#skill_name_middle91082} afeta adicionalmente o dano causado do inimigo amarrado em &91082_ljjdsh%2+1&%."}
+{"id": "LocalText/spriteTalentDesc100821", "revision": "3e1c0611f7a176df0517d06ff4f6b4ecf314d19cc441aa9c74aaea6bcefbd4d0", "ptbr": "O poder da névoa venenosa de {#skill_name_middle91083} +&91083_dwwl%1+1&."}
+{"id": "LocalText/spriteTalentDesc100822", "revision": "a15f88290cb4c36feae23e5a87cd97bf9053d6c3f68067180aa9e1a207b1ee64", "ptbr": "ATQ do artefato com que este Espírito de Artefato está combinado +7%"}
+{"id": "LocalText/spriteTalentDesc100823", "revision": "4670b87fa7f585b6650e43d099cb8f7335cf6ec54c790d68644b23dc2b764371", "ptbr": "DEF do artefato com que este Espírito de Artefato está combinado +7%"}
+{"id": "LocalText/spriteTalentDesc100824", "revision": "96d7f18c8e20a9a2e19e7773fa44838b6fc73248959c58e4080efa62ac032f44", "ptbr": "O artefato com que este Espírito de Artefato está combinado consome 7% a menos de Foco para conjurar a técnica dele."}
+{"id": "LocalText/spriteTalentDesc100825", "revision": "b6e4dbde01a2f47367afbdc83c662654f8a3710029c819dd83fa273228890213", "ptbr": "Duração do artefato com que este Espírito de Artefato está combinado +7%"}
+{"id": "LocalText/spriteTalentDesc100826", "revision": "6936f6706b8a583e405de12c860ed2b3676888ee552c1d9dd0f3ca1fcb21b8ed", "ptbr": "Vitalidade Máxima do artefato com que este Espírito de Artefato está combinado +7%"}
+{"id": "LocalText/spriteTalentDesc100827", "revision": "b9d1433f4ea66bf5fab92430507f182b1b4d7312b8b2b20dde66d3fe98d7d96f", "ptbr": "O dano causado dos inimigos dentro da névoa venenosa de {#skill_name_middle91083} &91083_dwjdsh%1+1&% adicionalmente."}
+{"id": "LocalText/spriteTalentDesc100828", "revision": "c339b1f546330e7c8e620d20bd700bb2f3ce2809672a595ab5211326e525474b", "ptbr": "As tentativas de sacrifício requeridas para ativar {#skill_name_middle91083} &91083_dwcs%1+1&."}
+{"id": "LocalText/spriteTalentDesc100829", "revision": "39899ecc9157abeead57c5cc8601d02e6fc1a39675929666063e12050911a428", "ptbr": "O dano causado dos aliados dentro da névoa venenosa de {#skill_name_middle91083} aumenta &91083_dwzs%1+1&% a mais."}
+{"id": "LocalText/spriteTalentDesc100830", "revision": "71f805d6df6a02cb78228760b2a8ce41d5f487b27570b8e37e794a2c1daec67d", "ptbr": "Quando você está equipado com um Artefato combinado a este Espírito de Artefato, as durações das suas unidades invocadas aumentam em &91084_zhwcj&s."}
+{"id": "LocalText/spriteTalentDesc100831", "revision": "a498b689fff45bb7b0cc75eefb0a64c895feedb44722ab9906b594fb7e99f4ac", "ptbr": "Quando você está equipado com um Artefato combinado a este Espírito de Artefato, as durações das suas unidades invocadas aumentam &91084_zhwcj%1+1&s adicionalmente."}
+{"id": "LocalText/spriteTalentDesc100832", "revision": "8d1180ab0ec4cb4a517e94e68a1621235c9601ebe261f5ff1a346c6158aaec8c", "ptbr": "Quando você está equipado com um Artefato combinado a este Espírito de Artefato, as durações das suas unidades invocadas aumentam &91084_zhwcj%2+1&s adicionalmente."}
+{"id": "LocalText/spriteTalentDesc100833", "revision": "7ec47bb24c89a8ef03f146b46742e065299717e56a7c6d4501206e9927ee50e6", "ptbr": "Quando você está equipado com um Artefato combinado a este Espírito de Artefato, depois de a sua unidade invocada receber dano de um inimigo, o inimigo sofre &91085_zdcs& x camada de efeito de veneno, que aciona só uma vez a cada &91085_zdjg&s."}
+{"id": "LocalText/spriteTalentDesc100834", "revision": "0a4669e74c2c9c6c80b531b59949715f28478385270b3c3a08081e65a73908ee", "ptbr": "ATQ do artefato com que este Espírito de Artefato está combinado +10%"}
+{"id": "LocalText/spriteTalentDesc100835", "revision": "9d9e7bf206e8d41d3084c68395c071e9ea97c5a274dbf645539a53c10d34821f", "ptbr": "DEF do artefato com que este Espírito de Artefato está combinado +10%"}
+{"id": "LocalText/spriteTalentDesc100836", "revision": "7f0ef7275df717c6bf07b3936866ce3c2028db27e392e7af9c5abe5baf76dfab", "ptbr": "O artefato com que este Espírito de Artefato está combinado consome 10% a menos de Foco para conjurar a técnica dele."}
+{"id": "LocalText/spriteTalentDesc100837", "revision": "0250853cca1d38546a0b8472da52ba1b136083efdcfd1fc8d6544dfce56160be", "ptbr": "Duração do artefato com que este Espírito de Artefato está combinado +10%"}
+{"id": "LocalText/spriteTalentDesc100838", "revision": "9adb3e8b8559ac2c91213a552981c4183ff2c5f693ea67b2118befea1a06d6a8", "ptbr": "Vitalidade Máxima do artefato com que este Espírito de Artefato está combinado +10%"}
+{"id": "LocalText/spriteTalentDesc100839", "revision": "971fb5bb17601c94ce8d509a01f4f9caf8a7c2681a664e540b560371ee93e3db", "ptbr": "Aprendeu “{#sprite_race_8_passive_1}”. Quando o Artefato recebe dano, ele enreda o inimigo que o atacou por &910851_crcj&s. Pode ser acionado só uma vez a cada &910851_crjg&s."}
+{"id": "LocalText/spriteTalentDesc100840", "revision": "1256cc0ccb470ef27a15f3296e59ffde802a0fb332999efa08bb9e4315e8e775", "ptbr": "A recarga de acionamento de {#sprite_race_8_passive_1} &910851_crjg%1+1&s."}
+{"id": "LocalText/spriteTalentDesc100841", "revision": "3e9b971fe67162534a0cda308126a118b420b7aba2cb92b8e62011a71c288604", "ptbr": "Duração de {#sprite_race_8_passive_1} +&910851_crcj%1+1&s."}
+{"id": "LocalText/spriteTalentDesc100842", "revision": "388675fb9b7b10f243839f1ad57605140ea5c601644a2f5d25d0ff3704607459", "ptbr": "Aprendeu “{#sprite_race_8_passive_2}”. Aumenta o dano causado de todos os aliados em &910852_zsbl&% por &910852_zscj&s. Recarga: &910852_zsjg&s."}
+{"id": "LocalText/spriteTalentDesc100843", "revision": "32989853a22f6902642a169e07f6e9ef7947a0f3b936e0eb144dc45e2a9da853", "ptbr": "{#sprite_race_8_passive_2} aumenta adicionalmente o dano causado de todos os aliados em &910852_zsbl%1+1&%."}
+{"id": "LocalText/spriteTalentDesc100844", "revision": "01096390d7ce582047d8dfe16d9e01fe2c30521def1ee30970f2967d62b6f884", "ptbr": "A recarga de acionamento de {#sprite_race_8_passive_2} &910852_zsjg%1+1&s."}
+{"id": "LocalText/spriteTalentDesc100845", "revision": "18a410a4ddd80e974e05f5a89af4fca45417ee042db957e8e8aed05c11780e9d", "ptbr": "Duração de {#sprite_race_8_passive_2} +&910852_zscj%1+1&s."}
+{"id": "LocalText/spriteTalentDesc100846", "revision": "70fe25b1830bc88d5f158f557be4ff6ecaa51d5a1b3abf9617bc45e4f2e4ec0e", "ptbr": "ATQ do artefato com que este Espírito de Artefato está combinado +13%"}
+{"id": "LocalText/spriteTalentDesc100847", "revision": "98bbab10fce885918b83b2c420b7da14435aa20db498bca8d887b63d579c3fc6", "ptbr": "DEF do artefato com que este Espírito de Artefato está combinado +13%"}
+{"id": "LocalText/spriteTalentDesc100848", "revision": "4f79f4147ce4a008c660620823dd5bc4e51318b49c77b46fd711c09607dc1854", "ptbr": "O artefato com que este Espírito de Artefato está combinado consome 13% a menos de Foco para conjurar a técnica dele."}
+{"id": "LocalText/spriteTalentDesc100849", "revision": "93af00fa5f073d7dc44cce5a34b785fc2ee60043a8bd846a3811c1bc1db56887", "ptbr": "Duração do artefato com que este Espírito de Artefato está combinado +13%"}
+{"id": "LocalText/spriteTalentDesc100850", "revision": "522714b03e0b20c5fb2e02d908923cf4a40d97330d115fe82df6b66eec1941ce", "ptbr": "Vitalidade Máxima do artefato com que este Espírito de Artefato está combinado +13%"}
+{"id": "LocalText/spriteTalentDesc100851", "revision": "8443e3752a40b9548626bf7bdb175d229f749511511209e07d5dd767b0d257fe", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc100852", "revision": "f66a1597513f65dd45a0236b614ad17fc948715a12c9fb58c374bf2c7131cd73", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc100853", "revision": "c3c9cc4f3a3932fd4772208e656fee0a51afcbbd646c377b88531de8f8d01556", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201639", "revision": "e9797a54c484dc4c38bc1e6e0aa327acd7e8f2c9e88df3f8ef54b97564d20a2f", "ptbr": "O requisito para conjurar {#skill_name_middle92102} &92101_xfcs+1&."}
+{"id": "LocalText/spriteTalentDesc201640", "revision": "c42d5b4963813205c1dcc02c6aec15fecaf524dd8c908febf39f173438ea8688", "ptbr": "DEF do artefato com que este Espírito de Artefato está combinado +3%"}
+{"id": "LocalText/spriteTalentDesc201641", "revision": "fcd23cc41cc7b2b9aab14f9a6858a4200462b037e525dce799d519f6e8b8ea5a", "ptbr": "{#sprite_race_6_passive_2} aumenta adicionalmente a Vitalidade e a Vitalidade Máxima em &95041_tlsx%2+1&%."}
+{"id": "LocalText/spriteTalentDesc201701", "revision": "e4ea5450dbbc45b073df8d48ae48e0edf9e884d3e5b22053df6107f997b93cfb", "ptbr": "Vitalidade Máxima do artefato com que este Espírito de Artefato está combinado +5%"}
+{"id": "LocalText/spriteTalentDesc201702", "revision": "68281d448d9e02e315addaf1ce55918c4b86629567972e0cff41077a8a2ab307", "ptbr": "{#skill_name_middle92111} tem &92111_jtgl+1&% a mais de chance de arremessar o alvo para trás."}
+{"id": "LocalText/spriteTalentDesc201703", "revision": "bcb0a581ede9f2345612ef9f2d04df10666ae4a21c56ce79e3a52b4de6de54a3", "ptbr": "Aprendeu “{#sprite_race_6_passive_2}”. Ao entrar em batalha, para cada inimigo no campo de batalha, a Vitalidade e a Vitalidade Máxima do Artefato combinado a este Espírito de Artefato aumentam em &95041_tlsx&%."}
+{"id": "LocalText/spriteTalentDesc201704", "revision": "3971be620dc720c8ea07533866ae8fdbfedf17df3066177132f32df495f41da1", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201705", "revision": "2a4a0b095eca153cb9e96b05e5eb66a673673eb4554acd5ddb426d169112465a", "ptbr": "Aprendeu “{#skill_name_middle92112}”."}
+{"id": "LocalText/spriteTalentDesc201706", "revision": "72a17cb5f554b80ce3ea002f706979a29f66f431966186e20321c548aafd5a18", "ptbr": "RES de Crítico do artefato com que este Espírito de Artefato está combinado +15%"}
+{"id": "LocalText/spriteTalentDesc201707", "revision": "c311744267a9a72105da7906183a7b62c5d14e0480f7b6efa0c5847f7e3b8297", "ptbr": "Aprendeu “{#sprite_race_6_passive_1}”. Para cada &95041_sstl&% de Vitalidade Máxima perdida, o dano do Artefato combinado a este Espírito de Artefato aumenta em &95041_shts&%."}
+{"id": "LocalText/spriteTalentDesc201708", "revision": "a9e46ab8cdaba71b422e15d114922636d5a4a964217f4d47d4b9a4cd0d4521cc", "ptbr": "Duração do artefato com que este Espírito de Artefato está combinado +10%"}
+{"id": "LocalText/spriteTalentDesc201709", "revision": "0dab893e184752b98a590a98fe127ffe7d4b9fde35a982a2ad78434884e395f0", "ptbr": "Dano Crítico do artefato com que este Espírito de Artefato está combinado +30%"}
+{"id": "LocalText/spriteTalentDesc201710", "revision": "f0e60fb5161fe91589ce72cc3faaf43fbb5ee29063268fb10c79e239ed616dd6", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201711", "revision": "19d1d4045a137704759d84c2dbaea88ac05799c93de0568f46aa64c6ed5c3dc4", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201712", "revision": "8c4fdd3295b1b5b36bbe654bc9f53c9def42c32ec882224b813ab6e5cd583066", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201713", "revision": "a6dd00ff5ff17774397326d6e29b6c0338eeae98ab844b9380d27f770700fb69", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201714", "revision": "edece927a6210aa3ece50f2e66d7a1fe3494b523a44f3f25573cd03773018155", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201715", "revision": "f9943ef017380c3ef3f1793dd875885645fe51b71ed8e7cea4154c748a4b8efb", "ptbr": "X"}
+{"id": "LocalText/spriteTalentDesc201716", "revision": "8146a6f324961ca6331715f334bd49a39dbc514e83a0205028f06d244877bac1", "ptbr": "O requisito para conjurar {#skill_name_middle92112} &92111_pgcs+1&."}
+{"id": "LocalText/spriteTalentDesc201717", "revision": "57b02aaa662701ac6c6e8c41cf55587266f3596cc497cdea7690ef252c12b195", "ptbr": "Recarga de {#skill_name_middle92111} -&92111_pgcd+1|/92111_pgcd|x100000|f0&%"}
+{"id": "LocalText/spriteTalentDesc201718", "revision": "dd59a0d2a40b7cf3c802db9939875e3c2a0e631a93dfb82884f51ad2f2d5e7ca", "ptbr": "A redução de Agilidade de {#skill_name_middle92111} &92111_jtjs+1&%"}
+{"id": "LocalText/spriteTalentDesc201719", "revision": "8b4819013b79dcca76a8abe2a7ce82bb23de9dbc046993863ff5fa0bc79018c6", "ptbr": "Redução de Crítico do artefato com que este Espírito de Artefato está combinado +30%"}
+{"id": "LocalText/spriteTalentDesc201720", "revision": "a2b6d1e41f2dc55229b309eb522b59332bc8cd7132beb3e4bd5355b064da99a2", "ptbr": "Crítico do artefato com que este Espírito de Artefato está combinado +15%"}
+{"id": "LocalText/spriteTalentDesc201721", "revision": "c512a3336e3fc61dbcb90ac9ee34b21c84653b20318df0431954ec0a1e5661f6", "ptbr": "{#sprite_race_6_passive_2} aumenta adicionalmente a Vitalidade e a Vitalidade Máxima em &95041_tlsx%3+1&%."}
+{"id": "LocalText/spriteTalentDesc201722", "revision": "b97223840585cda0c887a09e7607fabf501e649152365866aa7cffa8d82c9478", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201723", "revision": "f99755edaf1cc75e82d052856d3148c0e85a2e801d190b125a4d0a05cbf5e7ce", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201724", "revision": "4f6441d606998fabc448d3a36689fe31f57b85ca969a6781e3982d820955b4a0", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201725", "revision": "5cbd7341b5d26da141096cc299ceed0e608546e1625d72328e42cc8d1ac85bdb", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201726", "revision": "fe6425a8ee17a053339d31a9e425d9717c758da45446389a0cf98ee189cb960a", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201727", "revision": "a84d65d3a493479d240f65a3c20f824dcc3e57a38422e79176f16bd00bb0b251", "ptbr": "DEF do artefato com que este Espírito de Artefato está combinado +3%"}
+{"id": "LocalText/spriteTalentDesc201728", "revision": "60b0de615e586537f9c0569f15b305b42a989a95a7210f2ca7e77be9a0ecca12", "ptbr": "O artefato com que este Espírito de Artefato está combinado ocupa 10% a menos de Foco."}
+{"id": "LocalText/spriteTalentDesc201729", "revision": "365f8eea4f64c4c722eabf04d349631250937a0bc35f63784d8a7fb3d8c18e90", "ptbr": "O artefato com que este Espírito de Artefato está combinado consome 10% a menos de Foco para conjurar a técnica dele."}
+{"id": "LocalText/spriteTalentDesc201730", "revision": "99a2b3f949a4927fd2718c1fe3024f4ed48f7f3a8ecb059847408280590952f0", "ptbr": "Duração de {#skill_name_middle92111} +&92111_jssj+1&s"}
+{"id": "LocalText/spriteTalentDesc201731", "revision": "59bc47431a9ab45cc53142628ebee234ed0b9c385415a8972642ca536a6e657f", "ptbr": "Aumento de dano de {#sprite_race_6_passive_1} +&95041_shts%3+1&%"}
+{"id": "LocalText/spriteTalentDesc201732", "revision": "08182e1c3dd138e37a2bacf7ec2feacbcfba6d4383bea49f4d33163e95a97d49", "ptbr": "Recarga do artefato com que este Espírito de Artefato está combinado -10%"}
+{"id": "LocalText/spriteTalentDesc201733", "revision": "d65e47530433914988a6a7b55da21fe73794406aaed6618394e7cee61f26aba0", "ptbr": "X"}
+{"id": "LocalText/spriteTalentDesc201734", "revision": "74479a5fc04fcc5ced6f0d856febf15bb57e146c85a23f6ac95a4f384d192b81", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201735", "revision": "2cac0716bd4a4da2e4a2a6920adf2a91eff8c38f9a87ca722a700eac9401acbf", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201736", "revision": "d76872c469081b38814899434acaa8e8e8d4495d81137eea910a3723ba0c9fd1", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201737", "revision": "eccd9f8d25f3274ecccb4ec8b4a373d2b9d21d3122cc50213f2140831d4b1b92", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201738", "revision": "48b149e298315f2f76245564ccd1949b1acb4546c83e9d19798dddc84c6b3c3b", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201739", "revision": "645944ae704bb0fc7e78b295331985b49e28fb28e77cc5df27b860452cb812eb", "ptbr": "{#skill_name_middle92112} aumenta adicionalmente a Vitalidade Máxima em &92111_tlsx+1&."}
+{"id": "LocalText/spriteTalentDesc201740", "revision": "fba57db60f2d82aa6772ae16855fe5e018bc83702e5c96cad93e02c8487f05aa", "ptbr": "Duração de {#skill_name_middle92112} +&92111_tlsj+1&s"}
+{"id": "LocalText/spriteTalentDesc201741", "revision": "f5a5a79836b84435e37c11cf96f3fa328a9552c1df89cab2dc393b5e874e4492", "ptbr": "ATQ do artefato com que este Espírito de Artefato está combinado +5%"}
+{"id": "LocalText/spriteTalentDesc201801", "revision": "625386a08f156bfa2c466576e45b9751c8b399f7f71a6fa501aadabb67fe9bf4", "ptbr": "Vitalidade Máxima do artefato com que este Espírito de Artefato está combinado +5%"}
+{"id": "LocalText/spriteTalentDesc201802", "revision": "d8bdf54ae281575796fab56ad5bd26771ace3289310b10479a77c80c9cbdedff", "ptbr": "Aprendeu “{#skill_name_middle92122}”."}
+{"id": "LocalText/spriteTalentDesc201803", "revision": "4ee119c44f26027c6167606fdc319ec9a93ef98eae76da77e9035c0acc6eda30", "ptbr": "Recarga do artefato com que este Espírito de Artefato está combinado -10%"}
+{"id": "LocalText/spriteTalentDesc201804", "revision": "36b8330011e6b894cfba9076c9934ab595de5de0551706fe3a5a1c69e55eb458", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201805", "revision": "acf6e75652c0a0d2b2dea4bba2dccb1beb88dfb99a2fe07351ac47484ddfbf1b", "ptbr": "{#skill_name_middle92121} rouba &92121_qqlg+1& pontos de Raízes Espirituais a mais."}
+{"id": "LocalText/spriteTalentDesc201806", "revision": "65861df70298ac1b13a4652c640c5c26f6546a68b6bcd229b975245d933a4371", "ptbr": "O requisito para conjurar {#skill_name_middle92122} &92121_pgcs+1&."}
+{"id": "LocalText/spriteTalentDesc201807", "revision": "22a1c6f64fe847f811cf924d30af5d61036467b75f909382757b833c94ae2629", "ptbr": "Redução de Crítico do artefato com que este Espírito de Artefato está combinado +30%"}
+{"id": "LocalText/spriteTalentDesc201808", "revision": "a5f1dd8091b5fd9ae4af640fd163cadd1a8039b20a98cb716c72d243590f38ee", "ptbr": "Aprendeu “{#sprite_race_6_passive_2}”. Ao entrar em batalha, para cada inimigo no campo de batalha, a Vitalidade e a Vitalidade Máxima do Artefato combinado a este Espírito de Artefato aumentam em &95041_tlsx&%."}
+{"id": "LocalText/spriteTalentDesc201809", "revision": "144bbf4573d030c9dad32cfa8ccdf8b586596d6b86936e6c109764cfbb22276d", "ptbr": "Aprendeu “{#sprite_race_6_passive_1}”. Para cada &95041_sstl&% de Vitalidade Máxima perdida, o dano do Artefato combinado a este Espírito de Artefato aumenta em &95041_shts&%."}
+{"id": "LocalText/spriteTalentDesc201810", "revision": "ef7964925ced73f23e6709184ae2a6374c0ee4771589db93731cad8553189d6e", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201811", "revision": "553fa786116ac534abe5f2c57e93ca932d12e33d92b41b5196f793d05f4c5e4b", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201812", "revision": "a4361fe810e391d715589f467dcb45869356fb6be2d1b138a5473ce6ee8a6df7", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201813", "revision": "2e2872454b7f6362404a59d71010e7f6be848751c6d144a867922d08f9c44f19", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201814", "revision": "3cb2d24361a10ba5f14d9974355d8c0f8a68cd2f0c60b6f2f1c012a74ff7c482", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201815", "revision": "1ca0d9159d2d0f24cd98a1d0d08ee6dacd72822baec34d8a93ab23811074c20a", "ptbr": "X"}
+{"id": "LocalText/spriteTalentDesc201816", "revision": "6a3e31f45ebd9e57921d3e0f72c5fe8197642c7d2336d81cddec2506b8ff53d7", "ptbr": "RES de Crítico do artefato com que este Espírito de Artefato está combinado +15%"}
+{"id": "LocalText/spriteTalentDesc201817", "revision": "a93ced82c38c43082011235fe842961c7eb7b564fdb2f89096a0f8dae513a0c3", "ptbr": "Dano Crítico do artefato com que este Espírito de Artefato está combinado +30%"}
+{"id": "LocalText/spriteTalentDesc201818", "revision": "e375cf4717bd96f3ef608007e4e0fb97bf066af9afa945f72eddcddb405e14de", "ptbr": "Duração do artefato com que este Espírito de Artefato está combinado +10%"}
+{"id": "LocalText/spriteTalentDesc201819", "revision": "b40ce7ce02a988fb7fa122e229bce0926b4e4123bb8f32de0d4b9f33bad4d88d", "ptbr": "O artefato com que este Espírito de Artefato está combinado consome 10% a menos de Foco para conjurar a técnica dele."}
+{"id": "LocalText/spriteTalentDesc201820", "revision": "30c6ada29ef4af26df4ab17231d770d79c62a331793ed4db8ed6bf7a558b4653", "ptbr": "Crítico do artefato com que este Espírito de Artefato está combinado +15%"}
+{"id": "LocalText/spriteTalentDesc201821", "revision": "661d21f2d990021b7626b9271ea351f6ca656e3f19bb06d00c814680f1cf298d", "ptbr": "X"}
+{"id": "LocalText/spriteTalentDesc201822", "revision": "2b88b184b3643a7e4740e6990961ca35dbf3d29122f149af18a75e577fdcda3c", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201823", "revision": "c85abda49da9c405d1741cb42ea96ee2382a3ce757e5c75abd8981de815b6de8", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201824", "revision": "ffb74b13b390d28c876e66a0343de7c16fb7092e8d041b6d319081f327e9510c", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201825", "revision": "93613950ba1cc17dc21dc1c10128362277c3a34562f75faa1416c869f98a3436", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201826", "revision": "263d9fb9ee38704150f0886895155ba14b8ebfccb80df5b9552a3d56b7930a78", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201827", "revision": "113d532443bc33079b3e23dbe3b25ef2b9b90598c732432032bb4a2f981455ac", "ptbr": "O efeito de {#skill_name_middle92121} dura &92121_qqsj+1&s a mais."}
+{"id": "LocalText/spriteTalentDesc201828", "revision": "749aea9ac9e41455e1946502fce951d4a1fef76f11b6bafdd9d94408373b6421", "ptbr": "Recarga de {#skill_name_middle92121} -&92121_pgcd+1|/92121_pgcd|x100000|f0&%"}
+{"id": "LocalText/spriteTalentDesc201829", "revision": "fc465bc6d91bb4be38f41ae91323b147e2f8586fe4316b3c4902466852218bbd", "ptbr": "{#skill_name_middle92122} faz os inimigos afetados perderem &92121_lbll+1& a mais de Energia."}
+{"id": "LocalText/spriteTalentDesc201830", "revision": "edd200eee7178721b2e59cf9edb28932d76326e3e35b3a60c9e36e68a7acf737", "ptbr": "Dano de {#skill_name_middle92122} +&92121_lbwl+1&"}
+{"id": "LocalText/spriteTalentDesc201831", "revision": "a1fdbd1202ea75763ea0ef40df74ad8888d0160f5dddbabb1db52992cbf59593", "ptbr": "Vitalidade Máxima do artefato com que este Espírito de Artefato está combinado +5%"}
+{"id": "LocalText/spriteTalentDesc201832", "revision": "d470a8dcff5b433a11880d7cb91d63920f302371d2424c5ec6e76e7249ee36ab", "ptbr": "{#sprite_race_6_passive_2} aumenta adicionalmente a Vitalidade e a Vitalidade Máxima em &95041_tlsx%4+1&%."}
+{"id": "LocalText/spriteTalentDesc201833", "revision": "445741060d4f21aa36f7fb7ddec547728a2399272c96594a2a3d724922c75922", "ptbr": "Aumento de dano de {#sprite_race_6_passive_1} +&95041_shts%4+1&%"}
+{"id": "LocalText/spriteTalentDesc201834", "revision": "180dc3c15f5030b94cfb6ff114cfda8248de5d049900ac0ab9d288ff794f9146", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201835", "revision": "62ba9c9aed316e032082d5678d3eaaaff5a6b104c994c78bf7be157ac1d0c17a", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201836", "revision": "330295fbb3342bdfdb1f317dca4d97b337f9af9dbf3526ebf0641b27683eec5a", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201837", "revision": "5b878984d2bcb5b67f27b7db4e682ac13cbb055b57f28227ce982173dab836f7", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201838", "revision": "c4794a7432790a97e24cca0605679e737f765f834930af18ed4c302ef2cf2198", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201839", "revision": "f94e8b97414d7221d051ed3d2bb0f051f3bf2864567b59c12ca9cbfb33c3207d", "ptbr": "DEF do artefato com que este Espírito de Artefato está combinado +3%"}
+{"id": "LocalText/spriteTalentDesc201840", "revision": "d158bfb07ce9a61b1af9a120a973dfd4e620649a7d8c956d40a95344ed87dba1", "ptbr": "ATQ do artefato com que este Espírito de Artefato está combinado +3%"}
+{"id": "LocalText/spriteTalentDesc201841", "revision": "2d5b54f0e24227cc4e75060562214d661b95e5c059f5680ec7634f14ee02fe38", "ptbr": "O artefato com que este Espírito de Artefato está combinado ocupa 10% a menos de Foco."}
+{"id": "LocalText/spriteTalentDesc201901", "revision": "8fce975a71ff44e01ef7875eda682771407eef53f14e1a1cebaa601121611af6", "ptbr": "Vitalidade Máxima do artefato com que este Espírito de Artefato está combinado +5%"}
+{"id": "LocalText/spriteTalentDesc201902", "revision": "60b64df180eb91da4ff7e91cb45f48ee53dc2524192c8214588a85083e6ac46d", "ptbr": "A recarga de {#skill_name_middle92201} &92201_pgjg%1+1|/92201_pgjg|x100000|f0&%."}
+{"id": "LocalText/spriteTalentDesc201903", "revision": "39bbb58a8a744f7bce1f812d9088884665d7217656edcd496b23e2e45fdd558e", "ptbr": "Aprendeu “{#sprite_race_8_passive_1}”. Quando o Artefato recebe dano, ele enreda o inimigo que o atacou por &910851_crcj&s. Pode ser acionado só uma vez a cada &910851_crjg&s."}
+{"id": "LocalText/spriteTalentDesc201904", "revision": "a7ae2920b4b1ff859667c0b6704f5dfd9e704fa253193332856693ab3fa7643c", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201905", "revision": "59b5387438359423354d6dfc72f38cf50b9669bc50486c6eb7e509ad6ccb1511", "ptbr": "Duração do artefato com que este Espírito de Artefato está combinado +10%"}
+{"id": "LocalText/spriteTalentDesc201906", "revision": "828896db4e90bd70f8831cdac0502a97369a56ef9c8df3433bf3f75b811b30a6", "ptbr": "X"}
+{"id": "LocalText/spriteTalentDesc201907", "revision": "0b963e6d796be20d3c7415d032bfb22c3a76c5a0ca68c54d62f7ae0747576b39", "ptbr": "A duração das serpentes invocadas por {#skill_name_middle92201} +&92201_zhcj%1+1&s."}
+{"id": "LocalText/spriteTalentDesc201908", "revision": "840c053e7b9866d22e5142b45e45a4da3b8a7d04419d264b0b947b089dc9cf9f", "ptbr": "Recarga de {#sprite_race_8_passive_1} -&910851_crjg%1+1&s."}
+{"id": "LocalText/spriteTalentDesc201909", "revision": "c9dfc5a9b44dadf8c05f667c3dd65b73fa98d9b996f642acd8d3082fbcf1b8a9", "ptbr": "X"}
+{"id": "LocalText/spriteTalentDesc201910", "revision": "129b56ceb55c2c61b106ffed5597377eff8601f1f826ac7271d165f33d39bfc4", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201911", "revision": "efb9350ef3ab940b727d3dc01413b4fc7254156cb6df49692789604c1450527f", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201912", "revision": "77d1a17502061500b76257b65ce0573fd19c981dc383b2c55ca5bb7b0cf05902", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201913", "revision": "256255a35377a89b77d23f9b3ab568c9d7c7d8c1e7423fd6961974db8a0d1b39", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201914", "revision": "20727edaff14a0a7f1d62b0f74385684a66b5e3dd9311f2dd6adbe006f5d417c", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201915", "revision": "1a3979d166ecff430aa3417ac5e2dfa10dd34d814a593219c3464261f4560c4d", "ptbr": "Aprendeu “{#sprite_race_8_passive_2}”. Aumenta o dano causado de todos os aliados em &910852_zsbl&% por &910852_zscj&s. Recarga: &910852_zsjg&s."}
+{"id": "LocalText/spriteTalentDesc201916", "revision": "55c6a3de2a065b387c003fa498df34ec0145cbed83e7b8e8d7aa5700c9734070", "ptbr": "ATQ do artefato com que este Espírito de Artefato está combinado +3%"}
+{"id": "LocalText/spriteTalentDesc201917", "revision": "42f8fa257d1c1674a348f056b99ed3f754b81bbe7d058a00728b75b2a615f09b", "ptbr": "Recarga do artefato com que este Espírito de Artefato está combinado -10%"}
+{"id": "LocalText/spriteTalentDesc201918", "revision": "ad2ce6d1c4261201ab9d6f9d35356f1ee9d411c6feef454d51665fe34c5c213f", "ptbr": "RES de Crítico do artefato com que este Espírito de Artefato está combinado +15%"}
+{"id": "LocalText/spriteTalentDesc201919", "revision": "51610f7ec17a7e83f3b2a11a8a9334dd4f4519e7eb7cd0a52b4455746f8ffbd7", "ptbr": "Redução de Crítico do artefato com que este Espírito de Artefato está combinado +30%"}
+{"id": "LocalText/spriteTalentDesc201920", "revision": "6ee73b106cdbbda801427a2f30874a8354c0639834a4d074e3079e0d65a9e18e", "ptbr": "X"}
+{"id": "LocalText/spriteTalentDesc201921", "revision": "5313c58993f46a603e0a1c88f04e05fd27931342aa26b0cee9a9cf9a01e45b8d", "ptbr": "Crítico do artefato com que este Espírito de Artefato está combinado +15%"}
+{"id": "LocalText/spriteTalentDesc201922", "revision": "9ab7a30bcc154e51f4bbb121af5f5a18d8ddb0c3d9493bff9a6bc7ad0fc98704", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201923", "revision": "a8581f68a1aef34ff1ab1ba8578c97788b9b3d454fbc68515196bdd4cad41595", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201924", "revision": "af0a7a6d544e8f106f91927389abc5c1356084b38ed390e117565e5dfd8598e6", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201925", "revision": "463ee92ad0294551250fb170e4220d01ee2dac8779999a3b1815d4d7023507b6", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201926", "revision": "c2093c3e35db21f8dd2f7e8f6dd421d604f418f64e173245e0bb586b7109be40", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201927", "revision": "d8a264abffe9d58c2c3550bdf687771dbecf4fd96c9e37e92aa4c4ef533bed92", "ptbr": "Taxa de Crítico do artefato com que este Espírito de Artefato está combinado +30%"}
+{"id": "LocalText/spriteTalentDesc201928", "revision": "d7dc6491831fda9ba34de1a4b7c81279c346fe95fc623cd2e1551fb69e1dfc01", "ptbr": "Quando você está equipado com um Artefato combinado a este Espírito de Artefato, as durações das suas unidades invocadas aumentam em &91084_zhwcj&s."}
+{"id": "LocalText/spriteTalentDesc201929", "revision": "095582b8b7417afc8012eba6f6ee57b7e7806ff5048a85b5076952c6320d9c7a", "ptbr": "Aprendeu “{#skill_name_middle92212}”."}
+{"id": "LocalText/spriteTalentDesc201930", "revision": "26b2c30363c50c60529776fb94be675aab03f21b7791a0eb14e58859f30e185b", "ptbr": "A recarga de {#skill_name_middle92201} &92201_pgjg%2+1|/92201_pgjg|x100000|f0&%."}
+{"id": "LocalText/spriteTalentDesc201931", "revision": "2ae681629a98bf8b698a22a166551775119b7832ce52d4a6d297029a18ec4092", "ptbr": "O artefato com que este Espírito de Artefato está combinado consome 10% a menos de Foco para conjurar a técnica dele."}
+{"id": "LocalText/spriteTalentDesc201932", "revision": "7e23178a7dcd6fa671b537b4a7eb3a70dc13fd8d029bd4345014c93d0d75257a", "ptbr": "Duração de {#sprite_race_8_passive_1} +&910851_crcj%1+1&s."}
+{"id": "LocalText/spriteTalentDesc201933", "revision": "ad1569c4a22e507b426d8141ab9d00155f2f6689baf7a601f2613101e553394f", "ptbr": "Vitalidade Máxima do artefato com que este Espírito de Artefato está combinado +10%"}
+{"id": "LocalText/spriteTalentDesc201934", "revision": "590a6ac9f19a7964d6bdea28f16685d4109cc6056926a9adfa544d069a29e6c4", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201935", "revision": "d717e999a8df25d3b746d87bdfdda252e15e7172d90dc68acd5ea67929e22cdb", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201936", "revision": "c46a596130d34ad18dc4a550211bd24626ce8f81b73e0d758a88ee62097a4e7e", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201937", "revision": "69ef122923465cb73a6d272ead9808740f64209895ac98d7c0cf286b7c43abaa", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201938", "revision": "f0e23e44f862ac44945d8f1892c628f9bedf713cf3d5ccf995bca7738c931bed", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc201939", "revision": "a38c09198e4b638ccb223e51f77af578db8b22fb4f259f3827b125aee149c2e0", "ptbr": "{#sprite_race_8_passive_2} aumenta adicionalmente o dano causado de todos os aliados em &910852_zsbl%1+1&%."}
+{"id": "LocalText/spriteTalentDesc201940", "revision": "52918a66d0a78a78dac1051240df602af9e7f68b47dd5bb5994666058e62d5a1", "ptbr": "Quando você está equipado com um Artefato combinado a este Espírito de Artefato, as durações das suas unidades invocadas &91084_zhwcj|+91084_zhwcj%1+1|f0&s."}
+{"id": "LocalText/spriteTalentDesc201941", "revision": "973f8e54238c31ae9e8d3e4f882cb9da9594e6596ba3c6a6c9b132d57f28a419", "ptbr": "Área de efeito de {#skill_name_middle92212} +&92212_dwfw%1+1&."}
+{"id": "LocalText/spriteTalentDesc202001", "revision": "06d8681b8476be656be2c5a0dadc4241abf19eef3732c3c1773d18ba82e814e6", "ptbr": "Aprendeu “{#sprite_race_8_passive_1}”. Quando o Artefato recebe dano, ele enreda o inimigo que o atacou por &910851_crcj&s. Pode ser acionado só uma vez a cada &910851_crjg&s."}
+{"id": "LocalText/spriteTalentDesc202002", "revision": "2013922361f398cb3a0f8e4d3f3f8aed45bb97e1b9f04862770feac9b458a793", "ptbr": "RES de Crítico do artefato com que este Espírito de Artefato está combinado +15%"}
+{"id": "LocalText/spriteTalentDesc202003", "revision": "1a1b931a75d75ce186008c084cd47449d7301e13ea51a2bc1a34b9da66182985", "ptbr": "Aprendeu “{#skill_name_middle92311}”."}
+{"id": "LocalText/spriteTalentDesc202004", "revision": "9187a1b104a5bd3910b80f67d18ec89abce90c133ecde42c940d7e0fe8e64b7b", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202005", "revision": "3e3e72d3f6d363aab2bf30a73eba304cdc2a257209c2333bdfb6a3f956a90882", "ptbr": "O artefato com que este Espírito de Artefato está combinado consome 10% a menos de Foco para conjurar a técnica dele."}
+{"id": "LocalText/spriteTalentDesc202006", "revision": "5386c6542cc5eafdb0470a641a7e2bb43bb031f9aef1d870815fa6c78493cfde", "ptbr": "Aprendeu “{#sprite_race_8_passive_2}”. Aumenta o dano causado de todos os aliados em &910852_zsbl&% por &910852_zscj&s. Recarga: &910852_zsjg&s."}
+{"id": "LocalText/spriteTalentDesc202007", "revision": "50f1d4718b8f4559b692aa39174d46cd2381e69ff1be240271757b6acbdaa636", "ptbr": "X"}
+{"id": "LocalText/spriteTalentDesc202008", "revision": "1cdbb6195a54f73ef363d379cc4202007f44a7cf069fb456a7206f12c6703ec3", "ptbr": "As camadas de aumento de DEF requeridas para conjurar {#skill_name_middle92082} &92311_hfcs%1+1&."}
+{"id": "LocalText/spriteTalentDesc202009", "revision": "7446bff69be0630dce00fa163a26b71f60dedfff8ec0495fbdd624a01cb10a4e", "ptbr": "Redução de Crítico do artefato com que este Espírito de Artefato está combinado +30%"}
+{"id": "LocalText/spriteTalentDesc202010", "revision": "5ccf7f7e8f450cbcf5f01fea184f8084c3bad6231a61ff1a6019684f3e27329d", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202011", "revision": "39df0d332b3837f50a834cc0ca94d2acf058096b6bb1249c73fb3328b63d77ae", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202012", "revision": "2716bb6bc3fdedfabcbe6575d445e6e40fd6e38c5e67954f60778c7dd22ec678", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202013", "revision": "d764963296ec9dce51f99dd881f898c63e6563d8bf97e809ee82ba3be913d300", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202014", "revision": "2fd5cea11946fc164e3e76ba6f88c4e1e94759a0b3516f943fd87aec50947759", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202015", "revision": "70fa4949add44fc18105221d0ddb3f0c8711c47ca479c034f3255b132c34f5af", "ptbr": "Recarga de {#sprite_race_8_passive_1} -&910851_crjg%1+1&s."}
+{"id": "LocalText/spriteTalentDesc202016", "revision": "fa9900f04a909f4af2fe2c27213d56f4594270baf80686a743cc717bf99e3106", "ptbr": "Duração de {#sprite_race_8_passive_1} +&910851_crcj%1+1&s."}
+{"id": "LocalText/spriteTalentDesc202017", "revision": "5aa36d0afc7ccf1437fdee9ddffda7594ddf50f2ad8129e5f79b3cc54b363506", "ptbr": "Recarga de {#skill_name_middle92081} -&92081_pgcd+1|/92081_pgcd|x100000|f0&%"}
+{"id": "LocalText/spriteTalentDesc202018", "revision": "2ff31d2193779948f58304c426f737745f76771188613631293922e55c6858a2", "ptbr": "{#sprite_race_8_passive_2} aumenta adicionalmente o dano causado de todos os aliados em &910852_zsbl%1+1&%."}
+{"id": "LocalText/spriteTalentDesc202019", "revision": "a42a90f164bc52c9d395de23ce86482b7bdf03aec7f04b0de7c23f633b60f423", "ptbr": "ATQ do artefato com que este Espírito de Artefato está combinado +3%"}
+{"id": "LocalText/spriteTalentDesc202020", "revision": "1e1ee27efec19ae16d22c3d0428dc1d9d50026c73703ea9e67e54113ddb238ec", "ptbr": "Taxa de Crítico do artefato com que este Espírito de Artefato está combinado +30%"}
+{"id": "LocalText/spriteTalentDesc202021", "revision": "763a276ab43ef8dda06e2dfff8ef94e9d921d5dad3c9f908b726e7c237b2a719", "ptbr": "Dano de {#skill_name_middle92311} +&92311_shwl%1+1&."}
+{"id": "LocalText/spriteTalentDesc202022", "revision": "edd5f86b154fcb7b9ec0135a0465e8ffa188f706bf61dc6093dbd7c655ec72be", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202023", "revision": "6dd080e640598fdc8c1f600abdba3f279b3f82096acdd7d0a2f320760f4d7998", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202024", "revision": "a4b04c226bee78740d74896e160d56b49a091cb129dfc4088af7fd4971b120b1", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202025", "revision": "289c0838d14f44b44c114e06d35990d70b564eeec8dc00014390159ea058aa30", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202026", "revision": "d7fdb8039d9f4e19699c9c2a0d16440bfa95f3befd9c050483e8ac1a67ff89d0", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202027", "revision": "65dcc64eff4eee18ed17cad078a70a6921e77938f26a55a0910e2a06483451ee", "ptbr": "Crítico do artefato com que este Espírito de Artefato está combinado +15%"}
+{"id": "LocalText/spriteTalentDesc202028", "revision": "38dec774e39ce35a791ba4573d8c5a007a9c1b7490278aa81efbfc1da225bf22", "ptbr": "Crítico do artefato com que este Espírito de Artefato está combinado +15%"}
+{"id": "LocalText/spriteTalentDesc202029", "revision": "76bbeb13040241f3b81d47300caf9f0315efeb27a30a6e6a0ec0feaf26253e14", "ptbr": "DEF do artefato com que este Espírito de Artefato está combinado +3%"}
+{"id": "LocalText/spriteTalentDesc202030", "revision": "d3294e69c7afaf1994b54dc6214906a13705dd9436e4add946132f22bbfbd0d9", "ptbr": "Vitalidade Máxima do artefato com que este Espírito de Artefato está combinado +10%"}
+{"id": "LocalText/spriteTalentDesc202031", "revision": "69b5f28e5509c425000788a982ffb8a99f7769ae7874b22e2fa6f868155a2bbe", "ptbr": "Duração do artefato com que este Espírito de Artefato está combinado +10%"}
+{"id": "LocalText/spriteTalentDesc202032", "revision": "bac0184fc35ef6c5193461f96d3d369a64e9f1783ebfa9affb8840de8843306b", "ptbr": "Dano de {#skill_name_middle92301} +&92311_shwl%1+1&."}
+{"id": "LocalText/spriteTalentDesc202033", "revision": "052f8088a3e3a1ac17f0cc51a3d198f949e30d692e236db5193bbd460fd90895", "ptbr": "X"}
+{"id": "LocalText/spriteTalentDesc202034", "revision": "94c7f469158d5c140837c970ec2d0b478baa6f2c92270bc12aea5b4dbafc3c10", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202035", "revision": "06550ccbd9d2e2e63aff1b5dc3ee36eb7cace3b51b0f7df0d3ec7078b36093d7", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202036", "revision": "16a631be917f02ab9855cc57d78e0488d79a61ec6f0aca519adcb188cd5f03d1", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202037", "revision": "06f1cb95d18d84e42a43dea77bafabfd4a6542f9e74d90b21dc2c50a84bc3aaf", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202038", "revision": "9b3fa0518a50531a258d149afc4ce7232b36644d9fb8d4e9d8d4c59bd8c33406", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202039", "revision": "e7d297ed26d7f15ed3b846ddb68f2e7ba6b999b0e450c27565e65d9aa66b97b0", "ptbr": "X"}
+{"id": "LocalText/spriteTalentDesc202040", "revision": "0c0238c17e49857a9853b7340579e2ab95c157f364a07b0b5bd4179ad52eea30", "ptbr": "Recarga do artefato com que este Espírito de Artefato está combinado -10%"}
+{"id": "LocalText/spriteTalentDesc202041", "revision": "20dd56a32e1e9ece444b7bba59b789bb3c7f6107e4d985d716ff292ea1a51a85", "ptbr": "A recuperação de Vitalidade de {#skill_name_middle92311} +&92311_hftl%1+1&."}
+{"id": "LocalText/spriteTalentDesc202101", "revision": "ea8badca861621d930b1e907e94846cf91b734e0ca535af2b215a3fb8da8f8a8", "ptbr": "Aprendeu “{#sprite_race_8_passive_1}”. Quando o Artefato recebe dano, ele enreda o inimigo que o atacou por &910851_crcj&s. Pode ser acionado só uma vez a cada &910851_crjg&s."}
+{"id": "LocalText/spriteTalentDesc202102", "revision": "d51e987d9705dc1929e2de81750b856f4225713b02f00e3b3f3939ea74d97d54", "ptbr": "Aprendeu “{#sprite_race_8_passive_2}”. Aumenta o dano causado de todos os aliados em &910852_zsbl&% por &910852_zscj&s. Recarga: &910852_zsjg&s."}
+{"id": "LocalText/spriteTalentDesc202103", "revision": "9b0a12a5898ba6835915c7bc530d82bf229666454ff362b0a678476f89e163e5", "ptbr": "Aprendeu “{#skill_name_middle92331}”."}
+{"id": "LocalText/spriteTalentDesc202104", "revision": "558e2c0e80e67d3647e97a1090eaaff3368ba5c91b4e668dfee765179866a576", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202105", "revision": "0df0614da13fd1c198d4f32ab4c2dfaaba2e3137376c04c6ad9053a61f10d581", "ptbr": "{#skill_name_middle92321} tem &92321_jsgl%1+1&% a mais de chance de deixar o alvo lento."}
+{"id": "LocalText/spriteTalentDesc202106", "revision": "fc7d8531e16874dc5c9115ad1ff81d8a43d82e96580a2af94c677f8d7c8c89ec", "ptbr": "Recarga de {#sprite_race_8_passive_1} -&910851_crjg%1+1&s."}
+{"id": "LocalText/spriteTalentDesc202107", "revision": "09fc4b1d36e2dc697195fab8c2603f7c9ff5015224e98b26bc7ce8147f16f080", "ptbr": "ATQ do artefato com que este Espírito de Artefato está combinado +3%"}
+{"id": "LocalText/spriteTalentDesc202108", "revision": "47493ee9140cfb43ef97a1eae3dc8c0d4ce2760beb1fbf9fb76d34640a77ccc9", "ptbr": "X"}
+{"id": "LocalText/spriteTalentDesc202109", "revision": "9551e616b523585752a609248afe2a400ba69ec61b3be0b33ed7b16b92943d92", "ptbr": "A recarga de {#skill_name_middle92321} &92321_pgcd%1+1&."}
+{"id": "LocalText/spriteTalentDesc202110", "revision": "9ec8f468212eecab2717fbd2045575cdd6b6ef80cc64e65ebdbed44f31b931f8", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202111", "revision": "952f23754444cedcee0bb3e1169b572682cfafa5d5333a64aa0624af79d9018b", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202112", "revision": "347f2bd3d24514438097a1b1534638c201c54a64d1f765fb080fd9ba44d97e18", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202113", "revision": "f9d226fed98748c47c0279adf0099137f81f3ceb0569d42b6d0fcee08a151447", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202114", "revision": "2c9584b396b2f318327fa68174372d18048d980ce72b80f105ae442793c61816", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202115", "revision": "148335eebc42c1859f27bc6c15755931de1a32e94f6a2639d39d97e97e8306ed", "ptbr": "Recarga do artefato com que este Espírito de Artefato está combinado -10%"}
+{"id": "LocalText/spriteTalentDesc202116", "revision": "2c20f21cca2f2f0d689d8e099a7fd21e6982ab531747a2a4315d55b9963b7265", "ptbr": "A porcentagem de lentidão de {#skill_name_middle92321} +&92321_jscd%1+1&%."}
+{"id": "LocalText/spriteTalentDesc202117", "revision": "008eccc6e97fd0e3a4e1210f3f8e013af0ceadc259539b02a2772e6ca2925004", "ptbr": "X"}
+{"id": "LocalText/spriteTalentDesc202118", "revision": "337097ac7c02750bd66e7fa488b4e3f6947ce1af15eca5e4846fd05a365d3d69", "ptbr": "O artefato com que este Espírito de Artefato está combinado consome 10% a menos de Foco para conjurar a técnica dele."}
+{"id": "LocalText/spriteTalentDesc202119", "revision": "3d3dae0c33beb48ef97cdea43fabd7eca17160ff489e88e3db6653f1b425f5b7", "ptbr": "X"}
+{"id": "LocalText/spriteTalentDesc202120", "revision": "08f1ed084b920cfe6deafd43afde9c712cf7c653623ef56c37181db9a61b8a58", "ptbr": "Crítico do artefato com que este Espírito de Artefato está combinado +15%"}
+{"id": "LocalText/spriteTalentDesc202121", "revision": "e5fd4efd328cec322f95ee0ac0f0a66edaf2423ad7b0ad389dad80868d596038", "ptbr": "RES de Crítico do artefato com que este Espírito de Artefato está combinado +15%"}
+{"id": "LocalText/spriteTalentDesc202122", "revision": "5a690666e57e1af13be89870315c24bac64579508a79175440306aef4c21bb65", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202123", "revision": "c397962c3ec6da7489d0de0c244da25b462c9072f43536f3dd5ffb8fc64dba21", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202124", "revision": "b9bb6d853ebb9f831db33914737831f0f6505566d45e1a6d990f6497d844bacc", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202125", "revision": "85fe5e7a3bcfa06cf865a8c638221cc9e8d716eade9cf89981b8898b318911b5", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202126", "revision": "804303b29355ffc251d7bf7a01f592e0289dbdd4bcd8ac03582654c3b9405114", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202127", "revision": "2150db778966bdb6c593e8f70d7ddcb43fb4414169b6f796be067e33760fbc45", "ptbr": "Taxa de Crítico do artefato com que este Espírito de Artefato está combinado +30%"}
+{"id": "LocalText/spriteTalentDesc202128", "revision": "814c2fc0af36c036c6f04a9690d33de3ae5ad32f1b0798868f2f07a537800bfe", "ptbr": "O artefato com que este Espírito de Artefato está combinado ocupa 10% a menos de Foco."}
+{"id": "LocalText/spriteTalentDesc202129", "revision": "b84a9e3fc64e56c56d54a40ce47d09b98fc6033eb9d58ca5aedc9ecf463fedcb", "ptbr": "Redução de Crítico do artefato com que este Espírito de Artefato está combinado +30%"}
+{"id": "LocalText/spriteTalentDesc202130", "revision": "f1cd18b025f60086dc1cb072a838e7f319df80985c3d23da5ec8802d88a3d8a5", "ptbr": "DEF do artefato com que este Espírito de Artefato está combinado +3%"}
+{"id": "LocalText/spriteTalentDesc202131", "revision": "3f66d8922fe75e8511af92f1cdb270388e47825980e3f9130bc6d09c3747e8df", "ptbr": "Vitalidade Máxima do artefato com que este Espírito de Artefato está combinado +5%"}
+{"id": "LocalText/spriteTalentDesc202132", "revision": "60a07771dd729e67d25da8f94dbbfac10928e52bbe17e8b45bca44c577a1dd61", "ptbr": "O requisito para conjurar {#skill_name_middle92331} &92321_dwcs%1+1&."}
+{"id": "LocalText/spriteTalentDesc202133", "revision": "483ec9472f253be9b12b6c8803588a0396c4f66a5858cbb1d5e390a121958fc3", "ptbr": "O requisito para conjurar {#skill_name_middle92331} &92321_dwcs%2+1&."}
+{"id": "LocalText/spriteTalentDesc202134", "revision": "b642949132c46dcb25dbe8539b765cabc246307c6411e6601f35d5ad6959d656", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202135", "revision": "95bf287b654e8298bc056598a1ccd323cf87290e6a4b15a3d210dfad425eed5a", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202136", "revision": "51c2a27573974f32893941a856b666840f1f0db27a9c114bed69da0e7572cfb5", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202137", "revision": "380518419858c611f56fcb9a3dd78737615f65b8e997a72ea61f8909b411224b", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202138", "revision": "7248c94e50854c885fbbd88c45007de73fc38558e73e8724fc0504682247b313", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202139", "revision": "bbaed2c4d35b82bf4e04e00acf8743e14298f752332d4c9461d2146726940692", "ptbr": "Duração de {#skill_name_middle92331} +&92321_yxsj%1+1&s."}
+{"id": "LocalText/spriteTalentDesc202140", "revision": "90a65dd488a9c71248a271ab24f19c8aca8d3a3c5041cae9dc5bb9b8546a7b14", "ptbr": "Duração do artefato com que este Espírito de Artefato está combinado +20%"}
+{"id": "LocalText/spriteTalentDesc202141", "revision": "2f46ecad21a42d80e08c2940fbc4bf75253f2a3e6fd09a2440484f06fbedc890", "ptbr": "{#sprite_race_8_passive_2} aumenta adicionalmente o dano causado de todos os aliados em &910852_zsbl%1+1&%."}
+{"id": "LocalText/spriteTalentDesc202201", "revision": "2a484fb28eb0cac25b522d1b3450056207f94edfa51db86cf4856e96b6004977", "ptbr": "A chance de enfeitiçar de {#skill_name_middle92341} +&92341_mhgl%1+1&%."}
+{"id": "LocalText/spriteTalentDesc202202", "revision": "77a1fdbddc419fadbf5467815bc6550d9a930832b9a101f0a18aa71acfda7887", "ptbr": "Aprendeu “{#skill_name_middle92351}”."}
+{"id": "LocalText/spriteTalentDesc202203", "revision": "ddc236dc05b642b129b61dffc9636c8b4850347f22e47a7b17e24e4f602734e1", "ptbr": "Aprendeu “{#sprite_race_7_passive_1}”. A Taxa de Crítico de todos os inimigos &910743_bjbl& por &910743_bjcj&s. Recarga: &910743_bjjg&s."}
+{"id": "LocalText/spriteTalentDesc202204", "revision": "a9f20836b6d7581e47246106e71fcac7d707310d9a9ad8f49ff13bddbc76fd61", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202205", "revision": "34cdd13bc2e3fbf26836678ae2cfb66548b844a4892e03a8f13ed64453d6cf54", "ptbr": "Duração do artefato com que este Espírito de Artefato está combinado +10%"}
+{"id": "LocalText/spriteTalentDesc202206", "revision": "c59a0dd788999d189d47e271e1aa3ec09c10b3e62ad8e43870a46ad76d139e96", "ptbr": "Crítico do artefato com que este Espírito de Artefato está combinado +15%"}
+{"id": "LocalText/spriteTalentDesc202207", "revision": "7b9fc0d0013aa40f0029ccf947a4032a3aba1280833baad67d380f3e0bd78d12", "ptbr": "Taxa de Crítico do artefato com que este Espírito de Artefato está combinado +30%"}
+{"id": "LocalText/spriteTalentDesc202208", "revision": "808c24111f9ee7e24da0685494737f3fc21b5da1b3c286b8f9a98ab7c1698b91", "ptbr": "O artefato com que este Espírito de Artefato está combinado ocupa 10% a menos de Foco."}
+{"id": "LocalText/spriteTalentDesc202209", "revision": "f4f32ddae98832c18d86a6c32124bb1da9d936e02c29b989fb77210ce92c4e3e", "ptbr": "Recarga de {#sprite_race_7_passive_1} -&910743_bjjg%1+1&s."}
+{"id": "LocalText/spriteTalentDesc202210", "revision": "95628ad773285a7bed60aa908c961f6915a847e2e5394be68f303c14eec1e63a", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202211", "revision": "85620d42b2e7ac1d9f3f51d5124d3e960fcdf6cc46a9d98b4cb828b8bcfbe916", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202212", "revision": "eb8755dc6e1321047d1f6a1e2915d413f6644cf79b14150dce629921789c5e8a", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202213", "revision": "b7e4636097ad5ce4f8a715919955b6cafd6756bf4432b35c2198087035012bcc", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202214", "revision": "02b98d16f07eab7378edd3543ad307f6f026f1254ef8c791ff7330008c7bd4c6", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202215", "revision": "ba3409c834140235cbb2c226735bcf00192e358653459135082efb8467347c26", "ptbr": "Recarga de {#skill_name_middle92341} &92341_pgcd%1+1&s."}
+{"id": "LocalText/spriteTalentDesc202216", "revision": "f3792d67f93adf2d8153fe5ff28bf821e36bdabeda11a6679222e350ad50d260", "ptbr": "A duração da redução de Crítico de {#sprite_race_7_passive_1} +&910743_bjcj%1+1&s."}
+{"id": "LocalText/spriteTalentDesc202217", "revision": "efbc5f372042c3b50ad50b9301449bbdbc5c7767b377087bf9f759b0314ca91e", "ptbr": "X"}
+{"id": "LocalText/spriteTalentDesc202218", "revision": "c3a7766f71200b46fd96d6ac72466048dd6b4eeeedc1f8dd73af902d0c5cf932", "ptbr": "A duração de enfeitiçamento de {#skill_name_middle92341} +&92341_mhcj%1+1&s."}
+{"id": "LocalText/spriteTalentDesc202219", "revision": "57e317bd8d5c67ef4d3e4248b3f56b047f08ac489037baecd758ff8f82c5aa3b", "ptbr": "A chance de enfeitiçar de {#skill_name_middle92341} +&92341_mhgl%2+1&%."}
+{"id": "LocalText/spriteTalentDesc202220", "revision": "ed754c5bacd842c16ed6c8331313fcde0b5ce59b266e160471da64780876f0d0", "ptbr": "ATQ do artefato com que este Espírito de Artefato está combinado +3%"}
+{"id": "LocalText/spriteTalentDesc202221", "revision": "4385b31cf92e853094297c569a4d3045c8067d8adf9c8abbfd14b4b1f443ba73", "ptbr": "Redução de Crítico do artefato com que este Espírito de Artefato está combinado +30%"}
+{"id": "LocalText/spriteTalentDesc202222", "revision": "c8bed6dfaac806f71aa065bfe5b2f930aba5a575ddb934b841a3d96f0871996a", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202223", "revision": "e9af5fc671e5a6f470788e50988d2b6219f830f3dc42873cde22e16ee7741f3d", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202224", "revision": "073f423bf38cb62e7070032e7792468781ce77e14ea1fc9b4bdb7e5a9321ed2d", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202225", "revision": "c34347c973736f0a97ba53a001c535b6402bd69d330f408f6a772e54e668c27a", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202226", "revision": "23c2102afc4acf69ee800696d6ed6af3847206d444c976470bf7156e1b995c8b", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202227", "revision": "c988e805a660657c482c30f833316237a2a97b1e662d8792355be4e50e30e0a0", "ptbr": "Aprendeu “{#sprite_race_7_passive_2}”. Invoca uma chuva de gelo de alcance &910752_bwfw&, causando &910752_bywl& de dano aos inimigos e congelando os inimigos dentro dela por &910752_bdsj&s. Recarga: &910752_byjg&s."}
+{"id": "LocalText/spriteTalentDesc202228", "revision": "6d20a4920815fe23aa6ebece455ba28b2c8817fa92f1fc1c9b3250ef223a9bea", "ptbr": "As tentativas de enfeitiçamento requeridas para desbloquear {#skill_name_middle92351} &92341_hdcs%1+1&."}
+{"id": "LocalText/spriteTalentDesc202229", "revision": "5f80cf9a5f39c6d28d5fb6ba814bf8c00a0c477459d3f43ee34fb1f1580cc1a7", "ptbr": "O escudo de {#skill_name_middle92351} recebe &92341_hdms%1+1&% de dano adicional."}
+{"id": "LocalText/spriteTalentDesc202230", "revision": "86636535aab9f383f695028d0059852e72dee1a85f45921f2539b2581441e571", "ptbr": "O escudo de {#skill_name_middle92351} recebe &92341_hdms%2+1&% de dano adicional."}
+{"id": "LocalText/spriteTalentDesc202231", "revision": "22b0cd0bafcb32187fd52d8ba44263c07898e82a3c2fc4d0dfa37937d0fff021", "ptbr": "DEF do artefato com que este Espírito de Artefato está combinado +3%"}
+{"id": "LocalText/spriteTalentDesc202232", "revision": "f394b6bf3d821b5915f54a046695e48819cb41a8748e81d6a553a9674b1c493a", "ptbr": "O artefato com que este Espírito de Artefato está combinado consome 10% a menos de Foco para conjurar a técnica dele."}
+{"id": "LocalText/spriteTalentDesc202233", "revision": "a5d725c6e4fcdcaed0c0498e31140531959db0cdfc84d32b942cff9ac8e879fb", "ptbr": "Recarga do artefato com que este Espírito de Artefato está combinado -10%"}
+{"id": "LocalText/spriteTalentDesc202234", "revision": "61e82f8c7314d6a0dcfaeb8f45f613d5fcd808a9fb2fb78807bfd834db875d00", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202235", "revision": "048c8381b803e06b994456bf921b6f5dac0b645e762c12ad8c3c4c103d59fc7a", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202236", "revision": "d59715912f88b61974b677a0915238bd0ce7670f853a6f99c2ff1953ad919c50", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202237", "revision": "7aa2cc718a646e3315f68779790b9b66399702c7dfaf52bd33034d2168941189", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202238", "revision": "daa8b926f9a77e8da4221c1ac1050e93e4f62baeb1419b690084572b117bf4a8", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202239", "revision": "323dca763048a164b1890638cec910f5eadd855b1a48293672a82449ded875dd", "ptbr": "Poder de {#sprite_race_7_passive_2} +&910752_bywl%1+1&."}
+{"id": "LocalText/spriteTalentDesc202240", "revision": "fc8ac8faf89e12a2adea060723cca9f39fe53b0217a27cfdb9a35ba4e15d84ac", "ptbr": "A duração de congelamento de {#sprite_race_7_passive_2} +&910752_bdsj%1+1&s."}
+{"id": "LocalText/spriteTalentDesc202241", "revision": "6fb62f60eff5d7d534adbd6eb331835ad3e5554987f5dc2348779461bcf1cb56", "ptbr": "Vitalidade Máxima do artefato com que este Espírito de Artefato está combinado +5%"}
+{"id": "LocalText/spriteTalentDesc202301", "revision": "fe5a7d369338c3ddcd5ee625dc68065f692e1e566803604e3177cfb7d79da50c", "ptbr": "Vitalidade Máxima do artefato com que este Espírito de Artefato está combinado +5%"}
+{"id": "LocalText/spriteTalentDesc202302", "revision": "3fc6452b64d1a88043b3867db90ccbb4ee6016cf68e2586ecc0644cd3d151f40", "ptbr": "Aprendeu “{#skill_name_middle92371}”."}
+{"id": "LocalText/spriteTalentDesc202303", "revision": "68c4b00fe61471f966ef7063d5d1c52008331f2abe671d38c6b008eaa27cc721", "ptbr": "Recarga do artefato com que este Espírito de Artefato está combinado -10%"}
+{"id": "LocalText/spriteTalentDesc202304", "revision": "10855dedcf6452bd9308b6d5b5ce9f50ec63fc30d754b49debfe9500cf4e1e74", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202305", "revision": "e7d80fcedc65a4f16658c2ae6c83a1f9a371b5aec9c6857d69d9d74e231530e1", "ptbr": "Recarga de {#skill_name_middle92361} &92361_fsjg%1+1&s."}
+{"id": "LocalText/spriteTalentDesc202306", "revision": "3772035644e089f3e084f9ff5ce59059deb6d4e941719b903b5f67cdf0066d31", "ptbr": "Poder de {#skill_name_middle92361} +&92361_shwl%1+1&."}
+{"id": "LocalText/spriteTalentDesc202307", "revision": "4415b552094a58875109e1fc0257f48145ba2f6e1a0b872783cfa8de5575530f", "ptbr": "Redução de Crítico do artefato com que este Espírito de Artefato está combinado +30%"}
+{"id": "LocalText/spriteTalentDesc202308", "revision": "a1723bac1b9f8714684d3f0e9f4980f8770a82352437cfd5126b565c3188787b", "ptbr": "Aprendeu “{#sprite_race_7_passive_1}”. A Taxa de Crítico de todos os inimigos &910743_bjbl& por &910743_bjcj&s. Recarga: &910743_bjjg&s."}
+{"id": "LocalText/spriteTalentDesc202309", "revision": "0f41c46ed9523bc07a2dc80772c6b0f2e14df581e8b863e95222a94ccf2cf6d8", "ptbr": "Aprendeu “{#sprite_race_7_passive_2}”. Invoca uma chuva de gelo de alcance &910752_bwfw&, causando &910752_bywl& de dano aos inimigos e congelando os inimigos dentro dela por &910752_bdsj&s. Recarga: &910752_byjg&s."}
+{"id": "LocalText/spriteTalentDesc202310", "revision": "33c15f1b9562c6a86ceae2874837e5f3035f4ee2cacb16b33d0c5d7288255d54", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202311", "revision": "2f67625a76c7cfe4b2ad65062387199a3582f7a4bd70a60c60ed0357e5a742d6", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202312", "revision": "f2cc39291af7c50c9212586543fb0c97ae17003f8ea83e8d26762727aa26f04a", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202313", "revision": "12c12734ac97d64782bfc600cd4cba8874baac88cd67b81acf184dc33bec9807", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202314", "revision": "876d5f428f8873e38201f4e607c3c738d38f3d3beaccad7bec7868e1b6165ba5", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202315", "revision": "85d900c44fffd7ec6341122afc929ed96e9bb510b43fac71e876f10333e05afd", "ptbr": "X"}
+{"id": "LocalText/spriteTalentDesc202316", "revision": "5eb6bb5959f1ebda3b477f8593b8468af8390ce48b277cc975cb032a605df517", "ptbr": "RES de Crítico do artefato com que este Espírito de Artefato está combinado +15%"}
+{"id": "LocalText/spriteTalentDesc202317", "revision": "0ecd4e334395f83a01c93398bff59a09d4207bd491163b9e3aeccafed603671e", "ptbr": "Taxa de Crítico do artefato com que este Espírito de Artefato está combinado +30%"}
+{"id": "LocalText/spriteTalentDesc202318", "revision": "9eab6ec3b4e542d2f7dcbed2ce9edba03dca4ce3158933fbcf8886a1f134803e", "ptbr": "Duração do artefato com que este Espírito de Artefato está combinado +10%"}
+{"id": "LocalText/spriteTalentDesc202319", "revision": "edb20e766d493112588842138bc46a81421c8ce7a030265f12583e702ffbaeb1", "ptbr": "O artefato com que este Espírito de Artefato está combinado consome 10% a menos de Foco para conjurar a técnica dele."}
+{"id": "LocalText/spriteTalentDesc202320", "revision": "752bd04407ccee108b023ab9ade58c0035496ebc3401801f8a9bc06932dba125", "ptbr": "Crítico do artefato com que este Espírito de Artefato está combinado +15%"}
+{"id": "LocalText/spriteTalentDesc202321", "revision": "38365d4138e12083f704d6cd10890c7c77303f283747cf617d5cfa8eb8310d2f", "ptbr": "X"}
+{"id": "LocalText/spriteTalentDesc202322", "revision": "fcfb8f6247ab4b6a6b5e1cade75fef57e3979dba23b2b59bf6eb2491a3305cf0", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202323", "revision": "b0427680e086ce9ee26ebcbc78150d070aa4a8dbb19417c8a34a25846296af7c", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202324", "revision": "b2dacf79d071cb2e8132d5fa98f3dab3341cb20c211bf5cf844d8a93cd04a88d", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202325", "revision": "ab252573c3ba40a919043752ecc1ec2b4f2acbbd061c4864fd3afdf81c11a0ce", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202326", "revision": "d2ede8ef42e531e0514c79d2658dc5a92313e82686136832d2197f193b5862c1", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202327", "revision": "3415cffdcc142df014886018259843c84728af3d19d7a916c1cc20ed1f99800d", "ptbr": "Recarga de {#skill_name_middle92371} &92361_cmfj%1+1&s."}
+{"id": "LocalText/spriteTalentDesc202328", "revision": "3e568a02a58abbdf3bdf6e4cc0eee4c12cfbe4da7b308546b5ae5fa83ba130f4", "ptbr": "Recarga de {#skill_name_middle92371} &92361_cmfj%2+1&s."}
+{"id": "LocalText/spriteTalentDesc202329", "revision": "6c29cb49d48b3b514546783761554f488dc847f0bc2f60f75bc256fe297f78c2", "ptbr": "A duração da redução de dano de {#skill_name_middle92371} +&92361_cmcj%1+1&s."}
+{"id": "LocalText/spriteTalentDesc202330", "revision": "cb464e813e98eca5b9baf37c6d502dbda56b3d94e74a425549aa556ed2976436", "ptbr": "A área de redução de dano de {#skill_name_middle92371} +&92361_ghdx%1+1&."}
+{"id": "LocalText/spriteTalentDesc202331", "revision": "276f033d55e29443603c64ecbfd49b4a6406ffb012f440c9150b598036d48bff", "ptbr": "Vitalidade Máxima do artefato com que este Espírito de Artefato está combinado +5%"}
+{"id": "LocalText/spriteTalentDesc202332", "revision": "d4d9795a13746c0b79bc3578bcba403db4c95dff36b51d9db6341b42ed47d035", "ptbr": "Recarga de {#sprite_race_7_passive_1} &910743_bjjg%1+1&s."}
+{"id": "LocalText/spriteTalentDesc202333", "revision": "767f025190742aaa55992492b3cdeed1386ed8954ce90acf67ec58e5623e9edd", "ptbr": "Poder de {#sprite_race_7_passive_2} +&910752_bywl%1+1&."}
+{"id": "LocalText/spriteTalentDesc202334", "revision": "983360828be182ce15357a51d597df4f374723d6ba4b3ef94423b74af51dca92", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202335", "revision": "c37e7c76bbcfc72accd78df5b4b693772ad15abe46967c72cc7f87f8bd95187e", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202336", "revision": "3302758f76a9ef0275a310bc9301ae754174e55f53d9f2d263c4ad9bf04c3441", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202337", "revision": "bb058ab5f70ef8eb95679e9152f1c066a2b96868e1ee7ce252192d53c4385fb3", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202338", "revision": "3466a4c620b2d2dc116b870b257f23a8776e6abc2a2aab24574b7ab2f8b76274", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202339", "revision": "93b854e1b558497afaa39f8ae0011671bb7730e39c7fe52d2e978ad4c2594bc4", "ptbr": "DEF do artefato com que este Espírito de Artefato está combinado +3%"}
+{"id": "LocalText/spriteTalentDesc202340", "revision": "1f7061422d1467f99cf644cf53ff1b31efb16389f4f17c2bc904271c4263766f", "ptbr": "ATQ do artefato com que este Espírito de Artefato está combinado +3%"}
+{"id": "LocalText/spriteTalentDesc202341", "revision": "bce3449153262cd05f5fcaf607b21111c6bcb60c10fe5744f890ae84c451da60", "ptbr": "O artefato com que este Espírito de Artefato está combinado ocupa 10% a menos de Foco."}
+{"id": "LocalText/spriteTalentDesc202401", "revision": "ab1785dca93a30886b95c92c82a9909d4aa3944020949799b05178b00f59fa94", "ptbr": "Recarga do artefato com que este Espírito de Artefato está combinado -10%"}
+{"id": "LocalText/spriteTalentDesc202402", "revision": "b75f4e65cdd930d3406ba9f0f6f5318b9f88415be322865258a7c3e692bdb54b", "ptbr": "Aprendeu “{#sprite_race_7_passive_1}”. A Taxa de Crítico de todos os inimigos &910743_bjbl& por &910743_bjcj&s. Recarga: &910743_bjjg&s."}
+{"id": "LocalText/spriteTalentDesc202403", "revision": "f93b8377afd3e9f2e99ca299772c5628f5c6f0752c9e11a180116547bf7c7238", "ptbr": "Aprendeu “{#skill_name_middle92391}”."}
+{"id": "LocalText/spriteTalentDesc202404", "revision": "21940051ae7ce119ac3b5f3e33f124b4d6f4edbcd9ec02506cc3ea0e205248b8", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202405", "revision": "104c2cbf83e104636794148ff43135ee1f3678402030c3d2a8de543db850fe58", "ptbr": "RES de Crítico do artefato com que este Espírito de Artefato está combinado +15%"}
+{"id": "LocalText/spriteTalentDesc202406", "revision": "58bd28a2b189ce46c97ade85637e64960e12946b4686f8dde44ce71729ca47a4", "ptbr": "Redução de Crítico do artefato com que este Espírito de Artefato está combinado +30%"}
+{"id": "LocalText/spriteTalentDesc202407", "revision": "6c6fecc60451f041aeb8d41d3d17812b9a4e77f0c72b5f13948d135e9ad7411a", "ptbr": "Aprendeu “{#sprite_race_7_passive_2}”. Invoca uma chuva de gelo de alcance &910752_bwfw&, causando &910752_bywl& de dano aos inimigos e congelando os inimigos dentro dela por &910752_bdsj&s. Recarga: &910752_byjg&s."}
+{"id": "LocalText/spriteTalentDesc202408", "revision": "e7d2b0384aa711d05a6080fb4d2da77636cd4f5cacc0e5fc51e34d886d1af46b", "ptbr": "A chance de redução de dano de {#skill_name_middle92381} +&92381_yxgl%1+1&%."}
+{"id": "LocalText/spriteTalentDesc202409", "revision": "63eb449740ce086fdacb89a5a8001bab023d316f7105f3a235e489796bd2f097", "ptbr": "X"}
+{"id": "LocalText/spriteTalentDesc202410", "revision": "aaf83b79d48ce0d09ddb4d6e1cfcfd750b63c6b758561711446149b9f7417d7d", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202411", "revision": "fe08742a43ba4720f33273715b6c62bd3d76b67ac65fc7c157118e0c039d06ab", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202412", "revision": "f279aa09f1662b2ac98adfed1ae3cbe035cb9db09c1089160528cf985a52b32f", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202413", "revision": "b6825f98e78c8ee84645f8401f4484a288a6a58e7fa3c8a43fa26f6e04507ed1", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202414", "revision": "7cb898141df6ff38a1353c66c2d7958cde603f2d540bffe986743089660ec705", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202415", "revision": "a928ee3125769b7d165fa3b7cdc581c3b9ab930f4b6568e19cf42f6bef442516", "ptbr": "O artefato com que este Espírito de Artefato está combinado consome 10% a menos de Foco para conjurar a técnica dele."}
+{"id": "LocalText/spriteTalentDesc202416", "revision": "f8102fceb9ad9b02c392b1301ecfb9b88424b887221b58f6b78ccdc408ecfd4c", "ptbr": "O intervalo de ataque de {#skill_name_middle92381} &92381_pgcd%1+1&s."}
+{"id": "LocalText/spriteTalentDesc202417", "revision": "d0e4f6c7c585eda0df4fb80661278a8256a05dfea0421f2b31b62829e48e4613", "ptbr": "X"}
+{"id": "LocalText/spriteTalentDesc202418", "revision": "18657e40d149df9928bf07260a01e1553d313ac2340201c55a61027d0cabe9df", "ptbr": "Recarga de {#sprite_race_7_passive_1} &910743_bjjg%1+1&s."}
+{"id": "LocalText/spriteTalentDesc202419", "revision": "b036d23a81cdd7d7054faa325339d7bc3b7bd59f76c182b1ddaaa8400015a8d3", "ptbr": "Poder de {#sprite_race_7_passive_2} +&910752_bywl%1+1&."}
+{"id": "LocalText/spriteTalentDesc202420", "revision": "9cae5792192ae11e0318345dcb8dc4d5a2f518effe97002ce5ec913950127f42", "ptbr": "Taxa de Crítico do artefato com que este Espírito de Artefato está combinado +30%"}
+{"id": "LocalText/spriteTalentDesc202421", "revision": "31c57f39dc76b6e1458efab262febc140cb7ed655386889c83cc4091012d301f", "ptbr": "A duração de atordoamento de {#skill_name_middle92381} +&92381_yxcj%1+1&s."}
+{"id": "LocalText/spriteTalentDesc202422", "revision": "e1e9fbfec56f43b140607e797cc6a7cc3772ed6343e4e6700ebc1c6fc4695936", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202423", "revision": "11ea9f6e16d799feca0074be6b6dc7899f4b023699543670b74839eb77d6c088", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202424", "revision": "18f81c0473b96ba5580227979aa3ad7e478be815dbc47e4d2469df0aa9d30a6b", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202425", "revision": "52eeafbf68290aa97c61d9dc15bdd9adcc46f9089f2adb54c68cea50095061fc", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202426", "revision": "accf934ab687b4176c9b3b96e74bbe67a5be9b152c695e7dfbb20e0bfeae9744", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202427", "revision": "772d9ad837cc859d386cbbee2c98e12b664ce80ffbbead551de9e7577393c2e5", "ptbr": "Crítico do artefato com que este Espírito de Artefato está combinado +15%"}
+{"id": "LocalText/spriteTalentDesc202428", "revision": "52f5898246f32b1b1ba0868d68148ea8811f47db3806b88cf9b62cdd0e594aa8", "ptbr": "Tentativas de redução de dano requeridas para desbloquear {#skill_name_middle92391} &92381_lzcs%1+1&."}
+{"id": "LocalText/spriteTalentDesc202429", "revision": "711f757783266522f9a604bd94e24f3c5b19df4f8a788ddf6b999ec3ba2331eb", "ptbr": "DEF do artefato com que este Espírito de Artefato está combinado +3%"}
+{"id": "LocalText/spriteTalentDesc202430", "revision": "b402320c691d31a687d88439ca6ad279c918c4ae5554293374292642df9449b2", "ptbr": "Vitalidade Máxima do artefato com que este Espírito de Artefato está combinado +5%"}
+{"id": "LocalText/spriteTalentDesc202431", "revision": "fc182a676e3f93a0930a93a5ce884354a5bc5e14d0336d365674d80dc1f30bbf", "ptbr": "A duração de congelamento de {#sprite_race_7_passive_2} +&910752_bdsj%1+1&s."}
+{"id": "LocalText/spriteTalentDesc202432", "revision": "ff65b630499a027ffdec2ccb4a28989a707c3dbedf8183da96e2013dc569f028", "ptbr": "Tentativas de redução de dano requeridas para desbloquear {#skill_name_middle92391} &92381_lzcs%2+1&."}
+{"id": "LocalText/spriteTalentDesc202433", "revision": "97a2eb55dd818d024bc8569cfce42fc2f6ebd79b4cb13b3cd2ec677b7e39c97b", "ptbr": "Duração do artefato com que este Espírito de Artefato está combinado +10%"}
+{"id": "LocalText/spriteTalentDesc202434", "revision": "12c28c7b222855bafad416aea259208f63d775817f71641e8641593a704d52eb", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202435", "revision": "9cccd9e0ccf61aaa782230f2445066ec6623eb86bb958db384f2570af80e66a1", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202436", "revision": "0d4a6756419b12cd6f3641c841e419feebd05d63dad3aad90c05bc05d43b91f4", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202437", "revision": "dba695cd52b5176b2c26136684d395ef2900b06ee1b82306e0019d31e0416f5b", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202438", "revision": "e75a8cad7b7a594243ba9a4e8f4be9a9c04207832d5e7e71c54cb6ec734a4c90", "ptbr": "0"}
+{"id": "LocalText/spriteTalentDesc202439", "revision": "8f52368d86a7aa99be01458472b1251cf8ddd0be048a3a2425bb2915791931e1", "ptbr": "A duração da matriz de trovão de {#skill_name_middle92391} +&92381_lzcj%1+1&s."}
+{"id": "LocalText/spriteTalentDesc202440", "revision": "160057ce9bee77209da3a58f6b834628652c0255bb9b7bce8d1f0e28b3d0dad7", "ptbr": "O artefato com que este Espírito de Artefato está combinado ocupa 10% a menos de Foco."}
+{"id": "LocalText/spriteTalentDesc202441", "revision": "0f5f841766f584f6a9e8e0064670c91a98986858a5343aa9422270b9d84eae7b", "ptbr": "ATQ do artefato com que este Espírito de Artefato está combinado +3%"}
+{"id": "LocalText/spriteTalent_unlockDesc100701", "revision": "c4b4a49a3c12ed4f8b83fe0f0bdd84acd8329432df73239b95ca313817d4b843", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc100702", "revision": "a462e1e977097f852f3f338c84ebbb7c1d56b5beb7b118b7d24e2b8ba4cc7558", "ptbr": "Complete Reparar o Muro (Missão da Aliança) ou Varrer Monstros (Missão de Seita) {0}/1 vez para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc100703", "revision": "0cd54ce19f54568ab39b266fb009321284148671cc614736b857106dd6075ac4", "ptbr": "Complete Obter Pergaminhos (Missão da Aliança) ou Coletar Itens (Missão da Cidade) {0}/1 vez para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc100704", "revision": "222b308ba34032d2f4360123ef78399b02b4728107607220aa57382568d72925", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100705", "revision": "069faaff802d310c1ddf18b4a4507c6666855766963016d2e6f6a44537490b25", "ptbr": "Entregue Manual de Técnica Marcial (Espiritual) x{0}/1 com raridade Épica ou acima para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc100706", "revision": "787e118e54a387b554b68db8f1c1e250cac8abe0f469489a1e08f8415d56f01c", "ptbr": "Entregue Manual de Técnica Especial x{0}/1 com raridade Épica ou acima para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc100707", "revision": "88204233f3f8e77275e87f7a95a6a52867d57a5fcdf94a16cfbb46945625c10c", "ptbr": "Entregue Manual de Técnica de Movimento x{0}/1 com raridade Épica ou acima para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc100708", "revision": "b02328d871a17ec89f33ea2d92418bc1ddff47249baccf816425c9d8cdc44942", "ptbr": "Entregue Manual de Técnica de Movimento x{0}/1 com raridade Épica ou acima para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc100709", "revision": "49ffb79fa8b9f5190fb657151eb4c1096a6bda2e3fa5a5766fe271c3d0bec733", "ptbr": "Complete Arroz Indica Quintuplo (Missão da Aliança) ou Dominar Monstros (Missão de Seita) {0}/1 vez para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc100710", "revision": "bae6b47f4689a93105ba2c27282aa45fd29aaa5cec2c5ef7eb6062ee79e77de1", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100711", "revision": "05aa08d18f0b0ce6a659182449bfd959f5884258470cca45aca229bd317b949d", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100712", "revision": "4af014676c3f63f7f891b11ba67191a59dae90d986274d962f078477da93dc40", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100713", "revision": "23e9b5255ff844dfb1afc354f5b3c23c13cbee9fbcf2c0da3370a7ef92a164f8", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100714", "revision": "fcc73d1a7eeff829f5b368b989f7704239d747768a26c5b65fdc31f30363d48b", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100715", "revision": "3bfd3326bba6100e8efd7e6f69e4b6046c5e50283d8ef8fa898abc5f74cc191c", "ptbr": "Requer Elixir Sagrado do Sol G6 x{0}/1."}
+{"id": "LocalText/spriteTalent_unlockDesc100716", "revision": "1ed3811f751a9c1d12a79781896880ce292c60431056dd2b5694753c206d9491", "ptbr": "Requer Elixir Bebedor de Almas G6 x{0}/1."}
+{"id": "LocalText/spriteTalent_unlockDesc100717", "revision": "846f43feb229be1a075f9eed705acaaf3ae00799923fdb61c12f7cea8d4d6273", "ptbr": "Requer Elixir Sol Sangrento G6 x{0}/1."}
+{"id": "LocalText/spriteTalent_unlockDesc100718", "revision": "9250fe6fb531a74e19cba77fb62929a344d7f1f3abbd00451761113ba09c20a3", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc100719", "revision": "4bcb6b561b9ab1ec9f028841c30d04af472f4f02a9b99c9895c4d0497eb3e383", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc100720", "revision": "1ae8e1eb428f1331d3234203ab06dd5a18e386c017772659f9ddd875c3ea72a5", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc100721", "revision": "889fcac715666d59e7406f003f3467b2b5fad35c8544e44030fbf953bb3774e1", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc100722", "revision": "0a38bfec3336d4a63743282bd886e09c6ba72c96d3cabb26b7111182963bbe7c", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100723", "revision": "a11a16b7989319f4610049b7cea95a6c77f20dcc1acb7721fc7f4e7c559b9157", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100724", "revision": "945cc004f02c2daf81dc717b48f9c348faf6d590b04f6af1eb3d88e57392f30d", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100725", "revision": "f7a4ebb45e84b50a1b9c8e33fbcf00d7a766dbd208b8beb1be56b13eed5c4df7", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100726", "revision": "52760badc13bec6de291329baa40a2a55460c2fb9782ea8f3bf3d092fc277db6", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100727", "revision": "711d602d863b477bbde9e7800d028f9efb318703b8a7404426dcc3ba21656ca4", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc100728", "revision": "de9e7cccc15de915a3641b0262b9d1d56db9151d956796196a0e38bd42b7d948", "ptbr": "Requer Pedras Espirituais x{0}/10000."}
+{"id": "LocalText/spriteTalent_unlockDesc100729", "revision": "9787bc843cfbfa4fb06ffefcb49e7a999410056661697d7c98cfede0a650676c", "ptbr": "Requer Fruto de Dedo G1 x{0}/1."}
+{"id": "LocalText/spriteTalent_unlockDesc100730", "revision": "223fb65ab5170917dd17128f9806d11d3801e6521c37df003ade9c633c2640a3", "ptbr": "Requer Hálito Abençoado do Caos x{0}/1."}
+{"id": "LocalText/spriteTalent_unlockDesc100731", "revision": "4d607d2c29304bdb3b30c98878bfcb2aa0cee8e8b3a580ae90070c54c671b086", "ptbr": "Mate {0}/5 Árvores Assombradas para desbloquear. (Monstro de Elite - chance de achar em Onda de Monstros)"}
+{"id": "LocalText/spriteTalent_unlockDesc100732", "revision": "c3dc1525d54dbc37e00e327dccb734cc5b0abd2cc747cf01d9ad6e4eddf092c0", "ptbr": "Mate {0}/5 Sapos Venenosos para desbloquear. (Monstro de Elite - chance de achar em Onda de Monstros)"}
+{"id": "LocalText/spriteTalent_unlockDesc100733", "revision": "740fabd0d46dbb16b7e96fc102109b6c76be71ef8846b6376704cfc4b79a1d25", "ptbr": "Mate {0}/5 Macacos Terríveis para desbloquear. (Monstro de Elite - chance de achar em Grutas Ocultas Além do Muro (Alliance Mission) and Onda de Monstros)"}
+{"id": "LocalText/spriteTalent_unlockDesc100734", "revision": "90784140882a595dbd8ff760c65f28d8872ae224a39b029a13b8be0dab972fa8", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100735", "revision": "c82cdf592915ba51177df0e30d09f904ae2f4ceaee8ab96d3f412803d0ceded6", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100736", "revision": "d0f56cce16456a0232c28de729efb22353f242514492e31af169213880a8cdd5", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100737", "revision": "c82ee31c86ca4a1a5a31e671fa697a3f8c5946d408c6ca1e860825dfc0b3d5de", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100738", "revision": "d619697a7f7966ba7da59122498371fe8b43a18dba9043dface89e70551afe1e", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100739", "revision": "8f848203d571307fa5f14704adc52345313c366d4608c6bd3613fae4d7608caa", "ptbr": "Requer Hálito Abençoado do Caos x{0}/1."}
+{"id": "LocalText/spriteTalent_unlockDesc100740", "revision": "7c17ca5654167edc53dfd179b0ebd9a413499f8287855872cf50f27a1218aeba", "ptbr": "Mate {0}/1 Rato Voador para desbloquear. (Fera Mítica - chance de achar em Onda de Monstros)"}
+{"id": "LocalText/spriteTalent_unlockDesc100741", "revision": "f3d02340d203fc5c9286d7d1986ebcb1d1791d2d83ab1e6cda0ced6ae0f807a4", "ptbr": "Mate {0}/1 Felino de Rosto Humano para desbloquear. (Fera Mítica - chance de achar em Guarda do Ar Sombrio (Alliance Mission) and Onda de Monstros)"}
+{"id": "LocalText/spriteTalent_unlockDesc100742", "revision": "c2969762ba430dff66d6dbc1889587b29b2080fef5c07e2d3af77967e208fc5d", "ptbr": "Mate {0}/1 Cão Bípede para desbloquear. (Fera Mítica - chance de achar em Obter Pergaminhos (Alliance Mission) and Onda de Monstros)"}
+{"id": "LocalText/spriteTalent_unlockDesc100743", "revision": "b081bbe64c36d3e6f3666fc95a84ea9142c0b6f31bb2d1cfad0f5430f7070aa0", "ptbr": "Mate {0}/1 Cão Bípede para desbloquear. (Monstro - chance de achar em Obter Pergaminhos (Alliance Mission) and Onda de Monstros)"}
+{"id": "LocalText/spriteTalent_unlockDesc100744", "revision": "a2043ab5484f2906c55cb61be405cac395dd2dfaf13a8a206a119420954acd7f", "ptbr": "Entregue Manual de Técnica Marcial (Espiritual) x{0}/1 com raridade Épica ou acima para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc100745", "revision": "519c1fca5d957dddfef4d01314364f4b591334dd97e03fe2f69c284511cbc150", "ptbr": "Entregue Manual de Técnica Especial x{0}/1 com raridade Épica ou acima para desbloquear."}
+{"id": "LocalText/spriteTalent_unlockDesc100746", "revision": "63acab0c040e5358c01872a6128d3acceebdc323d0ae0e1253269ff53988be23", "ptbr": "Sem custo"}
+{"id": "LocalText/spriteTalent_unlockDesc100747", "revision": "1c2558a0cd0d04dc88ea63d2e6ae4104be4744738754184f2c817346d67187db", "ptbr": "Sem custo"}
+{"id": "LocalText/sprite_race_7_passive_1", "revision": "7ad11980a7d21094b0db987e7367035bd572e888169943342285390a7a7758ef", "ptbr": "Supremacia Imperial"}
+{"id": "LocalText/sprite_race_7_passive_2", "revision": "92445c58c94516b05ebd95d207af820f2e5661156162da8844fd2d070da91dde", "ptbr": "Campo do Gelo Eterno"}
+{"id": "LocalText/sprite_race_8_passive_1", "revision": "bec79d97a9a152d5a66e93d6ebfe8eafd0e1ab43ec34034cd31ee4b9159d6c7c", "ptbr": "Laço Quebra-Nuca"}
+{"id": "LocalText/sprite_race_8_passive_2", "revision": "c09a7263b6ff8a7831cf693324df2301247b5b6523b8f2134b0c293e785b3c1b", "ptbr": "Entrelaçado"}

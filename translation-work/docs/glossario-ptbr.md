@@ -767,3 +767,17 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | instant kill a normal monster | matar instantaneamente um monstro normal | idêntico ao lote 56 |
 | blade auras | auras de lâmina | idêntico ao lote 56 |
 | The previous effect will be overwritten. | O efeito anterior será sobrescrito. | idêntico ao lote 59 |
+
+### Lote 0061 (Talentos dos espíritos Leng Jingtang/Caronte e monstros novos)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Searing Skybreak / Abyss Dive / Sky Thunder | Céu Partido Ardente / Mergulho do Abismo / Trovão Celestial | técnicas de Leng Jingtang (9107x) |
+| Soul Break / Embrace of Cold Blood / Sea Erosion | Quebra de Alma / Abraço de Sangue Frio / Erosão Marinha | técnicas de Caronte (9108x); Quebra de Alma já existia como debuff de campo (lote 54), aqui é a técnica |
+| Imperial Supremacy / Everfrost Field | Supremacia Imperial / Campo do Gelo Eterno | passivas de raça 7 |
+| Neckbreaking Bind / Intertwined | Laço Quebra-Nuca / Entrelaçado | passivas de raça 8 |
+| cold pool / thunder armor | poça fria / armadura de trovão | invocações |
+| poison mist / sacrifice / bound enemy | névoa venenosa / sacrifício / inimigo amarrado | Caronte |
+| Elite Monster drop notes (Haunted Trees, Poisonous Toads, Dire Apes, Fly Mouse, Human-faced Feline, Bipedal Hound) | Árvores Assombradas, Sapos Venenosos, Macacos Terríveis, Rato Voador, Felino de Rosto Humano, Cão Bípede | Onda de Monstros |
+| Blessed Breath of Chaos / G6 elixirs | Hálito Abençoado do Caos / Elixir Sagrado do Sol G6, Elixir Bebedor de Almas G6, Elixir Sol Sangrento G6 | itens de desbloqueio |
+| Focus Cost of the artifact … -N% | Custo de Foco do artefato … -N% | — |
