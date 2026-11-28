@@ -897,3 +897,14 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Beacon Platform / Spirit Platform | Plataforma do Sinal / Plataforma Espiritual | edifícios |
 | Resident Member | Membro Residente | mapa da seita |
 | Non-Bound Gear | Equipamento Não-Vinculado | missão de nova seita |
+
+### Lote 0068 (Tarefas designáveis por cargo, blocos repetidos)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Promote Sect / Help Mortals / Clean up Sect / Answer Freely / Strengthen Seal / Improve Feng Shui | Divulgar a Seita / Ajudar Mortais / Limpar a Seita / Responder Livremente / Reforçar o Selamento / Melhorar o Feng Shui | tarefas de dever |
+| Meet Heaven-chosen / Teach Taoism / Exchange Music | Encontrar o Escolhido dos Céus / Ensinar Taoismo / Trocar Músicas | tarefas com o líder |
+| Return Martial Arts / Return Elixir and Artifact / Rescue the Injured / Observe Stars at Night | Devolver Artes Marciais / Devolver Elixires e Artefatos / Resgatar os Feridos / Observar as Estrelas à Noite | tarefas de retorno |
+| Inspect Village / Explore Mystic Realm / Joint Attack / Clear Demon Nest / Draw Into Spirit Vein | Inspecionar Vila / Explorar Reino Místico / Ataque Conjunto / Limpar Ninho de Demônios / Atrair para a Veia Espiritual | tarefas externas |
+| Warehouse Expansion / Portal Repair / Spirit Pavilion Repair / Landscape Repair / Rebuild Outer Wall | Expansão do Armazém / Reparo do Portal / Reparo do Pavilhão Espiritual / Reparo da Paisagem / Reconstruir o Muro Externo | tarefas de construção |
+| Sect Gathering / Sect ruins / Feng Shui Geomancy | Encontro da Seita / ruínas de seita / Geomancia de Feng Shui | — |
