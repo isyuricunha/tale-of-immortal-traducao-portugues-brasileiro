@@ -2708,3 +2708,32 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | at your service | a seu serviço | fórmula |
 | two-cored Flame Begonia | Begônia de Chama de dois miolos | elixir de Lixi |
 | pestilence | peste | Ar do Submundo |
+
+### Lote 0154 (Cabaça Mítica: Monstros da Cabaça, Imps e as fórmulas de lealdade)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Gourd Monster | Monstro da Cabaça | espírito da cabaça |
+| Gourd Imps | Imps da Cabaça | aventuras fora |
+| Lord of the Mythical Gourd | Senhor da Cabaça Mítica | título do jogador |
+| Lord of the Gourd Monster | Senhor do Monstro da Cabaça | aldeão |
+| Mythical Gourd | Cabaça Mítica | consistente (lote 87) |
+| Mushroom Man | Homem Cogumelo | monstro capturado |
+| 药灵之灵 / 树妖之灵 | Espírito de Remédio / Espírito de Demônio de Árvore | chinês direto |
+| Monster Lair | Toca do Monstro | local |
+| Character Traits | Traços de Caráter | atributo |
+| Stat book | livro de Estatística | item |
+| Finger Putties | Algodões de Dedo | item da aranha |
+| Destiny (Nurture) | Destino (Nutrição) | Elixir dos Imps |
+| Lei Ze | Lei Ze | lago do trovão |
+| Monster Resisting Altar | Altar de Resistência aos Monstros | consistente |
+| call it quits | pôr um ponto final | fórmula de relação |
+| cut off contact | romper o contato | fórmula de relação |
+| the run-around | enrolando | idiomática |
+| soft touch | mole | idiomática |
+| hard-up | sem vintém | idiomática |
+| sow enmity / sowed discord | semear inimizade / semear discórdia | fórmula |
+| killing it | mandando bem | gíria |
+| live up to the hype | corresponder ao babado | gíria |
+| have mercy | tenha piedade | duelos |
+| target listening/evaluating/contemplating | alvo está ouvindo/avaliando/contemplando | logs de interação |
