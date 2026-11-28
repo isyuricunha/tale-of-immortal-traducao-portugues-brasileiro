@@ -1,0 +1,500 @@
+{"id": "LocalText/MonthLog_title21422", "revision": "379e68f3114a6bffc48a17040015da9d39b3996bb0823f27ae734edf737c33e6", "ptbr": "A Onda de Monstros invadiu"}
+{"id": "LocalText/MonthLog_title21423", "revision": "d47bf7dd890b05f09640fcfb4c69d8ac0f6d33c9fbd2b8e5f68130873c112632", "ptbr": "A Onda de Monstros invadiu"}
+{"id": "LocalText/battle_unit_name42010", "revision": "fbe8bcff3c8275c2f026a153df648faf3f84de166944ca6f86c4b94805df4301", "ptbr": "Xiang Lingjun"}
+{"id": "LocalText/battle_unit_name8001008", "revision": "93b50189f0c8b9bc356e659dcf1b02e156ce269932449712dc02790029e6699b", "ptbr": "Dangkang Maligno"}
+{"id": "LocalText/battle_unit_name8001009", "revision": "a90b216c048fcd2b968432bd585be2c51684243d7aa72cba29c735a7de44a307", "ptbr": "Dangkang Maligno"}
+{"id": "LocalText/battle_unit_name8001010", "revision": "31ba5bab8fc7f2f810061bd8b717f65d50f90a0f83932ddcd4894ad5378d4aee", "ptbr": "Vaso Maligno"}
+{"id": "LocalText/battle_unit_name8001011", "revision": "fe99f8087716917fff338a8fc15a9ae2e672dc747540f1b0f6f2d7547af3c9fd", "ptbr": "Criatura Maligna"}
+{"id": "LocalText/battle_unit_name8001012", "revision": "b5732b9f7616b984ad5ebc52144f289c5c9ddecabcc9544f6b35114684e78124", "ptbr": "Pregador da Heresia"}
+{"id": "LocalText/battle_unit_name8001013", "revision": "dd0d71ec384d8c8e7f81d136087bbcab5db6189803e5d751c35c2b6bbdbe7b2c", "ptbr": "Pregador da Heresia"}
+{"id": "LocalText/battle_unit_name8001017", "revision": "3a6f38c25edeae1e95be197bd0fd14a8c0414b1ac644e7bb39682f188c1bdcbb", "ptbr": "Líder"}
+{"id": "LocalText/battle_unit_name8001024", "revision": "20831761a28d41a57e699e688847d5fdc0dd1bded2d874ec825d680dd88b7be3", "ptbr": "Monstro de Pedra Maligno"}
+{"id": "LocalText/battle_unit_name8001025", "revision": "5e1ae8076306b946c114461cdc0b48a96b6f50bfa9927fd14601ceca44f388e1", "ptbr": "Monstro de Pedra Maligno"}
+{"id": "LocalText/drama_dialogue2010401", "revision": "19d7550275371324dacbbc49ba53dfe211cbe56b67f60e2fb1fe5e781f2a59f4", "ptbr": "Você entra na Caverna das Sementes do Submundo e acha um Cultivador masculino lá, de bruços no chão. Ele apertava um manual numa mão e estendia a outra para frente em direção a uma conta roxa não longe dele. Você sabe que o Cultivador pretendia pegar a Semente do Submundo, mas falhou quando o objetivo dele estava tão perto a tal distância. Agora, a Semente, bem como o manual, são inúteis para ele..."}
+{"id": "LocalText/drama_dialogue2010411", "revision": "5765dd1a83468da4153c3f6b4483f7ca77fab426e8108faaf50f2de6a0d597d0", "ptbr": "Um grupo de ar roxo condensa-se na Caverna e forma-se numa conta roxa. A conta cai no chão e rola para longe, até parar num livro velho e surrado. Esta é a Semente do Submundo que procura!"}
+{"id": "LocalText/drama_dialogue2010421", "revision": "40ee88283cd35dedf31a1aff56fc53ff7e7b19bd62cd8ae177d55aadd71c9759", "ptbr": "Você ouve várias vozes recitando algo na Caverna. Reconhecendo que são feitiços obscuros para Artes Marciais, você os registra às pressas para pesquisa mais profunda depois. Depois de um tempo, a recitação para de repente, e a luz roxa no fundo da Caverna emerge. Você vê que a Semente do Submundo está aparecendo!"}
+{"id": "LocalText/drama_dialogue2010507", "revision": "410afe6b8b7a2b3d63829a839cef8df0a3a6c57b78eda70e1100a5b0754f379a", "ptbr": "Você começa a forjar o Hálito do Caos, mas a Semente do Submundo parece ter percebido a sua intenção de subjulgá-la, e ela ficou mais agitada."}
+{"id": "LocalText/drama_dialogue2010526", "revision": "6c452fd16b002e3a713e09a8216c09c7b67626f44bcd639a0c0dd10df67495f1", "ptbr": "Você começa a forjar o Hálito do Caos, mas a Semente do Submundo parece ter percebido a sua intenção de subjulgá-la, e ela ficou mais agitada."}
+{"id": "LocalText/drama_dialogue2010601", "revision": "7e5aed20bdddbb7708d0588bf04f7e2ba743349969f38585bea1144712145310", "ptbr": "Você vem aqui de novo. A flutuação do Ar do Submundo é tão familiar, mas você se sente meio triste: agora é completamente inofensivo a você."}
+{"id": "LocalText/drama_dialogue2010611", "revision": "dc7abe92a9438700b34bfeb5f1429e2bcf19edb4e752412bcc828ae08e25eec4", "ptbr": "Você tenta absorver o Ar do Submundo para dentro do corpo, mas é rejeitado pelo Mar da Mente. Talvez haja algo especial dentro do Ar, e você não possa condensá-lo de novo. A ajuda de {itemLink7000075}, um Tesouro no Pavilhão dos Manuais Principal da Aliança, vai com certeza funcionar."}
+{"id": "LocalText/drama_dialogue2010621", "revision": "e271e710f63c58e3be62b2af4f185fd0b592c12846114d91a0c90f90b31f4987", "ptbr": "Você deixa a caverna com pensamentos inexplicáveis."}
+{"id": "LocalText/drama_dialogue2010631", "revision": "7b9cd535f9ec2bcf7173a09cc7ec7cafd90d7da76fd42e6742f5839f758fcf39", "ptbr": "Você tira o frasco e remove a rolha dele. Então, fios de Ar do Submundo de cada canto da caverna fluem para o frasco e condensam-se. Depois de um tempo, ele racha numa película de luz e envolve o grupo de Ar do Submundo dentro dele. Uma Semente do Submundo é formada."}
+{"id": "LocalText/drama_dialogue2010701", "revision": "c3d729dd4af9201059ee29eab809d5defb9cc8486e77f49ee3b862e108a5fc7d", "ptbr": "Você vem aqui de novo. A flutuação do Ar do Submundo é tão familiar, mas você se sente meio triste: agora é completamente inofensivo a você."}
+{"id": "LocalText/drama_dialogue2010711", "revision": "564831ce76bf9a17d33102036d18344643c0146f1df6e8270540498d64de6c34", "ptbr": "Você tenta absorver o Ar do Submundo para dentro do corpo, mas é rejeitado pelo Mar da Mente. Talvez haja algo especial dentro do Ar, e você não possa condensá-lo de novo. A ajuda de {itemLink7000075}, um Tesouro no Pavilhão dos Manuais Principal da Aliança, vai com certeza funcionar."}
+{"id": "LocalText/drama_dialogue2010721", "revision": "780403292d481cc9f1ab4cf43fcbaac9ff0c4e0b065eb7454e1ca37aacf1f498", "ptbr": "Você deixa a caverna com pensamentos inexplicáveis."}
+{"id": "LocalText/drama_dialogue2010731", "revision": "bf33283e0d021c0e22576dc581ab545849af5362bd5e3a9e3c300b5f3b17bef0", "ptbr": "Você tira o frasco e remove a rolha dele. Então, fios de Ar do Submundo de cada canto da caverna fluem para o frasco e condensam-se. Depois de um tempo, ele racha numa película de luz e envolve o grupo de Ar do Submundo dentro dele. Uma Semente do Submundo é formada."}
+{"id": "LocalText/drama_dialogue2010801", "revision": "d9634c47a4c7df2e5fbef1f35c8d0eaaccef2525326b0265904072c08b5382a1", "ptbr": "Você vem aqui de novo. A flutuação do Ar do Submundo é tão familiar, mas você se sente meio triste: agora é completamente inofensivo a você."}
+{"id": "LocalText/drama_dialogue2010811", "revision": "396ac069f4cf9c0d7e30cc6b1b6aa987683aab458cf507fd9142c6c1f54eb231", "ptbr": "Você tenta absorver o Ar do Submundo para dentro do corpo, mas é rejeitado pelo Mar da Mente. Talvez haja algo especial dentro do Ar, e você não possa condensá-lo de novo. A ajuda de {itemLink7000075}, um Tesouro no Pavilhão dos Manuais Principal da Aliança, vai com certeza funcionar."}
+{"id": "LocalText/drama_dialogue2010821", "revision": "15b46054af1d7a56dafb1fec2e267b619ae5b999e39436a2a865de005398f5b0", "ptbr": "Você deixa a caverna com pensamentos inexplicáveis."}
+{"id": "LocalText/drama_dialogue2010831", "revision": "264c6ca35f03e66366a191fd89c5deba3c5b921445dca335ae62b3f2c73c8138", "ptbr": "Você tira o frasco e remove a rolha dele. Então, fios de Ar do Submundo de cada canto da caverna fluem para o frasco e condensam-se. Depois de um tempo, ele racha numa película de luz e envolve o grupo de Ar do Submundo dentro dele. Uma Semente do Submundo é formada."}
+{"id": "LocalText/drama_dialogue2025494", "revision": "faea208db87412f427db5fc4a793372111fb92f1eefa1a1eb0767a18090895e4", "ptbr": "Goumang olha para você. A expressão dele é complexa. Então, ele vira e parte."}
+{"id": "LocalText/drama_dialogue8011201", "revision": "ce5485c46fd5b6d8a1aebdfd128257d25b50ddd72f824be06df28b197443d998", "ptbr": "Caro convidado, vem aqui pelas tarefas da nossa cidade?"}
+{"id": "LocalText/drama_dialogue8011202", "revision": "e974b12314d91dc8566931d2a48ae7c4ca170448e20bfa0b4c8882b429235c4c", "ptbr": "Há um clã de sapos perto da cidade. No passado, vivíamos em paz com eles, mas então foram corrompidos pelo ar maligno do Leviatã e enlouqueceram. Muitas aldeias foram destruídas por eles."}
+{"id": "LocalText/drama_dialogue8011203", "revision": "02b83b6d4301e87575836b756a7662d3f3149fa7955d9827af0461e3232c3e48", "ptbr": "Agora estão se aproximando, e a nossa cidade está ameaçada. Assim, postamos uma tarefa na nossa Taverna. Para os que podem nos salvar dos sapos, preparamos {itemLink5081075}*1, {itemLink1011476}*1, {itemLink5031786}*2, {itemLink5031826}*2, {itemLink5081205}*1 e {itemLink10001}*2000 como recompensa."}
+{"id": "LocalText/drama_dialogue8011204", "revision": "95772304c81e1156da9cac6ba5f23765006243e804f1fa18bd510e3817d99a93", "ptbr": "Mas este é um desafio perigoso, e esperamos que aja com sabedoria e volte a salvo! No Pavilhão de Manuais da nossa cidade, você pode achar <r>Técnicas de Movimento de Vento, Terra e Lâmina</r> para aprimorar a sua habilidade de esquivar e aparar."}
+{"id": "LocalText/drama_dialogue8011205", "revision": "01acf8075a813ce7b6f064e95ffc5e7d6c800f368c0995729cf6691e252b1807", "ptbr": "Estes sapos demoníacos são tão ferozes. Por favor, tenha cuidado."}
+{"id": "LocalText/drama_dialogue8011206", "revision": "8913664e2d8eb2b9367d0fda20f0134bb12031a4a2938269f1cebc1c6fee236f", "ptbr": "Muito bem! Estamos esperando você aqui e, por favor, tome a sua recompensa!"}
+{"id": "LocalText/drama_dialogue8011301", "revision": "842ca105690299cd9202c8b4559ae94d5ffa91b9046cb050b2f92a204bd3612d", "ptbr": "Ei, você tem tanta sorte! Conto algo sobre isso: foi postado por uma linhagem famosa em Hua Feng."}
+{"id": "LocalText/drama_dialogue8011302", "revision": "3370f38e5a8f29ac10dbf6c2fded36847334a56ac541f3b7dae7c99b8367349f", "ptbr": "Embora a técnica deles para esconder o rastro seja complexa, ela não escapa dos meus sentidos. Xaxaxa."}
+{"id": "LocalText/drama_dialogue8011303", "revision": "f871d2c07636c341059323ff9b3f5547fd3c5e636413aed7e750f1e8fca6b383", "ptbr": "Bem, deixa. O autor exige um cultivador no reino de Condensação de Qi para completar a tarefa. É você a pessoa que eles procuram?"}
+{"id": "LocalText/drama_dialogue8011304", "revision": "644f6c1decb46edb23907b65f270270e970011b7770c6cbfe636e573dd09efe9", "ptbr": "Bem. Esta tarefa exige que você proteja alguém até a pessoa voltar do Mar do Leste. Vai levar no máximo 2 meses para terminar. Uma vez completada, vamos fornecer {itemLink5021424}*1000, {itemLink10001}*2000, {itemLink5081195}*1 e {itemLink5021464}*500 como recompensa. Acha apelativo?"}
+{"id": "LocalText/drama_dialogue8011305", "revision": "e4e4f505f031ac7d94e047449606ac8cbbc2420d76f255706ab85122764f9b3d", "ptbr": "Esperando pelo seu triunfo! Lá você pode encontrar a pessoa para mais informação!"}
+{"id": "LocalText/drama_dialogue8011306", "revision": "4c5bc31dc853903f4cf227ca5dc2ed786d0d245220ac2b0598824284c7c08ca8", "ptbr": "Venha aqui com frequência, e com certeza vai achar tarefas apelativas para você."}
+{"id": "LocalText/drama_dialogue8011307", "revision": "869984ec47a1e3b9687fb7853b8408456e76e327ac24e6229b605b15db811786", "ptbr": "Xaxaxa. Você disse isso, mestre cultivador!"}
+{"id": "LocalText/drama_dialogue8011308", "revision": "f0c19fd02332045593089148e64d62588483cc8753886a466f37293b061fd265", "ptbr": "Você chega ao lugar acordado. A localização é cercada por colinas e é difícil de acessar."}
+{"id": "LocalText/drama_dialogue8011309", "revision": "915497d75164be4c1864a65e1374a84c582568fdb4fd696af7623f8b851e6c1c", "ptbr": "Você pensa no terreno aqui. Então, ouve alguém gritando: \"Formações armadas!\" De repente, você se vê envolto em formações. Foi atraído e capturado?"}
+{"id": "LocalText/drama_dialogue8011310", "revision": "625af9fcbcfe2e0322b9cc1ba5c32c91ec39c356888c89135556827dc1b3ff22", "ptbr": "Ha! Mano, este, que cara estúpido!"}
+{"id": "LocalText/drama_dialogue8011311", "revision": "1c6ff8fe717fb614fa8872a44b74e18f4a361b62b9c81464535bc6bf8d20a0d9", "ptbr": "Cara, o seu companheirinho fala demais. Depressa!"}
+{"id": "LocalText/drama_dialogue8011312", "revision": "143923bb7c28d17f7739790df9465f8dbfcc2ecd4eca24ed6e2c7b22fa0aee60", "ptbr": "Só olhe o físico da nossa presa! Capture este!"}
+{"id": "LocalText/drama_dialogue8011313", "revision": "b549a4443b4b66a31a7de0bb91d6f6578af731f78b714a51b006f4e8dc3ccae9", "ptbr": "Pare e nos poupe. Tenho {itemLink1011536}*2, {itemLink1011545}*1, {itemLink5081225}*1, {itemLink1051143}*5 e {itemLink10001}*5000 para você. Ainda não alcançou o Núcleo Dourado, então não pode ressuscitar. Ou vou envolvê-lo no esquema ao custo da minha vida."}
+{"id": "LocalText/drama_dialogue8011314", "revision": "043900b53f0c3bbb8b0a45529dc7b55da8cab0c937893d8a807707ba962e657c", "ptbr": "Talvez ele tenha aplicado algumas técnicas secretas nele mesmo. Agora a energia ao redor dele está extremamente instável e, julgando por ela, as palavras dele podem ser verdadeiras também."}
+{"id": "LocalText/drama_dialogue8011315", "revision": "1effccfd7c41f5880b66ee4368f0209c69bc2524699fb4dfdcfcf4449b2cfa25", "ptbr": "Você ganha {itemLink1011536}*2, {itemLink1011545}*1, {itemLink5081225}*1, {itemLink1051143}*5 e {itemLink10001}*5000 e acha que o trio fugiu."}
+{"id": "LocalText/drama_dialogue8011316", "revision": "1767409b87c3030e245dca7fa900a722b356b0f5e5640dae14e0cee7a58c6428", "ptbr": "Infelizmente, justo quando você começa a conjurar, o oponente sabe a sua intenção. Ele desfeche uma explosão da própria energia dele com um sorriso demoníaco, e o poder dela te avassala..."}
+{"id": "LocalText/drama_dialogue8011318", "revision": "0e80bfbc57c756efbc6ac920dc0e51253b0e5422509c895999a37685b0e3efbd", "ptbr": "Um relâmpago dourado cai sobre você, e você é golpeado em inconsciência."}
+{"id": "LocalText/drama_dialogue8011319", "revision": "943d7017e38bec43e4c2a8166370829dbe8af9057e22948bc70d1958595dacca", "ptbr": "Você sente algo dentro de você sendo sugado, mas a mente está turva, e os membros estão fracos demais para se mover..."}
+{"id": "LocalText/drama_dialogue8011320", "revision": "0e063cedd147033b5d6234344f08e86b2873e7dd33a2d64dabb7fd1e2772aa6e", "ptbr": "Todo o seu cultivo e a vida estão vazando para algum lugar longe e desconhecido..."}
+{"id": "LocalText/drama_dialogue8011321", "revision": "33ec9a13dd2e672a84edef0f2c4daccdae8289f5544407ade86744c6971b06ca", "ptbr": "Desculpe, sabemos que você sofreu muito por causa da nossa negligência. Por favor, tome isto como as nossas desculpas."}
+{"id": "LocalText/drama_dialogue8011322", "revision": "c28c369ece1f4305450371c0bb8e997cb142bde40f1bf7e243eaf88a5bddec40", "ptbr": "Desculpe ver que você sofreu muito por causa da nossa negligência. Por favor, tome isto como as nossas desculpas. Se possível, por favor, perdoe-nos também."}
+{"id": "LocalText/drama_dialogue8011323", "revision": "ebe0d83f3a1d0410d460a3bcf54458cff8662a0a64d84b70f43294e8f27abbab", "ptbr": "Uma corrente morna flui do artefato e escuda parte da sua vida de ser sugada..."}
+{"id": "LocalText/drama_dialogue8011401", "revision": "89b7c2e8ffe3fcb794c3b012cbb3e40c16c12a921f53c3b86215f43f7b335e51", "ptbr": "Mestre cultivador, você parece cordial. Talvez esteja interessado pela tarefa da nossa cidade?"}
+{"id": "LocalText/drama_dialogue8011402", "revision": "ecf12d5966afdbd1355aae29265c025a178bd0bd37fe05feb953fea9fe598d66", "ptbr": "Temos uma oficina de forja particular nos arredores. Vários dias atrás, ela recebeu uma encomenda de forja de artefato do autor da tarefa. A data de entrega acordada é anteontem, mas o autor não recebeu o artefato terminado na data."}
+{"id": "LocalText/drama_dialogue8011403", "revision": "c206fafb2cfc28cf41b762e7b5dd9af242d751f172ccc765efb0b1dd1daa45f6", "ptbr": "Ontem mandamos uma equipe para investigar e achamos que a oficina estava velada por uma aura maligna. Além disso, também encontramos criaturas malignas poderosas lá. Agora, precisamos de uma pessoa para trazer o artefato de volta."}
+{"id": "LocalText/drama_dialogue8011404", "revision": "398e6049e055b8fcf7c3973bdd5b720204d0285751f40e8cfdc9325a9d51d451", "ptbr": "Será uma missão perigosa; por favor, aja com sabedoria. Depois que recebermos o artefato, vamos fornecer {itemLink5081165}*1, {itemLink5031796}*2, {itemLink5031826}*1, {itemLink5021464}*500 e {itemLink5021424}*1000 como recompensa. Qual é a sua opinião?"}
+{"id": "LocalText/drama_dialogue8011405", "revision": "5d002abb50071670318a557b7b50662fcedeb5a5aa089ca464dbd08b3660c532", "ptbr": "Os restos das criaturas malignas dispersaram. Então, você acha um artefato quebrado, com um pedaço de escama de peixe agourenta embutida nele. A escama deve ser a raiz da encrenca. <r>(Artefato Quebrado não pode ser reparado para uso)</r>"}
+{"id": "LocalText/drama_dialogue8011406", "revision": "87d5f739cada519b1c813c0bcc6ee7502426c4dcefd72f88ccfa0db00cff73db", "ptbr": "Justo quando você pisa na oficina, é engolfado por auras de ferozes criaturas malignas... Estão lançando os ataques delas!"}
+{"id": "LocalText/drama_dialogue8011407", "revision": "1845bf86877c5d68306687aabf4b5f18c492c4e390e4f75c769ce8a8cd761725", "ptbr": "Obrigado pelo esforço. Também estamos surpresos de ver a escama do Leviatã aparecendo aqui e vamos investigá-la em breve. Aqui, tome a sua recompensa! Adeus!"}
+{"id": "LocalText/drama_dialogue8011501", "revision": "7d55074b3df5c2d10177f3d6ded318c5627318419f57f91e6c573f80081c753a", "ptbr": "Esta tarefa é muito difícil, e recomendamos só os do reino de Núcleo Dourado a tentá-la. Por favor, ajam com sabedoria, cultivadores."}
+{"id": "LocalText/drama_dialogue8011502", "revision": "14ec6bb95197ea751f53ab175b20e5c10fa3928ab8bb77e4b3d6af1421bcd301", "ptbr": "Na costa do Mar do Leste, alguns Membros Dangkang são corrompidos pelo Leviatã. Agora estão causando encrencas ao longo da costa, e a tarefa foi postada para alguém lidar com eles."}
+{"id": "LocalText/drama_dialogue8011503", "revision": "5691aa38ab5e0e82c0a44753f00c3393c264b9c755ac7e9bfcf32659c94d9a72", "ptbr": "Depois que você completar a tarefa, vamos preparar Técnica Mental de Núcleo Dourado G4*2, {itemLink1011555}*1, {itemLink5021465}*500, {itemLink5021424}*1000, {itemLink1051074}*5, {itemLink1051114}*5 e {itemLink1051134}*5 como a sua recompensa."}
+{"id": "LocalText/drama_dialogue8011504", "revision": "c0264c2f66044e8405ecb0b07913f834a76a01a20a7e5c14901412dc1b3647c4", "ptbr": "Dois Membros Dangkang estão sabotando ao longo da costa..."}
+{"id": "LocalText/drama_dialogue8011505", "revision": "e010aa0539a0de357336de1e2d9f23dc0a539be3b21fe4856679b1844e7feb5b", "ptbr": "Muito bem! Estamos esperando você aqui e, por favor, tome a sua recompensa!"}
+{"id": "LocalText/drama_dialogue8011601", "revision": "8c9c5c472ea63160df7df1432c90f995441a01e297caa35cfcc3bd30c0d6668c", "ptbr": "Quem quer saber mais sobre a tarefa, por favor, entre na formação à prova de som na sala. Desculpe por qualquer inconveniente, porque há algo que deve ser mantido em segredo."}
+{"id": "LocalText/drama_dialogue8011602", "revision": "5d305eba8ab38d43cf72ae409fbaaca9f6eb745ce8c2595abb35ddfc1fe20f49", "ptbr": "Você entra na formação, mas logo é envolto por um sentimento estranho gerado dela. É mesmo uma formação à prova de som comum?"}
+{"id": "LocalText/drama_dialogue8011603", "revision": "46448c5b548bed5138203a94415fd382a3e3fc829431418da035f163102173b0", "ptbr": "Perdoe a minha precipitação. No entanto, há coisas que é melhor não serem conhecidas por todos na tarefa, e devemos tomar medidas extras. Preparamos uma recompensa farta para você uma vez que possa completá-la."}
+{"id": "LocalText/drama_dialogue8011604", "revision": "950dd1b611fb803d4a26d0d46c8f8ecb7d6fd20553ab32fc8977abe16ef77c03", "ptbr": "Há muitos discípulos de seitas sumindo ao redor da nossa cidade e, até agora, não temos pista nenhuma do paradeiro deles. Por causa disso, todas as Seitas famosas nos apressam a achá-los e, com um custo considerável de recursos, finalmente achamos uma razão possível. Ou seja, pode ser a heresia aparecida recentemente que atrai tantos discípulos para longe."}
+{"id": "LocalText/drama_dialogue8011605", "revision": "b9b20b6ec990055dbf9137efa50123309659f7a8f88ce95da114d0b8aeb6373d", "ptbr": "Os princípios da heresia são horríveis, e o pregador também é um oponente formidável que a nossa cidade não consegue vencer. Além disso, os seguidores incluem pessoas comuns e cultivadores, e podem se infiltrar na multidão com facilidade. Assim, só podemos pedir a outras figuras poderosas para eliminá-los."}
+{"id": "LocalText/drama_dialogue8011606", "revision": "3b8b133df22850f35297f2440f78c335da1156ed8684f446b5370eef173bbb9d", "ptbr": "Depois de completada a tarefa, vamos preparar Técnica Mental de Núcleo Dourado G4*2, {itemLink1011554}*1, {itemLink5021465}*500, {itemLink5021423}*1000, {itemLink1051084}*5, {itemLink1051164}*5 e {itemLink1051144}*5 como a sua recompensa. Qual é a sua opinião?"}
+{"id": "LocalText/drama_dialogue8011607", "revision": "028b42a8ff5c6148f682b9985740a6463369ff3d9bec48b970197aabbb921f55", "ptbr": "O covil dos hereges está aqui! Desejo que seja invencível!"}
+{"id": "LocalText/drama_dialogue8011608", "revision": "25faea39ea75b87e04cd749b03b46096ba3b5ee6c24ea96e79f69ec1d1996b4d", "ptbr": "Você se esgueira para o covil deles e acha que há uma reunião."}
+{"id": "LocalText/drama_dialogue8011609", "revision": "8123892431d76390f10927fd42c0581cfb1faf523ff36e8e981c6e450528b3d0", "ptbr": "Pregador da Heresia: Irmãos e irmãs! Quem acabou com a carreira de cultivo nossa? Quem matou os nossos entes queridos, e os nossos amigos?"}
+{"id": "LocalText/drama_dialogue8011610", "revision": "5c89d9b94d6527da8cb7318b48786bb34d8a494c911f54043799bab51cc931a7", "ptbr": "Seguidores: O Leviatã!!!"}
+{"id": "LocalText/drama_dialogue8011611", "revision": "98d0f2732c1996c3ed6643f1370a2b03e94fb6d426062030e73183b37e29a5fa", "ptbr": "Pregador da Heresia: Vê aquelas seitas famosas? Elas têm técnicas poderosas, recursos fartos, mas são todas covardes e só se preocupam com os interesses próprios! Não merecem o nosso castigo?"}
+{"id": "LocalText/drama_dialogue8011612", "revision": "3151e28bb4ba6d16004c286a4439d7778b25dabbaf273dfc7afbdcb044fa1d60", "ptbr": "Seguidores: Merecem!!!"}
+{"id": "LocalText/drama_dialogue8011613", "revision": "997bf06800784c6aa930b93957e2969a3352b5147a2fe0c44b7760b55d15654b", "ptbr": "Seguidores: Merecem!!!"}
+{"id": "LocalText/drama_dialogue8011614", "revision": "c73ddcdefae6cd2f129d35003301f9541effdc20da3eac8caf16719e35491273", "ptbr": "Seguidores: Merecem!!!"}
+{"id": "LocalText/drama_dialogue8011615", "revision": "4b71d486842793ec74019437f64843eeb6fc746741f7b8259170bddd8e446b49", "ptbr": "Os seguidores estão gritando, e você nota fios de energia fluindo para o pregador. O poder do pregador está sendo aprimorado?!"}
+{"id": "LocalText/drama_dialogue8011616", "revision": "244bf80695350ef4b263cfebcc1202ec537e72863e6d9a1908fee324aa5a31f8", "ptbr": "De repente, o pregador treme, e uma aura de energia ondula pelo ar..."}
+{"id": "LocalText/drama_dialogue8011617", "revision": "8affc256f1286577c3ad7d9d5c2a2cfe3db7571b3b44371ad18f2b2d9035ec96", "ptbr": "Pregador da Heresia: Quem?!"}
+{"id": "LocalText/drama_dialogue8011618", "revision": "d758d18b3facfb0215bf282d5c40ba20b05ff5b0572ccbcb4ff1a6e4a50f96ce", "ptbr": "Um poder devorador avança contra você!"}
+{"id": "LocalText/drama_dialogue8011619", "revision": "d6959eff0a9ef5e4cb4b3d382de2bbbeb2e29afdd6742e06623e5607ceb9edca", "ptbr": "Pregador da Heresia: Ahhh! Não morro neste dia! Ainda não abati o Leviatã! AHHHH...."}
+{"id": "LocalText/drama_dialogue8011620", "revision": "2cab561c8745ee3e33aec95ba24cf0aa72523f28bbc32436d6043d34fc1b4ec2", "ptbr": "Seguidor: Matar!!!"}
+{"id": "LocalText/drama_dialogue8011621", "revision": "e7c6688e2611077dad7098f52c6e4e1604e2cc334bb77166d74d9c97ead5e563", "ptbr": "Pregador da Heresia: Irmãos e irmãs! Dêem-me o poder de vocês!"}
+{"id": "LocalText/drama_dialogue8011622", "revision": "cdbad272593f3ff9fb640311e85f1a4c192015ea3e3c37774cb198d11bba3fa4", "ptbr": "Jorros de Ar do Submundo fluem do pregador e engolfam os seguidores ao lado."}
+{"id": "LocalText/drama_dialogue8011623", "revision": "edf7f8b66c0588ec67699d7897d61410871c1ff931396c4ffe5e1ee67b654df0", "ptbr": "RUGIDO!!! Um som estranho vem do Ar do Submundo?"}
+{"id": "LocalText/drama_dialogue8011624", "revision": "032fb5cdd0b8ae348bd56b7afafc6a9d4a36e5d2c2ac2107658c438cf34ffbd7", "ptbr": "Muito bem! Estamos esperando você aqui e, por favor, tome a sua recompensa!"}
+{"id": "LocalText/drama_dialogue8011701", "revision": "65a45dec559e5866daaf38237904d15a8da6278801adccd4418c26997364bcb9", "ptbr": "Somos assombrados por ele há muito tempo, e deve ser uma tarefa perigosa, já que até agora ninguém pôde voltar aqui depois de aceitá-la. Se quiser tentar, por favor, pense duas vezes!"}
+{"id": "LocalText/drama_dialogue8011702", "revision": "1622788469ed46c86431146b45e924296a1a54fc90e29fed22df9bb00b815e89", "ptbr": "Há um quintal assombrado, transformado de um campo de batalha antigo entre humanos e demônios de milhares de anos atrás. Um século antes, criaturas malignas nasceram lá, e cultivadores mestres de seitas famosas vieram abatê-las. No entanto, todos aqueles desafiantes pereceram, e até as almas deles se dispersaram."}
+{"id": "LocalText/drama_dialogue8011703", "revision": "96c185c3cb4748c612493dd443b0e0f5d10ae27b685867186cb2203735c773f9", "ptbr": "Eles nos ameaçam há muitos anos. Se puder purgar o quintal e restaurar as nossas vidas pacíficas, com certeza expressaremos a gratidão sentida com {itemLink1011556}*1, Técnica Mental de Núcleo Dourado Mítica*3, {itemLink5081265}*1, {itemLink1051154}*5, {itemLink1051184}*5, {itemLink1051104}*5, {itemLink5021425}*200 e {itemLink10001}*1000. Além disso, todos os tesouros que achar lá serão seus!"}
+{"id": "LocalText/drama_dialogue8011704", "revision": "b31d46aa7f99127540f6d67876c5043ee05796d34ce3aae5305503c2d5814115", "ptbr": "Você só engana os outros a se sacrificarem com a sua eloquência?"}
+{"id": "LocalText/drama_dialogue8011705", "revision": "952e8208dbdb970be856afaf99cda639c9a298121337dfa5fc054b9aa49094e8", "ptbr": "... (Silêncio embaraçoso)"}
+{"id": "LocalText/drama_dialogue8011706", "revision": "6b53fe231c0becc821f6a89e228ce3a6fb0483844b11b4618331c0811f3274a0", "ptbr": "Mestre cultivador, deve ser uma pessoa cordial e calorosa. Vamos fornecer {itemLink1011556}*2, Técnica Mental de Núcleo Dourado Mítica*3, {itemLink5081265}*1, {itemLink5081275}*1, {itemLink1051154}*8, {itemLink1051184}*8, {itemLink1051104}*8, {itemLink5021425}*1000 e {itemLink10001}*5000, bem como todos os tesouros que achar lá! Isto é tudo o que podemos fornecer e, como sabemos, há uma excelente oportunidade esperando por você no quintal..."}
+{"id": "LocalText/drama_dialogue8011707", "revision": "6276d65aad5f29d37341af6b5ce6a560be2d0758e8d888615c8cbc9ad03e1023", "ptbr": "Estamos num lugar perigoso! Recuem agora!"}
+{"id": "LocalText/drama_dialogue8011708", "revision": "f25e532c1e9f7fa8af57fbf3b08098e6a857b1df701a34207dafb44104593aee", "ptbr": "A aura maligna é densa demais, e as criaturas podem enlouquecer. Recuem depressa!"}
+{"id": "LocalText/drama_dialogue8011709", "revision": "d2f32384c013120784a29eba22f3aca33e26fa73ea5004b445e7937660c17d73", "ptbr": "Muito bem! Estamos esperando você aqui e, por favor, tome a sua recompensa!"}
+{"id": "LocalText/drama_dialogue8011710", "revision": "0ee263a64e314ab538b0a82a28b4647d0c197fb81cbfeefcc2ca873b1f04aacf", "ptbr": "Muito bem! Estamos esperando você aqui e, por favor, tome a sua recompensa!"}
+{"id": "LocalText/drama_dialogue8011711", "revision": "1fe287789f012c099475b2c935d90f05155d79c57098e0e94f6e4be029daf526", "ptbr": "Escondi um portal dentro do <r>Covil do Javali</r> no topo do quintal. Uma vez em perigo, você pode <r>quebrar o Covil do Javali</r> e partir."}
+{"id": "LocalText/drama_dialogue8011712", "revision": "617c36bc712d6119b32191e645fc6e80d895fcc64571410ac501ec8ebb66a307", "ptbr": "Você entra no lugar deserto e sente que alguém está encarando você..."}
+{"id": "LocalText/drama_dialogue8011713", "revision": "3cc7a4da843031b3274362ae13ea3dbd63ae66a8b801da5154a1c33bf6161a06", "ptbr": "Finalmente acaba..."}
+{"id": "LocalText/drama_dialogue8011801", "revision": "571abc4598db6182baf51c475a12476cc609969294e67846df4e8eaea03e895f", "ptbr": "Espera! Há um lugar apinhado de monstros por aqui, e temo que possam ser um azar para nós."}
+{"id": "LocalText/drama_dialogue8011802", "revision": "120ee015053c4f11e556ab43e2e5eb1c0fe20ca909cbbe4aa0f812431fe1ba25", "ptbr": "Vi o seu poder extraordinário. Se puder resolver a encrenca para mim, vou recompensá-lo com dois Tesouros do Céu e da Terra que valorizo."}
+{"id": "LocalText/drama_dialogue8011803", "revision": "2259108760e80b87ec8012f622bc5b95c7b52722b208c1d4d224911467801215", "ptbr": "E agora, expressarei gratidão em nome das pessoas em Hua Feng!"}
+{"id": "LocalText/drama_dialogue8011804", "revision": "be9895dfee2a7ac3fe6aaf190ee24ac49fdb190db81b3227849e4517f2e24bf6", "ptbr": "Estas são as recompensas que prometi. Desejo boa viagem!"}
+{"id": "LocalText/drama_dialogue8011805", "revision": "f611625d19dd9f727059bc0981a58a1a1312493292f62560358238f58290db1a", "ptbr": "Exatamente aqui. Faça o seu melhor, mestre cultivador."}
+{"id": "LocalText/drama_dialogue9012001", "revision": "1ef0c9e085f6e43d87c5e16d1428c85c790032317a303fce1eb03425fa3382d6", "ptbr": "Eh. Outro Cultivador que alcançou Renascido..."}
+{"id": "LocalText/drama_dialogue9012002", "revision": "4e90c66a8e098d94fd364e1f3d2e13ea63e6acbe67b6eea80524a5861ba4d52f", "ptbr": "Você..."}
+{"id": "LocalText/drama_dialogue9012003", "revision": "957da35e3ee695363da40aeaf2561df039231e5681d8b552dcfe1134a2413013", "ptbr": "Sou o Espírito Guardião formado por meio da circulação do Qi neste mundo, e não sou o mesmo que o Goumang que você viu no interior de Chi You. Venho aqui como guia para os que têm a sorte de agarrar a Lei da Essência do mundo e alcançar: <r>Transcendente</r>..."}
+{"id": "LocalText/drama_dialogue9012004", "revision": "4fd7fa88b61306630fe3b9ed5b659f4d1f573fa2f2e3b0a9f9de92909a7a94cc", "ptbr": "A Lei da Essência é indispensável se você quer ser Transcendente. No entanto, está incapaz de entendê-la atualmente, por falta de experiência... Se o seu cultivo alcançar <r>Renascido Tardio</r>, emergirei diante de você de novo."}
+{"id": "LocalText/drama_dialogue9012011", "revision": "e04b54ec637a4c07c32f4f0cb950239edead09d103e6394e3c22c5fcdde19025", "ptbr": "Finalmente, nos encontramos de novo, Cultivador."}
+{"id": "LocalText/drama_dialogue9012012", "revision": "591c7bb569abdb053d8ce186bbe271c5f771fc221ae224550a0ae20a5c59e07e", "ptbr": "Espírito Guardião?"}
+{"id": "LocalText/drama_dialogue9012013", "revision": "8106110a06bad44db1670eec5156482fc142e6ecdf32ad79c3b2ee8cc04fdfc4", "ptbr": "Sim, sou eu. Já que você alcançou Renascido Tardio, contarei todos os segredos sobre o mundo."}
+{"id": "LocalText/drama_dialogue9012014", "revision": "523155eebd0e0a74647cfe8436ab87b2a94c589837117dde7438232b5b3c88a2", "ptbr": "Transcendente significa circular o Qi e o Ar do Submundo dentro do corpo e achar um equilíbrio entre os poderes deles. Assim, os cultivadores podem alcançar a perfeição máxima dentro dos corpos deles e dominar o Caminho Celestial."}
+{"id": "LocalText/drama_dialogue9012015", "revision": "faa26fff68591cc6fe155fb5ebf475bbd1969add4e57631b31104f88516908a6", "ptbr": "Como sabe, é a lei da natureza neste mundo que o Qi e o Ar do Submundo se repelam. A carne mortal dos humanos nasce com Qi, mas inalar Ar do Submundo resultará em morte. É o resultado do antagonismo entre o Qi e o Ar do Submundo."}
+{"id": "LocalText/drama_dialogue9012016", "revision": "598ceaa253be99621cb7da014e172db835f8116d88495387a51bdccd523bea19", "ptbr": "Depois que o Ar do Submundo entra num corpo humano, ele vai colidir com o Qi e causar aniquilação, liberando energia enorme para explodir os órgãos viscerais em pedaços..."}
+{"id": "LocalText/drama_dialogue9012017", "revision": "4a9837e37506f88cc3032cdbe00e05e4add999796687c06a0226ad37957d3b56", "ptbr": "Erguer-se ao Reino Transcendente é reverter esta lei e misturar o Qi e o Ar do Submundo no seu corpo até que coexistam em harmonia e se transformem em Poder Celestial."}
+{"id": "LocalText/drama_dialogue9012018", "revision": "d45d653b3eb5e036a53d320ea0f3c593c57fd03315931596c0c0eaa9850d465b", "ptbr": "...No entanto, este mundo não vai permitir com facilidade que as leis dele sejam ameaçadas por alguém, então vai invocar relâmpagos para matar qualquer um que tente fazê-lo."}
+{"id": "LocalText/drama_dialogue9012019", "revision": "d312a43fe24ef08abc1797528665b17618c8ce54ab396f078fcd5c0a669a9523", "ptbr": "Se estiver determinado, deve obter três correntes de Poder Celestial para ser Transcendente. Agora, o único modo de obtê-las para você é compreender os <r>Ares Primordiais</r>."}
+{"id": "LocalText/drama_dialogue9012020", "revision": "926507a4586d976d004dd467bfcf4a67b9f81a0ed198a472154761b4e7ae19bd", "ptbr": "Quanto a como ganhar acesso a esses Ares Primordiais, cada cultivador Transcendente teve as oportunidades únicas dele..."}
+{"id": "LocalText/drama_dialogue9012021", "revision": "2a7aba623ee2bf09ece06972f44f7e75ed36d5e04c09d483504dde2c24845dc8", "ptbr": "E a oportunidade sua... Vou dar a você o <r>Ar Primordial - Madeira</r>; uma vez absorvido e fundido, você pode obter uma corrente de Poder Celestial. Depois que o seu cultivo alcança a perfeição no Reino Renascido e todos os três Poderes Celestiais são achados, você vai poder ser <r>Transcendente</r>!"}
+{"id": "LocalText/drama_dialogue9012022", "revision": "c1956c3d648199e9b97f31640901218de2d5ae71098d517e07fe1670a6c5a15a", "ptbr": "Deduzi o paradeiro de um deles. Aparece em algum lugar a noroeste. Se quiser ser Transcendente, poderia ir lá para achá-lo... Quanto ao <r>último Ar Primordial</r>, talvez só apareça depois de você alcançar a <b>perfeição no Reino Renascido</b>."}
+{"id": "LocalText/drama_dialogue9012031", "revision": "ce40a07b78b29c607f101c245defb7a9071ac152b548cd4221b89924010c6b28", "ptbr": "Os Demônios do Submundo são oponentes formidáveis. O poder dos <r>Demônios do Submundo G1 a G3</r> é igual ao dos Cultivadores de <b>Renascido Inicial a Tardio</b>, e o dos <r>Demônios do Submundo G4 a G6</r> é igual ao dos Cultivadores de <b>Transcendente Inicial a Perfeição</b>. Por favor, pense com cuidado se quiser desafiar um cujo cultivo está além do seu."}
+{"id": "LocalText/drama_dialogue9012032", "revision": "b3f469aa49414cca6dbc72372e3254117f95faaa9c894a60e697ff860804e7ac", "ptbr": "O Mestre do Pavilhão está ocupado estudando a <b>Técnica Mental Tradicional</b> de gerações de figuras marciais famosas e raramente deixa o estúdio. Agora os resultados estão registrados neste manual, e esperamos que ele possa ser útil aos que estão dispostos a saber, a fim de ajudá-los a resistir aos Demônios do Submundo e alcançar grandes feitos."}
+{"id": "LocalText/drama_option20106011", "revision": "3a3f545e361f551fa50f55d8145858cf1223587f210cebd025449f3f7f76c0cb", "ptbr": "Condensar a Semente"}
+{"id": "LocalText/drama_option20106012", "revision": "4072230e17ff3dc3a8ad67635a3f8e25b886e72d5e1f271411f0a358f15092d5", "ptbr": "Partir"}
+{"id": "LocalText/drama_option20106111", "revision": "f0b9c74403c5219839662378d3abd35a706a1b1fd9653eabdacb62cd6e36c399", "ptbr": "Usar o Frasco do Submundo"}
+{"id": "LocalText/drama_option20106112", "revision": "5b24b0072d9fec3026db5421fdb4c8aecf7d3c91f3e79ff4f8b90053c587039a", "ptbr": "Partir"}
+{"id": "LocalText/drama_option20107011", "revision": "104fbb90a036db9e3660b2a72fa278d7601e2740b8c7f319e7341066a3cbe9b2", "ptbr": "Condensar a Semente"}
+{"id": "LocalText/drama_option20107012", "revision": "cdd25c985d273990f98d06d9f0e254b37cb9dd2b1785bbc906dc2916fba4cda8", "ptbr": "Partir"}
+{"id": "LocalText/drama_option20107111", "revision": "684df1fd8efac75e1c0445ea1a5540a8db92a06d9f7921da72e6e9861130d550", "ptbr": "Usar o Frasco do Submundo"}
+{"id": "LocalText/drama_option20107112", "revision": "91da1a00d6cb8fbf00cf809c00bbef56690f76158419432663686dd4f7037e1c", "ptbr": "Partir"}
+{"id": "LocalText/drama_option20108011", "revision": "bf885ca6fcb43d15ca0cbfb76fa737e50df8056e7e6b795254d299f97625c617", "ptbr": "Condensar a Semente"}
+{"id": "LocalText/drama_option20108012", "revision": "09bf0ffe5bf07bba1e3ede42a04e2504be3c49d5e5357617987b13f50a447d70", "ptbr": "Partir"}
+{"id": "LocalText/drama_option20108111", "revision": "94a613daad83daec3e06981c581e70414327ab8052456b2a851e16e935e6921f", "ptbr": "Usar o Frasco do Submundo"}
+{"id": "LocalText/drama_option20108112", "revision": "759110bdf63e99d39e57230287dc907f199b294be871e6e450f06953118019d3", "ptbr": "Partir"}
+{"id": "LocalText/drama_option20150061", "revision": "913a5750f462cc68826b01bcc6cc77e6471ef5c50810f23af2655a8176ebc576", "ptbr": "Agir"}
+{"id": "LocalText/drama_option20150062", "revision": "bc4597a5cc73f1594282d9b0bc57043442f08754f41d52b9ef1d82978acc622a", "ptbr": "Observar por lado"}
+{"id": "LocalText/drama_option20150101", "revision": "b9b2251d8f9d178e58dc38e653336f27d0736693fef7eff1bd35799d27330716", "ptbr": "Por que você sabe que é a primeira vez..."}
+{"id": "LocalText/drama_option20150121", "revision": "30a2e85bdbbb466329b3e08e7ee36c9fac62cd72dab260edd43ca728f1c285e0", "ptbr": "Sobre o muro à distância"}
+{"id": "LocalText/drama_option20150122", "revision": "5e1d418cd4153f401430cdc5866a88ca5e805b8dc6146cefabd571952def05f4", "ptbr": "Sempre estivera guardando este lugar?"}
+{"id": "LocalText/drama_option20150123", "revision": "f8cd76de8a7c7838ca825ecf95f09196a557d3efbda076a44cd2fad0a45a6023", "ptbr": "Sobre Xingtian"}
+{"id": "LocalText/drama_option20150124", "revision": "463e0908766f4decae1316fd57215f0f9a741264c056706e978b46524c5d5bc7", "ptbr": "Obrigado (A história segue)"}
+{"id": "LocalText/drama_option20150125", "revision": "fa9517ec0a86ffcea3f34998c937da18e353445648147d0f61aaffcac4c9fc83", "ptbr": "Sobre o Demônio do Submundo"}
+{"id": "LocalText/drama_option20150141", "revision": "d600689e387bb67ac0382f169a6e061e83d6dd1f0f13df64f45a82f2b39461b1", "ptbr": "Sobre a Onda de Monstros"}
+{"id": "LocalText/drama_option20150231", "revision": "6b2b42193a3f76fa9bce59cfcb8b1370e1adbd5cdcb472e6e6f2316ec586b359", "ptbr": "Por que você sabe?"}
+{"id": "LocalText/drama_option20150261", "revision": "15da5fa54adc5f0aa085da02fb5a012a613960df3646ddc78e4ae720b5eea2d3", "ptbr": "..."}
+{"id": "LocalText/drama_option20150841", "revision": "0ae09569ea9562010d96423d2d1cc4213028252ee1ea215b9a4e5b1696f00c64", "ptbr": "É você."}
+{"id": "LocalText/drama_option20151091", "revision": "21ed147b3f79cc0471697367e4c3916b0c4185e99539d2b3de7688d9e83c993d", "ptbr": "Perguntar sobre o ferimento"}
+{"id": "LocalText/drama_option20151092", "revision": "30e191aff16314517311f0e86f5ba3883f63efd5e916c1e974b4e8b5fc69ee09", "ptbr": "Como vão as coisas na Aliança"}
+{"id": "LocalText/drama_option20151101", "revision": "bae38cc0e106cd286fd97583e8763ff25c517a064140b5a188b0345054c239b0", "ptbr": "Isso não é verdade"}
+{"id": "LocalText/drama_option20151131", "revision": "4836ff158358565d2fc3a021ba7f2e1ba2e59b9f99847a173a1904e1dbe2ad79", "ptbr": "O que está te atormentando então?"}
+{"id": "LocalText/drama_option20151291", "revision": "fbfa46a94a8bb1dfbf2ccf29d0e8c6d69ca48ff8bbf6ddd7a0764b5feb0ba36a", "ptbr": "..."}
+{"id": "LocalText/drama_option20151331", "revision": "3127efb980f534bad67c4c3a34cca0b051b0984bffc4e2c799dbe52b5feabaa3", "ptbr": "Entrar na Aliança dos Cultivadores"}
+{"id": "LocalText/drama_option20151332", "revision": "63a7faa204fbadcac477ece592e82122524c21d6ac2e186076d24ad0f217bdda", "ptbr": "Ainda estou pensando nisso"}
+{"id": "LocalText/drama_option20151561", "revision": "9654313da5759c713eff4370251a68678d56781224e4019ca1f04bd8afbdc491", "ptbr": "Assim, só posso aceitar"}
+{"id": "LocalText/drama_option20151861", "revision": "ea2a142dbc0fed630688bdcb5053cdbfc0f27f03ab010ab2be2f54787b264183", "ptbr": "..."}
+{"id": "LocalText/drama_option20151881", "revision": "4a24d7a156e57d8abf68f264a993dd487eb779193761707cf1dd0841571dd3e2", "ptbr": "Salvar Gu Yuan'er"}
+{"id": "LocalText/drama_option20151882", "revision": "273e10352b8d9f13a3ca19fb8cc910b0f916669484758e62c9891d4469528511", "ptbr": "Só um momento"}
+{"id": "LocalText/drama_option20151891", "revision": "1720721781cc223789ed0fad96e888e89d168b44d92997a350a3e89be690a889", "ptbr": "..."}
+{"id": "LocalText/drama_option20151911", "revision": "862a305996450dadf5e1e05a1cd88ec9c9a9ed96525a225a74fb41bd0a2b0da5", "ptbr": "Sobre o Altar de Sacrifício Celestial"}
+{"id": "LocalText/drama_option20151912", "revision": "40dfb9213a2caa64b7cacba591cf857d4786922cbe660fbdba84b958f3326571", "ptbr": "Sobre o feitiço"}
+{"id": "LocalText/drama_option20151913", "revision": "a3986889fade5802410a48b74e0d734fc605ce4c1720d2eed1b11b4f7fae0e73", "ptbr": "Sobre a animosidade recente"}
+{"id": "LocalText/drama_option20151941", "revision": "6334c6eaafcd003ee2aaecf455f54639570bb406eeed5003772e6fe9b2aa843f", "ptbr": "Por quê?"}
+{"id": "LocalText/drama_option20152511", "revision": "207370b53864c782838d936bfdd1b2b71ad3864c7094290066f693a5b0b28df1", "ptbr": "Ajudar"}
+{"id": "LocalText/drama_option20152512", "revision": "0fd4d24e6d22712138c5b56d8a43fc286b5b14777df2cfb5ba33f064faabdefe", "ptbr": "Esperar"}
+{"id": "LocalText/drama_option20152581", "revision": "98176968337cdde3bbb088bf4b3470bb9a395f8d4fa304ff0d41b5075fa34fd9", "ptbr": "?!"}
+{"id": "LocalText/drama_option20152601", "revision": "dd2e8b5a42f6a0fae0ade770b82fc0a2b5e46191123be78fdcf9d6397f6d4a75", "ptbr": "..."}
+{"id": "LocalText/drama_option20152771", "revision": "9932238bb8fde80e0bbc8cec6d7c5a14259dd637db0452ea9a32c5593ccc3815", "ptbr": "Dia de Céu Límpido?"}
+{"id": "LocalText/drama_option20152791", "revision": "d1de3c67b74fafe30bd9275573d1ad03ad6efa3d1db804c058e8133eaedba7c9", "ptbr": "Sobre os pertences restantes"}
+{"id": "LocalText/drama_option20152792", "revision": "fcec11104b47a6cc9bebc966bc829f3949f0965a497c96e7456e920839263ca2", "ptbr": "Sobre o Altar de Sacrifício Celestial"}
+{"id": "LocalText/drama_option20152793", "revision": "fce9fdffaebc63111af6fa273d3f6af1a7055bc68e7b487588fba4ef19c52325", "ptbr": "Sobre a formação"}
+{"id": "LocalText/drama_option20152794", "revision": "b3af43f0f094b5bc1f7324e959d460902e115c5588071c4af51f0fc8fe4098b1", "ptbr": "Sobre a Ave Imortal"}
+{"id": "LocalText/drama_option20152795", "revision": "4d7fa71fa8746ab22631f4904001d6d4c047d1fbfdbd48c1082ac6e58b0da5ac", "ptbr": "Sobre a fera"}
+{"id": "LocalText/drama_option20152796", "revision": "b4cb32beccb3e04be4a4f0be27a8fc7d9116e777bbd368611b1a94c85863575f", "ptbr": "Então era isso (A história segue)"}
+{"id": "LocalText/drama_option20152991", "revision": "b20bea66d535a89d4e8ecd51864f232f870dc9ac82ea1059f987a786e95d5cf5", "ptbr": "Contar a localização da formação abandonada"}
+{"id": "LocalText/drama_option20153011", "revision": "09b4cd69515d730d1520afce89136eb117a05e3bc9efd36b0d98e8a941494aaf", "ptbr": "Experimentar"}
+{"id": "LocalText/drama_option20153021", "revision": "ddc7b4391ce692dbc109e1260e18ce94b23e7a486ffce48b777a81096073f896", "ptbr": "A1"}
+{"id": "LocalText/drama_option20153022", "revision": "1b9c39582a626afb5aacab6f5a6431ebdf757f4ce72c21932ec38446255f6dab", "ptbr": "C3"}
+{"id": "LocalText/drama_option20153023", "revision": "784365035a76484bbdafd8c6b372ac35ccbaa06c1b2d7f5f1d78a609f944f209", "ptbr": "E5"}
+{"id": "LocalText/drama_option20153024", "revision": "8e28eaa2a0f26cc449d761f9a4a841f09b92869b05ba6dc1f07bc61e29665dd8", "ptbr": "G8"}
+{"id": "LocalText/drama_option20153025", "revision": "b3a0edb7e6bbdc38a36ae50add81b8106d5e87bb56581a99849f7e4dcb431938", "ptbr": "Sair e pensar"}
+{"id": "LocalText/drama_option20153026", "revision": "2ece69626c1d2b10ef4837f20e11aa5f2cbaabb4029c3fb47554cde667efe014", "ptbr": "Lembrar como Gu Yuan'er resolveu a formação"}
+{"id": "LocalText/drama_option20153031", "revision": "8fef5302bcf3e5a32d71fd0d490c5c1e6777f27a74a1bfcf179e464e1f254b87", "ptbr": "b2"}
+{"id": "LocalText/drama_option20153032", "revision": "48e902fd7e7e87edcb5cfd5dadc1511817162b8c32f9e7b6d24f3b5d04aacb9d", "ptbr": "e5"}
+{"id": "LocalText/drama_option20153033", "revision": "87138de4da26fbda427bc1457c2d35f52bfa60c9f41b56dd5197a76e9046a72b", "ptbr": "f6"}
+{"id": "LocalText/drama_option20153034", "revision": "5c9610d8331895e617d188ad528de75d8ae07fc8cae9bf9ebda0ba04c3c36a7e", "ptbr": "j10"}
+{"id": "LocalText/drama_option20153035", "revision": "7b36dc5e8a2000f098cf6a0c225b710d73d01818517bedbbe0173915c8ae89e1", "ptbr": "Sair e pensar"}
+{"id": "LocalText/drama_option20153036", "revision": "5f6e48bf3477e5a28c54f8996623982fd4753810ee68e0000f367ecfb8ff9b50", "ptbr": "Lembrar como Gu Yuan'er resolveu a formação"}
+{"id": "LocalText/drama_option20153041", "revision": "18074c5a9e8cdf8f06e1b45b7a158be68fad2dd762c681f6e9295364ad489beb", "ptbr": "Li"}
+{"id": "LocalText/drama_option20153042", "revision": "42aba7e6a2603423c7803341cd5cd0f8a00e543581080c823f730ec543fcacf2", "ptbr": "Tongren"}
+{"id": "LocalText/drama_option20153043", "revision": "8d09f198e8ee16f05c5c9759e1a596ddcf40aec7cc044e4ab1da2bb9f309d4ea", "ptbr": "Dayou"}
+{"id": "LocalText/drama_option20153044", "revision": "cf83cb0706598405da2ba0c49d1cfa60eeb6e3e32c392d32ce7f27e2591d2a6e", "ptbr": "Qian"}
+{"id": "LocalText/drama_option20153045", "revision": "8399bf1d53b58aaa82ec1a624d9b3cc86f965c57c7f1491e750e15908ab67675", "ptbr": "Sair e pensar"}
+{"id": "LocalText/drama_option20153046", "revision": "4d083ad6c491a77fc0da8a642ce856cdc5b1d0630ce25bcc656275e47318d12e", "ptbr": "Lembrar como Gu Yuan'er resolveu a formação"}
+{"id": "LocalText/drama_option20153051", "revision": "8625a75d70c3eae33763cce0c4a2c958c6ea655e76d5116e2563219dbbc36841", "ptbr": "Song"}
+{"id": "LocalText/drama_option20153052", "revision": "8859c24720b81fb350df7e66f14bed6b66cc52adc5e609cf50b848e288424de4", "ptbr": "Guimei"}
+{"id": "LocalText/drama_option20153053", "revision": "37b84488c69299fe3a2007ee05c467ee9cfb30687aefcb5fdc2d1bcce775df16", "ptbr": "Wuwang"}
+{"id": "LocalText/drama_option20153054", "revision": "b57eaa910d9dbd234b35e28a203c86c954d2359a4e6a3b24ea77c9b7cbf7970c", "ptbr": "Dayou"}
+{"id": "LocalText/drama_option20153055", "revision": "feb43b45e82683c48956afb276609fa927bf40a45e5716f0d1a2450c191e78a3", "ptbr": "Sair e pensar"}
+{"id": "LocalText/drama_option20153056", "revision": "f622631b2d6c6c25c6b6a6e65ed2712a791691a349ca2606a05ebdc42e1808d7", "ptbr": "Lembrar como Gu Yuan'er resolveu a formação"}
+{"id": "LocalText/drama_option20153071", "revision": "c994c5f9156f1ca610a3958edd959fcd08b077e6235f77c6177ae63317dcc08f", "ptbr": "Lembrar daquele dia"}
+{"id": "LocalText/drama_option20153072", "revision": "1a30e845d00210fd77543f817a39d02d17608a89f683d1b04299d5fe308ee241", "ptbr": "Continuar a tentativa e erro"}
+{"id": "LocalText/drama_option20153101", "revision": "f80c604162c8147e5b28395a3c0e8479e2d2e2137f7345fc0b64af68cb0c6693", "ptbr": "É o meu dever"}
+{"id": "LocalText/drama_option20153102", "revision": "a71f52b01d687833399cc725a43c5808692ecb088d5f8644c9ded388cfe01655", "ptbr": "Pensar melhor"}
+{"id": "LocalText/drama_option20153141", "revision": "147a979c59ab94770b62b4d87f7bf840b5bec2980373ea9f2932716b7ab9a41b", "ptbr": "Ajudar"}
+{"id": "LocalText/drama_option20153142", "revision": "a22c79af04b794e8cf50181bafe523f04dd39a6df5ae0064ec47ca18f38a4082", "ptbr": "Esperar"}
+{"id": "LocalText/drama_option20153811", "revision": "a295e58ba541512a0a7af17e25434f5878d8b8e65316ebb55aa949dc71a73f09", "ptbr": "Entrar no Altar de Sacrifício Celestial (batalha iminente)"}
+{"id": "LocalText/drama_option20153812", "revision": "ed117ea7b4b5e0808c13df47451a1fc5ddff9f28c54e8c020a4b71c831f8c38d", "ptbr": "Preparar-se primeiro"}
+{"id": "LocalText/drama_option20153821", "revision": "41304d9539c4184e013706f3b1b54639a831410a363d8bdf73ddd8f0c922d92f", "ptbr": "Sala do Recluso"}
+{"id": "LocalText/drama_option20153822", "revision": "a165d9c0b07dafe03b82c57a4d4a2be7c44c3d0b17015e388aba9a80276e9476", "ptbr": "Depósito"}
+{"id": "LocalText/drama_option20153823", "revision": "bce1fbdc5fc88551adda13d0ab16781bcafc6dce6b00b5a114129c4f733f09c5", "ptbr": "Biblioteca"}
+{"id": "LocalText/drama_option20153824", "revision": "ec00cfeef9e9237ae3a48fc58df9b1cf8b3cd213cbed7d4fb31339c5d78e1f97", "ptbr": "Sala Multipropósito"}
+{"id": "LocalText/drama_option20153861", "revision": "e57f9f20382baef4fadfd0d266026a9838098977e8181f4c46fe4484e0f22479", "ptbr": "Achei que estivesse aqui..."}
+{"id": "LocalText/drama_option20153871", "revision": "249e12250448d31c3b6ba16b504541b95ee570319f2477ede09f7b4bedd88dc2", "ptbr": "Por que vem se sabe do perigo?"}
+{"id": "LocalText/drama_option20153881", "revision": "3f4283de9f9c718790c15e0a522f78d96a5746424ba2d1e2eb7f96378771885f", "ptbr": "Mas você também está presa aqui."}
+{"id": "LocalText/drama_option20153941", "revision": "396b2122cb5ec45749f4a2dd482833ba9cc17696410df507b0c16afb0e0d39a5", "ptbr": "Você é cercado no pé do altar"}
+{"id": "LocalText/drama_option20153971", "revision": "f66448a2b9ac34dc0dc80f0348e63e23e7015c15d9dd6575668e8965ba82f7a9", "ptbr": "!"}
+{"id": "LocalText/drama_option20154151", "revision": "d11b6cf102083d2b06fe6e6d209c1044d9f11122657cf94e8fb4ae487c7aaa54", "ptbr": "Por favor, dissipe o Ar do Submundo"}
+{"id": "LocalText/drama_option20154241", "revision": "3618da8465424d2c656a3e68d39ded73ed36cda7040f366d0a29aa87a36a9666", "ptbr": "Por favor, me diga o que fazer"}
+{"id": "LocalText/drama_option20154801", "revision": "854a3cf0fe00331100ae57f2d84fce58e1f2e43d9f3b8ed71e962e4be1812bff", "ptbr": "Por que está aqui?"}
+{"id": "LocalText/drama_option20154811", "revision": "759a32fa3b396bd84445970fd8f11a9f88a389d5cefc07fd5ea326c2247dd1c4", "ptbr": "Sobre a oração da Aliança pela chegada da Ave Imortal"}
+{"id": "LocalText/drama_option20154851", "revision": "d9aadc7deaf33591e29394baf880ae78b24eee050571ec285c1f0a23277181a1", "ptbr": "Obrigado"}
+{"id": "LocalText/drama_option20155561", "revision": "7e0144e9bdf56048ad9a070a5e4cc9216026287f51876a6377c1e40d32c70276", "ptbr": "Sobre o plano do Mestre de demolir o altar"}
+{"id": "LocalText/drama_option20155562", "revision": "516c17b999a169d534094877141df401be2a9e8ce982dbfea02860b837149dac", "ptbr": "Sobre Gu Yuan'er"}
+{"id": "LocalText/drama_option20155563", "revision": "675f424eb50742c3eca141941475607960c9b0fdb10fc2184e82d3a99c70623f", "ptbr": "A sênior quer preservar o altar"}
+{"id": "LocalText/drama_option20155564", "revision": "0ac15ca902f14f61c22a0894d6f23cf0135829c3a80e8d3b262fa42d871e591e", "ptbr": "Foi só sorte (O diálogo acaba)"}
+{"id": "LocalText/drama_option20200061", "revision": "7b71b46d0e9883bc6d5371d2a0031413047074aa36791ae10f72f66c981df8ff", "ptbr": "Sobre Jiuying"}
+{"id": "LocalText/drama_option20200111", "revision": "80adcda0156665f6dca16934ad026e46e932d99094738d04be575da57a47624b", "ptbr": "..."}
+{"id": "LocalText/drama_option20200131", "revision": "da4b9a17bb3688981a8d459f671a961c06f2bd22b980784278e4ce38f7889217", "ptbr": "?!"}
+{"id": "LocalText/drama_option20200191", "revision": "95d49e20c39f251a6a17a4694b18921c659726e9d36e51a42d503b05a2f0863d", "ptbr": "Aproximar-se para conferir"}
+{"id": "LocalText/drama_option20200271", "revision": "6bacacb14491f6ed0d106f5c09c9f67a36b99e295bce0bf359f1bc68483de000", "ptbr": "Contar o que viu"}
+{"id": "LocalText/drama_option20200311", "revision": "9f6296c55764cb8f702fa15f902abc04614b379196e22287ad6218758475d39f", "ptbr": "Entendi."}
+{"id": "LocalText/drama_option21150111", "revision": "0d07470ce379344a0d4f1b5fffc7e9d7218effe0f8e3860f8b7bc3e9d464fbf2", "ptbr": "Você ainda lembra daquilo..."}
+{"id": "LocalText/drama_option21150121", "revision": "df82a293a139bfc14e5f1af1d96173ff6757e683e96ab233896b57486cef9f8f", "ptbr": "Perguntar o nome"}
+{"id": "LocalText/drama_option21150131", "revision": "1fc75052fa7e8a52beae4c3709d96c74aa8aea99f550d37a7999a230f673a429", "ptbr": "Ir à Montanha Tian Yuan"}
+{"id": "LocalText/drama_option21150171", "revision": "48f463f3aed4c6f8f64fd1556191ae82039222fecd0fba14b79566737627e8f4", "ptbr": "Onda de Monstros?"}
+{"id": "LocalText/drama_option21150181", "revision": "c1d2aa00dc8d4919bc25c2537aa6465187144e9f946b4bc766ac991b59abc271", "ptbr": "Perguntar as razões deles"}
+{"id": "LocalText/drama_option21150201", "revision": "5c1ba6769eab8301000f60106a535218dc07118f4e434ff7248216b3a822788d", "ptbr": "Que raça, inacreditável"}
+{"id": "LocalText/drama_option21150231", "revision": "c1f68a9b26bf62d4973f6ce89511382f7c06e5885ef588531e674383b46cdd64", "ptbr": "Talvez você saiba o objetivo da minha jornada..."}
+{"id": "LocalText/drama_option21150311", "revision": "0f137892069d1ac18217005e47fe91ff8adf47cf5825b573fdbba40db8949cdf", "ptbr": "E então?"}
+{"id": "LocalText/drama_option21150331", "revision": "d1eeb1ffdc0d0a88f27dc91c0a4d78f3de256bcc86bed551f16dec0caf22b470", "ptbr": "Por favor, me ensine, mentora."}
+{"id": "LocalText/drama_option21150441", "revision": "bca35d386166e81b090676c177e5d5ea1e61aef3413f0accbc0ca7fab50fd58b", "ptbr": "Chefe Feng... Somos velhos amigos"}
+{"id": "LocalText/drama_option21150521", "revision": "8e7fb52726bd63fe7a1f7b483cd4653d0d076f2ebf4f233554a79a48f7f69917", "ptbr": "Vou vir com você."}
+{"id": "LocalText/drama_option21150522", "revision": "a9b7c2be98997c5e0e267a0c3c9c5e636c2f5b8261514550a6ea2b63c70581c7", "ptbr": "Preparar-se primeiro"}
+{"id": "LocalText/drama_option21150611", "revision": "111092e5b06d449deee300b9217b8cd2fdec2582cb7aa3255f7db71f1cb3d396", "ptbr": "Também fico surpreso de ver o Chefe Feng de novo."}
+{"id": "LocalText/drama_option21150621", "revision": "5cb1557652bb179fe925505f5c0b12726a3f3e1b6636b1071c7f221e5660326e", "ptbr": "Sim, mas por que vem aqui, Chefe Feng?"}
+{"id": "LocalText/drama_option21150631", "revision": "837353692b4f895391b8413ab09a3b6589317436c8c2fae9963f68d306bfd106", "ptbr": "A resposta foi achada?"}
+{"id": "LocalText/drama_option21150641", "revision": "df94f0c4d0d7d026e206a98f0f4b91f9da7ae72f979585beaf9c19352fec09ed", "ptbr": "O Chefe Feng quer dizer...?"}
+{"id": "LocalText/drama_option21150651", "revision": "fec6e955cb974e151966f395e7c8d64104a53fa1e36a97da80bb00ac59a2e2a0", "ptbr": "Mas o quê?"}
+{"id": "LocalText/drama_option21150661", "revision": "2df07abf4081c7a0bb202cc608f64e657af4ba0beb67268149f5c4daa877e942", "ptbr": "Quem é Xingtian?"}
+{"id": "LocalText/drama_option21150671", "revision": "efa69eae200f89b8abd51d0e2036d3db08576fc384b81c39713d6040161d7ff3", "ptbr": "Então o poder de Xingtian..."}
+{"id": "LocalText/drama_option21150681", "revision": "92ceea4fc749b0c2746906ef0e79f75f207a77836905fedab91d1dfc97fb527c", "ptbr": "Goumang?"}
+{"id": "LocalText/drama_option21151051", "revision": "208e7f462d635180ac6d4e7a99587835bc61e88ba8b6d6d298f0f2ac54260d63", "ptbr": "Vou vir junto."}
+{"id": "LocalText/drama_option21151091", "revision": "e8d3097ba0a836a869f132049a20747a1539d735995cd25ad1d5306d4d76c45e", "ptbr": "Você é gentil demais, mentora."}
+{"id": "LocalText/drama_option21151531", "revision": "4cfc3a57638acc708653c6ccdc15bed0d9f869dbd69833dd02028f1789690aba", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option21151532", "revision": "6c433c9a0dcfc9227bf9e4a7240bbbdfdf4d3c07909487942d4c65dea7b7fa0b", "ptbr": "Preparar-se primeiro"}
+{"id": "LocalText/drama_option21152011", "revision": "d25c31cb2a55d1253708892545e6e4434b02bbc650377c36d9898b7d9d1ce4e3", "ptbr": "Bom saber"}
+{"id": "LocalText/drama_option21153081", "revision": "592928001266fbe4d97689ac2f06ed83cf1ce278fbda99cec7401655931525d1", "ptbr": "Entrar na Aliança dos Cultivadores"}
+{"id": "LocalText/drama_option21153082", "revision": "9a59a52ffdff1966a177933e674330d9a06a906ac3d5861056d887c04308456d", "ptbr": "Deixe-me pensar a respeito"}
+{"id": "LocalText/drama_option21153511", "revision": "fdae47ba1687dab8f123e59195195dd0ff37cb4304e20daef11cf58cc1d9c172", "ptbr": "Obrigado, Anciã"}
+{"id": "LocalText/drama_option21153521", "revision": "5ff38fcf9fc542e7686ecb0436304e6ccd2804711475bc669cbc2a2ceb24c7ae", "ptbr": "Por favor, fale disso, Anciã."}
+{"id": "LocalText/drama_option21153541", "revision": "12be79382a1844623ccb721b6741e63a9543f3ea7c392a145b3d414cd0bc5ea8", "ptbr": "Uma localização tão importante, por quê..."}
+{"id": "LocalText/drama_option21153551", "revision": "449a45bd39de8f1599540a0cdc99f961dea956f7608564df49af3b1f95348708", "ptbr": "Então o que quer que eu faça"}
+{"id": "LocalText/drama_option21153571", "revision": "63390b0eae18726e974fe4d990982d910cc1946eb00a4e51cb04bd2a64593166", "ptbr": "Por que eu..."}
+{"id": "LocalText/drama_option21153591", "revision": "c445315548773df82d139617708d0871bf9487e9ef637f6d53c2615a9eea6ddc", "ptbr": "Se eu partir pelo muro, o inimigo vai notar..."}
+{"id": "LocalText/drama_option21153661", "revision": "0ab5181e7beeba6303b113b725c5cc3b6134aa806750abd060dce3f8cf31e8db", "ptbr": "Um portal oculto?"}
+{"id": "LocalText/drama_option21153691", "revision": "94280f6fe09d7bda1c8d827c7948d83583433277c71ffa46e0fbff2f0074d4d3", "ptbr": "Assim é possível dar uma tentativa"}
+{"id": "LocalText/drama_option21153711", "revision": "9a16711769b50f33f416d6a8c8791213ca5c9e7a2f7ba03367dbe506e4129cb2", "ptbr": "Yuan'er é tão poderosa..."}
+{"id": "LocalText/drama_option21154111", "revision": "fd11fb4645c6432d28346e276d2d1e7f43ee99914bc187d8793fa371bb518042", "ptbr": "De fato estou numa seita."}
+{"id": "LocalText/drama_option21154121", "revision": "d75bd2c1ddee884f4ade9b6a48ddc5f7497794250e52ce600e0d86afcbb52bf1", "ptbr": "Realocar a seita?"}
+{"id": "LocalText/drama_option21154141", "revision": "a3f5cc6332bf5ab66f17d36c1630eb46bdc7ef7c741729f2e8b14e5ffb69fc00", "ptbr": "Então, por favor, ache um bom lugar, Anciã Luo."}
+{"id": "LocalText/drama_option21154201", "revision": "0990cff5d041c8a5bf2d454d12cc551a48459a7a516519e4c0867cd5eb3388c1", "ptbr": "Tomara."}
+{"id": "LocalText/drama_option21155051", "revision": "0db38029fcfb47432b440270dd7706f2886351a1f40057a3e439225c07424d65", "ptbr": "OK"}
+{"id": "LocalText/drama_option21155511", "revision": "380f47777726e9db27738010ba0aecc788de1e77c7a026c701c3dbefe771537c", "ptbr": "Sala do Recluso"}
+{"id": "LocalText/drama_option21155512", "revision": "2f9b684b50f2f3fb498d41b3895daad7ba841bfb0ddd3d3aa852cb1915ad9d71", "ptbr": "Depósito"}
+{"id": "LocalText/drama_option21155513", "revision": "32a53af14d35a1705c79dd657d3e2df009cf5adc7c633a51fe3a6fa94288a81a", "ptbr": "Biblioteca"}
+{"id": "LocalText/drama_option21155514", "revision": "69d27bfe5dedb4b3fd3f93587c821d0c5a31a5f246bb9740585814af1ec82a8d", "ptbr": "Sala Multipropósito"}
+{"id": "LocalText/drama_option21156521", "revision": "d772eafa386c94bf9865ecfa367608d4f0aa2ec2267b87f21efe77b06c6976c5", "ptbr": "Vamos começar."}
+{"id": "LocalText/drama_option211565211", "revision": "1ed1f4f897d652e57427c71202f4921d9420c3d77bbcf515d3254ba54e31d644", "ptbr": "Mas a qualquer momento o Taowu pode..."}
+{"id": "LocalText/drama_option21156541", "revision": "a46e29f02f7b7ddcd8efbff660b691f5921545e3b58dfeb8cee3b32a54425ce5", "ptbr": "Deixe comigo"}
+{"id": "LocalText/drama_option21156551", "revision": "5cce08fa608440db0b9a8ea6751f0bad9a91aef9b02cfa60d3a3b8e6d2e5f847", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option21156552", "revision": "16c2cdbd3ea78be9ba071c37ea3ea7ced092ab3efa6f50d65eb4e9502723d657", "ptbr": "Preparar-se primeiro"}
+{"id": "LocalText/drama_option21157011", "revision": "1d58cb44ab20bae01572f560d8a73dbe3e8562e3908f9c3e20cd4b436754584c", "ptbr": "Claro. Qual é a sua situação"}
+{"id": "LocalText/drama_option21157121", "revision": "fed0ec7c5e06a4e45c6e7edfc3b6e5c8d45ec2ec8139ae1e2c5df55a0b041bd2", "ptbr": "Estou aqui, Mentora Sunny."}
+{"id": "LocalText/drama_option21157151", "revision": "1b62127851491351984d2401dffe4b179087d848d1559c878e241ffd52af6d9d", "ptbr": "Obrigado pelo elogio, Mestre."}
+{"id": "LocalText/drama_option211571711", "revision": "5627f01b38c5c0a67c1fdc6eae3af4386f9dc9d96b1079e27554cd6f8170a480", "ptbr": "Explicar a razão."}
+{"id": "LocalText/drama_option21157471", "revision": "44054f0e4e1b67ba6eb6e4538c5c26bf2f5abcd99833ffef49e24f8a403f4063", "ptbr": "Por que o seu pai faleceu..."}
+{"id": "LocalText/drama_option21157491", "revision": "be750fa45dfef363375be73c0e4eced7a2475c53beafcb174f16baeeb8f8ffc9", "ptbr": "..."}
+{"id": "LocalText/drama_option21157501", "revision": "458bda2cdd4c03818a71dc2f4734e113407e8c5d9b2596ed8f63aeda6e3289b4", "ptbr": "Então você..."}
+{"id": "LocalText/drama_option21157511", "revision": "aea1350e8175fe6124a75c94fc27185d49d06eef08b4377a6c9eb7285822d2a0", "ptbr": "Entendi..."}
+{"id": "LocalText/drama_option21157521", "revision": "8e1312a749bc20e10a19ce1927f62f6cfabe1507333b8cd87b55bca143f2520f", "ptbr": "Deixa quieto"}
+{"id": "LocalText/drama_option21157621", "revision": "6aff947fc90611875bddd77ad358bc330ab51f1047b1bf75d5a8d4cd374ad8d0", "ptbr": "Então vou partir agora."}
+{"id": "LocalText/drama_option21158011", "revision": "7110e08c30ba857b32669667a7fbca7df06c37c12798a4a5a2d6d732ccf555b8", "ptbr": "Obrigado pelo elogio, Mestre."}
+{"id": "LocalText/drama_option21158021", "revision": "ca3b241debc8403aecc63a6ba6ca852ff07729bb2854d768fdb02bf8fbb3e31c", "ptbr": "Obrigado, Mestre"}
+{"id": "LocalText/drama_option21158031", "revision": "d1857530d98f0f552d4c27cd39368bfecd0ae1bd4720009cc858271d56406db1", "ptbr": "De fato"}
+{"id": "LocalText/drama_option21158041", "revision": "e697e8b201532d41dfb60246460546a72e3b01bb8759ee3cca1697a453288c13", "ptbr": "Mestre..."}
+{"id": "LocalText/drama_option21158061", "revision": "fa09d7eccee8d65903e5f8e3f36ecc0f0c549bacb0544b2845f8bbfde0de09b7", "ptbr": "Aceito o seu arranjo, Mestre."}
+{"id": "LocalText/drama_option21159051", "revision": "f4cd4cd7d342bd094bb3e171365b534d4a610583816bf9e4bd0851f8620cf507", "ptbr": "Tá bom."}
+{"id": "LocalText/drama_option21159061", "revision": "c0c19170bb856aa8ecfbdd4cfe152867083fcc9ffdfdabfae329a54c8fe088b9", "ptbr": "Obrigado pelo elogio, Mentora."}
+{"id": "LocalText/drama_option21159071", "revision": "b99f22f48f3364550c8d9dd2b90fa855dd4732796c267b61ad2dda243d0d3a5f", "ptbr": "O que quer dizer, Mentora?"}
+{"id": "LocalText/drama_option21159111", "revision": "7ecdd2193395d81c78074fd558de21329b08bf7d0b2cfafe05bdd6c69f2aaf7d", "ptbr": "Isso mesmo"}
+{"id": "LocalText/drama_option21159121", "revision": "19ba60e205d118dfff5e616cea54a9f8868e855fedacf71a153bc6a7f64324bd", "ptbr": "Se pudermos abater Jiuying, com certeza virei."}
+{"id": "LocalText/drama_option21159131", "revision": "057d10ffc8501e5104ddbc943d3af041fbcb5e9802e1023df6d63c5e72fee97f", "ptbr": "Vai ser duro. Se Yuan'er nos seguir, receio que enfrente perigo crítico..."}
+{"id": "LocalText/drama_option21159171", "revision": "f662c14bcc01fdc9602b30c6cf53a2c91f0af2617a4d60db701d7f1eec3061a3", "ptbr": "Entendi. Vamos começar a nossa jornada."}
+{"id": "LocalText/drama_option21160021", "revision": "58bb48220078939941c883d604769a2f5b78879f3702d993d1a59cf0b3f2f512", "ptbr": "Eu não..."}
+{"id": "LocalText/drama_option21160031", "revision": "d3cf48a2f4623e01f9bf037962bf9ca2887540fd58e29f8a07c499b7392d7632", "ptbr": "Então Yuan'er também é..."}
+{"id": "LocalText/drama_option21160171", "revision": "afe1206dcdd7530e2acf10cb170ba71f615f0ba7b1caa1bcd87e65708906d7ab", "ptbr": "Estou bem"}
+{"id": "LocalText/drama_option21160181", "revision": "500f77b66ace33e16fd86609723511b01c271f239dbd2a22a129dde8dd0458af", "ptbr": "Bem..."}
+{"id": "LocalText/drama_option21161021", "revision": "6ddc665cfe5c2ae1b30272e676d28e0a621ca20d5701ce7e17daae300e79ddc0", "ptbr": "Ainda não."}
+{"id": "LocalText/drama_option21161071", "revision": "debe6a68ef429662f2890e93c207f744eda028e654ae6e8943776623eaeced03", "ptbr": "Para que serve o Artefato?"}
+{"id": "LocalText/drama_option21161081", "revision": "33cb96974861733883c426aaa1dfe878526a7521f1eb36a6120e5b3e6020928c", "ptbr": "Vi algumas cenas estranhas no Mar da Mente. Por quê?"}
+{"id": "LocalText/drama_option21161091", "revision": "48c376384d5525cf64574dd6a7106114522f136ad28d7f40f62c35dcc38aee51", "ptbr": "Então por que este Artefato não detectou Jiuying?"}
+{"id": "LocalText/drama_option21161101", "revision": "4db9f5441517a216788e6cd947215e9fe3b604d5a028d8c967094f6704daf2ae", "ptbr": "Onde poderíamos achar um Cristal do Submundo?"}
+{"id": "LocalText/drama_option21161111", "revision": "a01f5bddf27103ed6a383b302ee17dcf052e2e591118f3b2c1c08dfdda8b2194", "ptbr": "Não é sábio adiar. Vou dar uma tentativa."}
+{"id": "LocalText/drama_option21162031", "revision": "b96a481a4a23c5c9e0773996132ebfb9d8c5bc9c07671731e100c4e31ab68501", "ptbr": "Dar um passo à frente para avisar"}
+{"id": "LocalText/drama_option21162121", "revision": "07bd5ea171a54644d647a2f4ca56c1b4f7ac1dee648276389028747daa89c028", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option21162122", "revision": "d37c02ab90b139be25f72f53b8794e662de4b0758ae14506e7669566609ca861", "ptbr": "Preparar-se primeiro"}
+{"id": "LocalText/drama_option21163041", "revision": "427c99b12dfbd43f044528804362037b8f18fe98dd97f7dbf753b0e0742e82d5", "ptbr": "Comunicar..."}
+{"id": "LocalText/drama_option21163051", "revision": "738bad4117e323bbeee63d7d8b88086ce97324dcbe4729c2c379407c3c34a3b6", "ptbr": "Você me contaria o seu nome"}
+{"id": "LocalText/drama_option21164011", "revision": "ed1d70f62cab42289c03b94831968da6ec1554c3c83ba7fdca8c2392c028ada7", "ptbr": "Isso mesmo."}
+{"id": "LocalText/drama_option21164021", "revision": "090b7f4fd5c2817e688d0d08c28dab6f793cab34b0ced08332cda669a028be43", "ptbr": "Por favor, Yuan'er."}
+{"id": "LocalText/drama_option21165011", "revision": "9c7a451f5f8b654cd6fa1f6a0110c907370ccd009ee0abcef04ed7cd3689501b", "ptbr": "Nada, só um pouco cansado"}
+{"id": "LocalText/drama_option21165021", "revision": "30c1eb0be2a8064c92b6e5a0c3261c3910d4a9d741d32b963ba89b48390e42e2", "ptbr": "Qual é o estado da Percepção Celestial?"}
+{"id": "LocalText/drama_option21165051", "revision": "b8eef64b9ecfb06ade49c3eb0dabe2a29a14861d12402cc0e681282df21cd7cf", "ptbr": "Que chance rara! Precisamos aproveitá-la."}
+{"id": "LocalText/drama_option21165061", "revision": "5e256a502400c08d6a4154b1e2b1adc17bd9db6b6cf01b110394544f8282c183", "ptbr": "Recusar a exigência de viajar junto"}
+{"id": "LocalText/drama_option21165081", "revision": "59d767680411abcc5880696ef1f46e5fb088125f9b6b42b635063837d673a5f7", "ptbr": "Contar o seu palpite"}
+{"id": "LocalText/drama_option21165101", "revision": "0a8d2234bad7a6ade9b725e3bbd5f549820a9510cbeecce5e3c3b9e70d9d7efd", "ptbr": "Bem..."}
+{"id": "LocalText/drama_option21166021", "revision": "56080fb25cb1124a0759059cbdb9b69086868dc2ac41d4a126d8459a6b293ece", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option21166022", "revision": "2ad25551364d338d12ec1276e2759f695e7a28555d0a9d7c9468de5abff59277", "ptbr": "Preparar-se primeiro"}
+{"id": "LocalText/drama_option21167021", "revision": "9aaf3086cb52812ee1da5e125f614046b408f4bdc0c5585d894e46acb3a6da0e", "ptbr": "O que aconteceu?"}
+{"id": "LocalText/drama_option21167031", "revision": "2fb9d6a764235a9fabaafad6d47097d4a60eddf91f493ac1232a4b17491eb048", "ptbr": "Não os achei. Por quê?"}
+{"id": "LocalText/drama_option21167051", "revision": "b57041da62266f566dcb26a54e7d4c21248040222b3cd52e0081f2ed35eb9128", "ptbr": "Não se preocupe. A ansiedade só traz mais ansiedade. Aqui estou eu."}
+{"id": "LocalText/drama_option21167081", "revision": "7cf131883972089fcbf3b82bcf7678b63735348eb760a1384ab7037a69c163d3", "ptbr": "Vamos. Liderai o caminho para eu resgatar a sua tia."}
+{"id": "LocalText/drama_option21168051", "revision": "9665a628d7433f8b1f9a65ce7b9325a10bcf942d1276885542b5c5eb2cc8e1e6", "ptbr": "Contar o seu palpite"}
+{"id": "LocalText/drama_option21168091", "revision": "68a9969b6ec5e60ddfcf8f95badf150542b00684394cdff14d8651ad1cb5786d", "ptbr": "Contar a verdade"}
+{"id": "LocalText/drama_option21168111", "revision": "3b79b26f60b74804365ef0c23fd99455e8ff1178e436764747e8c9b8d10ec4d1", "ptbr": "Seguir adiante para contar a verdade"}
+{"id": "LocalText/drama_option21168511", "revision": "0e2767cc6954ea6eed267b92a2d212e5b8c6a26807f80071795c7dcc7a564f0f", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option21168512", "revision": "fbf24cd56f5990ac66c9fc8ba84decf49f9b742aff9c44d48d59ac39158f80de", "ptbr": "Preparar-se primeiro"}
+{"id": "LocalText/drama_option21169031", "revision": "1393f45f4727c5773d8b37bb35c8d7d07fe941f6e3377dc4c60a34da567ea91b", "ptbr": "Claro."}
+{"id": "LocalText/drama_option21169111", "revision": "8362742509c263fc5393ebad7046f80f80c468a2529dec27453f4c9ea90b18a3", "ptbr": "Libertai a Senhora Luo."}
+{"id": "LocalText/drama_option21169201", "revision": "909153647af55c64dd6a36b037e616bf9c28f099a556b55661b2bd92c40f6f5a", "ptbr": "Você decide ir lá para ver"}
+{"id": "LocalText/drama_option21170061", "revision": "ee7cce148e1ecf602c45cb0b108a979691c179a59beee4b24e826ccf1c157821", "ptbr": "Bem..."}
+{"id": "LocalText/drama_option21170071", "revision": "df9072ce6a1a4473034300b5ec965348e83e2900ee8cdc87564b809bc23f5d70", "ptbr": "Está aqui por este?"}
+{"id": "LocalText/drama_option21170151", "revision": "e872f1851f09b8566c5bd5448ec221233bd30cb69b8bfc40ecea205bbb7fad34", "ptbr": "Então ele..."}
+{"id": "LocalText/drama_option21170181", "revision": "295fbc3d0c2ee3843246963f7370d1d9fe072d28acd86e323fa07da46e770144", "ptbr": "Por que o corpo dele..."}
+{"id": "LocalText/drama_option21170221", "revision": "30646e0bdcb9a73ccc6c59db458194eeda404c15c6696a7274095eb3ef1f846f", "ptbr": "Tem de ser feito?"}
+{"id": "LocalText/drama_option21170231", "revision": "246de666afaa673880699a4b56bf3e5899d8748a494e2afedad7852f000701f1", "ptbr": "Venha lutar"}
+{"id": "LocalText/drama_option21170511", "revision": "8b490df88430c87115bbb1eaeb70ebf6f584338bc5cfd213d31d1e70a9e50acc", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option21170512", "revision": "b4927905e143209aadea5b1f7b1afbfe0d66c653d5165d10abeeb4a2a7ac6ae1", "ptbr": "Preparar-se primeiro"}
+{"id": "LocalText/drama_option21171021", "revision": "103af6677ed4cf93466a1aa3946065382a00ddf7fde76a3f0c51709217402e61", "ptbr": "Você também é poderosa."}
+{"id": "LocalText/drama_option21171051", "revision": "49ae637b50780823a60a499f401aa69c36cf2fc8775d32355e171eae34fa12ad", "ptbr": "Tudo está resolvido. Jiuying foi derrotado por mim."}
+{"id": "LocalText/drama_option21171061", "revision": "f6d2b52c432b19cc7096edaea90fccf62dfd99a1fddaa363fca2088d8302c6ac", "ptbr": "Você conta a Yuan'er tudo o que está por trás."}
+{"id": "LocalText/drama_option21171081", "revision": "476b2f990de4f9dd5a9b97d224dcc225ff4ae543610f5a83ee5673f3b3cefc88", "ptbr": "Sim. Então eu..."}
+{"id": "LocalText/drama_option21171111", "revision": "c84c7811db5cda815ba6f9aff18e4aea2b582a13bf50fcbedce33a9317d93812", "ptbr": "Tente então."}
+{"id": "LocalText/drama_option21171141", "revision": "79e7de2cc88281cffcff913be23d2f12f415f0ab6f45d3e71748d39f9b5a7ae3", "ptbr": "Se for assim, posso poupá-la."}
+{"id": "LocalText/drama_option21171171", "revision": "27704a592df18b1858e5830fb7004f689703f8082008c72d257ef57ba38e80c5", "ptbr": "Avisar Yinglan"}
+{"id": "LocalText/drama_option21171211", "revision": "6f7a1cf2a63f375e3d3ceef432cc0254c03774344c8e0fa31c112ee6e2f8f46c", "ptbr": "Bem. Vamos voltar."}
+{"id": "LocalText/drama_option21171231", "revision": "4ac9d0aea34a8e979d8e947b35d4db5405e02c3ddfe450a4b7dabb5ccdfff363", "ptbr": "Tá bom."}
+{"id": "LocalText/drama_option21172061", "revision": "4932b0ef441dc7d54f63f3af2b0430b3519b9e5690d2d05f1f837ac7b9b7ed8a", "ptbr": "Vou ficar com ele."}
+{"id": "LocalText/drama_option21172071", "revision": "7febd38f93edd28bd7aca5aa318de7cde9b39d445f462bc7473e2add3193ebd1", "ptbr": "Perguntar"}
+{"id": "LocalText/drama_option21172101", "revision": "f4dc38e9ded32d057bf20f0471a9459f0c81e9d502e9895c356b1d150c38ebfd", "ptbr": "A Senhora Luo contribuiu muito agora. Não merece o título de Mestre da Aliança?"}
+{"id": "LocalText/drama_option21172111", "revision": "ebf1a83d2212416a73982c37f8dbe9297afca77673050d1fc72bf25d720202d5", "ptbr": "Então vamos definir uma qualificação. Quem a cumprir primeiro será o Mestre da Aliança."}
+{"id": "LocalText/drama_option21172121", "revision": "d9360d64ef3db190734c6afb38b9b8541b6461d712d761f2a435a0963bf76393", "ptbr": "O que fazer?"}
+{"id": "LocalText/drama_option21172131", "revision": "ebb5521360c588fcef40a9353d5192084f3ccc7a8e25f0af8c33f0c323ea0325", "ptbr": "Então..."}
+{"id": "LocalText/drama_option21172141", "revision": "50965b1bff77ab685b2eed0ab3c22530f59d38712020d20492267c84a2bf8da1", "ptbr": "Agora a decisão..."}
+{"id": "LocalText/drama_option21172151", "revision": "cf2297bd620e80eeeac011ffebc31e0bbc2edae52af2b749c0565e2b5c3db9b2", "ptbr": "Entendi."}
+{"id": "LocalText/drama_option21172191", "revision": "84c73ae491ec9f66ba7b2812960ad77ee5cf195c6b7c6ca5f1fe68be3555c032", "ptbr": "De fato."}
+{"id": "LocalText/drama_option21172251", "revision": "9203fbcb161364681481304ffeb8546e7fe3d2bb062761595ee5798db59d21f3", "ptbr": "Se for assim, vou lá e retomo."}
+{"id": "LocalText/drama_option21172281", "revision": "4c9879beb761d6b583257e8f01b1c2ebc6fb172be01e9626d3ec82d32cbdac39", "ptbr": "Voltarei a salvo."}
+{"id": "LocalText/drama_option21173211", "revision": "dfe661b89fdec280a5a02e1802a0089a55608f03aa3bba724da863726cc06f94", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option21173212", "revision": "6022071809258c55b494e04c4282c1626e6691075caa8354a4fb67bdb634e81b", "ptbr": "Preparar-se primeiro"}
+{"id": "LocalText/drama_option21174041", "revision": "f52195175dece1c0336850f2ae1c66def4cbac982879b2a3bff78ca0b04b6d7a", "ptbr": "Ser a Mestre da Aliança"}
+{"id": "LocalText/drama_option21174042", "revision": "21c5592111be779a5a0280a7763861116091ba2e1a3cc1a37eb6892fe53ca60c", "ptbr": "Pedir à Anciã para ser a Mestre da Aliança"}
+{"id": "LocalText/drama_option21174051", "revision": "9409ab56836458973ccbca0573c06862b113fc08f7883f4cdbd358c7a1173ca1", "ptbr": "Seria indelicado da minha parte recusar"}
+{"id": "LocalText/drama_option21174131", "revision": "701b4a9b46c5fbda8f4eb2d84019abe1633427a4c0054399d0fa5f96a0414d13", "ptbr": "Anciã, ainda lembra daquilo."}
+{"id": "LocalText/drama_option21174151", "revision": "82262f6e524e249f911edd6ec48b410cd3142a271d0dc65441aae709121f1abf", "ptbr": "Sim, Xingtian precisa morrer."}
+{"id": "LocalText/drama_option21174161", "revision": "83d4312638a4de340a5244fe0c37cd551470c11ecaa2c27989642760694e1a80", "ptbr": "Alguma sugestão, Anciã?"}
+{"id": "LocalText/drama_option21174171", "revision": "21b0256aa018f19f05c03cf1ae289b33100ea9aae2abe201947e0919adb48ab5", "ptbr": "Que lugar curioso."}
+{"id": "LocalText/drama_option21174181", "revision": "b7e2c625ee4ea128b50b5d6e376ef42f22ba7de700021a4c9e1f4661f151b75e", "ptbr": "Vou investigá-lo então."}
+{"id": "LocalText/drama_option80112011", "revision": "31261cf64393f3ea83f374e71effd6edf3030a08b6e65da39cbef7bb1c423e96", "ptbr": "Exatamente"}
+{"id": "LocalText/drama_option80112031", "revision": "a9b8655951faaedf052c46d86f3f2364dcd1961fbfa85eeaf0a1b36fc56f4ed8", "ptbr": "Aceitar"}
+{"id": "LocalText/drama_option80112032", "revision": "7f203b34646c5b9fff77016af3075e6a5f5f6733750e8b8fc13a251a4807e086", "ptbr": "Partir"}
+{"id": "LocalText/drama_option80113021", "revision": "20000d911c98eb656bc1ebe0138c8aa188117805098e05f49b2a22b9c11b94ac", "ptbr": "Para que serve a tarefa?"}
+{"id": "LocalText/drama_option80113031", "revision": "894d8ebd3f263762d3aa73dd4f4f91cba0985bf8bb72000f414efbaf7eeb59bb", "ptbr": "Estou naquele reino"}
+{"id": "LocalText/drama_option80113032", "revision": "6a96fdc8aa8672ac1967a0151f878ebd64169eb1d50b6b03a46708ceb33377b5", "ptbr": "Não. Vou eu"}
+{"id": "LocalText/drama_option80113041", "revision": "eee922b3bce7e308d6d3cec11aa76759604eacf28976d5b6b99821f45c76360b", "ptbr": "Aceitar"}
+{"id": "LocalText/drama_option80113042", "revision": "01c44fd61762b08705019b04007d9722353a4be80bf121275de88bf94f0c44bf", "ptbr": "Recusar"}
+{"id": "LocalText/drama_option80113081", "revision": "59653988c341dd8b322cbde73f1ebc00eceb2490f68d43e6dd10ba7328c98e80", "ptbr": "Que lugar ideal para assassinato e roubo..."}
+{"id": "LocalText/drama_option80113091", "revision": "2be38889cfa97c9dfc019072320590f4569c783d0a87c7ba900c31a253ae1bf4", "ptbr": "Lutar até o fim"}
+{"id": "LocalText/drama_option80113092", "revision": "e8e7227ea4b4fb94dd6d930f2928ce58dd0f9edb6cc9612d82cc95516fddbff4", "ptbr": "Inclinar-se e implorar misericórdia"}
+{"id": "LocalText/drama_option80113093", "revision": "412d391361aa90508caf5563c37006fe1f2c42d631a9e6084ebd86f29a95df43", "ptbr": "Desistir de lutar"}
+{"id": "LocalText/drama_option80113141", "revision": "77af7331201da760784e7b62a076162b907e98ef06bf0d78b72369d254cf0f5e", "ptbr": "Largar"}
+{"id": "LocalText/drama_option80113142", "revision": "31009ce5a4522c28a8d9b01e0b3a4b1ad4ee5d3dbe85ffbd64cc43cb61555dea", "ptbr": "Matar"}
+{"id": "LocalText/drama_option80114011", "revision": "59e4feb32528ae9c6277d169042e6bed3c063ec7333a46dd061aa5161884b8af", "ptbr": "Exatamente"}
+{"id": "LocalText/drama_option80114012", "revision": "d0a09b1b7871a4d1e9d88fcf2943b15321c8ced8401ba1ea40a926b1234cdf50", "ptbr": "Só passar por aqui"}
+{"id": "LocalText/drama_option80114041", "revision": "23306a64923deb8f7553e607231225ca9b50d00609ad72802553b9c5f5a29d53", "ptbr": "Aceitar"}
+{"id": "LocalText/drama_option80114042", "revision": "bcea6ab3e42afdcbe46d3b3110581cfa483ca373c5de6df820e48251c71c80d6", "ptbr": "Talvez outra hora"}
+{"id": "LocalText/drama_option80115011", "revision": "f895b016eaa3451833b49faac6889da94c855045f27d35b38ce665f4e7fe7da7", "ptbr": "Saber mais"}
+{"id": "LocalText/drama_option80115012", "revision": "706fed60c3f2bbe9a31312f7ada00c0aab4a5f9c7846a712dac18d325d50d190", "ptbr": "Talvez outra hora"}
+{"id": "LocalText/drama_option80115031", "revision": "5ba217c83f0f64b039b732b487396735c3e116ad1306bd44dc1652e8a00fd357", "ptbr": "Aceitar"}
+{"id": "LocalText/drama_option80115032", "revision": "8f873212bfafd6a28e397201dcc069a3738ec6224d5daad6ee05292ee1e93b54", "ptbr": "Talvez outra hora"}
+{"id": "LocalText/drama_option80116011", "revision": "ae1cfd55115e26d9f32e24ba89a607f5b85f12e89442277301114816b7f1271e", "ptbr": "Entrar na Formação"}
+{"id": "LocalText/drama_option80116012", "revision": "fbb4612a129eaf5ab2e321452e8baf4084c68fcb5c911d539ab7612a1b08a275", "ptbr": "Talvez outra hora"}
+{"id": "LocalText/drama_option80116021", "revision": "a41fc401a01290cacb5ebbd5a102bf4eff44b184d27b70ad96da7185bbebceff", "ptbr": "Preparar-se para defender"}
+{"id": "LocalText/drama_option80116031", "revision": "b5ca34b7aef35bb1ae4f5e2fe716fa3d7afb413cc3224b5840f06d920a7c9ae9", "ptbr": "Por favor, revele mais"}
+{"id": "LocalText/drama_option80116061", "revision": "d488626e8e0774f140f6290a1b254ee427438b659a7cf899d946152768f2b62a", "ptbr": "Aceitar"}
+{"id": "LocalText/drama_option80116062", "revision": "9c3bd232ef84333fc334e0fb891f38a58eef7d2dd2e4ccd9baafb92e8865cba7", "ptbr": "Talvez outra hora"}
+{"id": "LocalText/drama_option80117011", "revision": "7559d1035051969b0ac9f463635abab331cf6bf0a4f739ebc2cf79eb01f3cc2f", "ptbr": "Por favor, revele mais"}
+{"id": "LocalText/drama_option80117012", "revision": "d131b9c00da5c84c73ea9c777cfce64e3e286a024a773b003cf49730c7b8fa49", "ptbr": "Talvez outra hora"}
+{"id": "LocalText/drama_option80117031", "revision": "a90721cd4bb47129c4cd990dd10df7886d3ba6fa3b962629ef82d93499727b05", "ptbr": "Aceitar"}
+{"id": "LocalText/drama_option80117032", "revision": "85d1484cb1ef98876485287b35ad29263faa687b3f92bfa023d2bf7e1bbe314c", "ptbr": "Expressar aborrecimento"}
+{"id": "LocalText/drama_option80117033", "revision": "7ac912c8fc5b3418e2996fa84d9e510ef752e645dbbb07172bf576d4b27d582c", "ptbr": "Talvez outra hora"}
+{"id": "LocalText/drama_option80117061", "revision": "31bf92c473267bb9b22931dd42ec71d2a8b2016bd4e9885375dd8c6e2ac1e464", "ptbr": "Aceitar"}
+{"id": "LocalText/drama_option80117062", "revision": "ddb6097e16acc09dc3b87a623472d4c6233b6d2fa5302c74de50270e4f9e10da", "ptbr": "Talvez outra hora"}
+{"id": "LocalText/drama_option80117063", "revision": "6481e34b8ffd1bbb36bc51949513e5bf125f088475ac4fe10eb8a92b9faee151", "ptbr": "Teletransportar-se para longe e partir daqui"}
+{"id": "LocalText/drama_option80118021", "revision": "0e25ac2d2a00d7d874f2ac641f9c9b1efde4ed51c5970e2ccb50de51bca41394", "ptbr": "Aceitar"}
+{"id": "LocalText/drama_option80118022", "revision": "08f6ad58142fb1139e5257a16ac8c6c15b141e277603a520bb726907025fe6f8", "ptbr": "Estou muito ocupado"}
+{"id": "LocalText/dungenonSceneName5101", "revision": "1fc739f1b35dc73b5d92249d8d035921a490a3cf62416c913686bb3289e34510", "ptbr": "Tundra"}
+{"id": "LocalText/dungenonSceneName5102", "revision": "1aae56014fdbe5b06d8ed73d0dbc7ab88b9cd84d3a78693871b600094929c6a1", "ptbr": "Bosque de Bambu"}
+{"id": "LocalText/dungenonSceneName5103", "revision": "1fba7a639eda6c5bcfde20500a685531c7dc3d1ccd027101278ef73e2a4ff609", "ptbr": "Colina das Raposas"}
+{"id": "LocalText/dungenonSceneName5104", "revision": "dd1ccf9b018a3ec6f21d6463a27f7b21675abb25f550de34831198d4740f67a2", "ptbr": "Deserto"}
+{"id": "LocalText/dungenonSceneName5105", "revision": "1d0d59d622d8842a8abd3966f541d14ec74fecdae76b555928d61d5a689789d2", "ptbr": "Pântano"}
+{"id": "LocalText/effect_desc38006103", "revision": "3c1d4acaabf38122ab3e0394e1307cc674097a9150e39df0f29c890fcbdc1dae", "ptbr": "Aumenta o poder de todas as suas técnicas em &38000602_zjwl&%"}
+{"id": "LocalText/effect_desc39000026", "revision": "89c66ffd830c0e5660e4bdb13c0028f70d96ff30bd8d60853deef4086121a0dc", "ptbr": "Um fogo que nunca se apaga. Cada camada causa &39000027_wl& de dano; pode ser aumentada em &39000027_wltg&% a cada 1000 de Foco."}
+{"id": "LocalText/effect_desc39000803", "revision": "047fca03d407b8a263e67b358772399db808d77b382f4e8a4e787524f473c3ec", "ptbr": "&39000804_sfcd&s a recarga da sua Técnica de Movimento a cada vez que você causa dano a uma unidade com este efeito."}
+{"id": "LocalText/effect_desc400001", "revision": "8f27394f0f0de0256abb4b8c688b9f1ff3828daa0b9ac73cd57f725a57d08354", "ptbr": "Aumenta o ATQ, recupera alguns atributos e reduz temporariamente o grau de corrupção do Ar do Submundo."}
+{"id": "LocalText/effect_name141", "revision": "c0ad76dacdebc83ece2f91a428afc4628c8435196c6bfacf7babe7d34fc3a206", "ptbr": "Espírito da Inspiração"}
+{"id": "LocalText/effect_name38006103", "revision": "7ecdd2b8370d3f9679f7bc5564f21312deae582101d05a31dbd80b66bea054a6", "ptbr": "Sombra de Vento"}
+{"id": "LocalText/effect_name39000026", "revision": "5836863363cc5f0ffaa8aa440e9999932d3655a3004e3709fbf13b36bdd28b5a", "ptbr": "Fogo Sempre Aceso"}
+{"id": "LocalText/effect_name39000803", "revision": "e5c6c52317ab81330477297f7cf879039a2875ae768d0b4cc690d569c0b41b1b", "ptbr": "Voo Ligeiro"}
+{"id": "LocalText/fortuitous_event_name72001", "revision": "1f6770badee0a16ccbc03e633c0e7afc60558bb9206efad56d5c411885b22376", "ptbr": "Treva do Submundo"}
+{"id": "LocalText/item_desc7000075", "revision": "c41c7acf22057df02577a7b6ce6550cd9f6ea77addc02ca9dd23fc4a34857b1f", "ptbr": "Um frasco precioso feito de jade macio. É um recipiente raro para Ar do Submundo no mundo; pode ser usado para condensar a Semente do Submundo na Caverna das Sementes do Submundo."}
+{"id": "LocalText/item_desc7000176", "revision": "adee7dc9854a52416d0cdf515055237ddb3dd954e9da392da4330d643c26d86e", "ptbr": "Este é o registro deixado por Duanmu Shenghan."}
+{"id": "LocalText/item_name7000075", "revision": "c3dc18fa9c8adb8a08f5e9a1979f00f7a231dc64a2f88efdfdfb174e90824f1e", "ptbr": "Frasco do Submundo"}
+{"id": "LocalText/item_name7000176", "revision": "87b2bc63dd4002f99a996d46650888b7dd577de9db6f0b15c5efda549607367a", "ptbr": "Registro Perdido na Caverna"}
+{"id": "LocalText/mapTransmitImmortalHall_1", "revision": "765da5cb12a1ef494c858d4665f78ec9f2a56e24e80d7c1c8403add8e6aa572d", "ptbr": "Você precisa infundi-lo com Poder Celestial para ativar o Teletransporte"}
+{"id": "LocalText/npc_name8203", "revision": "b3e0a5546e31e780fa4b8a3667cd03a4f979c60b591034a71911602fa4196a1c", "ptbr": "Espírito Guardião do Mundo"}
+{"id": "LocalText/npc_name8205", "revision": "c6684b98577e70a5af7c170dd0a1c1f96474c5b3c265cf1dd99626c68785757f", "ptbr": "Pregador da Heresia"}
+{"id": "LocalText/npc_name8206", "revision": "18ebecbb20cb58453abfe980d5c2a3b2c2889e8d63991f2907d5ca36f87e49ad", "ptbr": "Seguidor"}
+{"id": "LocalText/npc_name8207", "revision": "7a654fcf9648ef84693ef78eb087ea16905d8de54ae2df66835fc856eaec7e25", "ptbr": "???"}
+{"id": "LocalText/playerInfo_xianli", "revision": "95efa28687476ea86b4e7eb93d55aebc4be1b898fe563e3a2a110e1fca45cb8c", "ptbr": "Poder Celestial de Essência"}
+{"id": "LocalText/role_feature_postnatal_name8011316", "revision": "ab2d593824a514b3fe4ce9a1b283051f4d1f0d0ab8b79f8ec2e5825aab7bcd8f", "ptbr": "Ossos Quebrados"}
+{"id": "LocalText/role_feature_postnatal_tips8011316", "revision": "3c75ef80afef9394432683844ddc87d88821fba2082f34ab4c464d693a613f16", "ptbr": "Vitalidade Máxima -40%, Velocidade de Viagem Máxima -80%. Dura 3 meses."}
+{"id": "LocalText/special77_herd", "revision": "531beebdc43ea9b8a93261cdc43bc24eec0651f2ad5ba4eec82a2e5dc3f29c42", "ptbr": "Demônio do Submundo -"}
+{"id": "LocalText/taskDesc2110856", "revision": "91295412f1ddf33cf7a906607f928c1dacb46e8cc9a20931d4ba99cd05d60a21", "ptbr": "Xingtian foi derrotado, mas os seus aliados estão gravemente feridos. Agora estão descansando por perto; fale com eles e ache um plano para os movimentos futuros."}
+{"id": "LocalText/taskDesc2110951", "revision": "5c0211932150c29e2b8be560071968049f6feaec9d464ef95c2492293ae00e8b", "ptbr": "Gu Yuan'er entrega a você a pista sobre o artefato Exorcizador. Investigue a <r>Pista do Furador Afiado</r> para achar o paradeiro do Exorcizador."}
+{"id": "LocalText/taskDesc2120012", "revision": "3fabea1488ebb85b84d632b680d9f5d65b0b92a9c4c019ad30ff82e24b8e0105", "ptbr": "O Espírito Guardião do Mundo deduziu a localização do Ar Primordial. Talvez você pudesse ir lá investigar quando estiver pronto."}
+{"id": "LocalText/taskDesc8000825", "revision": "973e9bd26f20f3977b750d5ed7fd0fd15a9c7c0fea4d41ee63ecbb3b5a01418f", "ptbr": "Tarefa de Taverna - Abater Sapos Demonizados"}
+{"id": "LocalText/taskDesc8000826", "revision": "da60d7b65014ca8b6e51cdc880d9c7e60d3494cb85c5b0aebac9f610470b0c6a", "ptbr": "Tarefa de Taverna - Proteger um Jovem Mestre"}
+{"id": "LocalText/taskDesc8000827", "revision": "0234282b0b963b857be4f48e4dfa0de7170936118c44554713ff333e68d1710a", "ptbr": "Tarefa de Taverna - Recuperar Artefato"}
+{"id": "LocalText/taskDesc8000828", "revision": "e64c2b49eaa9978e74c87911428d7a82b5e38321f96ab635209fe2c174def215", "ptbr": "Tarefa de Taverna - Lidar com Dangkang Problemático"}
+{"id": "LocalText/taskDesc8000829", "revision": "36487c84e1d0ec6f0810e75db2a79731be7b6d2fb9db62214e51301ce7297ab6", "ptbr": "Tarefa de Taverna - Eliminar a Heresia"}
+{"id": "LocalText/taskDesc8000830", "revision": "759f06cd266a0cc854fdb2abf10c668e3fba854b697c073bc2207d155e9e4d01", "ptbr": "Tarefa de Taverna - Purgar o Quintal Assombrado"}
+{"id": "LocalText/taskDesc8000831", "revision": "0d967100c0dd8c67f556ada4c738b0f7feff262a15f09cb98a692179cbd29425", "ptbr": "Tarefa de Taverna - Purgar o Quintal Assombrado"}
+{"id": "LocalText/taskDesc8000832", "revision": "d0cf4633344ba17e5bb59357bc75a94da5062ce67ad502f7b5590b277f60a32a", "ptbr": "Tarefa da Tartaruga Velha - Um Lugar Assombrado por Monstros"}
+{"id": "LocalText/taskName2110856", "revision": "65e43e6125f59efdd87d0a25b5c49e6611000f38f9a4c22cadee0392d9e4e069", "ptbr": "Batalha Acaba - Falar com Outros"}
+{"id": "LocalText/taskName2110951", "revision": "c14104316caa63206daa6cdad74856cf3960c2363e76d84aed2f361413108f77", "ptbr": "Pista do Furador Afiado"}
+{"id": "LocalText/taskName2120012", "revision": "5a90d1dbf4f9b178e55c833c539416f17a863fb27214464beec42bc5ef56e668", "ptbr": "Chance de ser Transcendente - Xuanming"}
+{"id": "LocalText/taskName8000825", "revision": "aaf76272714e744e92b135646ee8e154437101a646c45548a05f617ff8998545", "ptbr": "Tarefa de Taverna - Abater Sapos Demonizados"}
+{"id": "LocalText/taskName8000826", "revision": "30c20b344ffb198580c2bde6e9f8adc72cb971475cbbd9ef404315c290bfe24f", "ptbr": "Tarefa de Taverna - Proteger um Jovem Mestre"}
+{"id": "LocalText/taskName8000827", "revision": "c34b27def840d146f6591022a20ca12969e3c9eb7526aa9a2122414f129d2ae9", "ptbr": "Tarefa de Taverna - Recuperar Artefato"}
+{"id": "LocalText/taskName8000828", "revision": "a7fd409abba0324cc383512cfecd5f5a3d526e156a3f293e23a5a2fc116bc990", "ptbr": "Tarefa de Taverna - Lidar com Dangkang Problemático"}
+{"id": "LocalText/taskName8000829", "revision": "83d2eaade73d6f5347af5e3393618900c10102a5d4f548d4ee8bf5d83cfa32bc", "ptbr": "Tarefa de Taverna - Eliminar a Heresia"}
+{"id": "LocalText/taskName8000830", "revision": "32cdbd76ee6447acc043a6287409863d0a2b0a5326683d06981c67986fe10106", "ptbr": "Tarefa de Taverna - Purgar o Quintal Assombrado"}
+{"id": "LocalText/taskName8000831", "revision": "8e19566a445ce7d60df07cd8333f3ac32ee2aa0cfda709154257f8d7858ae987", "ptbr": "Tarefa de Taverna - Purgar o Quintal Assombrado"}
+{"id": "LocalText/taskName8000832", "revision": "b52680fd953ee3492d0c07b1c3b242ba4c1c2d46db39d6f0f0c0042075d9defe", "ptbr": "Tarefa da Tartaruga Velha - Um Lugar Assombrado por Monstros"}
+{"id": "LocalText/uiBrokenAltar_yijihuo", "revision": "64dd6f8079edc63b2c3040bd16248a4bcdf0b00449c79cac43c731dbfc78f0cb", "ptbr": "Estela Ativada"}
+{"id": "LocalText/uiChickenBattleInfo_descDeadMode", "revision": "1e99696b0afdebbc8f12b8fba3c1bf445bf40ff781b1add6791b0486d6be40d3", "ptbr": "O Tempo Acabou"}
+{"id": "LocalText/uiChickenBattleInfo_tipsOtherHover1", "revision": "f6e5959fd7eba4c2a0d7b972f2494d41b068282f122b5aa7bca326ed5085ab06", "ptbr": "Você pode mandar {0} Galinhas Imortais mais para lutar"}
+{"id": "LocalText/uiChickenBattleInfo_tipsOtherHover2", "revision": "4ebd74735535ebaf39f5dbe8e9ea222369458bc23bd8cf7afc3ad066935e7378", "ptbr": "O seu oponente pode mandar {0} Galinhas Imortais mais para lutar"}
+{"id": "LocalText/uiChickenReady_tipsDefeated", "revision": "f59d66622b69d3d2fd93deb8f8af1148968aef8885aff808ba199e05d05a0287", "ptbr": "Derrotada\\n{0} chances restantes"}
+{"id": "LocalText/uiChickenReady_tipsEmpty", "revision": "75f1e31419679b74b26a8a00d844ae8a6e4642a016272082afc33afe3176400f", "ptbr": "Esperando\\n{0} chances restantes"}
+{"id": "LocalText/uiChickenReady_tipsEmptyCurrent", "revision": "6fe4795068abedbe7be0be9f87ef40f1812cc4bf324a17674bd21dc769368c62", "ptbr": "Lutando\\n{0} chances restantes"}
+{"id": "LocalText/uiFairyChickenFight_tipsNonSelectTargets", "revision": "db1bd65df70f8903aec938843383d222f7863b1a21c33851bef2c8cf1280971f", "ptbr": "Nenhum oponente disponível na Arena"}
+{"id": "LocalText/uiFairyLeagueStore_tip", "revision": "709724e129e72c0c6e4b81c7e1cc988f8c72ee387ef4b922970e2dc18f5f73a6", "ptbr": "A Contribuição pode ser obtida completando missões no Salão de Missões, repelindo a Onda de Monstros e derrotando Demônios do Submundo"}
+{"id": "LocalText/uiHunt_textCaughtCount", "revision": "82b09cfe9ead8548307948c0ceadad229fed89e48f8a40dfbc800df3017d5c72", "ptbr": "Apanhes com Sucesso:"}
+{"id": "LocalText/uiHunt_textDialogue", "revision": "6f1bf0d6b476c0478024237871e44cba9be07d04a7db5971a4c624c60fca3514", "ptbr": "Escapou..."}
+{"id": "LocalText/uiHunt_textHeader", "revision": "7176e63a8d68a30461ceaabfb0d5f0eaf274a5dced72746c4d434f60e53c62c3", "ptbr": "Apanhar o Veado"}
+{"id": "LocalText/uiHunt_textRemainTime", "revision": "1faab2a88b9ae3dec2d72f19174fb362dfa9311bc1b565c76f66ac6a6a2cff9e", "ptbr": "Tempo Restante:"}
+{"id": "LocalText/uiHunt_textStartGame", "revision": "d3497392360f5e6781709951ea063ea1b1de3867cd306f7694686c45c8d88040", "ptbr": "Começar a Jogar"}
+{"id": "LocalText/uiHunt_textSubHeader", "revision": "c37be5eace9aa527b2cacc9c3c48fa472ef73c15b0b87cbc674f1921f6ee0d10", "ptbr": "Regras do Jogo"}
+{"id": "LocalText/uiImmortalSkill_xianfashuoming", "revision": "c518701e14fb4a04e333f8a95c75e8d80c0ad42847cf48e4e70be0c52a60432c", "ptbr": "Desafie Santuários Imortais para obter\\nDesafie o Altar Estilhaçado para obter"}
+{"id": "LocalText/uiImmortalSkill_xianfatishi", "revision": "6e776e358d0644e63a91f032e46f65b83bf1c5991847ba8815e130a9d3799441", "ptbr": "Dica: Obtenha Artes Celestiais"}
+{"id": "LocalText/uiImmortal_xianlimiaoshu", "revision": "fe6aea9fd94efca3be554ac9e65402dcc1b8bfc25efcfc78c3a3846a67f2c937", "ptbr": "1. Entrar em cada Reino vai conceder a você algum Poder Celestial de Essência.\\n2. O Poder Celestial de Essência pode ser usado para equipar Artes Celestiais.\\n3. Cada vez que você equipa uma Arte Celestial, o Poder Celestial de Essência correspondente vai ser consumido. Uma vez que o seu Poder Celestial de Essência é insuficiente, não vai conseguir equipar Artes Celestiais.\\n4. Mais Poder Celestial de Essência pode ser obtido uma vez que você tenha ganho o reconhecimento dos Imortais nos Santuários."}
+{"id": "LocalText/uiPlayerReviveNpc_emptyUnits", "revision": "068e1f6becff04ee935dc1114a41bf29ab96fe0ad6d6d5db005a294296e0658a", "ptbr": "Nenhum cultivador por perto"}
+{"id": "LocalText/ui_battleInfo_wingmanAttack", "revision": "60d9bab1e7ec04f66b668e80040d19c5bd9a0a928f9bc38637aff36c0ac3952c", "ptbr": "Dobrando as Penas do Submundo..."}
+{"id": "LocalText/ui_battleInfo_wingmanWait", "revision": "f797b44927b999ddfc2cddfc1167d4638e8878da41ac1ce753cd1db89fe5995a", "ptbr": "Invocando as Penas do Submundo..."}
+{"id": "LocalText/ui_immortalHallCantTranTips", "revision": "8a3dd3efc9ae659565c10746fe4495805b1e54a8b5730d448a97b09d086a529f", "ptbr": "Este Santuário não foi infundido com Poder Celestial, incapaz de teletransportar"}
+{"id": "LocalText/ui_immortal_giveCd", "revision": "f16dc0696bafb2ac122b3ee3e8fbdab9eadd8f40333fb8825982565219683ece", "ptbr": "Já oferecido este mês"}
+{"id": "LocalText/unHunt_ptextInfo", "revision": "d73820e528ab5e3483d71a63cd318b074ada4ddc49ac6593c8226176adfddae0", "ptbr": "Um veado vai emergir num certo intervalo. Vença o minijogo clicando no veado várias vezes, e os cliques errados vão custar segundos extras a você."}
+{"id": "LocalText/zongmenkuaicaitips1", "revision": "5f32904a0d12e567399d58a4bd961148c559ac888705ecbcc1864f2f7978854b", "ptbr": "A Aliança dos Cultivadores vai dar Minérios à Seita todo mês. Uma vez que a Onda de Monstros é repelida, a Seita vai ganhar Minérios consideráveis. O Pavilhão do Tesouro na Seita vai fornecer itens novos todo mês se a Seita tiver recursos suficientes."}
+{"id": "LocalText/zongmenmingyutips1", "revision": "4c17da1c2350a18fe5a8b21d65df1d95c1fbced1e4d29e69d8f12cf6c9cbe064", "ptbr": "Alcançar posição alta no Torneio de Seitas vai aumentar o Prestígio da Seita consideravelmente. Prestígio mais alto vai aumentar a quantidade e a qualidade das Artes Marciais fornecidas pela Biblioteca de Manuais."}
+{"id": "LocalText/zongmenyaocaitips1", "revision": "bb97a906f67ff2dee2cd6e881b9e8a72c9eadaaa0b7f1efa2ac0abda71028ba1", "ptbr": "A Aliança dos Cultivadores vai dar Ervas à Seita todo mês. Uma vez que a Onda de Monstros é repelida, a Seita vai ganhar Ervas consideráveis. O Pavilhão do Tesouro na Seita vai fornecer itens novos todo mês se a Seita tiver recursos suficientes."}

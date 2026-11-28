@@ -1179,3 +1179,18 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Shattered Altar (jitan) | Altar Estilhaçado | masmorra de desafio |
 | Immortal Shrine / Heavenly Art cast (shift) | Santuário Imortal / conjuração da Arte Celestial | comunicação Céu-Terra |
 | Realm of Wood Spirit | Reino do Espírito da Madeira | — |
+
+### Lote 0085 (Espírito Guardião do Mundo, tarefas de taverna e o Altar de Sacrifício Celestial)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Guardian Spirit of the World / Essence Law | Espírito Guardião do Mundo / Lei da Essência | revela a cosmologia do Poder Celestial |
+| Nether Vial / Nether Seed condensing | Frasco do Submundo | condensar Sementes nas cavernas |
+| Tavern tasks (6) | Tarefas de Taverna: Sapos Demonizados, Proteger um Jovem Mestre, Recuperar Artefato, Dangkang Problemático, Eliminar a Heresia, Purgar o Quintal Assombrado | recompensas com itens linkados |
+| Heresy Preacher / Follower | Pregador da Heresia / Seguidor | culto ao Leviatã |
+| Haunted Yard / Boar's Lair portal | Quintal Assombrado / Covil do Javali | fuga por portal |
+| Sword Cultivator / Wind / Earth / Blade Motion Skills | Técnicas de Movimento de Vento, Terra e Lâmina | — |
+| Apanhar o Veado (minijogo) | Catch the Deer | — |
+| Broken Altar / Stele Activated | Altar Estilhaçado / Estela Ativada | masmorra de desafio |
+| Immortal Shrine teleport / Essence Heavenly Power | teletransporte do Santuário Imortal / Poder Celestial de Essência | — |
+| I Ching array answers | Li, Tongren, Dayou, Qian, Song, Guimei, Wuwang | hexagramas mantidos em pinyin |
