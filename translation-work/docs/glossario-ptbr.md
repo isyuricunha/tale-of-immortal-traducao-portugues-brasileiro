@@ -1830,3 +1830,28 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | dog-eat-dog world | mundo de cão come cão | idiomática |
 | match made in heaven | par feito no Céu | idiomática |
 | Demonic Path | Caminho Demoníaco | facção |
+
+### Lote 0125 (Títulos Taoístas, presentes de mestre e rompimentos de Mente Taoísta)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| {appellation|A} | {appellation|A} | Título Taoísta, token intacto |
+| Taoist Title | Título Taoísta | recorrente |
+| Benefactor Deity / Deity Stones | Divindade Benfeitora / Pedras de Divindade | recorrente |
+| mainstay of the sect | esteio da seita | recorrente |
+| leap over the Dragon Gate | saltar o Portão do Dragão | metáfora wuxia |
+| thumb my nose at the world | fazer mesquinhez para o mundo | idiomática |
+| Senior Sect / Junior Sect | Seita Sênior / Seita Júnior | ramos de seita |
+| novice | novato | recorrente |
+| Namaste | Namastê | saudação mantida |
+| chicken out / Chicken Little | ficar de molho / Galinha do Pánico | idiomática |
+| stay in their lane | ficar na faixa | conselho |
+| body reconstruction | Reconstrução do Corpo | consistente com o lote 108 |
+| smooth sailing | de vento em popa | idiomática |
+| Taoist Mind | Mente Taoísta | destino quebrado |
+| be a shield for | ser um escudo para | recorrente |
+| Sworn Son / Sworn Daughter | Filho de Juramento / Filha de Juramento | relações |
+| destined half / better half | metade destinada / cara-metade | amor |
+| Dual Cultivation | Cultivo Duplo | consistente |
+| spare | poupar | clemência |
+| wipe out | apagar | ameaças |
