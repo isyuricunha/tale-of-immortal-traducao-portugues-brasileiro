@@ -2930,3 +2930,32 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 |Qi Deviated | Desvio de Qi | consistente |
 | mindless monster | monstruosidade sem mente | misericórdia |
 | wronged | injustiçada | juros |
+
+### Lote 0160 (o fanfarrão, a Raiz Ilusória e o duelo de dados)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Illusion Spiritual Root | Raiz Espiritual Ilusória | consistente (lote 159) |
+| suppression seal | selo supressor | monstros |
+| bane | azougue | antídoto |
+| stub | toco | pista |
+| sworn older brother | irmão jurado mais velho | luto |
+| merits and demerits offset | méritos e deméritos compensam-se | tribunal |
+| wingspan | envergadura | árvore |
+| jade-like shell | casca semelhante a jade | fruto |
+| etched with fear | gravados de medo | expressões |
+| hoofing the treasures | acaparar os tesouros | inteiro |
+| pet beasts | feras mesquinhas | desdém |
+| patronize the tavern | aparecer na taverna | consistente (lote 137) |
+| liquor jar | jarro de bebida | consistente |
+| mythic realm | reino místico | consistente |
+| firework show | espetáculo de fogos de artifício | poção |
+| Booze | meter o pé | bebedeira |
+| trinket | enfeite | furtado |
+| draw a point | sacar um ponto | dados |
+| quit while ahead | sair enquanto vence | jogo |
+| prized | atesorado | apostas |
+| cursed blade | lâmina maldita | 8117xxx |
+| |Duelo de Astúcia | título do jogo |
+| treacheroous disciple | discípulo traidor | taverna |
+| defending the tree | defender a árvore | posse |
