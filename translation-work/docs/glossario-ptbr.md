@@ -1593,3 +1593,15 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Insight / Beast Skills | Percepção / Técnicas de Fera | mecânica do Olho |
 | Demonic Points | Pontos de Dao | alinhado ao glossário (道点) |
 | Unlearn | Desaprender | loja da DLC (lote 107) |
+
+### Lote 0109 (Shuang Ling, o Lótus Radiante e as escolhas da DLC)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Shuang Ling / Ao Yao | Shuang Ling / Ao Yao | damas da trama do gelo |
+| ice witch / Lady Frostdweller | bruxa do gelo / Dama Moradora do Gelo | identidade de Shuang Ling |
+| Radiant Lotus / Cyanlotus | Lótus Radiante / Cyanlotus | espada de lótus, interface |
+| lotus seeds / Sword Motion Skills | sementes de lótus / Técnicas de Movimento de Espada | efeitos do lótus |
+| Frost Lead | Chumbo Gélido | item do leilão |
+| Lovereaper Soul | Alma Ceifadora de Amores | alma nova (9318) |
+| Realm (nação do npcRelationCommand) | Reino | reuso dos reinos do lote 105 |

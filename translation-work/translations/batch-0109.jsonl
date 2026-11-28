@@ -1,0 +1,500 @@
+{"id": "LocalText/MonthLog_title31001", "revision": "ad9de1a515c511fcf676254702f24ac33c74b847bc9bbd5e9d623cab8c1afa62", "ptbr": "A Ceifadora de Almas aparece perto de <b>{0}</b>"}
+{"id": "LocalText/drama_option28001021", "revision": "9db82cddcdfa833d99a2381aedb6027e340c15dd1c62f300931adad6a8b9ede9", "ptbr": "O que aconteceu com eles?"}
+{"id": "LocalText/drama_option28001022", "revision": "7b666932fcfe248a0887b35e399f422e56b1dd4bb3bba4cac9b2212c802d6113", "ptbr": "Foi você que fez isso?"}
+{"id": "LocalText/drama_option28001023", "revision": "25e8910a356d00b17ff24b3691c60832f8adf87e6ce73742271f643fcbe67fe3", "ptbr": "Por que está aqui?"}
+{"id": "LocalText/drama_option28001024", "revision": "f09ed4250eec84802b4c0f494942f453d44e9dadca0a3160f1d6c05c545d1009", "ptbr": "Partir por enquanto"}
+{"id": "LocalText/drama_option28003031", "revision": "42f1d916e6d869c5e0175c1338650fbeff32fddfa71c9583b894d4abd129b6ab", "ptbr": "A senhora mora aqui sozinha?"}
+{"id": "LocalText/drama_option28003032", "revision": "fa26d78d9d3eee4a3313c93f7512a12b347951d96e2097f88e7ca6a8e34ce71b", "ptbr": "Outros podem querer feri-la"}
+{"id": "LocalText/drama_option28003033", "revision": "1184bb30d51eae5fe4659c71ee471cc0394bcca191fa72152fc7f9b6fae9c7be", "ptbr": "Tá bom, até a próxima"}
+{"id": "LocalText/drama_option28003211", "revision": "6854031e9d8d57bac9450486ca8af973c371b03c75fa70146eb2ed2d249fe0d5", "ptbr": "Eles tramam com meticulosidade"}
+{"id": "LocalText/drama_option28003311", "revision": "4aab50c708f5aafc68c6bba10143e1dcc59967fc18cdc5bba9d3fe2ece5507e0", "ptbr": "Mas eu a encontrei, né?"}
+{"id": "LocalText/drama_option28003312", "revision": "2c98bd05cf5551512e79be23248d39b94ae46518328288d31ad116dabde93fbf", "ptbr": "Seja cautelosa, minha senhora"}
+{"id": "LocalText/drama_option28004021", "revision": "1518501be63e20472e314dbb238fef03c15f6218373c339b603d1977a5bdaf40", "ptbr": "Aceitar"}
+{"id": "LocalText/drama_option28004022", "revision": "59fcbd839360260709b147d5d0ce7f12ec8b4bc6f7bef1ba7903c641e66785c6", "ptbr": "Estou ocupado demais agora"}
+{"id": "LocalText/drama_option28004023", "revision": "587163756b575b3e9ce48db0c629a2b686bc1cdb203b769893b60bc04e6706b5", "ptbr": "Por que a senhora não faz isso você mesma?"}
+{"id": "LocalText/drama_option28004411", "revision": "1acb867b1127ae0507dc9f28a0f8da4125509076c737b89958fbd20e33be3fc2", "ptbr": "Entregar o manual"}
+{"id": "LocalText/drama_option28004412", "revision": "6e775b6683d21ba6fc927806bb0bf2bc7315bc4918d399b8ed5debbcfa75fb20", "ptbr": "Partir"}
+{"id": "LocalText/drama_option28005021", "revision": "625cb054f962598ba1928e464be61c5216bf0504fadec60e0c485aa1219a9f20", "ptbr": "Aconteceu alguma coisa?"}
+{"id": "LocalText/drama_option28005022", "revision": "875cd8a2b8bd840f391163782b85eeb4c411f09b1f3b16b2a739f5857b8c6020", "ptbr": "Fingir ignorância"}
+{"id": "LocalText/drama_option28006021", "revision": "34858582190820ab77e7ccfe0ebb3f69a93d3cb3153ed1bc336336e3e3174558", "ptbr": "A senhora está bem?"}
+{"id": "LocalText/drama_option28006022", "revision": "d0371a7ea67e40285f951eb00d748c0c760f1cf69ae63af2af46c4e8e4477cfb", "ptbr": "Esperar com paciência"}
+{"id": "LocalText/drama_option28006211", "revision": "2471e4ac24ed68be229d6a2895e5decbcf7bc88287d0e5a56787b70b5e89c200", "ptbr": "Devo me portar mal?"}
+{"id": "LocalText/drama_option28006212", "revision": "fbdaddb7c21afdee8d4464cdb9b6ed90c88ce26a1fe9f42e203a9e70b3fe78fa", "ptbr": "Não ousaria ofendê-la"}
+{"id": "LocalText/drama_option28006213", "revision": "49aa508350345a1783c24a85160b7f63ab30f93b8c9818ffc9fc53b42026c2b4", "ptbr": "A senhora é uma cultivadora de Água?"}
+{"id": "LocalText/drama_option28007011", "revision": "8ace32eeeb860d2405912dac14d3a02ed2c39b063b64da84f6c56b97656baba6", "ptbr": "Posso ajudar a senhora a achar o manual"}
+{"id": "LocalText/drama_option28007012", "revision": "923604fbfd9edae3da0f863ade00586ceb5b2aa6a495c4908eb0e38b29b422a8", "ptbr": "Venho visitar a senhora, minha senhora"}
+{"id": "LocalText/drama_option28007013", "revision": "dfd79bd3b7ece328856150a0d0434c8c14f87d07d5a5f64319900eb3cb50b5db", "ptbr": "Temo que a senhora possa ser importunada"}
+{"id": "LocalText/drama_option28007121", "revision": "86e2f3600cc017a10aa89632ea4e8560439d4f5265ae208b6ff4c5bcbfca947d", "ptbr": "Aceitar"}
+{"id": "LocalText/drama_option28007122", "revision": "c38b9166bf2f0298a8aed36299a0f912394d3d28da6074b69c15a46a378377a5", "ptbr": "Recusar"}
+{"id": "LocalText/drama_option28008011", "revision": "80802fde95561aaee3521e3f6474040c0e7415c53fb05c2afc1fc2610a887cd7", "ptbr": "Entregar o manual"}
+{"id": "LocalText/drama_option28008012", "revision": "6687daf6bb2a1f4363987cc523ede9b070fbea14196f878fa5e715ce928d57e8", "ptbr": "Partir por enquanto"}
+{"id": "LocalText/drama_option28008121", "revision": "b090f20d415a5c25e8687130662196372047ca6befba2bbae5ff6cf7a366c004", "ptbr": "Não"}
+{"id": "LocalText/drama_option28008122", "revision": "d44903ad3817e6199fe51e662b80208a37cbc7e1f1b0e9ab60bfa25a99b73597", "ptbr": "Estou curioso para ver isso"}
+{"id": "LocalText/drama_option28008123", "revision": "8c0a9d7139299540fc29e0c24c506cf6c64f2e19824e4c259c7fce5f374d7949", "ptbr": "A senhora também sabe sobre a criatura?"}
+{"id": "LocalText/drama_option28009021", "revision": "ce227ef269fd32b10ea2dc459ac6de4de097f6353841340fd7590970848c571b", "ptbr": "Oferecer ajuda"}
+{"id": "LocalText/drama_option28009022", "revision": "7f6a1469c72bcd1e9fca3a2bca23adda506c0fff01c57f23935bf3c73f93c4f7", "ptbr": "Partir por enquanto"}
+{"id": "LocalText/drama_option28009121", "revision": "83bd0bd8830d092823ce3ac38b55e1945f12ca493cf3c19a808ccca66e340fba", "ptbr": "Por que a senhora não vem junto?"}
+{"id": "LocalText/drama_option28009122", "revision": "515400044e680a41bcbf30b23bb6dc08bcd5955555944182f751280a6cb07486", "ptbr": "Eu dou conta!"}
+{"id": "LocalText/drama_option28011011", "revision": "55dae3c9e5468647ddf7de0cf0b7459fb600eefb247ff3b59ce5e1da4289a958", "ptbr": "Estou pronto"}
+{"id": "LocalText/drama_option28011012", "revision": "d3384e961d87913da57c89c2a43481bef7182bd14d6ea0809f7817edb2a92d5b", "ptbr": "Preparar-se primeiro"}
+{"id": "LocalText/drama_option28011131", "revision": "5ee4c45de23812400d9cc5eabfea9d2913358315ae67675868c126b5520fe4cd", "ptbr": "Estou pronto"}
+{"id": "LocalText/drama_option28011132", "revision": "bb87279d41510e616a65cfa7e4424512dc007a161dce500b34914829346c4d5a", "ptbr": "Preparar-se primeiro"}
+{"id": "LocalText/drama_option28012011", "revision": "b42c1c4280e98fd870c347c9345af84db16c07a16e08934e72a4e721561fb9d5", "ptbr": "Entregar o manual"}
+{"id": "LocalText/drama_option28012012", "revision": "94d7c831f961393a6c54a4f01f0a5d21c252fb95c61fdb69ec7bceec18ac4077", "ptbr": "Vamos procurar manuais juntos de agora em diante"}
+{"id": "LocalText/drama_option28012013", "revision": "7f1b6c1a16fc55ed3200dd8eae733cd5b71e08cdedc02a6152a757e01614e575", "ptbr": "Se quer o manual, dê-me um sorriso primeiro"}
+{"id": "LocalText/drama_option28012211", "revision": "a6ec3b1ad50195ab2f0278293053ddbaa7bf3fb680cc7e964a8dc2ca34528dea", "ptbr": "Entregar o manual"}
+{"id": "LocalText/drama_option28012311", "revision": "508b9eeb6ba3e0031b45dbc4621b9ae89d7a45a3524a36dad99023973201bcab", "ptbr": "Entregar o manual"}
+{"id": "LocalText/drama_option28013011", "revision": "24ed4e4ecc11bd40e8bba51dc58ae6f0b1f270f8822278a530155dc9e4a3a1d7", "ptbr": "Está me mandando para um recado?"}
+{"id": "LocalText/drama_option28013012", "revision": "e9a6fbbc2e0d65a128d5bd9650f856108de5fcf91ae67e3477d373d6e6c72390", "ptbr": "Não vim aqui achar o manual para você"}
+{"id": "LocalText/drama_option28013013", "revision": "b50568134a3dff206533c5c05efed06ca2dbf410a1023333bce01fdd1eaea19c", "ptbr": "Posso ajudar, mas você vai ter que vir comigo"}
+{"id": "LocalText/drama_option28013211", "revision": "fb95942645aa0cc39c0c5731a30b32ab6c8f1c2e0f6e2244458e659426d7887e", "ptbr": "Senti a sua falta"}
+{"id": "LocalText/drama_option28013212", "revision": "b37b9904841e3564441f6935eafb3892db81cfd4cf7b2f6ee37c081e795f9d6e", "ptbr": "Queria me encontrar com você"}
+{"id": "LocalText/drama_option28013213", "revision": "c17e9dd9fbb4717e6b791b896f59d7ba3913e5be4cac56a2c978f41780bc3604", "ptbr": "Não sei"}
+{"id": "LocalText/drama_option28013214", "revision": "bed092514315e758b9674ad7e7cd2cd319b6912f887b6db9d46cdc4fe6103b55", "ptbr": "Só estou passando por aqui"}
+{"id": "LocalText/drama_option28014031", "revision": "40336ec9e52bee9e15019f3a473745508273f342dad12e4395cae8e60adad35d", "ptbr": "O que está acontecendo?"}
+{"id": "LocalText/drama_option28014032", "revision": "4e54ebd2973021e66edd1edbc10cf552d70e2310d2a0ccad17ea2c4a93410d37", "ptbr": "Vamos achar o manual"}
+{"id": "LocalText/drama_option28014221", "revision": "5f455b39663501ccdbafa7b12e21a1330488f4cc77716ade25a07802b38f6c21", "ptbr": "Está se sentindo mal?"}
+{"id": "LocalText/drama_option28014222", "revision": "2a1c498abd66cc08e7c8c8fc3680ca5fdec1bf1e0d144a91652307cd01e330f9", "ptbr": "Você parece um pouco estranha"}
+{"id": "LocalText/drama_option28014223", "revision": "8af692da432a2f389d20dd673d74c7a5bcf6d5f669587adea564f2b1233653b7", "ptbr": "Fique em silêncio ao lado dela"}
+{"id": "LocalText/drama_option28014224", "revision": "db22b1951f51141bbf6c0f32b321761b443b52db738603e1c27ec8701f19927a", "ptbr": "Estou preocupado"}
+{"id": "LocalText/drama_option28014225", "revision": "a7286bb0def83cc07e0042400913ea42b72894cd088268a3cd44a180ccf26b3d", "ptbr": "Vamos sair daqui"}
+{"id": "LocalText/drama_option28016021", "revision": "edd4a34e7fd8ac3f2e965d6cde8f627075f7b4ac1499ad95eefcb72622a58570", "ptbr": "Precisa achar o manual?"}
+{"id": "LocalText/drama_option28016022", "revision": "2c0c746bcfc110a9d17395ff6b9758ee7adee8a33e9868bbf4268e4b97688bd7", "ptbr": "Estou aqui pela minha recompensa"}
+{"id": "LocalText/drama_option28016023", "revision": "480e902020fc0b977fc566e027811b66201dea918dbb91c929f1410512dbc5a2", "ptbr": "Queria ver você"}
+{"id": "LocalText/drama_option28016421", "revision": "34d49adb0ec9e36c540a0b54bed9e2066e53072988640b8d4aac42dabc001440", "ptbr": "Achei que fôssemos amigos"}
+{"id": "LocalText/drama_option28016422", "revision": "190bdeb274675fe50c577962fe7c82bfcc2c1e902df5c3bc0cfe9fffa0a27ec1", "ptbr": "Algo a aflige, né?"}
+{"id": "LocalText/drama_option28016423", "revision": "0271942b992d8b01fdbd41f94cad537093a2a87f9e971a4d2acc5c5466121a97", "ptbr": "Está tentando se livrar de mim?"}
+{"id": "LocalText/drama_option28018011", "revision": "71d812e13eb10eee419f35adb2cab63816a63f1e939867baa8b8abdd89583ef4", "ptbr": "Perguntar sobre a criatura"}
+{"id": "LocalText/drama_option28018012", "revision": "3bd0e16637c8a3ba78adab1b0c018085e522a84dec263748c417816521e57f59", "ptbr": "Recuar"}
+{"id": "LocalText/drama_option28018251", "revision": "c0c1f1ea44e165c515815fcd7c85fc1b241c26296095fe3d14d3ffed38edd023", "ptbr": "Então você ainda está procurando por ela?"}
+{"id": "LocalText/drama_option28018252", "revision": "d3605970a870d5d77ffc2b92d4d133594ffc5c0f76302fc56868f23113122d91", "ptbr": "Agora entendi"}
+{"id": "LocalText/drama_option28018341", "revision": "21c004903a8c08499a28df13671ae8db6dbb4b3a27d338be8f926e5ec8cfca0e", "ptbr": "Suma!"}
+{"id": "LocalText/drama_option28018342", "revision": "86450e9319e09bc9760da2c138cc901a04f149640b7aaf877db2e234a032125a", "ptbr": "Matá-los"}
+{"id": "LocalText/drama_option28020011", "revision": "3e50b04bd61bfd9dac6a6e2892a6338fbe41ca1e021c96f8c109209a30b9e8cd", "ptbr": "Quero saber sobre a demônio"}
+{"id": "LocalText/drama_option28020012", "revision": "ceed2ae620f2eac68cc0c93ed128d21cb771b4b595ca40e0dfaec940cfe2949f", "ptbr": "Por que vocês a atacam?"}
+{"id": "LocalText/drama_option28020013", "revision": "3161f92acf81c84a4fc11038d4a79a26d11e758d3dff2e6bd63215ef88bc3775", "ptbr": "Atacá-los"}
+{"id": "LocalText/drama_option28020015", "revision": "3171c779a861c8816075faf8589f79a42ae681041798369f05a97aee2a4802f6", "ptbr": "Partir por enquanto"}
+{"id": "LocalText/drama_option28021011", "revision": "5f431882757fc898294dbc64fb2e66cd33a69687cde048607cfe09da6bd68e6a", "ptbr": "Quem é a bruxa?"}
+{"id": "LocalText/drama_option28021012", "revision": "f86f62314b80d2c184db86d8df329181c77e8a2f15dd1031ca9cc0dabc4f0767", "ptbr": "Por que colecionar os manuais?"}
+{"id": "LocalText/drama_option28021013", "revision": "21b4d33d4d348eb4f5afe2ba08fe880a9286033c5d2bfe64fdeae5f8ceadae13", "ptbr": "Atacá-los"}
+{"id": "LocalText/drama_option28021014", "revision": "ced71d90544569f4b6b9db63b73c713d39f340c7275a39fd8e2f6ebcbb0da177", "ptbr": "Não tenho interesse"}
+{"id": "LocalText/drama_option28021015", "revision": "05995a0176a112c4c1f821e7ef095a0bec14d0d93d95239772a7be36ea89153c", "ptbr": "Partir por enquanto"}
+{"id": "LocalText/drama_option28022011", "revision": "63a429cd39ebad4c6d5b563323c0605e04514a9f324d95b6152aa91699f4ec0a", "ptbr": "Os cultivadores próximos estão tentando capturá-la?"}
+{"id": "LocalText/drama_option28022012", "revision": "b706da8521f373e79fa6a2a62a1ff59e2a4011949f32a5b70a0b6291ec5342dc", "ptbr": "Por que você está procurando os manuais?"}
+{"id": "LocalText/drama_option28022013", "revision": "a5f95c93109a1bc0215cbabc4b303b2cbf376f5c7c5dcd81327ace40907f5d87", "ptbr": "Há um segredo que não pode contar?"}
+{"id": "LocalText/drama_option28022014", "revision": "c570a68db9c27d3b7af07629fe55b403c2e33c832b591dcb24c69721cdb34b45", "ptbr": "Você me deve uma explicação, e eu a quero agora"}
+{"id": "LocalText/drama_option28022015", "revision": "c9ff17f4aab27cf5d88f14cf3efdfdb85cff11bce2d3191c82c535bf60a560fd", "ptbr": "Não vou a lugar nenhum"}
+{"id": "LocalText/drama_option28022016", "revision": "f6ddbdecb1c1142bc6343fb16b6c59ba7b5d0fc5e9fe41eff7cd631d3eec0f80", "ptbr": "Partir por enquanto"}
+{"id": "LocalText/drama_option28022111", "revision": "2e980d4d9842a41adbc2cf6d0b87322d789db78d17bbde0127d784bb8a57f3ef", "ptbr": "Eles pretendem feri-la"}
+{"id": "LocalText/drama_option28022112", "revision": "b65474e83107eaf1438ad2f3d324c47ecef125ad19da9df421e1974363b7c3d7", "ptbr": "Você é a bruxa do gelo?"}
+{"id": "LocalText/drama_option28022211", "revision": "0e517d1145abe4db5cb1fb03473a06cbd167884e3fbd6695c7e3222367c7a50c", "ptbr": "O seu cultivo não vai bem?"}
+{"id": "LocalText/drama_option28022212", "revision": "74b04a6405ef5e4c82dcf5cd539c7dd1f312fee6bee531de6c2244750acc992f", "ptbr": "O seu cultivo gera energia gélida?"}
+{"id": "LocalText/drama_option28022311", "revision": "e75c392623c2846b1641aff865bc4785bec66a7bfc13a28907103d8f4de58043", "ptbr": "Só quero ajudá-la"}
+{"id": "LocalText/drama_option28024011", "revision": "3dbea2fc386d6e5ac96e9197929afaab658b9b65d0688d0b0b5cc6fdb0d9a2c7", "ptbr": "Tentar cumprimentar"}
+{"id": "LocalText/drama_option28024012", "revision": "c70e4688ebbb3644272a38109634c5d3a6b7af9d22cbe0ead9a1c902501d0821", "ptbr": "Partir por enquanto"}
+{"id": "LocalText/drama_option28024211", "revision": "008317d9988c3a0e92f3f193650b3c64e13442241ab7b6bb88f0ec4d22e164bc", "ptbr": "Tentar cumprimentar"}
+{"id": "LocalText/drama_option28024212", "revision": "65d8d5cff76fe2cfbb1dbb53de5780d9522ac001a40e1eca31358a31d80664e9", "ptbr": "Partir por enquanto"}
+{"id": "LocalText/drama_option28025011", "revision": "72331f44804dc7a9fd50645b4b43303d01c89d00c5452192480dc3be090b1726", "ptbr": "Tentar cumprimentar"}
+{"id": "LocalText/drama_option28025012", "revision": "1e06fe4927b1200162a67411ad2df0dd5db345d9dd27b27784c50a721984d420", "ptbr": "Partir por enquanto"}
+{"id": "LocalText/drama_option28025121", "revision": "346dd9f6cf25d04cbd7a94e66bc77c9852a48f8f6335d6aa1e3a00c661a8e368", "ptbr": "Não é um feito pequeno conhecê-la"}
+{"id": "LocalText/drama_option28025122", "revision": "e8a15bec4c868d846041c769d338ef3203ad270ef31046443e8aed1693d65cc0", "ptbr": "Só quero ver você"}
+{"id": "LocalText/drama_option28025123", "revision": "94b2e0d3d40baa1f82d7ccced787f4537eb87c08c7856c07be269956752bafbc", "ptbr": "Quero chegar ao fundo de tudo"}
+{"id": "LocalText/drama_option28025641", "revision": "1d7a733e521b6fc160e9cd328245dfd8093c62655be991a50d09cdff6dcd414b", "ptbr": "Ficar aqui não intensificaria a energia dentro de você?"}
+{"id": "LocalText/drama_option28025642", "revision": "efca1323078aeca93558c1caeb5f47b08d181e8d376999754e95efcdfcb74848", "ptbr": "Aquelas pessoas lá fora foram congeladas por você?"}
+{"id": "LocalText/drama_option28025643", "revision": "026a8246ecbd27789ec55379599aea5c07c784bef0f00affaa9c3d80232b4fee", "ptbr": "Então por que consigo aguentar a energia gélida?"}
+{"id": "LocalText/drama_option28025644", "revision": "00a213a58d2d92711c0b8b8df7ba92bb36a655f937ab873c201d6aba86e881df", "ptbr": "Então por que você está procurando os manuais?"}
+{"id": "LocalText/drama_option28025645", "revision": "1c9b66482882e940cba6e28b26c89ad73f869972a29a23ddd0b3c8f1d9287043", "ptbr": "É eficaz?"}
+{"id": "LocalText/drama_option28025646", "revision": "c376f1625836e5f194b0ce34561db299b63c9efe8f53d0da49e21b91f824024b", "ptbr": "Vamos trabalhar juntos para achar uma solução"}
+{"id": "LocalText/drama_option28025647", "revision": "518d7c8031f8ae41a001ebe0f1fb881510c4828ce9e4e6f3b962581d93502c85", "ptbr": "Uma mente só é insuficiente"}
+{"id": "LocalText/drama_option28025648", "revision": "211b2ddac7cbca2f8c9ace6ccd51c4df107bdc5f800992ec6a1c950c6e221476", "ptbr": "Mas eu insisto em ficar ao seu lado"}
+{"id": "LocalText/drama_option28025649", "revision": "2bfc08aec5aadb4834ed02b5681f04ceb860bf80e35ad9e1a0b916b87d5dd999", "ptbr": "Então vou deixá-la em paz"}
+{"id": "LocalText/drama_option28027121", "revision": "3352d26f37686c1ab48885b2102470ef7b27ba58865d0be34ef3cbd8da3fd0cb", "ptbr": "Não posso deixar você carregar este fardo sozinha"}
+{"id": "LocalText/drama_option28027122", "revision": "7cf8743025ef054f8d395cef38e1b9533d07f65bfa345e845dadeb7e03dc307c", "ptbr": "Só quero salvá-la"}
+{"id": "LocalText/drama_option28027123", "revision": "ce63a84fbaec903029841dab759c8e9c13c5197f53dcfc4786f5a3f97fb0730c", "ptbr": "Não vou desistir, e você também não deveria"}
+{"id": "LocalText/drama_option28027124", "revision": "d23d333c96347c960b29b81bdb87096ba2af4a66fec688312b21527686a188d7", "ptbr": "Só estou de passagem"}
+{"id": "LocalText/drama_option28027411", "revision": "93a044f37ce9e35fef5e77e86f70057bde01faabd897e72c71417e8134ff2f33", "ptbr": "As suas lágrimas não congelaram. Talvez a energia não possa congelar tudo"}
+{"id": "LocalText/drama_option28027412", "revision": "420796fe77f59be34623c1ca26b80fea1fbc26aee8a09194d5fbc662653765d0", "ptbr": "Está tentando inundar esta área?"}
+{"id": "LocalText/drama_option28027413", "revision": "be91f8354418509e0ba4c7643ef5027160b376dcda8234d9eb1319014b417f9f", "ptbr": "Está chorando por uma percepção?"}
+{"id": "LocalText/drama_option28028011", "revision": "9244047dd878501f9163612ab9c069d4a99cc41730711a5a1c03b94cc903a7d7", "ptbr": "Qual é a questão?"}
+{"id": "LocalText/drama_option28028012", "revision": "9fe61f0f95da9905bd29bd181cfa93bec5fa2b131ee4907d7bff497a74c9cf69", "ptbr": "Vai continuar chorando?"}
+{"id": "LocalText/drama_option28028013", "revision": "96777ef5e04cb8106d615743d79fc8d73accbc3aa54098d3136e07727cef04e4", "ptbr": "Lágrimas não combinam com você. Que tal um sorriso?"}
+{"id": "LocalText/drama_option28028014", "revision": "b19fa32cc4a76ae2f4ab0578b6391531afee824da9fed001181b4196bdd50b56", "ptbr": "Quais são os planos seus agora?"}
+{"id": "LocalText/drama_option28029011", "revision": "2ae6a3247eeef97d1bff4c52b8f4b59387eb2dc91ef2c54cd26f1b916e0ef815", "ptbr": "Finalmente, está esperando por mim?"}
+{"id": "LocalText/drama_option28029012", "revision": "ceea224741fbc8812a0bbf404e9ba6fb65c2c000d8262eda61d5fce899254bc9", "ptbr": "Só estou de passagem"}
+{"id": "LocalText/drama_option28029013", "revision": "5232514c55ca8257752d687683d73d0c33cb80bbbee3ddd1bb194e0081a136c5", "ptbr": "Precisa de alguma ajuda?"}
+{"id": "LocalText/drama_option28029111", "revision": "6eefe39568494f50980ead3c9b8b13994ad004351a55ffb8e1bb4b1ced58bc45", "ptbr": "Ajudar"}
+{"id": "LocalText/drama_option28029112", "revision": "dcd115b7bacbcaed2212af5d0f572b834c2da06be4bfbac14c460580f950a271", "ptbr": "Partir por enquanto"}
+{"id": "LocalText/drama_option28029421", "revision": "7876ce957cd2e4a9d48a84e5311a8889d2d2505def190b911f5031e5ab2ce994", "ptbr": "O que é isto?"}
+{"id": "LocalText/drama_option28029422", "revision": "3d310aa1d74b7c1b0f5195ca34a957c978ef3248a3443c03fb91677f0a3efc72", "ptbr": "Por que está me dando isto?"}
+{"id": "LocalText/drama_option28029423", "revision": "3cc5a97f8962090d25ea3b4774d861f8520166461f49ebf203b3cce516893d80", "ptbr": "Se eu pegar isto, o que você fará?"}
+{"id": "LocalText/drama_option28029424", "revision": "06b3761198406cb8bd0b72fb250ddf0b3964b400a33f1733418a8dd9882f7393", "ptbr": "Aceitar o presente"}
+{"id": "LocalText/drama_option28029425", "revision": "f79cf2e89191be683497aafa665edc9c8e78109780cedd2e9a6b3bf9e5a2eaaa", "ptbr": "Recusar o presente"}
+{"id": "LocalText/drama_option28030011", "revision": "eb952315fd2e040f15ff4cf16ec3a9376ad43e07442cf75d741837a56e6fcf88", "ptbr": "Não vai vir comigo?"}
+{"id": "LocalText/drama_option28030012", "revision": "bac6cfb19f1944afaff03a5caf6461a699dedb0564a6166da95017df5344d7b8", "ptbr": "Eu morreria de bom grado pela sua mão"}
+{"id": "LocalText/drama_option28030013", "revision": "b91a3d3988688dfe8a1ac90f47bbfe2f7c4eb1c70fdfe964d706f925d5bf4a1c", "ptbr": "Então não vou apertá-la mais"}
+{"id": "LocalText/drama_option28030014", "revision": "912fcfc4576bc81be0ff4a9eed1bc7010f4881688e182fa11eefa7c643d0a8f5", "ptbr": "Vou entrar agora"}
+{"id": "LocalText/drama_option28030015", "revision": "88c5d7df3768d9e64bb314b07a3de1b12cb22fcf6ac764de0f2b040946a677fa", "ptbr": "Voltar quando estiver pronto"}
+{"id": "LocalText/drama_option28031011", "revision": "035ec22d4b7912e958f1ca66abbd183fc03acb349780319e9ca283525a63b0a0", "ptbr": "Os seus poderes não são tão impressionantes afinal"}
+{"id": "LocalText/drama_option28031012", "revision": "7e7e77a4006e582f41b289d9afa764f23769ca20915ef5e78cdc852b430988f7", "ptbr": "Mostrar o brinco a Shuang Ling"}
+{"id": "LocalText/drama_option28031013", "revision": "9ab749fadbf45d15c4f5d6283a4bc966040b059330cf61976b2b84dd4c797b84", "ptbr": "Bonitos movimentos. Você vai cuidar deles de agora em diante"}
+{"id": "LocalText/drama_option28031014", "revision": "219426950647c72ee94753bbf333778a51878f20be364be12ad40df9b5a89a19", "ptbr": "Certamente poderíamos trabalhar juntos"}
+{"id": "LocalText/drama_option28032011", "revision": "ebf8e25754a10b38470870c8f5ebe0c9ab267767f547a361a93a6f863314a635", "ptbr": "Ajudá-la"}
+{"id": "LocalText/drama_option28032012", "revision": "bc6bbdaf2cc92dcf625697652446caa6cf77b55f04951f0d46974689293a29db", "ptbr": "Reter a ajuda por ora"}
+{"id": "LocalText/drama_option28032211", "revision": "e1f30cc036ce62db451d8ffff710a6b76288b264b0d2a13fd2e752ddf512cb12", "ptbr": "Dar"}
+{"id": "LocalText/drama_option28032212", "revision": "47bc37d0f30d915d2c9800313dbfe3e4c2bea9ab13b269cc5549d214d322738d", "ptbr": "Partir"}
+{"id": "LocalText/drama_option28032331", "revision": "290c5693713765ad1975e1d266ee74b52f25698b83f8cf040cf3279ae898e098", "ptbr": "Encorajá-la (Pôr o brinco na criança)"}
+{"id": "LocalText/drama_option28032332", "revision": "292a30d9e72b7fefafd5005f05ae47445470973b4480aab79ec6a0da93fdba07", "ptbr": "Dar um passo atrás e deixar estar"}
+{"id": "LocalText/drama_option28032421", "revision": "d00e1e314fa90d2b4ba8b72c0b426e34f16e80de17a41f35d61d8a77381c6ffe", "ptbr": "A criança está sã e salva"}
+{"id": "LocalText/drama_option28032422", "revision": "57b69d57e02e3ca7f6c605bc89f103eaf9e9a5c751def5d76d4ebfdc0ea600e6", "ptbr": "Você não é um monstro"}
+{"id": "LocalText/drama_option28032423", "revision": "a40bdf8a1a3ce4333a45f7ef0fe1ae3638f2c65b9e1151688af19e7d76d75c5a", "ptbr": "Tenha confiança"}
+{"id": "LocalText/drama_option28033011", "revision": "19a285a86d62b676d7262bf3e6936100f4a069a989a34865b238d2789110e891", "ptbr": "Você não pode continuar se escondendo de todo mundo"}
+{"id": "LocalText/drama_option28033012", "revision": "214b6188542db397e1b353d8a6c2c72baacf5e19eb6a456f40355712388592b6", "ptbr": "A criança não tem medo de você?"}
+{"id": "LocalText/drama_option28033013", "revision": "b207d27d28e8eba531488ff6442690969c6c55612375876b26801332b3610287", "ptbr": "Oh, então você tem senso de humor"}
+{"id": "LocalText/drama_option28033014", "revision": "aaeff671da3bfcaea2c6cffeeca98db5578cf70b2e52edddda31c10efe1f3db9", "ptbr": "Quando a geada dentro de você derreter, você vai ser uma alma gentil"}
+{"id": "LocalText/drama_option28033015", "revision": "6492e3ef4399280476bc08d4eefcf71b739a30641bc7b64a00443a78af9d3b20", "ptbr": "A sua geada pode congelar uma criança, mas, felizmente, eu sobrevivo"}
+{"id": "LocalText/drama_option28033711", "revision": "0911dce31d24116c3c43bca8054f4df57cce744cec7e5e567144df8fa826c045", "ptbr": "Vamos partir agora"}
+{"id": "LocalText/drama_option28033712", "revision": "f05411cc959475bef59ce3f8462ba9592ebe27df6c1c37d7f65f17dc5ce82e5f", "ptbr": "Preparar-se primeiro"}
+{"id": "LocalText/drama_option28033911", "revision": "0842a4f06135049337970255c6189f6c7e069a825d7b5ab5b16852929f68c09f", "ptbr": "Entrar imediatamente"}
+{"id": "LocalText/drama_option28033912", "revision": "22b0635ed3e3369e872051f957a48c59a9860c6a55dc433329099e811553456e", "ptbr": "Preparar-se primeiro"}
+{"id": "LocalText/drama_option28034131", "revision": "972c3313106619b6b57a1e77f2ce51aeb09717df34097385ff8f9abafa54c259", "ptbr": "Sinto-me realmente irritado. Você me deve uma compensação"}
+{"id": "LocalText/drama_option28034132", "revision": "c31a54e51b1ec7d84fb31834af3dd4f279a2cddca2b42d14a76d3bb4a336b9b5", "ptbr": "É só negócio, sabe? (brincando)"}
+{"id": "LocalText/drama_option28034133", "revision": "e1f117ed7ff2a7e6db1e97eda4f8cab40c6d22c01aad93429449c9cc8c9c1f1c", "ptbr": "Só espero que tudo isto possa ajudá-la"}
+{"id": "LocalText/drama_option28034411", "revision": "c241abe94da59ad788b5e0195ddb525bbdfc26a488aad2ff0706365f490b50f2", "ptbr": "Segurar as mãos"}
+{"id": "LocalText/drama_option28034412", "revision": "fcef429d3e8b4462a1c383ecaab62116b3adb48d026c31360d167e0d05dfa140", "ptbr": "Manter a compostura"}
+{"id": "LocalText/drama_option28035101", "revision": "a26095b92379ab85a48032d1233a903d2581e2b65aa145c4942a9b50b048d08c", "ptbr": "Usar energia para suprimir"}
+{"id": "LocalText/drama_option28036011", "revision": "220c324bd9146e92eb92fa7adc96202d9b10b615ef7f6b82b440a23d67fa80e4", "ptbr": "Chamar Shuang Ling"}
+{"id": "LocalText/drama_option28036012", "revision": "8c0c62e711af490335bb4e79a27c8a781dc1f5ec1823df1c90b6860208ac4728", "ptbr": "Partir por enquanto"}
+{"id": "LocalText/drama_option28036111", "revision": "5792c6af403c1ca8a31f67cbbe174d69dc73d395134dd727def96f702cb1c997", "ptbr": "Você disse que não desistiria"}
+{"id": "LocalText/drama_option28036112", "revision": "05f10995843c3d1f24ade2695a92237ff70084f5353a8db640b4e93f626dffd8", "ptbr": "Partir por enquanto"}
+{"id": "LocalText/drama_option28036321", "revision": "0f505595d5acb2e502fcf4d6119294dee8b9cc403ef777a97aa8723ab030bc6f", "ptbr": "Suprimir o frio"}
+{"id": "LocalText/drama_option28036322", "revision": "581af588ec210a9cdad6790cbdae0224641478efbf651fe349937872ee321110", "ptbr": "Consultar o Espírito Aracnídeo (Oculto)"}
+{"id": "LocalText/drama_option28036323", "revision": "47c634851c50afccdb76ea6caa4ca0717858cd6efa740565a3a529f73fa4238d", "ptbr": "Fiz tudo o que podia"}
+{"id": "LocalText/drama_option28036411", "revision": "4927099e5ec7eb351fb21194e3167b47fe27d6ff3cfbe7afd38fd29038c82deb", "ptbr": "Forçar a entrada"}
+{"id": "LocalText/drama_option28036412", "revision": "c245623fd2126e1603155630bba4022cea14b6271eb61f6761491fd6e5cb1b37", "ptbr": "Partir por enquanto"}
+{"id": "LocalText/drama_option28036631", "revision": "48b2b2c0853f5b5d9e19a27cea1438f5a21bf3d7893c4d29e4cb03d60576cfc6", "ptbr": "Se você não vai sair, eu entro"}
+{"id": "LocalText/drama_option28036632", "revision": "d9433fecc1a819f99e487aa19c6e319586f0954456cc9ec84db53610b330dfee", "ptbr": "Passei pelo inferno para chegar aqui. Não vou embora"}
+{"id": "LocalText/drama_option28036633", "revision": "51889f7ffbf2b05b249ed42d528328e86b73e76b3711c3e5bc4f8c97cc7b797e", "ptbr": "Tente o quanto quiser, não vou me mexer"}
+{"id": "LocalText/drama_option28036711", "revision": "2e91896a64e4eaf0d979b9091998af03594b9d44bcc53be16a82ecc78a58493e", "ptbr": "Não vou abandoná-la"}
+{"id": "LocalText/drama_option28036712", "revision": "730569a48c8ffa12b29a6e726707d592babec2dbfce38fdb8ac90fc78f914574", "ptbr": "Se você não o quer, mude-o"}
+{"id": "LocalText/drama_option28036713", "revision": "e8d89deaad15d95c6fc5281aa0e437436c8a985559dfac0e538945aa11b44a37", "ptbr": "Então desperdice a vida sua aqui"}
+{"id": "LocalText/drama_option28036714", "revision": "c8ad4f651855456c2939341e2ea98377460d4667abb927f238d721ce6ac987e9", "ptbr": "Tá bom, eu vou"}
+{"id": "LocalText/drama_option28037211", "revision": "e7c0c823521f1221ee5bed70968f2dad99a1bcec25ecd599cccaefac45accacf", "ptbr": "Não, me recuso a sair"}
+{"id": "LocalText/drama_option28037212", "revision": "7203a7c944e4fee54dcd8780e93159b97d574cf601aa212f985f8c35471d9a49", "ptbr": "Tá bom, eu vou"}
+{"id": "LocalText/drama_option28037421", "revision": "7407d95d848b7110926bb6b2821f931822f1f35f62cf637a8e06d3671709f961", "ptbr": "Ficar"}
+{"id": "LocalText/drama_option28037422", "revision": "1f6cb3ead9d367654540fddf6d47b2427b0647a0107240d5e09c9fb5551db442", "ptbr": "Partir"}
+{"id": "LocalText/drama_option28037561", "revision": "600d4b6a2c7eebd9737a06a612f031826e6aeffa5d9911cebbf1b2634fc017b4", "ptbr": "O que houve?"}
+{"id": "LocalText/drama_option28037562", "revision": "1de9817837fa4512330c3f7e5899e8e822d791c77f4591c9105e3e11e74fc728", "ptbr": "Não me mexo um dedo"}
+{"id": "LocalText/drama_option28037563", "revision": "be53179d6325d75c60ea3de9f86370a57a181ca39fff8024aff69b92674f479f", "ptbr": "Partir por enquanto"}
+{"id": "LocalText/drama_option28037731", "revision": "1d6c42aaed8d9e3b6175653f47c79c47063c0645386355cf72267646e4a87ae9", "ptbr": "Segurar as mãos dela e guiar o cultivo dela"}
+{"id": "LocalText/drama_option28037732", "revision": "b2f83ac5f75c09b54c38e50664bd6b9fcdf74856f5bbf686608fe692a0e0f8bd", "ptbr": "Partir por enquanto"}
+{"id": "LocalText/drama_option28037831", "revision": "edb458922ff33539d0d5dda643504979f0dec49892f97433bc63c2557373d248", "ptbr": "Então vamos encarar a morte juntos"}
+{"id": "LocalText/drama_option28037832", "revision": "9d5a9596e83c7eb0d1a136cde88fa397638b60bc48ca39abe18b0994b1568aaa", "ptbr": "Não vou abandoná-la"}
+{"id": "LocalText/drama_option28037833", "revision": "02033b263de984007b1f9e950e8f9f68cd7ef450448e4f5fc12cb052a324addd", "ptbr": "Partir por enquanto"}
+{"id": "LocalText/drama_option28037921", "revision": "f4b2b9e693f98b7d379797dd31950c0043a14b630f3c702ecb0e8da17ab6d420", "ptbr": "Dizer a ela para manter o foco"}
+{"id": "LocalText/drama_option28038041", "revision": "f25bf9e1739dabf52b7ecc0f6c391018c4fbc6ff299b9eccaef02180d8e9bee8", "ptbr": "Dama Moradora do Gelo"}
+{"id": "LocalText/drama_option28038042", "revision": "f864ac8c31681865e29cb19db5caddcde365fff42f283b02b5aa8a007605d64f", "ptbr": "Uma transgressão acidental"}
+{"id": "LocalText/drama_option28038043", "revision": "0ae13b637c3ab8b5e9d3335aabc686c470778701d39d6fc6b247f1b4bd725899", "ptbr": "O motivo de descida aqui"}
+{"id": "LocalText/drama_option28038044", "revision": "15344a68601d87f358e49db614659cc39f7abe4f317fd8f8589a75604fdacaae", "ptbr": "Recolher-se"}
+{"id": "LocalText/drama_option28038411", "revision": "55bdf1af3a71cc16a05b1dfa7c09c2cfc1bb034ddab68dca766e0325b7e065b5", "ptbr": "Recolher as palmas"}
+{"id": "LocalText/drama_option28038412", "revision": "5e91121b2af4bf9a378b3f1bf17e1a70ad54eab6fc53bf55dc1419623c4c9d80", "ptbr": "Segurar a mão dela com firmeza"}
+{"id": "LocalText/drama_option28038751", "revision": "da7450be764e87719defe985d45ef205e90ebc79e95702ed2243ed80a0319141", "ptbr": "Você é aquela mulher de cabelos brancos?"}
+{"id": "LocalText/drama_option28038752", "revision": "7d50e409711f01131f8b3b77fb39022b6f79a2da6caee480560809d17ad27015", "ptbr": "Você foi julgada?"}
+{"id": "LocalText/drama_option28038753", "revision": "becaa6a11436d3a3b5f31eabb13fd3fb5b2a96c72ff95c34699ce258a2006de8", "ptbr": "Diz que derivou pelo vazio?"}
+{"id": "LocalText/drama_option28038754", "revision": "50c37b0c74099eed7940da44a3237a85fd9584f632aa7db95f7ce92714f1aa15", "ptbr": "Por que a energia gélida está no seu corpo?"}
+{"id": "LocalText/drama_option28038755", "revision": "02faa4de17538134354cb718f21f209778f309d91ccfdeb1cad896506bec8906", "ptbr": "Qual é o propósito seu ao buscar os manuais?"}
+{"id": "LocalText/drama_option28038756", "revision": "d53a4d4a6ec61b80c57f03d44ac483696aef4bb2bfe101c521db76d5b77e3e95", "ptbr": "Por que você permanece nesta terra desolada?"}
+{"id": "LocalText/drama_option28038757", "revision": "6306136be25a2332c8a73388dd1b6b3f2b1d6facf2318a64d0d8fb714d82a182", "ptbr": "Você é quem é, e isso é tudo"}
+{"id": "LocalText/drama_option28039431", "revision": "5662b486e461e9d51933ed18a6ea63a20d22d7b4e9c88c07dcd230ba1ed91441", "ptbr": "O passado está escrito na pedra, mas o futuro ainda está por ser escrito"}
+{"id": "LocalText/drama_option28039432", "revision": "efd7fbb9f8c2ea459a398de7b010a0e7f6e8793c084713630a67db5f04d38f1d", "ptbr": "A energia é parte de quem você é. Não precisa rejeitar-se"}
+{"id": "LocalText/drama_option28039433", "revision": "930d122e4ef3758311293e35e5b6d55adb522b522ac6c4f7216ceaff0c2bb5fa", "ptbr": "Se eu quiser vê-la, nada vai me deter"}
+{"id": "LocalText/drama_option28039511", "revision": "c7cd303b9fe6264de844b682f891e3efa6d191813372a982e221c04e911ce8cd", "ptbr": "Se você desistir agora, tudo vai ser em vão"}
+{"id": "LocalText/drama_option28039512", "revision": "a739e2c519877abea6b7cb7a00e1a852b6a7896fa6def02d38fce8b6273867be", "ptbr": "O rompimento não é a busca constante sua?"}
+{"id": "LocalText/drama_option28039611", "revision": "225bb3535688094774a4b468f6662adf70cb1dec63ab63010b532ff125f515a8", "ptbr": "Pare de choramingar!"}
+{"id": "LocalText/drama_option28039612", "revision": "43e91f1288a8786a30e4389f50d15ec69b12e13e7cf50b7d18dbda6872eb0ebd", "ptbr": "Que bem faz um derrotismo constante?"}
+{"id": "LocalText/drama_option28039811", "revision": "3949f6a3e67176ab081f9926886ef78d85b0e24cda54cd2fbd62b73537a01748", "ptbr": "As falhas suas não diminuem as virtudes suas"}
+{"id": "LocalText/drama_option28039812", "revision": "57156079efc9cce80ddb0c11ea31b4976590dae31c961510e7378790f10eb488", "ptbr": "Aceitar as virtudes suas significa abraçar as falhas suas também"}
+{"id": "LocalText/drama_option28040111", "revision": "79b2aa6c3dc8a6c09b4c8778d205206edcc6cd4f0ef904f71ff4c7d3df279d7a", "ptbr": "Vou achá-la mesmo indo ao fim do mundo"}
+{"id": "LocalText/drama_option28040112", "revision": "31b9371077e16a24980767c09fb15b722e08d3c32a9f5257917d57646aea7ba2", "ptbr": "Acha que pode escapar de mim?"}
+{"id": "LocalText/drama_option28040411", "revision": "aca79baca437981e26497c33a9e2135d716f165aadfc59e956bfeb6d40899d17", "ptbr": "Se é pelo meu bem, por que não continuar se esforçando?"}
+{"id": "LocalText/drama_option28040412", "revision": "4db1f3c4e6375ededa15da5f7f1d686f6de0159a167fe5009811a852b7fec45f", "ptbr": "Você só se importa com aliviar a consciência dela. Quando você considerou a mim?"}
+{"id": "LocalText/drama_option28040413", "revision": "1b5e6bfd8f721f564a52253d94d23400f7106184de820d984fc862e2d8f1a491", "ptbr": "Todo mundo se esforça a qualquer custo, e você não é exceção"}
+{"id": "LocalText/drama_option28040551", "revision": "f5b8b7e4727578102ae3b9714a220f19460a0668aedc2c60823de21fc9c93514", "ptbr": "Se você precisa de alguém em quem se apoiar, estou bem aqui"}
+{"id": "LocalText/drama_option28040552", "revision": "a4db115523a2215be93cd43f664d5195beb29aa3da5e41f18d89184a627c5d54", "ptbr": "Você não precisa manter aquela fachada gélida comigo"}
+{"id": "LocalText/drama_option28040553", "revision": "5050bc4e6afcd8f16116c043f8c52b0504918b6a01d54da4745953e06e39cdc5", "ptbr": "Se o fardo é pesado demais sozinha, vamos carregá-lo juntos"}
+{"id": "LocalText/drama_option28100111", "revision": "b90b4c794f917b2e45b0563a65c5d1aac9c678db2d2276d98e5f81a1d059f8de", "ptbr": "Alargar a entrada"}
+{"id": "LocalText/drama_option28100112", "revision": "90ccf3a1150de57b303349f1d120bd1a453535b8f30b208ddc8e09f5a4854a86", "ptbr": "Usar Geomancia para quebrar"}
+{"id": "LocalText/drama_option28100113", "revision": "0519b151fa3efdf312a82b124cfeeeb6c2e8d82436e6c37d0e06d57bae61b435", "ptbr": "Partir por enquanto"}
+{"id": "LocalText/drama_option28100221", "revision": "423505e9e714d436c525ea896d8780f60a770c0edf18fbe84642ef7949cab230", "ptbr": "Mas fui eu que abri"}
+{"id": "LocalText/drama_option28100222", "revision": "46cfefaeb94a7fc6b216629f40376de60186c146677452a198e0ed9cf13f9e2d", "ptbr": "Oh, e daí?"}
+{"id": "LocalText/drama_option28100223", "revision": "93057ab863226154d7a8572ead5f00ac3b5b27070a9cb704672f3dc6385315f3", "ptbr": "Tá bom, não vou entrar"}
+{"id": "LocalText/drama_option28100224", "revision": "21fa49f0577afec154317317927af09b24b9c35ac8152c2c38b931b217e6dcb1", "ptbr": "Você disse que a descobriu"}
+{"id": "LocalText/drama_option28100321", "revision": "28f13a3d0d9cda3815adb70f5375aae41e47070ad4389a658a559a6b97169b96", "ptbr": "Tá bom, é justo"}
+{"id": "LocalText/drama_option28100322", "revision": "15d96dc5bfbb08061bc6412797c6c5c6e1039da3dbc47a1af725f7cac3b057c6", "ptbr": "Oh? Estou disposto a correr o risco com você"}
+{"id": "LocalText/drama_option28100323", "revision": "3989b0c7420faa4cd626497f88be8cd710484198a11125d8d3b7cb8e9d8e0be6", "ptbr": "Mas não quero que você entre"}
+{"id": "LocalText/drama_option28101131", "revision": "6bce287ab8c267647cbc53efcc1f9dbd930baf52fdd393f1e7ee2cda702a74f8", "ptbr": "Dividir o espólio?"}
+{"id": "LocalText/drama_option28101132", "revision": "772353f4643701c5761641326756324c58285aaebb491792fd99e93843b0684d", "ptbr": "Quanto pretende me dar?"}
+{"id": "LocalText/drama_option28101133", "revision": "95598a7853c1153d1d50346076eee7f90ad91a58647ba5a16bfe18896acd9e8f", "ptbr": "Quero tudo"}
+{"id": "LocalText/drama_option28102131", "revision": "e449f3940ee3acc7decd987087c1820811adb60a05d2ef49e1f7653c6e787e9b", "ptbr": "Entrar"}
+{"id": "LocalText/drama_option28102132", "revision": "3aac4f227a395cb43597dd43c952baaca7fb956a35ef4df01f6a4dc9c2147e40", "ptbr": "Partir por enquanto"}
+{"id": "LocalText/drama_option28102311", "revision": "c39f1e2929c86070e8d9ba45b5721a78134bc3ba694fa7f3117c06fc30688d61", "ptbr": "Livre-se de quem?"}
+{"id": "LocalText/drama_option28102312", "revision": "03242d799f6bfa295edafca6ff5991e207634f6634d8fc38f32b1fc1dcc94478", "ptbr": "E a outra pessoa?"}
+{"id": "LocalText/drama_option28102313", "revision": "4bb81ef41604659e843fd425ac197dca920127e1e2930bd595dc36fa3a053dd2", "ptbr": "O que são escamas de dragão?"}
+{"id": "LocalText/drama_option28102314", "revision": "4583a11ef11270cc8ff6a04b88801d6b1080782d8db29de1ada1337a053031a4", "ptbr": "Encerrar este assunto"}
+{"id": "LocalText/drama_option28103111", "revision": "cbb784266b3b2cfbf2946f273a780b6e0bb3486f71cd1c175c3e53f22d9bd833", "ptbr": "O que está acontecendo?"}
+{"id": "LocalText/drama_option28103112", "revision": "aa2eaa2dd3c2513b222d9f1a75ad7fe3e50402e57a591f807ea27b2a899044b5", "ptbr": "Ir investigar"}
+{"id": "LocalText/drama_option28103251", "revision": "7962a7703ae4d562c58ff644fd8ff7eebc35ca3a41984940b24ed819a19ae6e3", "ptbr": "Moças não devem beber, né?"}
+{"id": "LocalText/drama_option28103252", "revision": "8765233451dcccea39a5c7cc981f8048597970911f21acd2c4d40d1161e1cc6b", "ptbr": "Concordar em resgatar"}
+{"id": "LocalText/drama_option28103411", "revision": "9186004416b079b8aef06419740ec97633671712cffd6cc5632f3f4f3fa25f74", "ptbr": "Oferecer Pedras Espirituais para entrar"}
+{"id": "LocalText/drama_option28103412", "revision": "786ad2024c9f8344a59e649428d88c37090d9864c0e5066a42101c6f30a1cef6", "ptbr": "Partir por enquanto"}
+{"id": "LocalText/drama_option28103671", "revision": "1734d0cca760dc7fe5644719cb08a24f63708579cdd28ce1fabeb57ab072ff2f", "ptbr": "Acalmar-se um pouco?"}
+{"id": "LocalText/drama_option28103672", "revision": "6854c431bc43222430754099061a92099604feef7c3f5546bd8de3d56c9a1eb8", "ptbr": "Podemos conversar sobre isso?"}
+{"id": "LocalText/drama_option28103673", "revision": "f7b160edd7d038b3e7742101a4df1246f86c1a1120f91af84f49fc376635046c", "ptbr": "O que está acontecendo?"}
+{"id": "LocalText/drama_option28103741", "revision": "5113a029f54781fe5d719bf53c92e5c9dba4a0f476bf3b8296683a0612db215a", "ptbr": "Proteger Ao Yao"}
+{"id": "LocalText/drama_option28103742", "revision": "4f06916be49a86c40fd0f23e9f6b5f9990deef818956f9661281764d0a60fcbc", "ptbr": "Liberar energia contra o cultivador"}
+{"id": "LocalText/drama_option28103821", "revision": "fe37a8bd9bda79af658cc561d0b36eb361ca80d8e626dfee31c753c05b0eed74", "ptbr": "Ele chamou você de demônio?"}
+{"id": "LocalText/drama_option28103822", "revision": "cb03830241f0abae0bc91bb07f74e875ea855e8e0b99e94b8e4d086907cbb813", "ptbr": "Conte-me o que você pegou"}
+{"id": "LocalText/drama_option28103823", "revision": "d54c05c31d92f40cd1df890662463b42d36c967d3fa676107e6c5198f23862a9", "ptbr": "Vamos sair daqui"}
+{"id": "LocalText/drama_option28105041", "revision": "e6536fab1308579d2c00e4d436e4407dffdbdda95a2c6d3261c9130eace333b2", "ptbr": "Entrar"}
+{"id": "LocalText/drama_option28105042", "revision": "f1e13d1d999ec3659fc07aa07385ae25fcd862592f75d1f01e7c08d884bbec28", "ptbr": "Partir"}
+{"id": "LocalText/drama_option28105211", "revision": "2fcc00518423a836ab059a85a14c0a32441984cdd6aef6fff2d8a1e19f6f8e54", "ptbr": "Onde está a pessoa que ameaçou você?"}
+{"id": "LocalText/drama_option28105212", "revision": "a94b2c6c7a10373a2f9058d418e9075848ec4b975133f22ce4a289aa7d2b9d22", "ptbr": "Derrotar a Carpia"}
+{"id": "LocalText/drama_option28105611", "revision": "58a796eef30f14ad6ca9366e5168a0db7271d1d1c15989b4fcba3fe817fa7240", "ptbr": "Só estou focando no meu cultivo"}
+{"id": "LocalText/drama_option28105612", "revision": "8d87dc3d013bbebfbbf46381a5eb33cfd9dee3c7d8fb23de547aae71dfc27d65", "ptbr": "Qual é a do negócio?"}
+{"id": "LocalText/drama_option28105811", "revision": "a91de65cd544b7e60635004779674201eca9c6951ea939a9d0c778a110a4390d", "ptbr": "Entrar"}
+{"id": "LocalText/drama_option28105812", "revision": "11c0049b69d3001ac84544b01d14556990e02434998d1d2805830675bec6372c", "ptbr": "Só um momento"}
+{"id": "LocalText/drama_option28105921", "revision": "36123d3be4c2608181198a3548d7fb4ebf90b69f5d8cd0dd96e78d390893f3db", "ptbr": "É seguro aqui?"}
+{"id": "LocalText/drama_option28105922", "revision": "23c2a8d4233fcf70276151981a8399a19ae70b4c62acc53621a58fccbfc80412", "ptbr": "Está ferida?"}
+{"id": "LocalText/drama_option28105923", "revision": "f29f29ec244d8dcf1ec2e92b1197c75da9245421d60ed7539486f2820adaa544", "ptbr": "Relaxar um pouco?"}
+{"id": "LocalText/drama_option28105924", "revision": "3f0ab69b6294b6a9e480bc2130677c88cc426f90ac561df4b0d653cd83bb6f4c", "ptbr": "Qual é o esforço seu por trás disto?"}
+{"id": "LocalText/drama_option28105925", "revision": "0b7bafada6a425c8cd068ba483bae62b71ac30cebd8e7169d5e109a25eb4d518", "ptbr": "A que lugar bonito você se refere?"}
+{"id": "LocalText/drama_option28105926", "revision": "6d9fe1553bb26a9274b7d147c9a78983051b371e7964dc04d848d9f1f914da7c", "ptbr": "E o tesouro?"}
+{"id": "LocalText/drama_option28105927", "revision": "17eb2816d0ad65c0a76f8fc3eda5501d46aec52b2d946152ce526c0489c79ee0", "ptbr": "Dar uma olhada ao redor"}
+{"id": "LocalText/drama_option28106611", "revision": "dc5fdadaa067453fa698c4fe57ec13ad0ef666d18e47f6a8db6b4274fcbac2c2", "ptbr": "Jogar Go"}
+{"id": "LocalText/drama_option28106612", "revision": "c957213afa3c2ce9a72d79aa84c12746ca887c862a1a41bf929425ff322c808c", "ptbr": "Debater"}
+{"id": "LocalText/drama_option28106613", "revision": "54513e656198fba6522a082d2178509525b55f6fe906d43c281b6258b32387bf", "ptbr": "Apreciar o Chá"}
+{"id": "LocalText/drama_option28106614", "revision": "fc9b4a60ae92289253839ca523b957dd33051e4f8ed9f2666bb0641b00110005", "ptbr": "Esperar"}
+{"id": "LocalText/drama_option28106711", "revision": "1fe8ebd95ed87400949a37c12b17341c6e29ca31f637bf70fd0c19d61a633a86", "ptbr": "Render-se"}
+{"id": "LocalText/drama_option28106712", "revision": "f7b721fc939f544159a5d7af35e5939fe77155b5366a9d03aa612447a6872b8e", "ptbr": "Fazer um movimento ousado"}
+{"id": "LocalText/drama_option28106821", "revision": "468edf2f24da57e4fcea03bf1af43c6a77af743116a2a37e40390d4bedaa4e85", "ptbr": "Bonito"}
+{"id": "LocalText/drama_option28106822", "revision": "a121e89afc2ca96a6c7f43f7b354587855585e29228bed02bffab00850484873", "ptbr": "Você está mais bonita"}
+{"id": "LocalText/drama_option28106823", "revision": "002e3966d7dfabc845869f671c00c8e9dcb547a4db3337ad59254bd309f719c0", "ptbr": "Parece um ponto de encontro"}
+{"id": "LocalText/drama_option28107211", "revision": "3213cf1c49c9f491b4cb72efe21680f1187980f430feccdd3adcc05b96e3d4bc", "ptbr": "Melhores amigos se reencontram mesmo além da vida e da morte"}
+{"id": "LocalText/drama_option28107212", "revision": "8cff4eec569b241a10a6ed9862a231565caabf219ab87275222714c297d14ee2", "ptbr": "Depende de onde o amigo está"}
+{"id": "LocalText/drama_option28107213", "revision": "5999710a8c1366f99d95cc2063cd8e29c18afdd39ed9f4ae18f83fd952dc1081", "ptbr": "Vamos seguir o arranjo do fado"}
+{"id": "LocalText/drama_option28107214", "revision": "f2cc8ec6b791c4fa2626c4f6231782aaba578782635f1c7bf49898d48411be2b", "ptbr": "Fico sozinha, sem buscar reencontro"}
+{"id": "LocalText/drama_option28107911", "revision": "ecdbb36d1d234ff4ed34dc7846a3965443b3f47e3ce666d61d88ded1e9927d2a", "ptbr": "Ver as flores"}
+{"id": "LocalText/drama_option28107912", "revision": "611c380ccf2456caadec6f99007e6c98881f159f76e22efe0cbd61211e178519", "ptbr": "Treinar"}
+{"id": "LocalText/drama_option28107913", "revision": "8a4d3553818ae182d7f91db96fae81229b6dab0941556d5bcdaac3c83d4600cd", "ptbr": "Bater papo"}
+{"id": "LocalText/drama_option28107914", "revision": "205919a10c056008c887f861b1c0d8b47d074e16c9e571d393a86608f2374055", "ptbr": "Cultivo Dual"}
+{"id": "LocalText/drama_option28108421", "revision": "3f2fadd8672c8580a1314711615bde73f0d78f4721ab320cd1131e625083b6f7", "ptbr": "Está se preocupando com algo?"}
+{"id": "LocalText/drama_option28108422", "revision": "cf2fc448ef134b41cce2c0e8700b2cb8b84cb3a09e8d4105e990db20b5c40716", "ptbr": "..."}
+{"id": "LocalText/drama_option28108751", "revision": "2481b19cc059ce0adb16443cb3d4ef6f5c86e6d2bf05e365103d89a6aa732071", "ptbr": "Apoiá-la"}
+{"id": "LocalText/drama_option28110021", "revision": "0ff13cc81d1d4b7f1b4f86211e0717feb216a086cb40ece3dea5ab2c3ddfa383", "ptbr": "Sentindo-se melhor?"}
+{"id": "LocalText/drama_option28110022", "revision": "36b8af2ffe5320876471dfc90f95572fb385a29431812142b5bf140ad278a6f8", "ptbr": "Vi você na piscina naquele dia"}
+{"id": "LocalText/drama_option28110023", "revision": "f38e1c56a38bd2e123e95f913c482a2dd292b1535c97998cd40cb44460ba8f10", "ptbr": "Saindo para achar um reino místico?"}
+{"id": "LocalText/drama_option28110411", "revision": "a6f674fd5460d8bc3361cf5c2f0a99b1a1eaf82f1762a54d5e766dc6874f074d", "ptbr": "Estou pronto"}
+{"id": "LocalText/drama_option28110412", "revision": "682bb5a05a0ba3a6eec3fa32da9e6c4546748e93e037edc435ccf5cce1861d84", "ptbr": "Só um momento"}
+{"id": "LocalText/drama_option28110511", "revision": "fe0c297f405976aec8b2d5897c2d15c89d9715635e7194adf0f0f5ac8f962830", "ptbr": "Você entendeu errado"}
+{"id": "LocalText/drama_option28110512", "revision": "2e54e727b410ec6286383e905418a644857ab121d495a58bff8fd6b71ca86607", "ptbr": "...Vamos derrotar os nossos inimigos primeiro"}
+{"id": "LocalText/drama_option28111081", "revision": "6d0140ddf2a4ff085c1f2691bb12c8af9f35926f18badbe654f26ff49f718136", "ptbr": "..."}
+{"id": "LocalText/drama_option28111221", "revision": "54e3899d4c9ac062c2ee8c351ab1aa466465543f3715dccfaf1cf966b847e720", "ptbr": "Não vou abandoná-la"}
+{"id": "LocalText/drama_option28111222", "revision": "5025cf2219d2a5d85633c11c37888aa1724e4d57b3e07298532898f99201ae29", "ptbr": "Excelente!"}
+{"id": "LocalText/drama_option28112031", "revision": "eaa22b4f17e95ff723cc9aba2d166c68343617d5610b27e6fc7e767c931bc530", "ptbr": "Está escondendo um segredo?"}
+{"id": "LocalText/drama_option28112032", "revision": "68e199a0a55be3b41f9f4f22017a62cc0ad2ff1e0cbd52509c6ab1ca070250c6", "ptbr": "A ação mudaria alguma coisa?"}
+{"id": "LocalText/drama_option28112041", "revision": "3eebe4a20010d818f4b95cfe0ce86a12e6c9d5b4f83217815e0f1617a8662407", "ptbr": "Achei que fôssemos amigos"}
+{"id": "LocalText/drama_option28112042", "revision": "17650ed83f57416b9e74c7e53449bc2f94d53025090cbc0bee32ce34785fe183", "ptbr": "Fiquei sem saber. Agora que sei, acabou"}
+{"id": "LocalText/drama_option28112043", "revision": "9d0c5301fa3bc83ed46d0d78f23b4469d8f33506d2f9d826b8c3d50608db570e", "ptbr": "As suas cores verdadeiras estão aparecendo"}
+{"id": "LocalText/drama_option28112511", "revision": "d6f5595455eb031e56184184ce41ae62717b1346636788ad2af7952b945e5f65", "ptbr": "O que você é, de fato?"}
+{"id": "LocalText/drama_option28112512", "revision": "3bb354190a87ef216a6c1da7c69b25daec9821f0fc662d0f560f4f7c101a0bf0", "ptbr": "O que quer dizer?"}
+{"id": "LocalText/drama_option28112513", "revision": "4e87ea9787bd42a98905de63ed6f05a59f9f8918e54382f9768b431b0ee1add5", "ptbr": "Como você chegou aqui?"}
+{"id": "LocalText/drama_option28112514", "revision": "9fc24324bca5d87b3650e0f868a61a01bd5d54be18bdc4a2bb49fa7ffc9fc96f", "ptbr": "Por que você desmaiou antes?"}
+{"id": "LocalText/drama_option28112515", "revision": "c6f1ee9904d9c2f59d230f281018da5f3a294ddd31093dbc267e6043c4c8169c", "ptbr": "O que acontece se o corpo não conseguir se adaptar?"}
+{"id": "LocalText/drama_option28112516", "revision": "beb3c64f614af7134a82693a6e552a7e2e47438c3dfa5eabb28e5dd2adc081de", "ptbr": "O que podemos fazer a respeito?"}
+{"id": "LocalText/drama_option28112517", "revision": "0c6aa2e7b1c926dd024db990d0c20568ac658ee2aa43f26fbd6ad6b7a62e2fa3", "ptbr": "Você precisa achar um jeito de voltar imediatamente"}
+{"id": "LocalText/drama_option28112518", "revision": "d4e297e5e3592cef2718afc6e8440c302a657f95b6c9968944cd6ca67b594e7b", "ptbr": "Não preciso saber mais. Descubra as prioridades suas"}
+{"id": "LocalText/drama_option28114011", "revision": "2160eb613717e7f762da2918a4e2a8d6e9a487887d91e42f66b6703c5c1b6bf7", "ptbr": "Conferir a tábua na escrivaninha"}
+{"id": "LocalText/drama_option28114012", "revision": "683df5ac0a32f98bcbfb410a6b8529997313802ad16ee0f87c68174606f5d739", "ptbr": "Conferir o esboço peculiar"}
+{"id": "LocalText/drama_option28114013", "revision": "6c9fab341ed2d0fbfd3b6b3ed3f779824b4c1f9e2a476954dd90c7429c001aff", "ptbr": "Conferir o desenho na margem"}
+{"id": "LocalText/drama_option28114014", "revision": "0d6cb5352c55354c68667c4339795168be2030170df9e4f5f1034d867e6a97f6", "ptbr": "Não conferi-los"}
+{"id": "LocalText/drama_option28114411", "revision": "4b730421ca1f434a0e22a4f6b612f2d37f5339f87170cffda5e3cb1076ac46b1", "ptbr": "O que é a tábua de estrelas?"}
+{"id": "LocalText/drama_option28114412", "revision": "2aa261bbaf3b3e90fcc8eddd64c9a4876b980e41a6e55486d47e11389471a756", "ptbr": "O que é este esboço?"}
+{"id": "LocalText/drama_option28114413", "revision": "43745ca3a17e72f4dfd0e8bd2538fefdd4cd96b570d1173ede29222bb353e775", "ptbr": "O que é esta imagem?"}
+{"id": "LocalText/drama_option28114414", "revision": "aef28b633183d366aa73d6ccf192b429454743de8e3c87e803a93dcdaa974a57", "ptbr": "Quais são os planos seus?"}
+{"id": "LocalText/drama_option28114711", "revision": "e8acaffb753b592b3fe63e00772683b556e0834ebe8ad131f8e4a7b6b3bf36fc", "ptbr": "Então o que é?"}
+{"id": "LocalText/drama_option28114712", "revision": "876648d98fb0aca8e004444e40031b8e8d02e3aa916896a232b1cceb9d066501", "ptbr": "Parar de perguntar"}
+{"id": "LocalText/drama_option28114911", "revision": "ca31d88543b174285b612c9abd39b4253a5054b8a2a7711307d1f4ec8321864e", "ptbr": "Vamos"}
+{"id": "LocalText/drama_option28114912", "revision": "f560be40641fc198610baa34b27dbd6f288106b3f6b5974dc0ab547e29d6d3b4", "ptbr": "Estou ocupado demais agora"}
+{"id": "LocalText/drama_option28115011", "revision": "df286847e387e6e16e1335d81f64d2a28528c83875893bf2bd2ccdaabc4dd46e", "ptbr": "Entrar"}
+{"id": "LocalText/drama_option28115012", "revision": "aca0ed654333735c790ec2b953b10ccd1acc192f7a3bab2d099e9affec7f399d", "ptbr": "Preparar-se primeiro"}
+{"id": "LocalText/drama_option28115121", "revision": "64c729ed6db15f2c2d9255ac5efcc742f87b0960b033d0a6d9451d4c09e176a9", "ptbr": "Nenhum monstro aqui"}
+{"id": "LocalText/drama_option28115122", "revision": "807a3ed6a3ab0a0a5cbd9ad2b3965ac02981037fbd7d17ce3e1961fad1b9626b", "ptbr": "Não estamos aqui por diversão"}
+{"id": "LocalText/drama_option28115311", "revision": "6c5ad3b01d18c19facc462b02de7bd88f10feb4c01c518009c2ca050dc292532", "ptbr": "Não estou aqui pelos tesouros"}
+{"id": "LocalText/drama_option28115312", "revision": "6ebd273a73c2fc4b3f885ec2dd3d6dde5e1e06915848e41f3455b7f811e63875", "ptbr": "Você vai morrer"}
+{"id": "LocalText/drama_option28115313", "revision": "68f1628896ca63b6f524725819af992254586fd5606400b631b136f2f4319111", "ptbr": "Você precisa voltar"}
+{"id": "LocalText/drama_option28115751", "revision": "2e449cea3ff31cfb9117ce33957b1ab369ffafc5ea585bc9d7d12cd7953e2e50", "ptbr": "Não entendo"}
+{"id": "LocalText/drama_option28115752", "revision": "b9c6727e909d14ae86ac559ab5dcbad2d8b35a9c1bc471aedd0603117776b4c3", "ptbr": "Isto não vai acontecer de novo"}
+{"id": "LocalText/drama_option28115753", "revision": "4a76a420ea0345faef56b1f95b0bafbb7073a96ad76457d764cb8833c10dac8e", "ptbr": "Enquanto você estiver feliz"}
+{"id": "LocalText/drama_option28116311", "revision": "3a21b31b5f25779a00eb3829fdcd599cff0206afdfbb72d3f2dfd5579c985557", "ptbr": "O que quer dizer?"}
+{"id": "LocalText/drama_option28116312", "revision": "b105ab1530aacfc6372213d0225fd5ec0bc25fc0d67e22d6a7f361ef9c4f2ae6", "ptbr": "Entrar"}
+{"id": "LocalText/drama_option28116313", "revision": "1f1a75599ea0760c277bd71c8fb90d7094d1e51e710cf37d2dce2ddb966f1373", "ptbr": "Partir por enquanto"}
+{"id": "LocalText/drama_option28116521", "revision": "45046d15831f018b73921c8ee33c1f6042792376ee1ce3bc698a81c296929ff5", "ptbr": "Por que está aliviada?"}
+{"id": "LocalText/drama_option28116522", "revision": "d73c9e2586902d74a3e6808034e4c98472727effc370a7a09b63b5f2f7f0aac1", "ptbr": "Deixar este lugar"}
+{"id": "LocalText/drama_option28116831", "revision": "68ec668dc482138c7c4a7987ebd04c0020223f7757d0771e6519e0bc39a1531e", "ptbr": "A sua saúde está piorando"}
+{"id": "LocalText/drama_option28116832", "revision": "aae7a33e127bd092b6e2e2c42f5d17b50b29599638e92ff238fb8cc49f017cff", "ptbr": "Posso fazer reconhecimento por você"}
+{"id": "LocalText/drama_option28117211", "revision": "ff81c2cb498f3df4d6f9af4f7a3c179939fd15ed4e379728bf1f9883e0509f92", "ptbr": "Você não pode lutar"}
+{"id": "LocalText/drama_option28117212", "revision": "539ecd3dbba66e79ed312b023023a864a42d6d6bd8d6e50835c543859e8f923e", "ptbr": "Entrar"}
+{"id": "LocalText/drama_option28117213", "revision": "57f9df4a73d4ec2048a9b3e1a92222acc4f77fd6b9738e6fee13d8f6fbbf1549", "ptbr": "Só um momento"}
+{"id": "LocalText/drama_option28118221", "revision": "4d62babc1dea69a3d193e4f07e684df7996e024427736df1e88854db88b664f8", "ptbr": "O que está no lenço?"}
+{"id": "LocalText/drama_option28118222", "revision": "0ece9be929bfcc5ef69ed2eb1fbff83c4ccbdaef9643a930027fc14b9879133f", "ptbr": "Esteve fora o tempo todo?"}
+{"id": "LocalText/drama_option28118223", "revision": "8eafb4cd9d83851b57d63352d8cdff6358d238b0d04d93724939c7a2936ba819", "ptbr": "É hora de voltar"}
+{"id": "LocalText/drama_option28118611", "revision": "ad45e20f0d07d54f6df0e04631d01d0d29ca5afa793f32e5e8492a33b4a62a93", "ptbr": "Entrar"}
+{"id": "LocalText/drama_option28118612", "revision": "0cfaa2f60f0e7e834e47251f4dcfc86b6d03a61cf706ffc6919a38b6242d1bb2", "ptbr": "Só um momento"}
+{"id": "LocalText/drama_option28118831", "revision": "bf4b53a7bd43231e7ce1fca934c7d2bbb42ecf3f8b47c7de40fbb5bdfc5dabaa", "ptbr": "Algum outro problema?"}
+{"id": "LocalText/drama_option28118832", "revision": "3fbb95c4f70c3de69e99efdd400b862dafed01c05495dec3f47e4ae9fc00782f", "ptbr": "Por que você demora aqui fora?"}
+{"id": "LocalText/drama_option28118833", "revision": "ae2a07f84c8ae0f5be9e88fa51671f1cf27f91b2394bf88cc7b8d9af1d1b1432", "ptbr": "Está cortejando a morte?"}
+{"id": "LocalText/drama_option28118911", "revision": "38381ee2ee1ecebb85d18d59dc64e511611ffda4b90ce487b53525fe9fe16b41", "ptbr": "Por que não mencionou isto antes?"}
+{"id": "LocalText/drama_option28118912", "revision": "09210d5dd193747831df02d20c269915785b7023ebe9a523af833388ff078599", "ptbr": "Vamos achar um jeito de resolver isto"}
+{"id": "LocalText/drama_option28119111", "revision": "1292312aa77e35ef74795988ba19d5ffeb1bf39ffda339d346e6774d839d6d3b", "ptbr": "Não se pode ter arrependimentos quando se está morto"}
+{"id": "LocalText/drama_option28119112", "revision": "8b384d462890a0f049cd0a536a31c9650fd91ed47e4df392fa0e869c589a4a47", "ptbr": "Apresse-se de volta à sua dimensão"}
+{"id": "LocalText/drama_option28119241", "revision": "2f252f9916a2ebc09308c80ceecca6e885f8bacca1826f5ef84abdbb0344d6e4", "ptbr": "Por que você quer voltar aqui?"}
+{"id": "LocalText/drama_option28119242", "revision": "717ead92453feb812f02456917942f63812192b2dd3c3deaf6259d5cbd499119", "ptbr": "Parar de perguntar"}
+{"id": "LocalText/drama_option28120011", "revision": "f2e73702f8599203b57965579ed2ef317be4bfc829ae3eaf26cdf9fc18dc9912", "ptbr": "Vamos achar um jeito de trazê-la de volta"}
+{"id": "LocalText/drama_option28120012", "revision": "7cfbda6942a106a71c3a5e92192b6780890c6cf0911e0747dca2966904e0d4f0", "ptbr": "Sair agora"}
+{"id": "LocalText/drama_option28120111", "revision": "58e0dcf03fad3824deb1e897dcac91c8a315db66f30f872b7ad52acca0e93ddf", "ptbr": "Eu também não quero ter arrependimentos"}
+{"id": "LocalText/drama_option28120112", "revision": "cdd15bc2ff0e7053fe8f03a3bbb198e1ba592a371534c67c5d7059ab27b58f74", "ptbr": "Temo que ninguém saberia se você desmaiasse"}
+{"id": "LocalText/drama_option28120511", "revision": "308c274a3306953f938a84d6c8e548256037d9d41c46491aa3dd6d6752a39659", "ptbr": "Só estou preocupado com você"}
+{"id": "LocalText/drama_option28120512", "revision": "acc5372a30cb33398798e9d7c0524ab767d05d124d6fb6344bca639e5b1c635a", "ptbr": "Espero que seja o caso"}
+{"id": "LocalText/drama_option28120811", "revision": "1e46012bcc899a1db44dd85ff3e75b001c70e4f72b335767e8d15279ba331c57", "ptbr": "Conferir a câmara interna"}
+{"id": "LocalText/drama_option28120812", "revision": "db36a959ff78a08841d38e414adcb6fea81fcf88c3fcd93b264833098790c9d6", "ptbr": "Conferir a escrivaninha"}
+{"id": "LocalText/drama_option28120813", "revision": "bb535bbebb50bc55ba9316dadf9940c6a45cbbe64bd1efa7503c7732bb08053a", "ptbr": "Partir"}
+{"id": "LocalText/drama_option28121511", "revision": "c0b15084af4ac40152772d0094b9b6b7933c1ebf23cf5ba965849114a7b69aea", "ptbr": "Entrar"}
+{"id": "LocalText/drama_option28121512", "revision": "9235f4a51ee3b2e9d85beb36dd2f46d496795da64c93a5b76828e6837ca90602", "ptbr": "Preparar-se primeiro"}
+{"id": "LocalText/drama_option28121721", "revision": "f5b66da90afa7f71ae3156fca663cee178142896eb272e03b813c54c690b6be2", "ptbr": "Fazer companhia a ela por um momento"}
+{"id": "LocalText/drama_option28121722", "revision": "62fb26c95741a681defa7178beb9fba38d36cf96da6691434f9c731a9a1d9038", "ptbr": "Voltar se estiver cansado"}
+{"id": "LocalText/drama_option28121811", "revision": "76c27878355dc50ec43489a0cbc00987f021201d93ea3533b04fc6b94f097737", "ptbr": "O que quer dizer?"}
+{"id": "LocalText/drama_option28121812", "revision": "441dec6c5f1b59d967a4a667b4e13dd98837b3d25cd97fb84a94a2a980c2cddb", "ptbr": "Entendi"}
+{"id": "LocalText/drama_option28122121", "revision": "f99664530afc0c40f973dc3b34efd0e22fa1a18809ebeb1c00e8e89ae3e67eef", "ptbr": "Então fique imóvel"}
+{"id": "LocalText/drama_option28122122", "revision": "6d37e825ed60c2442bbcbfbe32f2f9c41915f067e9236ba4174f6916ec29ea91", "ptbr": "O tempo está se esgotando"}
+{"id": "LocalText/drama_option28122711", "revision": "79b92fec54b885270995b71baef721e4c791156b470e0d98e02ddfa2f3a2c6ed", "ptbr": "Entrar"}
+{"id": "LocalText/drama_option28122712", "revision": "77b32aee3818ffcdd4231772132d2cee58ed7395c2b15d14978c1c2ee7a4457c", "ptbr": "Preparar-se primeiro"}
+{"id": "LocalText/drama_option28122821", "revision": "b71e8b059b586cd2f9697f1f5a960b535e90e09a376d7a8796443a79b113e3cc", "ptbr": "Você parece bem feliz?"}
+{"id": "LocalText/drama_option28122822", "revision": "20917937e78f7373d16cd7b5aeb98fdfd8731b3b9eac7efd0f002ded4acbee6d", "ptbr": "Algumas pistas no reino místico?"}
+{"id": "LocalText/drama_option28123221", "revision": "0963e1003dc16888acb40d0411ff8f53630765c6546b5f6d9cccb3634752eb79", "ptbr": "Imagino que precise partir agora?"}
+{"id": "LocalText/drama_option28123222", "revision": "1e9cac45e63380f3f1f1ded1669f9c65e1b3fce3869761ee0a2a47a7a42c31b0", "ptbr": "Quando pretende partir?"}
+{"id": "LocalText/drama_option28123223", "revision": "a95ed8a73611221346e27ec1b6d5189815299779760faed5d500e1c34fd1a66b", "ptbr": "OK"}
+{"id": "LocalText/drama_option28123224", "revision": "8a231cc7f3e2ce1df3ac6d80a90474cb5f5a5c4aded3fe51c10abf2aabbc3286", "ptbr": "Quanto antes, melhor"}
+{"id": "LocalText/drama_option28123225", "revision": "f92dac9bf5832315c31ac58806bca57cb2b142af84aa5f2ac44355904c322b61", "ptbr": "O que o deixou tão distraída?"}
+{"id": "LocalText/drama_option28123611", "revision": "2862592c8189fb3959fa883bd5232a7c98e5f973d6374a5f3c3231aa0336e508", "ptbr": "OK"}
+{"id": "LocalText/drama_option28123612", "revision": "24fb4579cfb57a163f8ea92ae1f225a44dcd43f96a55ea08ab3b84d4eebf48b5", "ptbr": "Só os perdedores não aparecem"}
+{"id": "LocalText/drama_option28123613", "revision": "26579d7f025ee540b559f5cbf358dfd7e9080d0bdff37735901468814d909997", "ptbr": "Fique longe de mim"}
+{"id": "LocalText/drama_option28124211", "revision": "bf870944576f0329ec45f6a1f4ce2caf62db1b2295e4cfee40872cc8f787e8b6", "ptbr": "Isto é realmente tão importante?"}
+{"id": "LocalText/drama_option28124212", "revision": "25622385130383db17b76c624b57ac728364b2053bfce90829ee6b304a64d6b1", "ptbr": "Estou realmente feliz"}
+{"id": "LocalText/drama_option28124213", "revision": "54d32f6f72b410a3070b0eaea3ee8770983b0e4b2676bbb5fc68c7c569b66de4", "ptbr": "Estou realmente triste"}
+{"id": "LocalText/drama_option28124631", "revision": "4d27c97304b83d6ccff3f8db41d0b2eabe4f481a3daea6e85bf4a34c55652f0c", "ptbr": "Chamá-la"}
+{"id": "LocalText/drama_option28124632", "revision": "b51de7902cb60d427a0e04e90521352b367e14567a6920c6689f9435e7285031", "ptbr": "Ficar em silêncio"}
+{"id": "LocalText/drama_option28124771", "revision": "48d1d20f4eebaaac057225118fc343eec5f014a72a84880d3b67b8cbdd352721", "ptbr": "Ficarei aqui esperando o seu retorno"}
+{"id": "LocalText/drama_option28124772", "revision": "be35de6af62ef243ea569de0e78f89b64b653808972b1cb34d57d9c99ec8d30b", "ptbr": "Conter-se de falar"}
+{"id": "LocalText/drama_option28125041", "revision": "49d1c649e6736fae14122877d7eb7e641eaf450eedc44646168ba5361ccb183d", "ptbr": "..."}
+{"id": "LocalText/drama_option28125511", "revision": "43b269732cf3ae56f72ab4a1bd009c4d41b5b55ed8f755fdd77e7d2d9fb44343", "ptbr": "Ler a carta na escrivaninha"}
+{"id": "LocalText/drama_option28126431", "revision": "f390952e12a076e36bf04c483fe87427d51b07ba244972e12076e2aac9f38159", "ptbr": "Você é... a Ao Yao..."}
+{"id": "LocalText/drama_option28126432", "revision": "923d6d5eb75a5f6ee3b1cceebc5dca0d44756b012f0999b8535e7b9113e30f7d", "ptbr": "Você voltou..."}
+{"id": "LocalText/drama_option28126521", "revision": "653655c934f6b01cbf07f9301c1657264d38d6789370ef66dacec771f7965943", "ptbr": "Você mudou bastante, aliás"}
+{"id": "LocalText/drama_option28126522", "revision": "709630b06fd331758670182442033762d1623c0fdaac688dddcd835b39cb423d", "ptbr": "Como você conseguiu voltar?"}
+{"id": "LocalText/drama_option28126523", "revision": "9b853dca7831f4ab5d1491ba52c2f802172e11c349a4488b873ccfa3693f7de4", "ptbr": "Exige muita busca, né?"}
+{"id": "LocalText/drama_option28126524", "revision": "7ffdcf0ad415f5554df81e2ddf709141560c9f0682769616c60af33c2c7eb67a", "ptbr": "Por que você voltou?"}
+{"id": "LocalText/drama_option28126525", "revision": "cf46ae7fd3ed67645c850bfccde1c0d6191fae04ce006e4a969ab8ac0d67076e", "ptbr": "Voltar aqui afetou você de alguma forma?"}
+{"id": "LocalText/drama_option28126526", "revision": "8b683d57c4c1b29a694d9bd6a1b90a224dae3e23ade4da8052f39dbeed4bab97", "ptbr": "É bom ter você de volta"}
+{"id": "LocalText/drama_option28126611", "revision": "c2301f8e068938d54188dd7aad21624ce55df4442d0bba73ed6a2ce9b6d69bdb", "ptbr": "Você ficou ainda mais bonita"}
+{"id": "LocalText/drama_option28126612", "revision": "b6d4573b1987cd45b2a4c4e4371c470a12b13ffab5d9c9d6b0360689990b0ed6", "ptbr": "Você ficou menos atraente"}
+{"id": "LocalText/drama_option28126613", "revision": "2844ef8203a6940e0fb5c680733dc663be6aaedf23f3b2f5dbb276c208cda28c", "ptbr": "Não"}
+{"id": "LocalText/drama_option28127531", "revision": "faee017ee9ee6c92dab6c8fb4a3bf7169948a4ade25b68ba29840aa62a0c63e7", "ptbr": "(Permanecer em silêncio em decepção)"}
+{"id": "LocalText/drama_option28127532", "revision": "3f0f643a992ee06d4626bb44b4569211bfe659e753fa68a548534b0d7c5ede7b", "ptbr": "Todos nós mudamos nestes anos"}
+{"id": "LocalText/drama_option28127621", "revision": "60ea425b35e4fdee646667ea9e0846acc2c13d3a9591214b525e360a24380c77", "ptbr": "Partir"}
+{"id": "LocalText/drama_option28127622", "revision": "accd2deba4733dac1ba72d9a280dda3ee4f7cd1f3845dcfa100a103a1510d0ae", "ptbr": "Mais alguma coisa sobre a qual esteja confusa?"}
+{"id": "LocalText/drama_option83000111", "revision": "fa583e14078b69ea1c65379348ad5413538e3cebf010c28b6ef9e0f988258da5", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option83000311", "revision": "20edb01d80eeb1129a20be52ab6e8a030999cfecdc07688dc60dd453cf24e1e9", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option83000411", "revision": "3b83653ffe81137ceca5ac2a395d3da17de9c79df8ea92cc19ef8a65d9fd9710", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option83000511", "revision": "d0c0ffc901077a48331fb300e9fada325c908c96de024654240fa3a5c7069da1", "ptbr": "Aceitar"}
+{"id": "LocalText/drama_option83000512", "revision": "3157d87ab03094f44fc7cb2ade8874132b56f440ef5d8cf2e63ed368cbd12765", "ptbr": "Recusar"}
+{"id": "LocalText/drama_option83000611", "revision": "3d66b482b283ec838e482e0ecf7d39dab4ab98b90ed997e4c026e7a654e2af3f", "ptbr": "Aceitar"}
+{"id": "LocalText/drama_option83000612", "revision": "54e7704347e2accbfab23c3f1020c65a3251ed407b306adba96fb193d68c33cf", "ptbr": "Recusar"}
+{"id": "LocalText/drama_option83000613", "revision": "84570df35b8a2ecdd8c91f75c6f8cd3eeeec97b3b063bbcc579b0aed017304da", "ptbr": "Recusar"}
+{"id": "LocalText/drama_option83000911", "revision": "faa80f83ab5848571e6221426a9018ec1ee2f93469282b790258ed43cb26bc68", "ptbr": "Lutar"}
+{"id": "LocalText/drama_option83001011", "revision": "076215664430164ceb44c3cb5af2fec262e0a24c641ca50fb1f9711f1d58ed38", "ptbr": "Aceitar"}
+{"id": "LocalText/drama_option83001012", "revision": "2b122e3c281e6141311a8373ff1f04dca8dc8fc14eb2c71c56a2af1588735c86", "ptbr": "Recusar"}
+{"id": "LocalText/drama_option83001111", "revision": "1f964b80f5016048218ab57ee4a7c9f0cfeabe0999d1667626c4fd9330b2feaf", "ptbr": "Aceitar"}
+{"id": "LocalText/drama_option83001112", "revision": "e1dc21818286e1b94280e633f77170baf6d4f94b830216ab58275539db5362f1", "ptbr": "Recusar"}
+{"id": "LocalText/drama_option83001211", "revision": "4899c328a596a4b8001da4671439d01d3450e9e263f2abcefa8a0a6d09720312", "ptbr": "Par"}
+{"id": "LocalText/drama_option83001212", "revision": "20ce00bb7066e6165278325e569a22635244b93a991625f9e10238c1315b4352", "ptbr": "Matar"}
+{"id": "LocalText/drama_option83001213", "revision": "a19dc9764119e63be7a7eade2d1f8a0f41a26a9b36213083e315c1848219476b", "ptbr": "Largar"}
+{"id": "LocalText/drama_option83001311", "revision": "7df1e79b428fcddf866f4f3be608b6e1e8c912fd7ccc38386c472fb55722e243", "ptbr": "Dar"}
+{"id": "LocalText/drama_option83001312", "revision": "893515c6172dd485be5ed8c8d33f2a8b38d02770c0022690b3a6714d5f4028b0", "ptbr": "Recusar"}
+{"id": "LocalText/item_desc8104001", "revision": "eac0f93687b06910ee8a2615658e510447247dedd4de0c59ac96346ffc7a77d4", "ptbr": "Um lótus cresceu junto a um escolhido. (Clique no item para mais detalhes)"}
+{"id": "LocalText/item_desc8104002", "revision": "bf35b8b394d50f8c063ee719b2de1f0250e5d9ccb05395bf6df751ca7fe3df8e", "ptbr": "Um lótus cresceu junto a um escolhido. (Clique no item para mais detalhes)"}
+{"id": "LocalText/item_desc8104003", "revision": "dbc5ecf260fc87a99d20618c1837ec0a4fe116633de66592ff87b2c10acb78d3", "ptbr": "Um lótus cresceu junto a um escolhido. (Clique no item para mais detalhes)"}
+{"id": "LocalText/item_name8104001", "revision": "19fbdbc6e7f81b302db2a3a56f9ea35054a7bdcc2a32771e9f62bb7226f43468", "ptbr": "Lótus Radiante"}
+{"id": "LocalText/item_name8104002", "revision": "1e4ce48a6cee0611ad826d26a0fd04cd6da3a1c1a8630094513e72f64a06a9f7", "ptbr": "Lótus Radiante"}
+{"id": "LocalText/item_name8104003", "revision": "136fede4d668ccc44d7e609266b1245a487ecc29833b17b06740edcb3daab211", "ptbr": "Lótus Radiante"}
+{"id": "LocalText/lotusSwordEffect1", "revision": "769d77d481214c668d45f9352754fef13d816dae97a41288d3f1cb9f08518722", "ptbr": "O Lótus Radiante concede restauração de Vitalidade constante na duração das Técnicas de Movimento de Espada. (Destrava na Fundação)"}
+{"id": "LocalText/lotusSwordEffect11", "revision": "4080d4e56771fc3d3936c3e91cb4d4cd4465ec8882526186ce5f917b62b51205", "ptbr": "O Lótus Radiante concede restauração de Vitalidade constante na duração das Técnicas de Movimento de Espada."}
+{"id": "LocalText/lotusSwordEffect2", "revision": "e4cbfd18eeb3b1a64f4fb5b44eb84863c411d2484392f949e2a09c643fdbcc8b", "ptbr": "Lança um lótus ao alvo, causando dano ao longo do tempo aos inimigos ao redor ao conjurar Técnicas Especiais de Espada. (Destrava na Condensação de Qi)"}
+{"id": "LocalText/lotusSwordEffect21", "revision": "0b34ce978d55bb704b1cce2cf75125d3f7ce99baa5d706d5590f2a1a033d6a7b", "ptbr": "Lança um lótus ao alvo, causando dano ao longo do tempo aos inimigos ao redor ao conjurar Técnicas Especiais de Espada."}
+{"id": "LocalText/lotusSwordEffect3", "revision": "3896a08287cf9a6afc0d90f523518dfb2f0314fda34c9189460eb6e0e1bdff22", "ptbr": "O Lótus Radiante causa dano ao longo do tempo aos inimigos ao redor na duração das Técnicas de Movimento de Espada. (Destrava no Núcleo Dourado)"}
+{"id": "LocalText/lotusSwordEffect31", "revision": "a6471938ea8ed80a666057dea20c47402b54b5cb2578a3c2149b106702de93b8", "ptbr": "O Lótus Radiante causa dano ao longo do tempo aos inimigos ao redor na duração das Técnicas de Movimento de Espada."}
+{"id": "LocalText/lotusSwordEffect4", "revision": "5b048c64c2bb29c9772d8dc154de45242023b8e18e1e288029e76878f289a5a3", "ptbr": "Lança múltiplos lótus radiantes, causando dano ao longo do tempo aos inimigos no caminho deles ao conjurar Técnicas Especiais de Espada. (Destrava no Espírito Original)"}
+{"id": "LocalText/lotusSwordEffect41", "revision": "8d6ae0b41cfa049210bb2eeef1f788f4e9b9633e50f3dfc123aac3c8431fe693", "ptbr": "Lança múltiplos lótus radiantes, causando dano ao longo do tempo aos inimigos no caminho deles ao conjurar Técnicas Especiais de Espada."}
+{"id": "LocalText/lotusSwordEffect5", "revision": "68e5a33d8f83cf2a12cbe949bc9e8cda5e6803700a52acf1b685bc09f31bc654", "ptbr": "Libera a técnica do Lótus Radiante ao usar Técnicas Supremas de Espada. (Destrava na Alma Nascente)"}
+{"id": "LocalText/npcRelationCommand", "revision": "3c352b672e5ec4a10f8cca9fcfd189a566f18cf9792d55971c6bb335d2bd6d33", "ptbr": "Incapaz de cancelar a relação quando o seu Reino está abaixo do {2} {1} de {0}."}
+{"id": "LocalText/npc_name9301", "revision": "e15cd9b2127244dd6f9e65b687020df511d6ac6aceb24ce9d7e24ef02923c2ca", "ptbr": "Alma Partida"}
+{"id": "LocalText/npc_name9302", "revision": "1972586a3b159b59773024cb7b397fb723b59fc538699d668ca461cb537cabba", "ptbr": "Alma Malevolente"}
+{"id": "LocalText/npc_name9303", "revision": "caa41ed606b179d7fe4f0de5d40b6961c3926fe6d37bd4dcb51b322d17589730", "ptbr": "Alma Benevolente"}
+{"id": "LocalText/npc_name9304", "revision": "8f96a73863fb079035e27623087e9cd6310c53442e246eb9da898a4f63e19e52", "ptbr": "Alma Mercante"}
+{"id": "LocalText/npc_name9305", "revision": "0b8940568ee32a7840f81cdbfe2126cc657d52e7d199cb474dcbeced8fe38362", "ptbr": "Alma Tímida"}
+{"id": "LocalText/npc_name9306", "revision": "f185173d159d2fba7b10b66f462722a16eacdc7ef8d416655385ca3eb55b5e32", "ptbr": "Alma do Dragão"}
+{"id": "LocalText/npc_name9307", "revision": "c30b347c3be0328f91b6d201a4ae7bb04bcbf68858532c31d3b5b0e2fcab6335", "ptbr": "Alma Orvalhada"}
+{"id": "LocalText/npc_name9308", "revision": "bc19bd5f6ee4224a1c0ef5f85f69fe975ce06909280a8b666f8043b2d0b9247d", "ptbr": "Alma Guardiã"}
+{"id": "LocalText/npc_name9309", "revision": "15ef1be571f941be125587ba7c1822cb2c79ba285fc4b95912ced68b8a44dbd0", "ptbr": "Alma Saqueadora"}
+{"id": "LocalText/npc_name9310", "revision": "eed1465e2b42aebcfd0ebc82c9e01c344e74f0180c252d28516c6f9d126da72e", "ptbr": "Alma Leitora de Mentes"}
+{"id": "LocalText/npc_name9311", "revision": "6c370d3c47b4308fc8addbcb957bd7fa1ba03ea8cb44f6a6297af722d027ab5f", "ptbr": "Alma Tecelã de Sonhos"}
+{"id": "LocalText/npc_name9312", "revision": "bbac9077b37920e51f83f3b1e0e286215b1bd3028f290cbc4e0868ba6ed93f48", "ptbr": "Alma Marcial"}
+{"id": "LocalText/npc_name9313", "revision": "411ee8640cd13b63e98eb5c107906b8702ffcf694393379158973a0d0f848897", "ptbr": "Alma do Licor"}
+{"id": "LocalText/npc_name9314", "revision": "c759cbbdfa6dfeb0238064eb3082828d84c5f5c76ba0167756d3422750cdcdfa", "ptbr": "Alma Encantadora de Corações"}
+{"id": "LocalText/npc_name9315", "revision": "f5c68057c95fd396ff45e74a64f136d72e4f429367478e7bbe5b32cdd770a114", "ptbr": "Alma Dominadora de Bestas"}
+{"id": "LocalText/npc_name9318", "revision": "3e6903c038e28dbf0a5e62187a5b285183a36dad9a209608de93d408924f335c", "ptbr": "Alma Ceifadora de Amores"}
+{"id": "LocalText/npc_name9319", "revision": "3098f7a442dcb9cfb2f7836cfcc1597202c5ab73ca053ce4556c927cbc3f3e60", "ptbr": "Alma Casamenteira"}
+{"id": "LocalText/npc_name9320", "revision": "c3edb126729d067f8e1a71cea02525a3723032bcb6e4d300c1a671887dc37307", "ptbr": "Alma Fofoqueira"}
+{"id": "LocalText/npc_name9321", "revision": "6acc20db5aa260447ea7b8ee80793d362bc52de9f848ed920a2fa201536c3b13", "ptbr": "Alma Destreira"}
+{"id": "LocalText/npc_name9322", "revision": "94a8601b4764eec3c2c6e6e0b2ede6978dfa1a4519cc666e0e54d9d889db10cf", "ptbr": "Alma do Debate"}
+{"id": "LocalText/npc_name9323", "revision": "f6fcfae330679bd1d55a55dceead680e517e4dc781358b2b7bb60435ab220bc8", "ptbr": "Alma Trocadora de Almas"}
+{"id": "LocalText/npc_name9324", "revision": "b84f8999a1c60256e7b2249fb341b4808cf7e74ea9835747ccffa80226570f24", "ptbr": "Alma do Domínio Tao"}
+{"id": "LocalText/npc_name9325", "revision": "c5fd246d00c37b7f7ab49872aeaf7f5ead5b3e9705a4ee6c76defb9bf7bb8c71", "ptbr": "Alma Buscadora de Acordos"}
+{"id": "LocalText/npc_name9326", "revision": "f6e26e076dbfe1666e0b73a97e3de0136712ff85455cb0a31ff199180649e2a0", "ptbr": "Alma Caçadora de Tesouros"}
+{"id": "LocalText/npc_name9327", "revision": "27526bdda076297fdd50093ad7903e3f4f3e2276ae222806ac796b5a00f9f421", "ptbr": "Alma Extraordinária"}
+{"id": "LocalText/npc_name9328", "revision": "ede0de645dbd56117b829b0174c26a7f2f143567fb09ac2f1f86c29a28bca92e", "ptbr": "Alma da Técnica Suprema"}
+{"id": "LocalText/npc_name9329", "revision": "7b4b5ba57b43652909cd6adcca3781fb2da8af615bb5ee0d7fd9178392d3f953", "ptbr": "Alma Transferidora de Culpa"}
+{"id": "LocalText/soulDevourSwordAddAtk", "revision": "4b50f3d789944d66d2185341a32e5cbe69dbff4474343c751624f8a513a0da33", "ptbr": "ATQ +{0}. Consumir alma aumenta o ATQ de quem empunha levemente. ({0}/{1})"}
+{"id": "LocalText/taskDesc1101004", "revision": "2630848a67b8f9a5ffe13fcba4690b28f0eb12f4adc779f6c29b6267d1244ec3", "ptbr": "Adquira o Chumbo Gélido no Leilão de Yun Mo e entregue-o a Shuang Ling."}
+{"id": "LocalText/taskDesc132001", "revision": "15ef1575a03688e5e6d020fb2abc9dde14d69dd40e26154b96960fd13604a466", "ptbr": "Dê o {targetPropsName} de {dieName} a {targetUnitName}. Pelas informações de {dieName}, você pode ir à Taverna em {townName} para fazer perguntas."}
+{"id": "LocalText/taskDesc2112001", "revision": "4b96efe023a6b04f4231b2549211b007db6fae2ca5c9eea5a77479a8abe39806", "ptbr": "Auxilie a mulher a achar manuais e devolva-os a ela."}
+{"id": "LocalText/taskDesc2112002", "revision": "85302540d36dc6e43532c8f1961505b9ea393d1c7f3cb0ac0378dfb97c093607", "ptbr": "Acompanhe Shuang Ling para achar o manual"}
+{"id": "LocalText/taskDesc2112003", "revision": "43b9b93d82d1e808147468f750be2eedeef3eb6ded0b2470b8ee17ffb6175c68", "ptbr": "Partir."}
+{"id": "LocalText/taskDesc2112004", "revision": "548455114f11c4a3e0ec295c3a36dc0f8d259a78de6a38e46be3ceba8bd1cb7b", "ptbr": "Partir."}
+{"id": "LocalText/taskDesc2112005", "revision": "8f86ea0cadbb3e7d1ddd859746b92c7e5ece266212811a06bce453b52852965e", "ptbr": "Shuang Ling partiu em choque. Ela vai voltar à moradia dela e trancar-se de novo?"}
+{"id": "LocalText/taskDesc2112006", "revision": "f444c143aa37bc4fcc9890e9e2394a692541bc16abbe4dacb3674b344e65f7c7", "ptbr": "Ajude Shuang Ling a achar o manual e trazê-lo de volta a ela."}
+{"id": "LocalText/taskDesc2112101", "revision": "8daf7c4f487cc7adc83ba224fa06f756aa7c2ac63f5be937824f5f332a4ee660", "ptbr": "Escolte Ao Yao de volta à residência dela em Yong Ning."}
+{"id": "LocalText/taskName1101004", "revision": "78eec7e41b756320f8587500c5ce03109a7f13e1f99396e78227a17ef161e3b9", "ptbr": "Obter o Chumbo Gélido"}
+{"id": "LocalText/taskName132001", "revision": "2a01b6aac1b731a97ec9c7c60cb1eee3ef7cc9f423c9d593c9beed391a238dd1", "ptbr": "O Último Desejo de {dieName}"}
+{"id": "LocalText/taskName2112001", "revision": "265424e20eb01977b58a03008946371ccd9ffbece50d3128683d9cd32ff9248b", "ptbr": "Buscar o Manual"}
+{"id": "LocalText/taskName2112002", "revision": "553f12c70851b4e40c4d0b4f543932534d8eeaad4dcaacda426c6bc0a7d5e598", "ptbr": "Procurar o Manual"}
+{"id": "LocalText/taskName2112003", "revision": "a62e8bc9822fcdbdfb93be80338db49b35ff9ffd4da1bd0d2193a8b80f59794e", "ptbr": "Partir"}
+{"id": "LocalText/taskName2112004", "revision": "207e19d8348a8457d039f3927e9eeeb1519d44df4c3060fd92474b97e1601da1", "ptbr": "Partir"}
+{"id": "LocalText/taskName2112005", "revision": "dfadbf03923b91323e5b2f7c363cbc88e355c40cfd3916c916b7770def454b7a", "ptbr": "Alvoroço Súbito"}
+{"id": "LocalText/taskName2112006", "revision": "38a659bd63d44ee776503bc0d2fcb70467c8bceed5275bf4680fca39589314df", "ptbr": "Buscar o Manual"}
+{"id": "LocalText/taskName2112101", "revision": "063575ea3976b604471c84730597a5635052c9a760c93041b773f2c2e25e7698", "ptbr": "Moradia Reclusa em Yong Ning"}
+{"id": "LocalText/uiLotusSwordInfo_desc", "revision": "4567cc73cc64347c3b5e41507735d885bca9f910a085d4a39cfa866618dde0a1", "ptbr": "O Lótus Radiante absorve Qi todo mês e, quando o Qi dele é suficiente, vai condensar sementes de lótus.\\nQuando você cultiva em quadrados com Qi abundante e forrageia em quadrados com Erva abundante, o lótus também ganha Qi."}
+{"id": "LocalText/uiLotusSwordInfo_guanglian", "revision": "f306c0def019159f1760d0bfd4a151be192ebbb3930b68dffaeec60a01bfaf48", "ptbr": "Lótus Radiante"}
+{"id": "LocalText/uiLotusSwordInfo_lianzi", "revision": "3914de0a870c39b87d61c72751c7cb245d21d820fba37f19ce614e339b2596e8", "ptbr": "Qi"}
+{"id": "LocalText/uiLotusSwordInfo_story", "revision": "8a3bed32b1c5114dd755e4f6c3bd1da3dc7236177ce529ae651a80e258d1d502", "ptbr": "Diz-se que é uma flor do Lago Sagrado de uma mestra espadachim antiga, a Cyanlotus. O lótus absorve o Qi ao redor do mundo e cresce com a vontade da espada."}
+{"id": "LocalText/uiLotusSwordInfo_xiaoguo", "revision": "c8edef0b11539f556bd9e542cff4b92ea61db09dcdac6e65d223eecbb3ca3578", "ptbr": "Efeitos Especiais"}
+{"id": "LocalText/yinyangEyeSoul3027", "revision": "9e29599be3256e1bcf450ace7ae09490b1697198bd5f36d0f11de94564330956", "ptbr": "Alma Extraordinária"}
+{"id": "LocalText/yinyangEyeSoul3028", "revision": "da9cd2ab26f8512ed8edad1fb74362c638e62154382ba58c29e5d27a14211221", "ptbr": "Alma da Técnica Suprema"}
