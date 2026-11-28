@@ -1112,3 +1112,19 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Immortal Shrine / Heavenly Art cast | Santuário Imortal / conjuração da Arte Celestial (Círculo Celestial, Poder da Lei) | — |
 | Tian Yuan Mountain dry well / chicken house / cave dwelling | poço seco / galinheiro / moradia de caverna | segredos da montanha |
 | Youxiong Village | Aldeia Youxiong | — |
+
+### Lote 0081 (Santuários Imortais: conversas com os 15 Imortais e a Arte Celestial)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Heavenly Art (Arte Celestial) / Heavenly Power (Poder Celestial) | já no glossário | concessões dos Imortais |
+| Feng Linglan / Linglan | Feng Linglan / Linglan | Imortal médica (Noble Medic Shrine) |
+| Li Ningshuang / Hanshan | Li Ningshuang / Hanshan | Imortal Mata-Sombras, sorte da fortuna 500k |
+| Brute Mark Clan / Jade Rhino Clan | Clã da Marca Bruta / Clã do Rinoceronte de Jade | — |
+| Xuanjing / Muyuan / Shuoli (flores) | Xuanjing / Muyuan / Shuoli | flores raras para Lu Linxi |
+| Benevolence Leaf | Folha da Benevolência | erva do paciente |
+| Arcane Bead | Conta Arcana | tesouro de Lizhu |
+| Go player Su Mobai | jogador de Go Su Mobai | pedras de Go, handicape de nove pedras |
+| Dijiang (puppet bird) | Dijiang | imortal ave, missões de passeio |
+| Heavenly Mushroom race | raça dos Cogumelos Celestiais | imortal Bloqueia-Sol e o plano de rejuvenescimento |
+| Interspatial Ring | Anel Interspacial | — |
