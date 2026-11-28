@@ -2158,3 +2158,28 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | vintage | vintage | vinho |
 | hold your liquor | aguentar bem a bebida | idiomática |
 | turn pale as a ghost | empalidecer como um fantasma | idiomática |
+
+### Lote 0136 (Cerimônia de guerra, provocações e kaomoji)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Sect Wargod prize | prêmio Deus da Guerra de Seita | cerimônia |
+| Guardian Slayer prize | prêmio Matador de Guardiões | cerimônia |
+| Calm and Steady prize | prêmio Calmo e Firme | cerimônia |
+| mowed down | ceifou | guerra |
+| External Affairs Traitor | Traidor de Assuntos Externos | missão da seita |
+| deputy Sect Leader | Líder da Seita adjunto | seita |
+| Guardian Battle | Batalha do Guardião | seita |
+| subsidiary (sect) | subsidiária | guerra |
+| retaliation | represália | guerra |
+| backfire | dar o tiro pela culatra | idiomática |
+| throwing a straw against the wind | atirar uma palha contra o vento | idiomática |
+| mental breakdown | colapso mental | logs de duelo |
+| rebutted | rebatido | logs de duelo |
+| sworn sibling | irmão de juramento | aliança |
+| watch my back | vigiar as costas minhas | idiomática |
+| underestimated | subestimei | idiomática |
+| every dog will have his day | todo cão terá o dia dele | idiomática |
+| kowtow | Kowtow | ritual mantido |
+| snob | esnobão | insulto |
+| kaomoji | mantidos verbatim | lote 75 |
