@@ -1371,3 +1371,23 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Tao Power | Poder de Tao | gravidade entre reinos |
 | guqin | guqin | instrumento mantido |
 | XII (destino) | XII | destino de Chuva Noturna no original |
+
+### Lote 0097 (Kuafu, o Dragão Negro, o Vale dos Fantasmas e os finais da Montanha Tian Yuan)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Feng Pingmo | Feng Pingmo | física única parece não-cultivadora |
+| True Blood of the Hunting Fairy / Meeting of the Two Saints / Gifting the Flute | Sangue Verdadeiro da Fada Caçadora / Encontro dos Dois Santos / Presenteando a Flauta | murais de Zhao Ling |
+| Black Dragon / Dragon's Haven | Dragão Negro / Refúgio do Dragão | ilha conjurada por Zhang San |
+| central sandbank | banco de areia central | ilha no lago |
+| Crucial Lock | Fechadura Crucial | quebra-cabeça de varetas |
+| Nameless Taoist Mind | Mente Taoísta Sem Nome | mente do Dragão Negro |
+| creating note / ancient sound | nota de criação / som antigo | sons do nascimento do mundo |
+| Nine Dragons (jade plate) | Nove Dragões (placa de jade) | origem do Dragão Negro |
+| Divine Thought | Pensamento Divino | de Zhang San |
+| Wish Power | Poder do Desejo | essência da Mente Taoísta (lote 95) |
+| Phoenix Talisman | Talismã da Fênix | dispersa o Ar do Submundo |
+| junction of Earth's veins | entroncamento das veias da Terra | covil de Hengtian |
+| Mind Fetter | Grilhão da Mente | controle de Hengtian sobre Nuwa |
+| Nether Lord | Senhor do Submundo | voz do Demônio do Submundo |
+| Kuafu clan notes (Yuzun/Aoyang) | notas do Clã Kuafu | escritas nos murais |
