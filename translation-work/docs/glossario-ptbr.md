@@ -2499,3 +2499,35 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | 位面 | planos | diário chinês |
 | 洞天之异能 | capacidade de atravessar | diário chinês |
 | 木偶 | fantoche | diário chinês |
+
+### Lote 0148 (Dama da Neve do Sempregele e o reino místico de Ao Yao)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Everfrost | Sempregele | consistente (lote 100) |
+| Snow Lady | Dama da Neve | personagem |
+| Lady Frostdweller | Senhora Habitante do Gelo | nome no Reino Superior |
+| Upper Realm / Lower Realm | Reino Superior / Reino Inferior | consistente (lote 146) |
+| Ice Essences | Essências de Gelo | administração dela |
+| primordial ice / domain | gelo primordial / domínio primordial | tesouros |
+| spiritual blast | explosão espiritual | queda dela |
+| cultivation vessel | vaso de cultivo | teoria dos caçadores |
+| frost essence | essência de geada | constituição |
+| frozen husk | casulo congelado | recorrente |
+| blood oath | juramento de sangue | vendeta |
+| Qi Deviation | Desvio de Qi | consistente (lote 95) |
+| core rupture | rompimento do núcleo | risco |
+| plains of existence / planes | planos de existência | exílio |
+| mind merge | fusão de mentes | visão compartilhada |
+| blazing jade | jade flamejante | brinco |
+| Wind Essence Bamboo | Bambu da Essência do Vento | recompensa |
+| mystic realm | reino místico | arco de Ao Yao |
+| Dragon Clan of the East Sea | Clã do Dragão do Mar do Leste | origem de Ao Yao |
+| Minister Turtle | Ministro Tartaruga | família |
+| azure dragon | dragão azul | forma de Ao Yao |
+| diamond in a dunghill | diamante num esterqueiro | idiomática |
+| sharp as a tack | esperta que só | idiomática |
+| prim and proper | compostinha e apropriada | idiomática |
+| divvy up the spoils | repartir o espólio | idiomática |
+| big shot | grandão | idiomática |
+| She still harbors secrets | Ela ainda guarda segredos | bilhete da aranha |
