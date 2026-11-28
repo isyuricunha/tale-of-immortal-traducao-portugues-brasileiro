@@ -742,3 +742,16 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Mage (Normal Monster) | Mago (Monstro normal) | — |
 | Singing Horse / Xingxing / Green Parrot / Precious Fruit / Qilin (aventuras) | Cavalo Cantante / Xingxing / Papagaio Verde / Fruto Precioso / Qilin | novas aventuras |
 | Bounty Mission: Mythical Beast | Missão de Recompensa: Fera Mítica | Missão da Cidade |
+
+### Lote 0059 (Descrições de talento dos Espíritos de Artefato)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| “Learned \"X.\"” | “Aprendeu “X”.” | textos de aprendizado de passiva/técnica |
+| ATK/DEF/Max Vitality/Duration/Crit/Crit DMG/Crit RES/Crit DR of the artifact … combined with +N% | ATQ/DEF/Vitalidade Máxima/Duração/Crítico/Dano Crítico/RES de Crítico/Redução de Crítico do artefato com que este Espírito de Artefato está combinado +N% | talentos de atributo |
+| consumes N% less Focus / takes up N% less Focus | consome N% a menos de Foco / ocupa N% a menos de Foco | — |
+| “When you're equipped with an Artifact combined with this Artifact Spirit, …” | “Quando você está equipado com um Artefato combinado a este Espírito de Artefato, …” | estrutura dos talentos |
+| “The previous effect will be overwritten.” | O efeito anterior será sobrescrito. | — |
+| Perfect Charge / dash skill / Spiritual Fox / Phantom Orb / Immortal Blast / Brutal Storm | Carga Perfeita / técnica de avanço / Raposa Espiritual / Orbe Fantasma / Explosão Imortal / Tempestade Brutal | idênticos ao lote 56 |
+| Enchant (Jiuchen) | Encantamento | — |
+| Berserk mode / invisibility effect / Shield Vitality | modo de fúria / efeito de invisibilidade / Vitalidade de escudo | — |
