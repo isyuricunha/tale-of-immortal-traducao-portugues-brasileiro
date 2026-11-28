@@ -1039,3 +1039,20 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Soulbone Shackle / Bone Shield / Wrath of Tiangang | Corrente de Osso de Alma / Escudo de Ossos / Ira de Tiangang | técnicas 794188/788188 |
 | Jimeng Cauldron | Caldeirão Jimeng | — |
 | golden barrier (ming shou fa zhen) | barreira dourada | aviso de batalha de feras |
+
+### Lote 0077 (Ajudantes etéreos das aves, Sementes do Submundo e o Reino Renascido, Registro do Submundo)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Wingman / Ethereal Power | Ajudante / Poder Etéreo | sistema de aves aliadas em batalha |
+| Vermilion Bird / Roc / Miemeng / Phoenix / Arcane Bird / Golden Roc / Blue Bird / Peacock / Candlelight / Firefly / Utmost Void - Chongming | Ave Vermelha / Roc / Miemeng / Fênix / Ave Arcana / Roc Dourado / Ave Azul / Pavão / Vela / Vaga-lume / Vazio Supremo - Chongming | 11 ajudantes (Shan Hai Jing) |
+| Nether Seed / Nether Seed Cavern / Nether Feather | Semente do Submundo / Caverna das Sementes do Submundo / Pena do Submundo | 5 sementes: Sinistra, Caótica, Mortífera, Abrasadora, Arcana |
+| Array of Gathering Nether Feathers | Formação de Reunião de Penas do Submundo | rompimento ao Reino Renascido |
+| Reborn Canon / Nether Record | Cânone Renascido / Registro do Submundo | livros do sistema |
+| Bamboo Heart / Wind Charm / Tempting Soil / Ice Angelica / Mercury Crystal / Sunfire Crystal | Coração de Bambu / Amuleto do Vento / Solo Tentador / Angélica de Gelo / Cristal de Mercúrio / Cristal de Chama Solar | itens espirituais de localização |
+| Illusory Bamboo Forest / Howl Ruins / Tempting Valley / Jade-cored Ice Palace / Desolate Sandbar | Bosque Ilusório de Bambu / Ruínas do Uivo / Vale Tentador / Palácio de Gelo de Núcleo de Jade / Banco de Areia Desolado | lugares-chave |
+| Holy Spring Stalactite / Tree Vault / Furnace | Estalactite da Fonte Sagrada / Cofre de Árvore / Forno | — |
+| Mind Sea Illusion / Mind Sea | Ilusão do Mar da Mente / Mar da Mente | — |
+| Sect Dispatch Authority | Autoridade de Despacho da Seita | autonomia de anciões |
+| Lei Ze / Bingyi / Jingwei Sea / Suiren Tree / Drought Demon Tomb | Lei Ze / Bingyi / Mar de Jingwei / Árvore Suiren / Túmulo do Demônio da Seca | ruínas míticas |
+| Eye of Providence artifact guide | Guia do Artefato do Olho da Providência | tecla F, Rompimento por Percepção |
