@@ -2737,3 +2737,57 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | live up to the hype | corresponder ao babado | gíria |
 | have mercy | tenha piedade | duelos |
 | target listening/evaluating/contemplating | alvo está ouvindo/avaliando/contemplando | logs de interação |
+
+### Lote 0155 (Fonte Sagrada, tarefas de seita e o taoísta esquisito)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Holy Spring | Fonte Sagrada | consistente (lote 70) |
+| Treasure land | terra de tesouros | exploração |
+| Teleportation Talisman/Charm | Talismã de Teleporte | consistente |
+| protection charm | talismã de proteção | |
+| protection artifact | artefato de proteção | |
+| Ancient Ruins | Ruínas Antigas | consistente |
+| goalStart/FinishLog | logs de objetivo | parceria e traição |
+| the dark side take over | o lado sombrio dominar | traição |
+| got the better of | levou a melhor sobre | fórmula |
+| rollercoaster of ups and downs | montanha-russa de altos e baixos | idiomática |
+| synced up | em sintonia | idiomática |
+| blindsided | pegou-me de surpresa | idiomática |
+| peace offering | oferta de paz | mediação |
+| bad blood | rancor | idiomática |
+| let it slide | deixarei passar | mediação |
+| cut a break | dar um descanso | mediação |
+| cry foul play | chore por jogo sujo | idiomática |
+| hardass | durão | ameaças |
+| walk in the park | passeio no parque | idiomática |
+| close call | por pouco | idiomática |
+| smooth talk | lábia | idiomática |
+| win over people | conquistar a gente | conselhos |
+| body Reconstruction | Reconstrução de Corpo | reino |
+| callIgnore | callIgnore | token |
+| Your Excellency | Vossa Excelência | Ancião ao líder |
+| backup disciples | Discípulos Suplentes | consistente |
+| sect stability | estabilidade da seita | recurso |
+| sect prestige | prestígio da seita | recurso |
+| Jade Ice | Gelo de Jade | bebida |
+| Bamboo Cyan | Ciã de Bambu | bebida |
+| Eternal Spring | Primavera Eterna | bebida |
+| 18 Luohan | 18 Luohan | bebida |
+| Merry Drink | Bebida Alegre | consistente (lote 137) |
+| Thunder Talisman | Talismã do Trovão | recompensa |
+| Spiritual Shield Talisman | Talismã de Escudo Espiritual | recompensa |
+| Necromancer's Talisman | Talismã do Necromante | recompensa |
+| Soul Cage Talisman | Talismã da Jaula de Alma | recompensa |
+| hightailed / bolted / took off | fugiu | variações |
+| beatdown / rough him up | surra / dar um trato | fórmulas |
+| cough up the money | engolir seco o dinheiro | idiomática |
+| bit the hand that fed him | mordeu a mão que o alimentou | idiomática |
+| karma | carma | |
+| *Burp* | *Arroto* | onomatopeia |
+| mysteries of charms | mistérios dos talismãs | tema |
+| True Disciple | Discípula Verdadeira | consistente (lote 136) |
+| get too big for your britches | ficar cheia de si | idiomática |
+| shouting out | parabéns | |
+| eyesore | incômodo | tributos |
+| tribute | tributo | extorsão |
