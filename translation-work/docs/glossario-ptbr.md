@@ -1761,3 +1761,18 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | get me out of a tight spot | me tirar da enrascada | recorrente |
 | Don't take it personally | Não leve para o pessoal | recorrente |
 | without result | sem resultado | busca antiga |
+
+### Lote 0121 (Executores com a cabeça marcada e convites de treino)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| sent here to collect your head | fui enviado aqui para recolher a sua cabeça | executor |
+| Your doom is nigh | A sua condenação está próxima | recorrente |
+| take your life | tirar a sua vida | recorrente |
+| don't think that will save you | não pense que isso vai salvá-lo | recorrente |
+| take it out on me | descontá-lo em mim | recorrente |
+| bear a grudge | guarda um ressentimento | recorrente |
+| one of my favorite people | uma das minhas pessoas favoritas | recorrente |
+| sparring partner | parceiro de spar | convites |
+| chicken out | ficar de molho | desafios |
+| being my {relation|A|B} won't save you | ser o meu {relation|A|B} não vai salvá-lo | recorrente |
