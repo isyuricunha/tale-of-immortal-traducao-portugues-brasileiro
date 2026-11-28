@@ -1717,3 +1717,23 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | get ready to meet your maker | prepare-se para encontrar o seu criador | ameaça |
 | go back a long way | temos uma longa história | recorrente |
 | You don't know me | Você não me conhece | vingança de desconhecido |
+
+### Lote 0118 (Roubos desesperados, presentes de reconciliação e convites de cultivo)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| good and evil can never coexist | o bem e o mal nunca podem coexistir | conflito de seitas |
+| stand my ground and fight it out | firmar o pé e lutar até o fim | recorrente |
+| reduced me to your level | me reduziu ao seu nível | vergonha do roubo |
+| The depths people will go to / a man will sink to | Até onde as pessoas vão / um homem afunda | vergonha do roubo |
+| running low on supplies / funds | os suprimentos / os fundos estão acabando | recorrente |
+| in bad shape | em más condições | pedido de cura |
+| hankering for | com desejo de | cobiça |
+| token of my esteem / good faith | sinal da minha estima / boa fé | presentes |
+| peace offering | gesto de paz | presentes |
+| let bygones be bygones | deixar o passado como passado | reconciliação |
+| worthy opponent | oponente digno | convites de spar |
+| bad blood | mágoa | recorrente |
+| No hard feelings | Sem ressentimentos | recorrente |
+| caravan | caravana | alvo de roubo |
+| Great Path | Grande Senda | cultivo em casal |
