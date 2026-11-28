@@ -939,3 +939,18 @@ Topônimos chineses consolidados são preservados em pinyin; topônimos descriti
 | Council Hall | Salão do Conselho | consolidado do lote 66 |
 | Hospital (seita) | Hospital da Seita | — |
 | Champion (torneio) | Campeão | — |
+
+### Lote 0071 (Aldeia da Montanha do Dragão, consultas da seita, Dedicacao do Caminho Nascido, guerra de seitas em campo)
+
+| Inglês (EN) | Português Brasileiro (PT-BR) | Notas |
+| --- | --- | --- |
+| Dragon Mountain Hamlet / Elder Dragon / Immortal Mang & Zao | Aldeia da Montanha do Dragão / Dragão Ancião / Imortal Mang e Imortal Zao | drama de recrutamento do líder |
+| Wayborne Path / Wayborne Path Dedication | Caminho Nascido / Dedicacao do Caminho Nascido | 21 dicas do Coração de Dao |
+| Seed Condensation / Wayborne Seed | Condensação de Semente / Semente Nascida do Caminho | consolidado do lote 65 |
+| ConsultTitle (20) | perguntas “Como…/O que é…” | menu de consulta |
+| Raid / Occupy / Declare War (botões do mapa) | Incursão / Ocupar / Declarar Guerra | — |
+| morale blast | explosão de moral | guerra de seitas |
+| Array Hole | Buraco da Matriz | — |
+| Sect Pass | Passe da Seita | item |
+| Always Someone Better | Sempre Há Alguém Melhor | efeito |
+| Sect of same origin | Seitas da mesma origem | — |
