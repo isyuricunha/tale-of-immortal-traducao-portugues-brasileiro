@@ -32,11 +32,11 @@ Escolha uma edição na página de versões. Ambas usam **Inglês** como idioma 
 2. Com o jogo fechado, extraia `PTBR-Completo.zip` na pasta que contém `guigubahuang.exe`. O mod vai para `ModExportData/Mod_YuPtBr` e o complemento vai para `Mods/MOD_YuPtBr.dll`.
 3. Abra o jogo, ative o mod e selecione **Inglês**. A Enciclopédia e os afixos conferidos aparecem em português. Alguns rótulos, como **Earth**, ainda podem aparecer em inglês, e textos longos podem ser cortados em algumas telas. A dica de movimento ainda precisa de teste no jogo.
 
-Guarde uma cópia dos saves antes de atualizar. Desative a edição antiga da Oficina se estiver usando um dos ZIPs. Para voltar ao idioma anterior, desative o mod, retire `Mods/MOD_YuPtBr.dll` se tiver instalado a edição completa e reinicie.
+Guarde uma cópia dos saves antes de atualizar. Desative a inscrição no item da Oficina antes de instalar um dos ZIPs, para evitar conflito entre as duas versões. Para voltar ao idioma anterior, desative o mod, retire `Mods/MOD_YuPtBr.dll` se tiver instalado a edição completa e reinicie.
 
 [Versões da tradução](https://github.com/isyuricunha/tale-of-immortal-traducao-portugues-brasileiro/releases)
 
-O item da Oficina ainda oferece a edição histórica. Para instalar esta atualização, use o GitHub. [Oficina Steam](https://steamcommunity.com/workshop/filedetails/?id=3300162134)
+A Oficina Steam oferece a edição padrão desta tradução. A edição completa fica no GitHub. [Oficina Steam](https://steamcommunity.com/workshop/filedetails/?id=3300162134)
 
 ## 💬 Comunidade
 
