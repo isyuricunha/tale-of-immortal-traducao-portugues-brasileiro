@@ -110,7 +110,7 @@ class WorkflowTests(unittest.TestCase):
         for table in toolkit.TABLES:
             for identity, row in toolkit.table_rows(table, (self.source / f"{table}.json").read_bytes()):
                 records.append({"id": identity, "revision": toolkit.revision(table, row), "ptbr": row["en"]})
-        records[0]["ptbr"] = "Valor {0}"
+        records[0]["ptbr"] = r"Valor {0}\nSegunda linha"
         records[2]["ptbr"] = "Registro {0}"
         records[-1]["ptbr"] = "Prefixo"
         payload = self.root / "payload.jsonl"
@@ -125,7 +125,7 @@ class WorkflowTests(unittest.TestCase):
             untouched = (self.source / "RoleLogLocal.json").read_bytes()
             self.assertEqual(toolkit.rewrite_table("RoleLogLocal", untouched, {}), untouched)
             result = toolkit.decode(archive.read("ModExcel/LocalText.json"))
-            self.assertEqual(result[0], dict(self.tables["LocalText"][0], en="Valor {0}"))
+            self.assertEqual(result[0], dict(self.tables["LocalText"][0], en=r"Valor {0}\nSegunda linha"))
             self.assertEqual(result[1], self.tables["LocalText"][1])
         with zipfile.ZipFile(mod) as archive:
             prefix = "Mod_YuPtBr/"
@@ -135,7 +135,7 @@ class WorkflowTests(unittest.TestCase):
             self.assertEqual(metadata["projectData"]["soleID"], "YuPtBr")
             self.assertTrue(metadata["projectData"]["excelEncrypt"])
             expected = {
-                "LocalText": [{"id": "0", "key": "k0", "en": "Valor {0}"}],
+                "LocalText": [{"id": "0", "key": "k0", "en": "Valor {0}\nSegunda linha"}],
                 "RoleLogLocal": [{"id": "0", "en": "Registro {0}"}],
                 "BattleSkillPrefixName": [{"id": "1", "en": "Prefixo"}],
             }

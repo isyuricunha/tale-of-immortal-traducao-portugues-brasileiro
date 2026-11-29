@@ -23,6 +23,11 @@ def unpack_resource(raw):
     return bytes((value - key) & 255 for value, key in zip(memoryview(raw)[len(HEADER):], cycle(KEY)))
 
 
+def native_text(text):
+    """Convert source-format line break markers before JSON serialization."""
+    return text.replace(r"\r\n", "\n").replace(r"\n", "\n")
+
+
 def mod_archive(tables):
     project = {
         "soleID": MOD_ID,

@@ -13,19 +13,30 @@ O projeto busca localizar menus, descrições de itens e habilidades, missões, 
 
 ## 📦 Download
 
-Quando houver um pacote disponível, abra a página de versões, confira a compatibilidade descrita na publicação e baixe **PTBR.zip** na lista de arquivos.
+Escolha uma edição na página de versões. Ambas usam **Inglês** como idioma no jogo.
 
-1. Na Steam, abra **Gerenciar → Explorar arquivos locais** e localize a pasta `ModExportData`.
-2. Extraia a pasta `Mod_YuPtBr` do ZIP para dentro de `ModExportData`.
-3. Abra o jogo, ative a tradução no menu de mods e selecione inglês como idioma.
+| Edição | Arquivo | Cobertura |
+| --- | --- | --- |
+| Padrão | `PTBR.zip` | Tradução do jogo via menu de mods. Algumas telas e textos do DLC podem aparecer em inglês. |
+| Completa | `PTBR-Completo.zip` | Inclui o mod padrão e um complemento para a Enciclopédia, as notas 1.2.112 e 1.2.113 e a dica inicial de movimento. Requer MelonLoader 0.5.4 x64. |
 
-Guarde uma cópia dos saves antes de atualizar. Se a edição da Oficina estiver ativa, desative-a antes de ativar a versão baixada. Para voltar ao idioma anterior, desative a tradução no menu de mods e reinicie o jogo.
+### Instalação padrão
+
+1. Na Steam, abra **Gerenciar → Explorar arquivos locais**.
+2. Extraia a pasta `Mod_YuPtBr` para dentro de `ModExportData`.
+3. Abra o jogo, ative **Tale of Immortal em Português Brasileiro** no menu de mods, selecione **Inglês** e reinicie.
+
+### Instalação completa
+
+1. Confirme que o jogo abre com o **MelonLoader 0.5.4 x64**. Na instalação testada, o carregador só iniciou depois que o caminho da pasta do jogo passou a usar apenas caracteres ASCII. O carregador tem download próprio. [MelonLoader 0.5.4](https://github.com/LavaGang/MelonLoader/releases/tag/v0.5.4)
+2. Com o jogo fechado, extraia `PTBR-Completo.zip` na pasta que contém `guigubahuang.exe`. O mod vai para `ModExportData/Mod_YuPtBr` e o complemento vai para `Mods/MOD_YuPtBr.dll`.
+3. Abra o jogo, ative o mod e selecione **Inglês**. A Enciclopédia e os afixos conferidos aparecem em português. Alguns rótulos, como **Earth**, ainda podem aparecer em inglês, e textos longos podem ser cortados em algumas telas. A dica de movimento ainda precisa de teste no jogo.
+
+Guarde uma cópia dos saves antes de atualizar. Desative a edição antiga da Oficina se estiver usando um dos ZIPs. Para voltar ao idioma anterior, desative o mod, retire `Mods/MOD_YuPtBr.dll` se tiver instalado a edição completa e reinicie.
 
 [Versões da tradução](https://github.com/isyuricunha/tale-of-immortal-traducao-portugues-brasileiro/releases)
 
-Na Oficina Steam, há uma edição histórica do projeto. Para experimentá-la, assine o item, abra o jogo e localize a tradução no menu de mods. Selecione o idioma inglês no jogo. A compatibilidade dessa edição com versões recentes e DLCs precisa ser confirmada.
-
-[Edição histórica na Oficina Steam](https://steamcommunity.com/workshop/filedetails/?id=3300162134) · [Guia de mods do jogo](https://steamcommunity.com/app/1468810/discussions/0/3388408862960728035/)
+O item da Oficina ainda oferece a edição histórica. Para instalar esta atualização, use o GitHub. [Oficina Steam](https://steamcommunity.com/workshop/filedetails/?id=3300162134)
 
 ## 💬 Comunidade
 

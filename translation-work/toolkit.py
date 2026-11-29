@@ -15,7 +15,7 @@ import sys
 import tempfile
 import zipfile
 
-from native_mod import mod_archive, unpack_resource
+from native_mod import mod_archive, native_text, unpack_resource
 
 ROOT = Path(__file__).resolve().parent.parent
 REFERENCE = Path("Mod/modFQA/配置修改教程/配置（只读）Json格式")
@@ -398,7 +398,7 @@ def build_editor(root, native=False):
                     for identity, row in table_rows(table, raw):
                         if identity not in translations or translations[identity] == row["en"]:
                             continue
-                        override = {"id": row["id"], "en": translations[identity]}
+                        override = {"id": row["id"], "en": native_text(translations[identity])}
                         if table == "LocalText":
                             override["key"] = row["key"]
                         rows.append(override)
